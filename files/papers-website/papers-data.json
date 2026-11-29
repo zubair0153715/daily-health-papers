@@ -10,6 +10,16 @@
   "summary": "Question. Does Indus Delta mangrove cover track freshwater flow below Kotri Barrage — that is, is the delta's forest dying because the river is dying? Claim. No."
  },
  {
+  "date": "2026-11-29",
+  "field": "drugdiscovery",
+  "title": "Multi-target computational triage of known bioactive chemical space against seven disease targets: similarity screening, ADMET/toxicity read-across and AutoDock Vina docking (week of 23–29 Nov 2026)",
+  "abstract": "We screened the bioactive chemical space of ChEMBL against seven therapeutically relevant targets in one week of automated LeadForge runs (23–29 Nov 2026): human MAP2K1/MEK1, Escherichia coli MurA, Plasmodium falciparum phosphatidylinositol 4-kinase (PfPI4K), human glucokinase (GCK), human sodium/glucose cotransporter 1 (SGLT1), human MET kinase and human RET kinase. For each target, the reference drug was recovered from live ChEMBL data where the database links it (rediscovery check; GCK is the exception — ChEMBL holds no dorzagliatin bioactivity for the target), 19–45 known ligands were similarity-screened, leads were ranked on a composite of similarity, Lipinski/Veber drug-likeness, PAINS and kNN toxicity read-across, and the top five leads were docked with AutoDock Vina against the best available structure, with the reference drug re-docked as control. Two runs produced clear docking wins backed by measured potency: SGLT1 (all five leads beat sotagliflozin by >1 kcal/mol, best −12.01 vs −9.00, all with measured sub-2 nM IC50s) and GCK (all five leads beat dorzagliatin by 1.1–2.0 kcal/mol with single-digit-nM measured activities, though no same-assay dorzagliatin comparator exists in ChEMBL). Two runs were honest negatives (MEK1, MurA — the latter a case where docking and measured potency disagree in opposite directions), one run (PfPI4K) could only dock in a surrogate human PI4KB pocket because no parasite structure exists, and two runs were marginal ties inside Vina noise (MET, RET). One run (MET) hit the recurring ChEMBL-service flakiness and fell back to PubChem 2D similarity, with no measured potency attached to its leads. All findings are computational triage; no compound is claimed as a drug, and wet-lab validation is required.",
+  "md": "2026-11-29-drugdiscovery-leadforge-weekly-7.md",
+  "pdf": "2026-11-29-drugdiscovery-leadforge-weekly-7.pdf",
+  "status": "Draft — not submitted",
+  "summary": "We screened the bioactive chemical space of ChEMBL against seven therapeutically relevant targets in one week of automated LeadForge runs (23–29 Nov 2026): human MAP2K1/MEK1, Escherichia coli MurA, Plasmodium falciparum phosphatidylinositol 4-kinase (PfPI4K), human glucokinase (GCK), human sodium/glucose cotransporter…"
+ },
+ {
   "date": "2026-11-28",
   "field": "space",
   "title": "Thirty Earth Masses of Interstellar Ice: The Deuterium Budget of ε Indi Ab and a Decisive Test of Cold Accretion",
