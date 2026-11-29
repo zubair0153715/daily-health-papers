@@ -1,0 +1,70 @@
+{
+ "ok": true,
+ "pdb_id": "6HSH",
+ "resolution": 1.54,
+ "center": [
+  42.2,
+  37.58,
+  83.77
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.59,
+   "poses": [
+    -8.59,
+    -7.01
+   ],
+   "pdb_id": "6HSH",
+   "label": "CHEMBL3797843",
+   "rank": 5
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.55,
+   "poses": [
+    -8.55,
+    -7.38
+   ],
+   "pdb_id": "6HSH",
+   "label": "CHEMBL3797597",
+   "rank": 4
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.22,
+   "poses": [
+    -8.22,
+    -7.92,
+    -7.66
+   ],
+   "pdb_id": "6HSH",
+   "label": "CHEMBL3799265",
+   "rank": 2
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.55,
+   "poses": [
+    -7.55,
+    -7.49,
+    -7.05
+   ],
+   "pdb_id": "6HSH",
+   "label": "CHEMBL3797516",
+   "rank": 3
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.15,
+   "poses": [
+    -7.15,
+    -6.95,
+    -6.81
+   ],
+   "pdb_id": "6HSH",
+   "label": "QUERY",
+   "rank": 1
+  }
+ ]
+}

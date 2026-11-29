@@ -1,0 +1,62 @@
+{
+ "pdb_id": "8AQK",
+ "center": [
+  6.27,
+  -13.55,
+  5.82
+ ],
+ "box_size": 22.5,
+ "exhaustiveness": 8,
+ "results": [
+  {
+   "label": "niclosamide",
+   "pubchem_cid": 4477,
+   "mw": "327.12",
+   "logp": 4,
+   "pains": [],
+   "lit_ic50_pro_uM": 12.3,
+   "lit_ec50_zikv_uM": 0.48,
+   "ok": true,
+   "affinity_kcal_mol": -7.12,
+   "poses": [
+    -7.12,
+    -6.46,
+    -6.45
+   ],
+   "pdb_id": "8AQK",
+   "note": "docked 2026-11-29 in run killed by SIGTERM before save; stdout verified"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.78,
+   "poses": [
+    -6.78,
+    -6.6,
+    -5.92
+   ],
+   "pdb_id": "8AQK",
+   "label": "nitazoxanide",
+   "pubchem_cid": 41684,
+   "mw": "307.28",
+   "logp": 2,
+   "pains": [],
+   "lit_ic50_pro_uM": 15.9,
+   "lit_ec50_zikv_uM": 1.48
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -5.85,
+   "poses": [
+    -5.85,
+    -5.8,
+    -5.53
+   ],
+   "pdb_id": "8AQK",
+   "label": "erythrosin B (desalted acid form)",
+   "pubchem_cid": 11048,
+   "lit_ic50_pro_uM": 1.7,
+   "lit_ec50_zikv_uM": 0.62,
+   "pains": []
+  }
+ ]
+}
