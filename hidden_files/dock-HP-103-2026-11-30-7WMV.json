@@ -1,0 +1,313 @@
+{
+ "ok": true,
+ "pdb_id": "7WMV",
+ "resolution": 3.2,
+ "method": "cryo-EM",
+ "center": [
+  100.52045945945946,
+  110.21237837837839,
+  112.4875945945946
+ ],
+ "centre_ligand": "1YI (LX2761)",
+ "citation": "Niu et al., Nat Commun 2022, DOI 10.1038/s41467-022-33421-7, PMID 36307403",
+ "results": [
+  {
+   "label": "QUERY",
+   "smiles": "CCOC1=CC=C(C=C1)CC2=C(C=CC(=C2)C3C(C(C(C(O3)SC)O)O)O)Cl",
+   "similarity": 1.0,
+   "score": 98.6,
+   "known_activity": null,
+   "descriptors": {
+    "mw": 424.95,
+    "logp": 3.17,
+    "hbd": 3,
+    "hba": 6,
+    "tpsa": 79.15,
+    "rotatable": 6,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C21H25ClO5S"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "max_similarity": 0.304,
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.223,
+     "NR-Aromatase": 0.085,
+     "NR-ER": 0.073,
+     "NR-ER-LBD": 0.068,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.144,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.152,
+     "SR-p53": 0.071
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.06,
+    "poses": [
+     -9.06,
+     -8.73,
+     -8.41
+    ],
+    "pdb_id": "7WMV"
+   }
+  },
+  {
+   "label": "CHEMBL4084883",
+   "smiles": "CS[C@H]1O[C@@H](c2ccc(C)c(Cc3ccc(CCCC(=O)NC(C)(C)C(=O)N4CCC(C)CC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O",
+   "similarity": 0.4,
+   "score": 75.9,
+   "known_activity": {
+    "pchembl": "8.80",
+    "activity": "IC50 1.6 nM"
+   },
+   "descriptors": {
+    "mw": 612.83,
+    "logp": 3.9,
+    "hbd": 4,
+    "hba": 7,
+    "tpsa": 119.33,
+    "rotatable": 10,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C34H48N2O6S"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.081,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -11.98,
+    "poses": [
+     -11.98,
+     -11.95,
+     -11.51
+    ],
+    "pdb_id": "7WMV"
+   }
+  },
+  {
+   "label": "CHEMBL4073540",
+   "smiles": "CS[C@H]1O[C@@H](c2ccc(C)c(Cc3ccc(CCCC(=O)NC4(C(=O)N5CCN(C)CC5)CC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O",
+   "similarity": 0.4,
+   "score": 75.5,
+   "known_activity": {
+    "pchembl": "8.96",
+    "activity": "IC50 1.1 nM"
+   },
+   "descriptors": {
+    "mw": 611.81,
+    "logp": 2.17,
+    "hbd": 4,
+    "hba": 8,
+    "tpsa": 122.57,
+    "rotatable": 10,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C33H45N3O6S"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.074,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.094,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.114,
+     "SR-p53": 0.0
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -11.51,
+    "poses": [
+     -11.51,
+     -11.5,
+     -11.41
+    ],
+    "pdb_id": "7WMV"
+   }
+  },
+  {
+   "label": "CHEMBL4297625",
+   "smiles": "CCc1ccc([C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc1Cc1ccc2c(c1)OCCO2",
+   "similarity": 0.361,
+   "score": 73.5,
+   "known_activity": {
+    "pchembl": "9.30",
+    "activity": "IC50 0.5 nM"
+   },
+   "descriptors": {
+    "mw": 416.47,
+    "logp": 1.13,
+    "hbd": 4,
+    "hba": 7,
+    "tpsa": 108.61,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C23H28O7"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.07,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.083,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.076,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.197,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.112,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -10.42,
+    "poses": [
+     -10.42,
+     -10.26,
+     -9.53
+    ],
+    "pdb_id": "7WMV"
+   }
+  },
+  {
+   "label": "CHEMBL5835461",
+   "smiles": "OC[C@@]12CO[C@@](c3ccc(Cl)c(Cc4ccc5c(c4)OCCO5)c3)(O1)[C@H](O)[C@@H](O)[C@@H]2O",
+   "similarity": 0.263,
+   "score": 69.4,
+   "known_activity": {
+    "pchembl": "9.24",
+    "activity": "IC50 0.58 nM"
+   },
+   "descriptors": {
+    "mw": 450.87,
+    "logp": 0.73,
+    "hbd": 4,
+    "hba": 8,
+    "tpsa": 117.84,
+    "rotatable": 4,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C22H23ClO8"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.062,
+     "NR-AR-LBD": 0.062,
+     "NR-AhR": 0.071,
+     "NR-Aromatase": 0.097,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.207,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.087,
+     "SR-MMP": 0.062,
+     "SR-p53": 0.0
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -10.36,
+    "poses": [
+     -10.36,
+     -10.14,
+     -9.35
+    ],
+    "pdb_id": "7WMV"
+   }
+  },
+  {
+   "label": "CHEMBL6044817",
+   "smiles": "CCc1ccc([C@]23OC[C@](CO)(O2)[C@@H](O)[C@H](O)[C@H]3O)cc1Cc1ccc2c(c1)OCCO2",
+   "similarity": 0.2,
+   "score": 66.9,
+   "known_activity": {
+    "pchembl": "8.83",
+    "activity": "IC50 1.49 nM"
+   },
+   "descriptors": {
+    "mw": 444.48,
+    "logp": 0.64,
+    "hbd": 4,
+    "hba": 8,
+    "tpsa": 117.84,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C24H28O8"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.153,
+     "NR-Aromatase": 0.087,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.291,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.103,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -10.26,
+    "poses": [
+     -10.26,
+     -9.43,
+     -9.2
+    ],
+    "pdb_id": "7WMV"
+   }
+  }
+ ]
+}

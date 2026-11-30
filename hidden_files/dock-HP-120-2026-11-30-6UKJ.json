@@ -1,0 +1,314 @@
+{
+ "ok": true,
+ "pdb_id": "6UKJ",
+ "resolution": 3.3,
+ "method": "cryo-EM",
+ "center": [
+  147.22,
+  152.51,
+  152.01
+ ],
+ "centre_definition": "centroid of CA atoms of chain-A residues 72,74,75,76,220,271,326,356,371 (resistance positions lining the central cavity, Kim et al. Nature 2019)",
+ "citation": "Kim et al., Nature 2019;576:315-320, DOI 10.1038/s41586-019-1795-x, PMID 31776516",
+ "correction": "Lead IC50s are whole-cell antiplasmodial activities (ELQ-337 paper, ChEMBL doc CHEMBL5727583, 2020), NOT PfCRT binding. ELQs target cytochrome bc1.",
+ "results": [
+  {
+   "label": "QUERY",
+   "smiles": "CCN(CC)CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl",
+   "similarity": 1.0,
+   "score": 100.0,
+   "known_activity": null,
+   "descriptors": {
+    "mw": 319.88,
+    "logp": 4.81,
+    "hbd": 1,
+    "hba": 3,
+    "tpsa": 28.16,
+    "rotatable": 8,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C18H26ClN3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "measured",
+    "max_similarity": 1.0,
+    "assays": {
+     "NR-AR": 0,
+     "NR-AR-LBD": 0,
+     "NR-AhR": 0,
+     "NR-Aromatase": 0,
+     "NR-ER": 0,
+     "NR-ER-LBD": 0,
+     "NR-PPAR-gamma": 0,
+     "SR-ARE": 0,
+     "SR-ATAD5": 0,
+     "SR-HSE": 0,
+     "SR-MMP": 0,
+     "SR-p53": 0
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -6.67,
+    "poses": [
+     -6.67,
+     -6.63,
+     -6.36
+    ],
+    "pdb_id": "6UKJ"
+   }
+  },
+  {
+   "label": "CHEMBL5935164",
+   "smiles": "Cc1[nH]c2cc(CO)c(Cl)cc2c(=O)c1-c1ccc(Oc2ccc(OC(F)(F)F)cc2)cc1",
+   "similarity": 0.105,
+   "score": 62.1,
+   "known_activity": {
+    "pchembl": "8.51",
+    "activity": "IC50 3.1 nM"
+   },
+   "descriptors": {
+    "mw": 475.85,
+    "logp": 6.34,
+    "hbd": 2,
+    "hba": 4,
+    "tpsa": 71.55,
+    "rotatable": 5,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C24H17ClF3NO4"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.219,
+     "NR-Aromatase": 0.199,
+     "NR-ER": 0.244,
+     "NR-ER-LBD": 0.068,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.086,
+     "SR-ATAD5": 0.073,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.287,
+     "SR-p53": 0.075
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -10.26,
+    "poses": [
+     -10.26,
+     -9.86,
+     -9.74
+    ],
+    "pdb_id": "6UKJ"
+   }
+  },
+  {
+   "label": "CHEMBL5955017",
+   "smiles": "Cc1nc2cc(CO)c(Cl)cc2c(OC(=O)C(C)C)c1-c1ccc(Oc2ccc(OC(F)(F)F)cc2)cc1",
+   "similarity": 0.146,
+   "score": 43.4,
+   "known_activity": {
+    "pchembl": "8.09",
+    "activity": "IC50 8.2 nM"
+   },
+   "descriptors": {
+    "mw": 545.94,
+    "logp": 7.61,
+    "hbd": 1,
+    "hba": 6,
+    "tpsa": 77.88,
+    "rotatable": 7,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": true,
+    "formula": "C28H23ClF3NO5"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.085,
+     "NR-AhR": 0.228,
+     "NR-Aromatase": 0.221,
+     "NR-ER": 0.203,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.202,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.066,
+     "SR-MMP": 0.327,
+     "SR-p53": 0.135
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.32,
+    "poses": [
+     -9.32,
+     -9.26,
+     -9.08
+    ],
+    "pdb_id": "6UKJ"
+   }
+  },
+  {
+   "label": "CHEMBL5756400",
+   "smiles": "COC(=O)Oc1c(-c2ccc(Oc3ccc(OC(F)(F)F)cc3)cc2)c(C)nc2cc(CO)c(Cl)cc12",
+   "similarity": 0.146,
+   "score": 43.0,
+   "known_activity": {
+    "pchembl": "8.60",
+    "activity": "IC50 2.5 nM"
+   },
+   "descriptors": {
+    "mw": 533.89,
+    "logp": 7.19,
+    "hbd": 1,
+    "hba": 7,
+    "tpsa": 87.11,
+    "rotatable": 6,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": true,
+    "formula": "C26H19ClF3NO6"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.251,
+     "NR-Aromatase": 0.286,
+     "NR-ER": 0.366,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.201,
+     "SR-ATAD5": 0.079,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.359,
+     "SR-p53": 0.165
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.15,
+    "poses": [
+     -9.15,
+     -9.12,
+     -8.7
+    ],
+    "pdb_id": "6UKJ"
+   }
+  },
+  {
+   "label": "CHEMBL5876112",
+   "smiles": "Cc1nc2cc(CO)c(Cl)cc2c(OC(=O)c2ccccc2)c1-c1ccc(Oc2ccc(OC(F)(F)F)cc2)cc1",
+   "similarity": 0.118,
+   "score": 42.3,
+   "known_activity": {
+    "pchembl": "8.60",
+    "activity": "IC50 2.5 nM"
+   },
+   "descriptors": {
+    "mw": 579.96,
+    "logp": 8.27,
+    "hbd": 1,
+    "hba": 6,
+    "tpsa": 77.88,
+    "rotatable": 7,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": true,
+    "formula": "C31H21ClF3NO5"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.308,
+     "NR-Aromatase": 0.126,
+     "NR-ER": 0.489,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.29,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.074,
+     "SR-MMP": 0.097,
+     "SR-p53": 0.07
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -10.36,
+    "poses": [
+     -10.36,
+     -10.11,
+     32.51
+    ],
+    "pdb_id": "6UKJ"
+   }
+  },
+  {
+   "label": "CHEMBL5926793",
+   "smiles": "Cc1nc2cc(CO)c(Cl)cc2c(OC(=O)C(C)(C)C)c1-c1ccc(Oc2ccc(OC(F)(F)F)cc2)cc1",
+   "similarity": 0.121,
+   "score": 42.0,
+   "known_activity": {
+    "pchembl": "8.46",
+    "activity": "IC50 3.5 nM"
+   },
+   "descriptors": {
+    "mw": 559.97,
+    "logp": 8.0,
+    "hbd": 1,
+    "hba": 6,
+    "tpsa": 77.88,
+    "rotatable": 6,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": true,
+    "formula": "C29H25ClF3NO5"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.272,
+     "NR-Aromatase": 0.278,
+     "NR-ER": 0.446,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.089,
+     "SR-ARE": 0.182,
+     "SR-ATAD5": 0.081,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.2,
+     "SR-p53": 0.154
+    }
+   },
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.73,
+    "poses": [
+     -9.73,
+     -9.7,
+     -9.19
+    ],
+    "pdb_id": "6UKJ"
+   }
+  }
+ ]
+}
