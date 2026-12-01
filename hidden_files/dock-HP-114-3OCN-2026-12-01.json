@@ -1,0 +1,67 @@
+{
+ "ok": true,
+ "control": true,
+ "target": "Pseudomonas aeruginosa PBP3 (UniProt G3XD46, FtsI)",
+ "structure": "PDB 3OCN \u2014 P. aeruginosa PBP3 in complex with ceftazidime (X-ray; Sainsbury et al. 2011)",
+ "center": [
+  6.620322580645161,
+  1.7724516129032257,
+  -15.287258064516129
+ ],
+ "box_size": 22.5,
+ "note": "Control re-dock: ceftazidime docked into its own co-crystal structure (self re-dock); the two leads are cross-docks here.",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.6,
+   "poses": [
+    -10.6,
+    -10.54,
+    -10.52
+   ],
+   "pdb_id": "3OCN",
+   "label": "CHEMBL4634190",
+   "rank": 2,
+   "known_activity": {
+    "pchembl": "5.60",
+    "activity": "IC50 2500.0 nM"
+   },
+   "pains": [
+    "PAINS alert"
+   ]
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.22,
+   "poses": [
+    -10.22,
+    -10.18,
+    -9.41
+   ],
+   "pdb_id": "3OCN",
+   "label": "CHEMBL4872152",
+   "rank": 3,
+   "known_activity": {
+    "pchembl": "5.30",
+    "activity": "IC50 5000.0 nM"
+   },
+   "pains": [
+    "PAINS alert"
+   ]
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.27,
+   "poses": [
+    -9.27,
+    -8.59,
+    -8.4
+   ],
+   "pdb_id": "3OCN",
+   "label": "QUERY",
+   "rank": 1,
+   "known_activity": null,
+   "pains": []
+  }
+ ]
+}

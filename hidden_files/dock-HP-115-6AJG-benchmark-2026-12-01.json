@@ -1,0 +1,80 @@
+{
+ "ok": true,
+ "surrogate": true,
+ "target": "M. tuberculosis MmpL3 (UniProt P9WJV5) \u2014 NO experimental structure; surrogate M. smegmatis MmpL3",
+ "structure": "PDB 6AJG \u2014 M. smegmatis MmpL3 in complex with SQ109 (X-ray, 2.60 A)",
+ "center": [
+  105.28254285714286,
+  55.86085714285715,
+  64.13697142857143
+ ],
+ "box_size": 22.5,
+ "audit": "Pipeline first pick CHEMBL2074 (human maltase-glucoamylase) was WRONG; true ChEMBL MmpL3 target CHEMBL5465372 has only 4 bioactivity records. Wrong-target dock scores discarded.",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.3,
+   "poses": [
+    -8.3,
+    -8.14,
+    -8.11
+   ],
+   "pdb_id": "6AJG",
+   "label": "rimonabant",
+   "pubchem_cid": 104850,
+   "note": "co-crystallised in 6AJI; MmpL3 inhibitor (Zhang et al. 2019)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.02,
+   "poses": [
+    -8.02,
+    -7.94,
+    -7.63
+   ],
+   "pdb_id": "6AJG",
+   "label": "NITD-304",
+   "pubchem_cid": 72694224,
+   "note": "indole-2-carboxamide MmpL3 inhibitor, preclinical"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.87,
+   "poses": [
+    -7.87,
+    -7.83,
+    -7.66
+   ],
+   "pdb_id": "6AJG",
+   "label": "AU1235",
+   "pubchem_cid": 54752297,
+   "note": "KD vs Ms MmpL3 0.29 uM, vs Mtb MmpL3 0.1322 mM (Biochem Soc Trans 2020, Table 1)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.87,
+   "poses": [
+    -6.87,
+    -6.83,
+    -6.82
+   ],
+   "pdb_id": "6AJG",
+   "label": "BM212",
+   "pubchem_cid": 456926,
+   "note": "KD vs Mtb MmpL3 1.2844 mM (Biochem Soc Trans 2020, Table 1)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.78,
+   "poses": [
+    -6.78,
+    -6.66,
+    -6.47
+   ],
+   "pdb_id": "6AJG",
+   "label": "SQ109",
+   "pubchem_cid": 5274428,
+   "note": "reference; Phase 2b-3; KD vs Ms MmpL3 1.65 uM, vs Mtb MmpL3 1.2122 mM (Biochem Soc Trans 2020, Table 1)"
+  }
+ ]
+}

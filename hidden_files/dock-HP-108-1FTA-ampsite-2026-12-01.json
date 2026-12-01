@@ -1,0 +1,114 @@
+{
+ "ok": true,
+ "amp_site": true,
+ "target": "Fructose-1,6-bisphosphatase 1 (UniProt P09467, Homo sapiens)",
+ "structure": "PDB 1FTA \u2014 human liver FBPase complexed with allosteric AMP (X-ray, 2.30 A)",
+ "center": [
+  18.31,
+  59.76,
+  17.67
+ ],
+ "center_note": "AMP (chain A, residue 338) centroid \u2014 the allosteric site where MB05032 binds (Erion et al. 2005).",
+ "box_size": 22.5,
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.06,
+   "poses": [
+    -7.06,
+    -6.74,
+    -6.61
+   ],
+   "pdb_id": "1FTA",
+   "label": "CHEMBL1650198",
+   "rank": 5,
+   "known_activity": {
+    "pchembl": "7.82",
+    "activity": "IC50 15.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.59,
+   "poses": [
+    -6.59,
+    -6.29,
+    -5.8
+   ],
+   "pdb_id": "1FTA",
+   "label": "MB05032 (active metabolite)",
+   "rank": 0,
+   "known_activity": {
+    "pchembl": "8.00",
+    "activity": "IC50 10.0 nM (human liver FBPase; Erion et al. 2005)"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.47,
+   "poses": [
+    -6.47,
+    -6.27,
+    -6.21
+   ],
+   "pdb_id": "1FTA",
+   "label": "CHEMBL495498",
+   "rank": 3,
+   "known_activity": {
+    "pchembl": "8.00",
+    "activity": "IC50 10.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.26,
+   "poses": [
+    -6.26,
+    -6.13,
+    -6.09
+   ],
+   "pdb_id": "1FTA",
+   "label": "QUERY",
+   "rank": 1,
+   "known_activity": null,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.21,
+   "poses": [
+    -6.21,
+    -6.2,
+    -6.15
+   ],
+   "pdb_id": "1FTA",
+   "label": "CHEMBL259771",
+   "rank": 2,
+   "known_activity": {
+    "pchembl": "8.00",
+    "activity": "IC50 10.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -5.96,
+   "poses": [
+    -5.96,
+    -5.93,
+    -5.89
+   ],
+   "pdb_id": "1FTA",
+   "label": "CHEMBL501816",
+   "rank": 4,
+   "known_activity": {
+    "pchembl": "7.85",
+    "activity": "IC50 14.0 nM"
+   },
+   "pains": []
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "Automatic target resolution was WRONG for this topic (wrong UniProt entry and/or ChEMBL CHEMBL2074 fallback). UniProt accession and ChEMBL target ID below were verified live by the operator against UniProtKB / ChEMBL / RCSB before this run.",
+ "target": {
+  "query": "Pseudomonas aeruginosa penicillin-binding protein 3 (PBP3)",
+  "uniprot": {
+   "accession": "G3XD46",
+   "protein": "Peptidoglycan D,D-transpeptidase FtsI",
+   "organism": "Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)",
+   "length": 579
+  },
+  "chembl_target": "CHEMBL5225"
+ },
+ "ligands_found": 2,
+ "leads": [
+  {
+   "rank": 1,
+   "label": "QUERY",
+   "smiles": "CC(C)(C(=O)O)ON=C(C1=CSC(=N1)N)C(=O)NC2C3N(C2=O)C(=C(CS3)C[N+]4=CC=CC=C4)C(=O)[O-]",
+   "similarity": 1.0,
+   "score": 70.0,
+   "score_detail": {
+    "similarity_40": 40.0,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 20.0
+   },
+   "descriptors": {
+    "mw": 546.59,
+    "logp": -1.3,
+    "hbd": 3,
+    "hba": 11,
+    "tpsa": 191.22,
+    "rotatable": 9,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C22H22N6O7S2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "max_similarity": 0.637,
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "pubchem": {
+    "cid": 5481173,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5481173"
+   },
+   "known_activity": null
+  },
+  {
+   "rank": 2,
+   "label": "CHEMBL4634190",
+   "smiles": "CC(C)(O/N=C(\\C(=O)N[C@H]1CN2CC(C(=O)NCCN3C(=O)c4cc(O)c(O)cc4C3=O)=C(C(=O)O)N2C1=O)c1csc(N)n1)C(=O)O",
+   "similarity": 0.43,
+   "score": 37.1,
+   "score_detail": {
+    "similarity_40": 17.2,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 0,
+    "tox_low_20": 19.9
+   },
+   "descriptors": {
+    "mw": 686.62,
+    "logp": -1.97,
+    "hbd": 7,
+    "hba": 15,
+    "tpsa": 294.69,
+    "rotatable": 11,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C27H26N8O12S"
+   },
+   "pains": [
+    "PAINS alert"
+   ],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.067,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "5.60",
+    "activity": "IC50 2500.0 nM"
+   }
+  },
+  {
+   "rank": 3,
+   "label": "CHEMBL4872152",
+   "smiles": "CC(C)(O/N=C(\\C(=O)N[C@H]1CN2CC(C(=O)NCCN3C(=O)c4cc(O)c(O)cc4C3=O)=C(C(=O)O)N2C1=O)c1nc(N)sc1Cl)C(=O)O",
+   "similarity": 0.322,
+   "score": 32.8,
+   "score_detail": {
+    "similarity_40": 12.9,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 0,
+    "tox_low_20": 19.9
+   },
+   "descriptors": {
+    "mw": 721.06,
+    "logp": -1.32,
+    "hbd": 7,
+    "hba": 15,
+    "tpsa": 294.69,
+    "rotatable": 11,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C27H25ClN8O12S"
+   },
+   "pains": [
+    "PAINS alert"
+   ],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.065,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "5.30",
+    "activity": "IC50 5000.0 nM"
+   }
+  }
+ ],
+ "docking": {
+  "ok": true,
+  "pdb_id": "7AU1",
+  "resolution": 1.36,
+  "center": [
+   -5.97,
+   -0.02,
+   17.38
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.3,
+    "poses": [
+     -9.3,
+     -9.23,
+     -8.92
+    ],
+    "pdb_id": "7AU1",
+    "label": "CHEMBL4872152",
+    "rank": 3
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.94,
+    "poses": [
+     -8.94,
+     -8.84,
+     -8.55
+    ],
+    "pdb_id": "7AU1",
+    "label": "CHEMBL4634190",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.18,
+    "poses": [
+     -8.18,
+     -8.03,
+     -7.69
+    ],
+    "pdb_id": "7AU1",
+    "label": "QUERY",
+    "rank": 1
+   }
+  ]
+ },
+ "topic": {
+  "target": "Pseudomonas aeruginosa penicillin-binding protein 3 (PBP3)",
+  "reference": "ceftazidime"
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice."
+}

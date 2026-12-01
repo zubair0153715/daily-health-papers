@@ -1,0 +1,114 @@
+{
+ "ok": true,
+ "surrogate": true,
+ "target": "M. tuberculosis MmpL3 (UniProt P9WJV5)",
+ "structure": "PDB 6AJG \u2014 M. smegmatis MmpL3 in complex with SQ109 (X-ray, 2.60 A)",
+ "center": [
+  105.28254285714286,
+  55.86085714285715,
+  64.13697142857143
+ ],
+ "box_size": 22.5,
+ "note": "No M. tuberculosis MmpL3 experimental structure exists; 6AJG is the M. smegmatis surrogate used in the published literature (Zhang et al. 2019; Carbone et al. 2023; ACS Omega 2024). All scores are cross-species surrogate docks, labelled as such in the paper.",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.12,
+   "poses": [
+    -7.12,
+    -6.94,
+    -6.78
+   ],
+   "pdb_id": "6AJG",
+   "label": "CHEMBL3349443",
+   "rank": 5,
+   "known_activity": {
+    "pchembl": "6.57",
+    "activity": "IC50 270.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.0,
+   "poses": [
+    -7.0,
+    -6.92,
+    -6.87
+   ],
+   "pdb_id": "6AJG",
+   "label": "CHEMBL3349435",
+   "rank": 6,
+   "known_activity": {
+    "pchembl": "6.64",
+    "activity": "IC50 230.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.0,
+   "poses": [
+    -7.0,
+    -6.93,
+    -6.84
+   ],
+   "pdb_id": "6AJG",
+   "label": "QUERY",
+   "rank": 1,
+   "known_activity": null,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.5,
+   "poses": [
+    -6.5,
+    -6.34,
+    -3.9
+   ],
+   "pdb_id": "6AJG",
+   "label": "CHEMBL3349433",
+   "rank": 3,
+   "known_activity": {
+    "pchembl": "6.62",
+    "activity": "IC50 240.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.45,
+   "poses": [
+    -6.45,
+    -6.42,
+    -6.41
+   ],
+   "pdb_id": "6AJG",
+   "label": "CHEMBL3349437",
+   "rank": 4,
+   "known_activity": {
+    "pchembl": "7.00",
+    "activity": "IC50 100.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.4,
+   "poses": [
+    -6.4,
+    -6.38,
+    -6.29
+   ],
+   "pdb_id": "6AJG",
+   "label": "CHEMBL3349438",
+   "rank": 2,
+   "known_activity": {
+    "pchembl": "6.28",
+    "activity": "IC50 520.0 nM"
+   },
+   "pains": []
+  }
+ ]
+}
