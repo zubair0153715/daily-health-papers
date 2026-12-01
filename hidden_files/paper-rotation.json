@@ -1,1 +1,12 @@
-{"count":{"brain":8,"health":8,"natural":4,"social":3,"space":7},"last_date":"2026-11-29","last_field":"natural","last_file":"files/2026-11-29-natural-indus-delta-mangrove-decoupling.md"}
+{
+ "count": {
+  "brain": 8,
+  "health": 9,
+  "natural": 4,
+  "social": 4,
+  "space": 7
+ },
+ "last_date": "2026-12-01",
+ "last_field": "health",
+ "last_file": "files/2026-12-01-health-ret-selpercatinib-benchmark.md"
+}
