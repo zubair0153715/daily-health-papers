@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-02",
+  "field": "brain",
+  "title": "The Air That Ages the Brain: Fine Particulate Matter (PM2.5) and Dementia Risk in Lahore — A Falsifiable Dose–Response Hypothesis for the World's Most Polluted Country",
+  "abstract": "Question. Does long-term exposure to fine particulate matter (PM2.5) at the extreme concentrations found in Pakistan raise dementia risk, and by how much? Falsifiable claim. If the pooled global association between PM2.5 and dementia is causal and approximately log-linear (pooled hazard ratio [HR] 1.08, 95% CI 1.02–1.14, per 5 µg/m³ increase; Best Rogowski et al., Lancet Planetary Health 2025), then Lahore — annual mean PM2.5 88.9 µg/m³ in 2025, 17.8 times the WHO annual guideline of 5 µg/m³ — should show a dementia hazard roughly 3.8 times (95% CI 1.41–9.75) that of a population breathing air at the 2.0 µg/m³ reference level, with a dose–response across Punjab districts that tracks satellite PM2.5 rather than wealth. Falsifier. A district-level analysis in Pakistan finds no exposure gradient in age-standardised dementia incidence after adjustment for age, education, diabetes and hypertension — or a within-Pakistan cohort returns a hazard ratio statistically indistinguishable from 1.0. Either result kills the claim. Causal identification: association only. All existing evidence is observational; no randomised or quasi-experimental study has measured dementia at PM2.5 above ~27 µg/m³. This paper therefore proposes the test (a prospective Pakistan Brain Health Cohort plus a regression-discontinuity design around Punjab's smog-emergency measures) rather than asserting the effect. One memorable number: 18×. Lahore's air in 2025 was 18 times the WHO annual PM2.5 guideline — and 5.9 times Pakistan's own statutory standard (NEQS, 15 µg/m³). Keywords: PM2.5; air pollution; dementia; Alzheimer's disease; Lahore; Pakistan; neuroinflammation; olfactory bulb; maqasid al-shariah; hifz al-'aql",
+  "md": "2026-12-02-brain-pm25-dementia-lahore.md",
+  "pdf": "2026-12-02-brain-pm25-dementia-lahore.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Question. Does long-term exposure to fine particulate matter (PM2.5) at the extreme concentrations found in Pakistan raise dementia risk, and by how much? Falsifiable claim."
+ },
+ {
   "date": "2026-12-01",
   "field": "health",
   "title": "No ChEMBL Ligand Beats Selpercatinib on RET: A Centre-Audited Docking Benchmark on 7DUA and 7JU6 — and What the G810 Solvent Front Means for Pakistan",
@@ -8,6 +18,56 @@
   "pdf": "2026-12-01-health-ret-selpercatinib-benchmark.pdf",
   "status": "Draft — not submitted",
   "summary": "RET fusions drive about 2% of non-small-cell lung cancers and most medullary thyroid cancers. Selpercatinib, the first selective RET inhibitor (FDA approval 8 May 2020), produced a 64% objective response rate in previously treated RET fusion-positive lung cancer in the LIBRETTO-001 trial, but acquired G810 solvent-fron…"
+ },
+ {
+  "date": "2026-12-01",
+  "field": "health",
+  "title": "Two Siderophore-Cephalosporin Conjugates Out-Dock Ceftazidime on Pseudomonas aeruginosa PBP3 — But Both Carry a Catechol PAINS Alert",
+  "abstract": "Pseudomonas aeruginosa is one of the hardest Gram-negative pathogens to treat: in a genomic survey of 142 clinical isolates from Islamabad and Rawalpindi, 65% were resistant to at least one carbapenem and 22% to every beta-lactam tested. Its penicillin-binding protein 3 (PBP3, FtsI) is the essential transpeptidase that builds the cell septum, and ceftazidime kills by acylating it. We asked whether any compound with measured PBP3 activity in ChEMBL binds PBP3 more strongly than ceftazidime, using the LeadForge pipeline (UniProtKB G3XD46 → ChEMBL CHEMBL5225 → RDKit descriptors, PAINS and ADMET screen → AutoDock Vina 1.2.7) on PDB 7AU1 (1.36 Å), with a control re-dock on ceftazidime's own co-crystal 3OCN. ChEMBL holds only two PBP3 ligands with structures, both unnamed siderophore-catechol cephalosporin conjugates. On 7AU1 they out-docked ceftazidime: CHEMBL4872152 scored −9.30 kcal/mol and CHEMBL4634190 −8.94, against ceftazidime's −8.18. Both leads carry a catechol PAINS alert, and their measured PBP3 IC50s (5.0 µM and 2.5 µM, Bocillin competition assay) are modest — and Vina cannot model the covalent acylation that is how beta-lactams actually kill. The falsifiable next step is a head-to-head Bocillin competition assay of both leads against ceftazidime; a lead IC50 worse than ceftazidime's in the same assay refutes this paper's claim that the docking gap is real.",
+  "md": "2026-12-01-health-pbp3-ceftazidime.md",
+  "pdf": "2026-12-01-health-pbp3-ceftazidime.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Pseudomonas aeruginosa is one of the hardest Gram-negative pathogens to treat: in a genomic survey of 142 clinical isolates from Islamabad and Rawalpindi, 65% were resistant to at least one carbapenem and 22% to every beta-lactam tested."
+ },
+ {
+  "date": "2026-12-01",
+  "field": "health",
+  "title": "Three Published MmpL3 Inhibitors Out-Dock SQ109 on the Surrogate M. smegmatis Structure 6AJG — and the Audit That Caught a Wrong ChEMBL Target",
+  "abstract": "Tuberculosis killed about 1.23 million people in 2024, and Pakistan recorded an estimated 670,000 cases — 6.3% of the global burden, the fifth-highest of any country. MmpL3, the trehalose monomycolate exporter that builds the mycobacterial cell wall, is the only essential MmpL transporter in Mycobacterium tuberculosis, and SQ109 — an ethambutol analogue in Phase 2b-3 trials — inhibits it. We asked whether any published MmpL3 inhibitor binds the SQ109 pocket more strongly than SQ109 itself. No experimental M. tuberculosis MmpL3 structure exists, and the true ChEMBL MmpL3 target (CHEMBL5465372, M. smegmatis) holds only four bioactivity records, so no ChEMBL ligand screen was possible; the pipeline's first target pick (human maltase-glucoamylase, CHEMBL2074) was wrong and was caught and discarded by audit. Instead we benchmarked five published inhibitors on PDB 6AJG, the M. smegmatis MmpL3 structure solved with SQ109 (2.60 Å), with AutoDock Vina 1.2.7, grid centred on the co-crystallised SQ109. Rimonabant scored −8.30 kcal/mol, NITD-304 −8.02 and AU1235 −7.87, all beating SQ109's self re-dock of −6.78 by 1.09–1.52 kcal/mol; BM212 scored −6.87 and carries a PAINS-B alert. But docking and measured binding disagree: rimonabant has the worst measured dissociation constant of the set against purified M. smegmatis MmpL3 (29 µM) while AU1235 has the best (0.29 µM), so the docking order is not a potency order. The falsifiable next step is a purified M. tuberculosis MmpL3 binding assay of rimonabant and NITD-304 against SQ109; a dissociation constant below SQ109's 1.21 mM in the same assay refutes this paper's claim that the docking gap is an artefact of the surrogate pocket.",
+  "md": "2026-12-01-health-mmpl3-sq109-benchmark.md",
+  "pdf": "2026-12-01-health-mmpl3-sq109-benchmark.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Tuberculosis killed about 1.23 million people in 2024, and Pakistan recorded an estimated 670,000 cases — 6.3% of the global burden, the fifth-highest of any country."
+ },
+ {
+  "date": "2026-12-01",
+  "field": "health",
+  "title": "A 240 nM Dipicolinic-Acid Inhibitor Beats Taniborbactam on IMP-1 by 10- to 400-Fold — Measured, Not Docked, Because Vina Cannot See Boron or Zinc",
+  "abstract": "IMP-1 is a metallo-beta-lactamase that hydrolyses every beta-lactam except monobactams, and no approved inhibitor touches it. Taniborbactam, the broadest-spectrum beta-lactamase inhibitor in late-stage development, inhibits NDM-1 at 16 nM and VIM-2 at 0.5 nM — but IMP-1 only at 2.51 µM in the original report, and above 100 µM in a later head-to-head study. We asked whether any compound with measured IMP-1 activity in ChEMBL beats taniborbactam, using the LeadForge pipeline (UniProtKB P52699 → ChEMBL CHEMBL4105964 → RDKit descriptors, PAINS and ADMET screen → AutoDock Vina 1.2.7) on PDB 6JED (1.57 Å). ChEMBL holds only two IMP-1 ligands. One of them, CHEMBL4068259, inhibits IMP-1 at IC50 240 nM — ten times better than taniborbactam's 2.51 µM, and more than 400 times better than the later >100 µM measurement. The docking could not compare them: Vina rejects boron (\"Atom type B is not a valid AutoDock type\"), so taniborbactam cannot be docked at all, and the receptor model contains no zinc ions, so the docking scores cannot capture the metal chelation that drives both leads' binding. The falsifiable next step is a head-to-head IC50 assay of CHEMBL4068259 against taniborbactam in one laboratory; a CHEMBL4068259 IC50 worse than 2.51 µM in the same run refutes this paper's claim.",
+  "md": "2026-12-01-health-imp1-taniborbactam.md",
+  "pdf": "2026-12-01-health-imp1-taniborbactam.pdf",
+  "status": "Draft — not submitted",
+  "summary": "IMP-1 is a metallo-beta-lactamase that hydrolyses every beta-lactam except monobactams, and no approved inhibitor touches it."
+ },
+ {
+  "date": "2026-12-01",
+  "field": "health",
+  "title": "No Lead Beats MB05032 at the AMP Site of Fructose-1,6-Bisphosphatase — and the First Dock Was Run in the Wrong Pocket",
+  "abstract": "Fructose-1,6-bisphosphatase 1 (FBP1) catalyses the rate-limiting step of gluconeogenesis, and its inhibitor MB06322 (CS-917) reached Phase II before being discontinued after two lactic acidosis cases. We asked whether any compound with measured FBP1 activity in ChEMBL beats the active metabolite MB05032, using the LeadForge pipeline (UniProtKB P09467 → ChEMBL CHEMBL3975 → RDKit descriptors, PAINS and ADMET screen → AutoDock Vina 1.2.7). The first dock ran on PDB 7WJV with the grid on the LSA covalent-inhibitor pocket — the wrong site: MB05032 binds the AMP allosteric site, not the active site. That run is reported and then set aside. The corrected dock on PDB 1FTA (FBPase complexed with allosteric AMP, 2.30 Å), grid centred on AMP, gives: CHEMBL1650198 −7.06, MB05032 −6.59, CHEMBL495498 −6.47, MB06322 −6.26, CHEMBL501816 −5.96 kcal/mol. The best lead beats the reference by 0.47 kcal/mol — inside Vina noise — and all four leads have measured IC50s of 10–16 nM against the same 10 nM as MB05032. One ChEMBL entry (CHEMBL259771) is MB06322 itself, a duplicate caught by identical SMILES. The falsifiable next step is a head-to-head IC50 assay of CHEMBL1650198 against MB05032; a CHEMBL1650198 IC50 worse than 10 nM in the same run refutes this paper's claim that the series is already at its potency ceiling.",
+  "md": "2026-12-01-health-fbp1-mb06322.md",
+  "pdf": "2026-12-01-health-fbp1-mb06322.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Fructose-1,6-bisphosphatase 1 (FBP1) catalyses the rate-limiting step of gluconeogenesis, and its inhibitor MB06322 (CS-917) reached Phase II before being discontinued after two lactic acidosis cases."
+ },
+ {
+  "date": "2026-12-01",
+  "field": "health",
+  "title": "Entamoeba histolytica Thioredoxin Reductase Has No Structure and No ChEMBL Ligand Set — Why Auranofin, Not Docking, Is the Evidence for This Target",
+  "abstract": "Amoebiasis infects about 50 million people a year and kills an estimated 40,000–100,000, mostly where water and sanitation fail. Metronidazole, the standard treatment for 60 years, is a prodrug that the parasite can adapt to in vitro, and it does not inhibit the parasite's thioredoxin reductase (EhTrxR) — the only thiol-dependent flavo-reductase Entamoeba histolytica possesses, since the parasite has no glutathione system. We asked whether EhTrxR is a dockable drug target. It is not, today: no experimental EhTrxR structure exists in the PDB, ChEMBL holds no E. histolytica thioredoxin reductase target, and the pipeline's automatic target resolution picked the wrong ChEMBL target (human maltase-glucoamylase, CHEMBL2074) for the third time in this run — its 26 \"leads\" were discarded. Nothing was therefore docked, and this paper reports no docking score. The evidence for the target comes from the bench, not the computer: auranofin, an FDA-approved gold drug, inhibits EhTrxR at EC50 0.4 µM and kills trophozoites at EC50 0.5 µM — ten times more potent than metronidazole — and works in mouse colitis and hamster liver-abscess models, earning FDA orphan-drug status. The falsifiable next step is a head-to-head recombinant EhTrxR assay of auranofin and its most potent analogue (analogue 7, enzyme EC50 0.055 µM — seven times better than auranofin's 0.4 µM); an analogue that inhibits the enzyme below 0.1 µM but fails to kill trophozoites below 5 µM refutes the claim that EhTrxR inhibition is what kills the parasite.",
+  "md": "2026-12-01-health-ehtrxr-auranofin.md",
+  "pdf": "2026-12-01-health-ehtrxr-auranofin.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Amoebiasis infects about 50 million people a year and kills an estimated 40,000–100,000, mostly where water and sanitation fail."
  },
  {
   "date": "2026-11-30",
