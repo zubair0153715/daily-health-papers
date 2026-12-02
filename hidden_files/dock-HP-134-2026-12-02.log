@@ -1,0 +1,8 @@
+ATP A704 atoms: 31
+CENTER 9I53 (ATP chain A res 704, P-loop ATPase site): [-11.595290322580645, 3.851064516129032, -77.19545161290323]
+DOCK: SSYA10-001 CID 2807230 IC50 0.64 uM -> -6.29 True PAINS: []
+DOCK: scutellarein CID 5281697 IC50 3.0 uM -> -7.05 True PAINS: ['PAINS alert']
+DOCK: cepharanthine CID 10206 IC50 4.5 uM -> -6.49 True PAINS: []
+DOCK: myricetin CID 5281672 IC50 11.0 uM -> -7.27 True PAINS: ['PAINS alert']
+DOCK: baicalein CID 5281605 IC50 15.6 uM -> -6.93 True PAINS: ['PAINS alert']
+SAVED: /home/hatch/workspace/goals/pharmacy-research-paper-team-daily-digest-and-manuscripts/hidden_files/dock-HP-134-2026-12-02.json

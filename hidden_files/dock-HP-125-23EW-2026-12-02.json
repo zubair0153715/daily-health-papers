@@ -1,0 +1,113 @@
+{
+ "ok": true,
+ "cryo_em": true,
+ "target": "Ataxia telangiectasia and Rad3-related kinase ATR (UniProt Q13535)",
+ "structure": "PDB 23EW \u2014 human ATR-ATRIP complex with berzosertib (cryo-EM, 2.7 A; Nat Struct Mol Biol 2026)",
+ "center": [
+  216.3547575757576,
+  264.69493939393936,
+  204.3290909090909
+ ],
+ "box_size": 22.5,
+ "note": "Standard pipeline found no PDB (X-ray-only picker; no X-ray ATR structure exists). 23EW converted from mmCIF with gemmi 0.7.5 into pdb_cache. 9L43/9L45 rejected: no inhibitor atoms deposited. Two berzosertib copies (chains A/B); centre on chain A. CHEMBL3989870 is berzosertib itself \u2014 internal replicate.",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -11.27,
+   "poses": [
+    -11.27,
+    -10.11,
+    -8.94
+   ],
+   "pdb_id": "23EW",
+   "label": "CHEMBL4448538",
+   "rank": 5,
+   "known_activity": {
+    "pchembl": "9.12",
+    "activity": "Ki 0.75 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -11.27,
+   "poses": [
+    -11.27,
+    -10.02,
+    -9.88
+   ],
+   "pdb_id": "23EW",
+   "label": "CHEMBL4541587",
+   "rank": 6,
+   "known_activity": {
+    "pchembl": "8.62",
+    "activity": "Ki 2.4 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -11.16,
+   "poses": [
+    -11.16,
+    -10.21,
+    -9.14
+   ],
+   "pdb_id": "23EW",
+   "label": "CHEMBL4443525",
+   "rank": 4,
+   "known_activity": {
+    "pchembl": "9.57",
+    "activity": "Ki 0.27 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -11.06,
+   "poses": [
+    -11.06,
+    -9.93,
+    -9.79
+   ],
+   "pdb_id": "23EW",
+   "label": "QUERY",
+   "rank": 1,
+   "known_activity": null,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -11.0,
+   "poses": [
+    -11.0,
+    -9.91
+   ],
+   "pdb_id": "23EW",
+   "label": "CHEMBL3989870",
+   "rank": 2,
+   "known_activity": {
+    "pchembl": "9.83",
+    "activity": "Ki 0.148 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.66,
+   "poses": [
+    -10.66,
+    -7.9,
+    -4.86
+   ],
+   "pdb_id": "23EW",
+   "label": "CHEMBL4533440",
+   "rank": 3,
+   "known_activity": {
+    "pchembl": "9.68",
+    "activity": "Ki 0.21 nM"
+   },
+   "pains": []
+  }
+ ]
+}

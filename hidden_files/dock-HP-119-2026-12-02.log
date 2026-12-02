@@ -1,0 +1,21 @@
+UNIPROT VERIFIED: {'accession': 'Q8I719', 'protein': 'cGMP-dependent protein kinase', 'organism': 'Plasmodium falciparum (isolate 3D7)', 'length': 853}
+LIGANDS: 52 for CHEMBL2169724
+QUERY: 137348299 CC1=CN2C(=NC(=C2C3=NC(=NC=C3)NCC4CC4)C5=
+RANKED: 25
+[10:37:35] WARNING: not removing hydrogen atom without neighbors
+[10:37:36] Explicit valence for atom # 8 Al, 6, is greater than permitted
+[10:37:36] Explicit valence for atom # 3 Al, 6, is greater than permitted
+[10:37:36] Explicit valence for atom # 4 Al, 6, is greater than permitted
+[10:37:36] Explicit valence for atom # 4 Al, 6, is greater than permitted
+[10:37:36] Explicit valence for atom # 9 Al, 6, is greater than permitted
+[10:37:36] Explicit valence for atom # 5 Al, 6, is greater than permitted
+[10:37:37] Explicit valence for atom # 16 Al, 6, is greater than permitted
+[10:37:37] Explicit valence for atom # 20 Al, 6, is greater than permitted
+LEADS: 26
+DOCK_LEADS: True 5E16 None
+  DOCK: CHEMBL5571745 -7.67 True
+  DOCK: CHEMBL4284547 -7.54 True
+  DOCK: QUERY -7.46 True
+  DOCK: CHEMBL4286841 -7.46 True
+  DOCK: CHEMBL425949 -7.37 True
+RAW_SAVED: ../hidden_files/dock-HP-119-2026-12-02.json

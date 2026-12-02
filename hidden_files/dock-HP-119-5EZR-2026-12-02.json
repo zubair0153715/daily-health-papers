@@ -1,0 +1,114 @@
+{
+ "ok": true,
+ "surrogate": true,
+ "target": "Plasmodium falciparum cGMP-dependent protein kinase PfPKG (UniProt Q8I719)",
+ "structure": "PDB 5EZR \u2014 P. vivax PKG kinase domain in complex with ML10 (X-ray, 2.5 A; Baker et al. 2017)",
+ "center": [
+  -26.25437837837838,
+  68.8187027027027,
+  31.63348648648649
+ ],
+ "box_size": 22.5,
+ "note": "5E16 dock DISCARDED: that structure is the N-terminal cGMP-binding regulatory domain with cGMP bound, not the kinase domain; the grid sat on cGMP. 5EZR is the PvPKG kinase domain + ML10 co-crystal; kinase domains 92% identical, apo RMSD 0.3 A (Baker et al. 2017). All scores are cross-species surrogate docks, labelled as such in the paper.",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.17,
+   "poses": [
+    -10.17,
+    -9.29,
+    -9.11
+   ],
+   "pdb_id": "5EZR",
+   "label": "CHEMBL4284547",
+   "rank": 5,
+   "known_activity": {
+    "pchembl": "8.22",
+    "activity": "IC50 6.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.95,
+   "poses": [
+    -9.95,
+    -9.29,
+    -9.09
+   ],
+   "pdb_id": "5EZR",
+   "label": "CHEMBL4286841",
+   "rank": 3,
+   "known_activity": {
+    "pchembl": "8.70",
+    "activity": "IC50 2.0 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.91,
+   "poses": [
+    -9.91,
+    -9.48,
+    -9.31
+   ],
+   "pdb_id": "5EZR",
+   "label": "QUERY",
+   "rank": 1,
+   "known_activity": null,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.44,
+   "poses": [
+    -9.44,
+    -9.44,
+    -9.33
+   ],
+   "pdb_id": "5EZR",
+   "label": "CHEMBL5571745",
+   "rank": 2,
+   "known_activity": {
+    "pchembl": "9.80",
+    "activity": "IC50 0.16 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.93,
+   "poses": [
+    -8.93,
+    -8.56,
+    -8.24
+   ],
+   "pdb_id": "5EZR",
+   "label": "CHEMBL4461850",
+   "rank": 6,
+   "known_activity": {
+    "pchembl": "7.90",
+    "activity": "IC50 12.6 nM"
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.75,
+   "poses": [
+    -8.75,
+    -8.5,
+    -8.23
+   ],
+   "pdb_id": "5EZR",
+   "label": "CHEMBL425949",
+   "rank": 4,
+   "known_activity": {
+    "pchembl": "8.52",
+    "activity": "IC50 3.0 nM"
+   },
+   "pains": []
+  }
+ ]
+}

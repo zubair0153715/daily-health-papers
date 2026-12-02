@@ -1,0 +1,142 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "ChEMBL has no NSP13-specific target: CHEMBL4523582 (Replicase polyprotein 1ab) has 4,689 bioactivities pChEMBL>=5 but they are dominated by 3CL-Pro (Mpro) assays. Standard pipeline route not run. Same-assay benchmark instead: six inhibitors with IC50s from one FRET dsRNA-unwinding assay (Inniss et al. 2024) docked on 9I53, SMILES fetched live from PubChem by name (with retries; the first run lost all five lookups to a transient PubChem/proxy flap). Punicalagin (IC50 0.097 uM, the most potent compound) EXCLUDED from the docked set: Vina returned no pose within the 30-minute timeout and RDKit flags it PAINS. CENTRE AUDIT: 9I53 holds three ATPs; the first run averaged all three and was killed before any ligand finished. Grid is centred on ATP chain A residue 704 only \u2014 the P-loop ATPase site (Walker A Gly285-Thr286-Gly287-Lys288-Ser289, Lys320, Arg442/443, Glu540); A707 is a secondary site and B704 is chain B's copy.",
+ "target": {
+  "query": "SARS-CoV-2 NSP13 helicase",
+  "chembl_target": "CHEMBL4523582 (polyprotein 1ab \u2014 Mpro-dominated, unusable)"
+ },
+ "structure": "PDB 9I53 \u2014 SARS-CoV-2 NSP13 in complex with ATP (X-ray, 1.92 A)",
+ "center": [
+  -11.595290322580645,
+  3.851064516129032,
+  -77.19545161290323
+ ],
+ "box_size": 22.5,
+ "compounds": [
+  {
+   "name": "SSYA10-001",
+   "cid": 2807230,
+   "smiles": "C=CCN1C(=NNC1=S)CSC2=CC=CC=C2[N+](=O)[O-]",
+   "ic50_um": 0.64,
+   "pains": []
+  },
+  {
+   "name": "scutellarein",
+   "cid": 5281697,
+   "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O)O",
+   "ic50_um": 3.0,
+   "pains": [
+    "PAINS alert"
+   ]
+  },
+  {
+   "name": "cepharanthine",
+   "cid": 10206,
+   "smiles": "CN1CCC2=CC3=C(C4=C2C1CC5=CC=C(C=C5)OC6=C(C=CC(=C6)CC7C8=CC(=C(C=C8CCN7C)OC)O4)OC)OCO3",
+   "ic50_um": 4.5,
+   "pains": []
+  },
+  {
+   "name": "myricetin",
+   "cid": 5281672,
+   "smiles": "C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O",
+   "ic50_um": 11.0,
+   "pains": [
+    "PAINS alert"
+   ]
+  },
+  {
+   "name": "baicalein",
+   "cid": 5281605,
+   "smiles": "C1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O",
+   "ic50_um": 15.6,
+   "pains": [
+    "PAINS alert"
+   ]
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.27,
+   "poses": [
+    -7.27,
+    -7.17,
+    -7.15
+   ],
+   "pdb_id": "9I53",
+   "label": "myricetin",
+   "cid": 5281672,
+   "ic50_um": 11.0,
+   "pains": [
+    "PAINS alert"
+   ]
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.05,
+   "poses": [
+    -7.05,
+    -6.95,
+    -6.91
+   ],
+   "pdb_id": "9I53",
+   "label": "scutellarein",
+   "cid": 5281697,
+   "ic50_um": 3.0,
+   "pains": [
+    "PAINS alert"
+   ]
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.93,
+   "poses": [
+    -6.93,
+    -6.73,
+    -6.68
+   ],
+   "pdb_id": "9I53",
+   "label": "baicalein",
+   "cid": 5281605,
+   "ic50_um": 15.6,
+   "pains": [
+    "PAINS alert"
+   ]
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.49,
+   "poses": [
+    -6.49,
+    -5.74,
+    -5.39
+   ],
+   "pdb_id": "9I53",
+   "label": "cepharanthine",
+   "cid": 10206,
+   "ic50_um": 4.5,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.29,
+   "poses": [
+    -6.29,
+    -6.26,
+    -6.09
+   ],
+   "pdb_id": "9I53",
+   "label": "SSYA10-001",
+   "cid": 2807230,
+   "ic50_um": 0.64,
+   "pains": []
+  }
+ ],
+ "topic": {
+  "target": "SARS-CoV-2 NSP13 helicase",
+  "reference": "SSYA10-001"
+ },
+ "disclaimer": "Computational research only. The ATPase site is the nucleotide site, not a proven inhibitor pocket; punicalagin is reported allosteric and SSYA10-001's binding site is unresolved. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice."
+}

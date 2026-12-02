@@ -1,0 +1,120 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "ChEMBL has no usable CTX-M-15 inhibitor potency set (CHEMBL1667694: 0 bioactivities pChEMBL>=5; CHEMBL6131: 2, rest are Km/Kcat/%-inhibition records). Standard pipeline route not run. DBO benchmark instead: five diazabicyclooctanes docked on 4HBU, SMILES fetched live from PubChem by name.",
+ "target": {
+  "query": "CTX-M-15 beta-lactamase",
+  "chembl_target": "CHEMBL1667694 (0 usable bioactivities); CHEMBL6131 (2)"
+ },
+ "structure": "PDB 4HBU \u2014 CTX-M-15 in complex with avibactam (X-ray, 1.1 A)",
+ "center": [
+  -6.643882352941176,
+  -2.634176470588235,
+  11.573352941176472
+ ],
+ "box_size": 22.5,
+ "compounds": [
+  {
+   "name": "avibactam",
+   "cid": 9835049,
+   "smiles": "C1CC(N2CC1N(C2=O)OS(=O)(=O)O)C(=O)N",
+   "pains": []
+  },
+  {
+   "name": "relebactam",
+   "cid": 44129647,
+   "smiles": "C1CC(N2CC1N(C2=O)OS(=O)(=O)O)C(=O)NC3CCNCC3",
+   "pains": []
+  },
+  {
+   "name": "nacubactam",
+   "cid": 73386748,
+   "smiles": "C1CC(N2CC1N(C2=O)OS(=O)(=O)O)C(=O)NOCCN",
+   "pains": []
+  },
+  {
+   "name": "zidebactam",
+   "cid": 77846445,
+   "smiles": "C1CC(CNC1)C(=O)NNC(=O)C2CCC3CN2C(=O)N3OS(=O)(=O)O",
+   "pains": []
+  },
+  {
+   "name": "durlobactam",
+   "cid": 89851852,
+   "smiles": "CC1=CC2CN(C1C(=O)N)C(=O)N2OS(=O)(=O)O",
+   "pains": []
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.95,
+   "poses": [
+    -7.95,
+    -7.88,
+    -7.07
+   ],
+   "pdb_id": "4HBU",
+   "label": "zidebactam",
+   "cid": 77846445,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.44,
+   "poses": [
+    -7.44,
+    -6.75,
+    -6.18
+   ],
+   "pdb_id": "4HBU",
+   "label": "avibactam",
+   "cid": 9835049,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.39,
+   "poses": [
+    -7.39,
+    -7.17,
+    -6.77
+   ],
+   "pdb_id": "4HBU",
+   "label": "relebactam",
+   "cid": 44129647,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.17,
+   "poses": [
+    -7.17,
+    -7.11,
+    -6.88
+   ],
+   "pdb_id": "4HBU",
+   "label": "durlobactam",
+   "cid": 89851852,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.96,
+   "poses": [
+    -6.96,
+    -6.72,
+    -6.43
+   ],
+   "pdb_id": "4HBU",
+   "label": "nacubactam",
+   "cid": 73386748,
+   "pains": []
+  }
+ ],
+ "topic": {
+  "target": "CTX-M-15 beta-lactamase",
+  "reference": "avibactam"
+ },
+ "disclaimer": "Computational research only. Avibactam inhibits CTX-M-15 covalently; rigid non-covalent docking cannot model the Ser70 acyl bond. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice."
+}
