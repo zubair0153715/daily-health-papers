@@ -1,0 +1,51 @@
+{
+ "target": "CHEMBL2742",
+ "drugs": {
+  "erdafitinib": {
+   "molecule_chembl_id": "CHEMBL6329",
+   "error": "activity lookup failed: HTTP Error 500: Internal Server Error"
+  },
+  "infigratinib": {
+   "molecule_chembl_id": "CHEMBL6329",
+   "pref_name": null,
+   "canonical_smiles": "Cc1cc(-n2ncc(=O)[nH]c2=O)ccc1C(=O)c1ccccc1Cl",
+   "n_ic50_rows": 0,
+   "best_ic50_nM": null,
+   "activities": []
+  },
+  "pemigatinib": {
+   "molecule_chembl_id": "CHEMBL6329",
+   "error": "activity lookup failed: HTTP Error 500: Internal Server Error"
+  },
+  "futibatinib": {
+   "molecule_chembl_id": "CHEMBL6329",
+   "pref_name": null,
+   "canonical_smiles": "Cc1cc(-n2ncc(=O)[nH]c2=O)ccc1C(=O)c1ccccc1Cl",
+   "n_ic50_rows": 0,
+   "best_ic50_nM": null,
+   "activities": []
+  },
+  "AZD4547": {
+   "error": "molecule lookup failed: HTTP Error 500: Internal Server Error"
+  },
+  "rogaratinib": {
+   "molecule_chembl_id": "CHEMBL6329",
+   "pref_name": null,
+   "canonical_smiles": "Cc1cc(-n2ncc(=O)[nH]c2=O)ccc1C(=O)c1ccccc1Cl",
+   "n_ic50_rows": 0,
+   "best_ic50_nM": null,
+   "activities": []
+  },
+  "derazantinib": {
+   "error": "molecule lookup failed: HTTP Error 500: Internal Server Error"
+  },
+  "lucitanib": {
+   "molecule_chembl_id": "CHEMBL6329",
+   "error": "activity lookup failed: HTTP Error 500: Internal Server Error"
+  },
+  "zotatifin": {
+   "molecule_chembl_id": "CHEMBL6329",
+   "error": "activity lookup failed: HTTP Error 500: Internal Server Error"
+  }
+ }
+}

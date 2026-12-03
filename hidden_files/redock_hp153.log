@@ -1,0 +1,21 @@
+== 6KB2 HETATM groups ==
+   ('WY1', 'A', '501') n=34 centroid=[10.38, 2.16, -3.03]
+   ('WY1', 'A', '502') n=34 centroid=[15.27, 9.1, -11.7]
+== 6KB2 audited centre: [10.384441176470588, 2.1633823529411766, -3.0339705882352943]
+   picked group: {'residue': ('WY1', 'A', '501'), 'n_atoms': 34}
+  DOCK 6KB2: pemafibrate -9.15 poses=[-9.15, -9.11, -9.11] pains=clean
+  DOCK 6KB2: GW7647 -8.23 poses=[-8.23, -8.16, -7.97] pains=clean
+  DOCK 6KB2: WY-14643 -7.67 poses=[-7.67, -7.61, -7.49] pains=clean
+  DOCK 6KB2: fenofibric acid -8.19 poses=[-8.19, -8.12, -8.04] pains=clean
+  DOCK 6KB2: fenofibrate -8.63 poses=[-8.63, -8.53, -8.14] pains=clean
+== 6KB3 HETATM groups ==
+   ('GOL', 'A', '501') n=14 centroid=[-5.44, 0.49, -7.32]
+   ('2VN', 'A', '502') n=160 centroid=[10.62, 5.96, -5.86]
+== 6KB3 audited centre: [10.6177125, 5.96085, -5.8618625]
+   picked group: {'residue': ('2VN', 'A', '502'), 'n_atoms': 160}
+  DOCK 6KB3: pemafibrate -9.21 poses=[-9.21, -8.74, -8.63] pains=clean
+  DOCK 6KB3: GW7647 -9.17 poses=[-9.17, -8.88, -8.8] pains=clean
+  DOCK 6KB3: WY-14643 -8.13 poses=[-8.13, -7.75, -7.51] pains=clean
+  DOCK 6KB3: fenofibric acid -8.07 poses=[-8.07, -8.01, -7.93] pains=clean
+  DOCK 6KB3: fenofibrate -8.64 poses=[-8.64, -8.46, -8.4] pains=clean
+SAVED: /home/hatch/workspace/goals/pharmacy-research-paper-team-daily-digest-and-manuscripts/hidden_files/dock-HP-153-2026-12-03-redock.json

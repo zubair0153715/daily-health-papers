@@ -1,0 +1,125 @@
+{
+ "structures": {
+  "7BV2": {
+   "center": [
+    91.51679166666668,
+    92.381875,
+    103.734
+   ],
+   "picked_group": {
+    "residue": [
+     "F86",
+     "P",
+     "101"
+    ],
+    "n_atoms": 24
+   },
+   "resolution": 2.5,
+   "method": "cryo-EM",
+   "title": "nsp12-nsp7-nsp8 + RNA + remdesivir triphosphate (Yin 2020)"
+  },
+  "6M71": {
+   "center": [
+    114.44,
+    113.7,
+    122.92
+   ],
+   "picked_group": "Asp760/Asp761 chain A (catalytic aspartates, 16 atoms)",
+   "resolution": 2.9,
+   "method": "cryo-EM",
+   "title": "nsp12-nsp7-nsp8 apo (Gao 2020)"
+  }
+ },
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.27,
+   "poses": [
+    -8.27,
+    -8.07,
+    -7.96
+   ],
+   "pdb_id": "7BV2",
+   "label": "remdesivir",
+   "pubchem_cid": 121304016,
+   "vero_e6_ec50_uM": 0.77,
+   "ec50_source": "Wang et al., Cell Res 2020, Vero E6 EC50",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.6,
+   "poses": [
+    -6.6,
+    -6.52,
+    -6.29
+   ],
+   "pdb_id": "7BV2",
+   "label": "favipiravir",
+   "pubchem_cid": 492405,
+   "vero_e6_ec50_uM": 61.88,
+   "ec50_source": "Wang et al., Cell Res 2020, Vero E6 EC50",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.43,
+   "poses": [
+    -7.43,
+    -7.17,
+    -6.71
+   ],
+   "pdb_id": "7BV2",
+   "label": "ribavirin",
+   "pubchem_cid": 37542,
+   "vero_e6_ec50_uM": 109.5,
+   "ec50_source": "Wang et al., Cell Res 2020, Vero E6 EC50",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.89,
+   "poses": [
+    -6.89,
+    -6.82,
+    -6.78
+   ],
+   "pdb_id": "6M71",
+   "label": "remdesivir",
+   "pubchem_cid": 121304016,
+   "vero_e6_ec50_uM": 0.77,
+   "ec50_source": "Wang et al., Cell Res 2020, Vero E6 EC50",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -5.19,
+   "poses": [
+    -5.19,
+    -5.19,
+    -4.76
+   ],
+   "pdb_id": "6M71",
+   "label": "favipiravir",
+   "pubchem_cid": 492405,
+   "vero_e6_ec50_uM": 61.88,
+   "ec50_source": "Wang et al., Cell Res 2020, Vero E6 EC50",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.07,
+   "poses": [
+    -6.07,
+    -5.88,
+    -5.57
+   ],
+   "pdb_id": "6M71",
+   "label": "ribavirin",
+   "pubchem_cid": 37542,
+   "vero_e6_ec50_uM": 109.5,
+   "ec50_source": "Wang et al., Cell Res 2020, Vero E6 EC50",
+   "pains": []
+  }
+ ]
+}

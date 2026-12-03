@@ -1,0 +1,50 @@
+{
+ "isradipine": {
+  "mw": 371.39,
+  "logP": 2.58,
+  "hbd": 1,
+  "hba": 8,
+  "lipinski_violations": 0,
+  "pains": []
+ },
+ "nifedipine": {
+  "mw": 346.34,
+  "logP": 2.18,
+  "hbd": 1,
+  "hba": 7,
+  "lipinski_violations": 0,
+  "pains": []
+ },
+ "amlodipine": {
+  "mw": 408.88,
+  "logP": 2.27,
+  "hbd": 2,
+  "hba": 7,
+  "lipinski_violations": 0,
+  "pains": []
+ },
+ "nisoldipine": {
+  "mw": 388.42,
+  "logP": 3.2,
+  "hbd": 1,
+  "hba": 7,
+  "lipinski_violations": 0,
+  "pains": []
+ },
+ "nicardipine": {
+  "mw": 479.53,
+  "logP": 3.68,
+  "hbd": 1,
+  "hba": 8,
+  "lipinski_violations": 0,
+  "pains": []
+ },
+ "benidipine": {
+  "mw": 505.57,
+  "logP": 4.21,
+  "hbd": 1,
+  "hba": 8,
+  "lipinski_violations": 1,
+  "pains": []
+ }
+}

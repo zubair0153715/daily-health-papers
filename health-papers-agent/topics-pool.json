@@ -1,1368 +1,1854 @@
 {
- "areas": [
-  "diabetes-metabolic",
-  "antimicrobial-resistance",
-  "tuberculosis",
-  "malaria-parasitic",
-  "oncology",
-  "antiviral",
-  "cardiovascular-renal",
-  "inflammation-pain",
-  "pakistan-burden"
- ],
- "notes": "Seed pool for the daily Health Papers Agent (5/day). Each topic = one health problem with a druggable target, a reference drug, and a computational angle. Topics already used by Papers #1-#4 are EXCLUDED here (thymoquinone/aldose-reductase, dual AR+SGLT2, GLP-1/Parkinson BBB, p-tau217). The picker must also check the tracker before selecting. PDB is auto-picked by the LeadForge pipeline at run time — do not hard-code a PDB here unless verified.",
- "topics": [
-  {
-   "angle": "Screen natural-product / repurposed leads against DPP-4; compare vs sitagliptin under the standardised protocol",
-   "area": "diabetes-metabolic",
-   "id": "HP-001",
-   "problem": "DPP-4 inhibition for type 2 diabetes — new scaffolds beyond gliptins",
-   "reference_drug": "sitagliptin",
-   "status": "unused",
-   "target": "Dipeptidyl peptidase-4 (DPP-4)"
-  },
-  {
-   "angle": "Test partial-agonist scaffolds (including thymoquinone analogues on this NEW target) vs pioglitazone; PAINS screen mandatory",
-   "area": "diabetes-metabolic",
-   "id": "HP-002",
-   "problem": "PPAR-gamma agonism without weight gain / oedema",
-   "reference_drug": "pioglitazone",
-   "status": "unused",
-   "target": "Peroxisome proliferator-activated receptor gamma (PPAR-gamma)"
-  },
-  {
-   "angle": "Dock candidate leads vs PTP1B; honest note that no approved PTP1B drug exists, so the comparator is a literature inhibitor",
-   "area": "diabetes-metabolic",
-   "id": "HP-003",
-   "problem": "PTP1B inhibition for insulin resistance — no approved drug yet",
-   "reference_drug": "ertiprotafib (failed, reference only)",
-   "status": "unused",
-   "target": "Protein tyrosine phosphatase 1B (PTP1B)"
-  },
-  {
-   "angle": "Screen plant-derived leads (e.g. berberine analogues) vs acarbose",
-   "area": "diabetes-metabolic",
-   "id": "HP-004",
-   "problem": "Alpha-glucosidase inhibition for postprandial glucose control",
-   "reference_drug": "acarbose",
-   "status": "unused",
-   "target": "Alpha-glucosidase (maltase-glucoamylase)"
-  },
-  {
-   "angle": "Test polyphenol / flavonoid leads vs acarbose; state bioavailability limits honestly",
-   "area": "diabetes-metabolic",
-   "id": "HP-005",
-   "problem": "Pancreatic alpha-amylase inhibition — dietary adjuncts for diabetes",
-   "reference_drug": "acarbose",
-   "status": "unused",
-   "target": "Human pancreatic alpha-amylase"
-  },
-  {
-   "angle": "Dock a novel ChEMBL scaffold vs dapagliflozin on SGLT2 only; must state the Paper #3 polyol-escape caveat",
-   "area": "diabetes-metabolic",
-   "id": "HP-006",
-   "problem": "SGLT2 inhibition with a novel scaffold (SGLT2-only, not the dual AR+SGLT2 angle of Paper #3)",
-   "reference_drug": "dapagliflozin",
-   "status": "unused",
-   "target": "Sodium-glucose cotransporter 2 (SGLT2)"
-  },
-  {
-   "angle": "Test glucokinase activator leads vs dorzagliatin; note hypoglycaemia risk class-wide",
-   "area": "diabetes-metabolic",
-   "id": "HP-007",
-   "problem": "Glucokinase activation for type 2 diabetes",
-   "reference_drug": "dorzagliatin",
-   "status": "unused",
-   "target": "Glucokinase (GCK)"
-  },
-  {
-   "angle": "Dock leads vs 11beta-HSD1; honest note: no approved drug in class",
-   "area": "diabetes-metabolic",
-   "id": "HP-008",
-   "problem": "11beta-HSD1 inhibition for metabolic syndrome",
-   "reference_drug": "INCB13739 (investigational, reference only)",
-   "status": "unused",
-   "target": "11beta-hydroxysteroid dehydrogenase type 1"
-  },
-  {
-   "angle": "Screen leads vs febuxostat; note cardiovascular warning on febuxostat",
-   "area": "diabetes-metabolic",
-   "id": "HP-009",
-   "problem": "Xanthine oxidase inhibition for gout — safer than allopurinol in CKD",
-   "reference_drug": "febuxostat",
-   "status": "unused",
-   "target": "Xanthine oxidase"
-  },
-  {
-   "angle": "Dock non-statin scaffolds vs atorvastatin; state that LDL-lowering needs clinical data, docking is only triage",
-   "area": "diabetes-metabolic",
-   "id": "HP-010",
-   "problem": "HMG-CoA reductase — statin alternatives for statin-intolerant patients",
-   "reference_drug": "atorvastatin",
-   "status": "unused",
-   "target": "HMG-CoA reductase"
-  },
-  {
-   "angle": "Screen metal-chelating / non-chelating leads vs NDM-1; compare with meropenem binding as the negative control",
-   "area": "antimicrobial-resistance",
-   "id": "HP-011",
-   "problem": "NDM-1 metallo-beta-lactamase — carbapenem resistance",
-   "reference_drug": "meropenem (failing drug — shows the gap)",
-   "status": "unused",
-   "target": "New Delhi metallo-beta-lactamase 1 (NDM-1)"
-  },
-  {
-   "angle": "Dock leads vs KPC-2; compare vs avibactam acylation site",
-   "area": "antimicrobial-resistance",
-   "id": "HP-012",
-   "problem": "KPC carbapenemase in Klebsiella pneumoniae",
-   "reference_drug": "ceftazidime-avibactam",
-   "status": "used",
-   "target": "Klebsiella pneumoniae carbapenemase (KPC-2)"
-  },
-  {
-   "angle": "Dock leads vs PBP2a allosteric site; compare vs ceftaroline",
-   "area": "antimicrobial-resistance",
-   "id": "HP-013",
-   "problem": "MRSA PBP2a — beta-lactam resistance",
-   "reference_drug": "ceftaroline",
-   "status": "unused",
-   "target": "Penicillin-binding protein 2a (PBP2a)"
-  },
-  {
-   "angle": "Dock leads vs wild-type and trimethoprim-resistant DHFR mutants; state resistance-mutation limits",
-   "area": "antimicrobial-resistance",
-   "id": "HP-014",
-   "problem": "E. coli DHFR — trimethoprim resistance",
-   "reference_drug": "trimethoprim",
-   "status": "unused",
-   "target": "Escherichia coli dihydrofolate reductase (DHFR)"
-  },
-  {
-   "angle": "Dock leads vs GyrB ATP site; compare vs ciprofloxacin (different site — state this honestly)",
-   "area": "antimicrobial-resistance",
-   "id": "HP-015",
-   "problem": "DNA gyrase — fluoroquinolone resistance in Gram-negatives",
-   "reference_drug": "ciprofloxacin",
-   "status": "unused",
-   "target": "DNA gyrase (GyrB subunit)"
-  },
-  {
-   "angle": "Screen leads vs AmpC; compare vs ceftazidime hydrolysis",
-   "area": "antimicrobial-resistance",
-   "id": "HP-016",
-   "problem": "AmpC beta-lactamase — cephalosporin resistance",
-   "reference_drug": "ceftazidime",
-   "status": "unused",
-   "target": "AmpC beta-lactamase (Enterobacter)"
-  },
-  {
-   "angle": "Dock urease inhibitors vs the nickel active site; honest note that eradication needs clinical regimens",
-   "area": "antimicrobial-resistance",
-   "id": "HP-017",
-   "problem": "H. pylori urease — antibiotic-free eradication angle",
-   "reference_drug": "clarithromycin (regimen drug, not a urease inhibitor — state this)",
-   "status": "unused",
-   "target": "Helicobacter pylori urease"
-  },
-  {
-   "angle": "Dock direct InhA inhibitors (no KatG activation needed) vs isoniazid; note KatG-mutant resistance bypass",
-   "area": "tuberculosis",
-   "id": "HP-018",
-   "problem": "InhA — isoniazid resistance in Mycobacterium tuberculosis",
-   "reference_drug": "isoniazid",
-   "status": "unused",
-   "target": "M. tuberculosis enoyl-ACP reductase (InhA)"
-  },
-  {
-   "angle": "Dock leads vs DprE1; compare vs macozinone; honest note: investigational comparator",
-   "area": "tuberculosis",
-   "id": "HP-019",
-   "problem": "DprE1 — next-generation TB drugs",
-   "reference_drug": "macozinone (BTZ043, investigational)",
-   "status": "unused",
-   "target": "M. tuberculosis DprE1"
-  },
-  {
-   "angle": "Dock leads vs AtpE; compare vs bedaquiline; note QT-prolongation class warning",
-   "area": "tuberculosis",
-   "id": "HP-020",
-   "problem": "Mtb ATP synthase — bedaquiline resistance",
-   "reference_drug": "bedaquiline",
-   "status": "unused",
-   "target": "M. tuberculosis ATP synthase (AtpE)"
-  },
-  {
-   "angle": "Dock azole / non-azole leads vs CYP51; state repurposing limits",
-   "area": "tuberculosis",
-   "id": "HP-021",
-   "problem": "Mtb CYP51 — sterol biosynthesis as a TB target",
-   "reference_drug": "posaconazole (repurposed comparator)",
-   "status": "unused",
-   "target": "M. tuberculosis CYP51 (sterol 14alpha-demethylase)"
-  },
-  {
-   "angle": "Dock leads vs PfATP4; note: no experimental PfATP4 structure existed at last check — honest 'no structure' handling if still true",
-   "area": "malaria-parasitic",
-   "id": "HP-022",
-   "problem": "PfATP4 — next-generation antimalarials beyond artemisinin",
-   "reference_drug": "cipargamin (KAE609, investigational)",
-   "status": "unused",
-   "target": "Plasmodium falciparum PfATP4"
-  },
-  {
-   "angle": "Dock leads vs wild-type and quadruple-mutant PfDHFR; state mutation panel used",
-   "area": "malaria-parasitic",
-   "id": "HP-023",
-   "problem": "PfDHFR — pyrimethamine resistance",
-   "reference_drug": "pyrimethamine",
-   "status": "unused",
-   "target": "Plasmodium falciparum dihydrofolate reductase (DHFR)"
-  },
-  {
-   "angle": "Dock leads vs trypanothione reductase; compare vs miltefosine (different mechanism — state this)",
-   "area": "malaria-parasitic",
-   "id": "HP-024",
-   "problem": "Trypanothione reductase — leishmaniasis drug target",
-   "reference_drug": "miltefosine",
-   "status": "unused",
-   "target": "Leishmania trypanothione reductase"
-  },
-  {
-   "angle": "Dock leads vs T. cruzi CYP51; note clinical failure of posaconazole in Chagas — the target itself is questioned",
-   "area": "malaria-parasitic",
-   "id": "HP-025",
-   "problem": "T. cruzi CYP51 — Chagas disease",
-   "reference_drug": "posaconazole",
-   "status": "unused",
-   "target": "Trypanosoma cruzi CYP51"
-  },
-  {
-   "angle": "Dock leads vs TGR; compare vs praziquantel (different target — state this honestly)",
-   "area": "malaria-parasitic",
-   "id": "HP-026",
-   "problem": "Schistosoma TGR — praziquantel alternatives",
-   "reference_drug": "praziquantel",
-   "status": "unused",
-   "target": "Schistosoma mansoni thioredoxin glutathione reductase (TGR)"
-  },
-  {
-   "angle": "Dock leads vs EGFR C797S mutant; compare vs osimertinib; state covalent-vs-reversible difference",
-   "area": "oncology",
-   "id": "HP-027",
-   "problem": "EGFR T790M/C797S — osimertinib resistance in NSCLC",
-   "reference_drug": "osimertinib",
-   "status": "unused",
-   "target": "Epidermal growth factor receptor (EGFR, mutant)"
-  },
-  {
-   "angle": "Dock leads vs HER2 kinase domain; compare vs lapatinib",
-   "area": "oncology",
-   "id": "HP-028",
-   "problem": "HER2-positive breast cancer — lapatinib alternatives",
-   "reference_drug": "lapatinib",
-   "status": "unused",
-   "target": "Human epidermal growth factor receptor 2 (HER2)"
-  },
-  {
-   "angle": "Dock leads vs BRAF V600E; compare vs vemurafenib; note paradoxical activation risk",
-   "area": "oncology",
-   "id": "HP-029",
-   "problem": "BRAF V600E melanoma — vemurafenib resistance",
-   "reference_drug": "vemurafenib",
-   "status": "unused",
-   "target": "BRAF V600E"
-  },
-  {
-   "angle": "Dock leads vs FLT3-ITD; compare vs gilteritinib",
-   "area": "oncology",
-   "id": "HP-030",
-   "problem": "FLT3-ITD acute myeloid leukaemia",
-   "reference_drug": "gilteritinib",
-   "status": "unused",
-   "target": "FMS-like tyrosine kinase 3 (FLT3)"
-  },
-  {
-   "angle": "Dock leads vs VEGFR2; compare vs sorafenib",
-   "area": "oncology",
-   "id": "HP-031",
-   "problem": "VEGFR2 — anti-angiogenic scaffolds",
-   "reference_drug": "sorafenib",
-   "status": "unused",
-   "target": "Vascular endothelial growth factor receptor 2 (VEGFR2)"
-  },
-  {
-   "angle": "Dock leads vs T315I gatekeeper mutant; compare vs ponatinib; note cardiovascular warning on ponatinib",
-   "area": "oncology",
-   "id": "HP-032",
-   "problem": "BCR-ABL T315I — imatinib resistance in CML",
-   "reference_drug": "ponatinib",
-   "status": "unused",
-   "target": "BCR-ABL1 T315I"
-  },
-  {
-   "angle": "Dock leads vs ALK; compare vs alectinib",
-   "area": "oncology",
-   "id": "HP-033",
-   "problem": "ALK-positive NSCLC — next-generation inhibitors",
-   "reference_drug": "alectinib",
-   "status": "unused",
-   "target": "Anaplastic lymphoma kinase (ALK)"
-  },
-  {
-   "angle": "Dock leads vs CDK6; compare vs palbociclib; note neutropenia class effect",
-   "area": "oncology",
-   "id": "HP-034",
-   "problem": "CDK4/6 — breast cancer cell-cycle inhibition",
-   "reference_drug": "palbociclib",
-   "status": "unused",
-   "target": "Cyclin-dependent kinases 4/6 (CDK4/6)"
-  },
-  {
-   "angle": "Dock leads vs PARP1; compare vs olaparib; note PARP-trapping vs catalytic inhibition",
-   "area": "oncology",
-   "id": "HP-035",
-   "problem": "PARP1 — synthetic lethality in BRCA-mutant cancers",
-   "reference_drug": "olaparib",
-   "status": "unused",
-   "target": "Poly(ADP-ribose) polymerase 1 (PARP1)"
-  },
-  {
-   "angle": "Dock leads vs AR-LBD including F876L mutant; compare vs enzalutamide",
-   "area": "oncology",
-   "id": "HP-036",
-   "problem": "Androgen receptor — enzalutamide resistance in prostate cancer",
-   "reference_drug": "enzalutamide",
-   "status": "unused",
-   "target": "Androgen receptor (ligand-binding domain)"
-  },
-  {
-   "angle": "Dock leads vs Mpro; compare vs nirmatrelvir; note ritonavir-boosting is a PK fix, not a target fix",
-   "area": "antiviral",
-   "id": "HP-037",
-   "problem": "SARS-CoV-2 main protease — nirmatrelvir alternatives",
-   "reference_drug": "nirmatrelvir",
-   "status": "unused",
-   "target": "SARS-CoV-2 main protease (Mpro / 3CLpro)"
-  },
-  {
-   "angle": "Dock leads vs N1 including H274Y mutant; compare vs oseltamivir",
-   "area": "antiviral",
-   "id": "HP-038",
-   "problem": "Influenza neuraminidase — oseltamivir resistance",
-   "reference_drug": "oseltamivir",
-   "status": "unused",
-   "target": "Influenza A neuraminidase (N1)"
-  },
-  {
-   "angle": "Dock leads vs integrase strand-transfer site; compare vs dolutegravir",
-   "area": "antiviral",
-   "id": "HP-039",
-   "problem": "HIV-1 integrase — dolutegravir resistance",
-   "reference_drug": "dolutegravir",
-   "status": "unused",
-   "target": "HIV-1 integrase"
-  },
-  {
-   "angle": "Dock leads vs NS5B palm site; compare vs sofosbuvir (nucleotide — different site, state this)",
-   "area": "antiviral",
-   "id": "HP-040",
-   "problem": "HCV NS5B polymerase — sofosbuvir alternatives",
-   "reference_drug": "sofosbuvir",
-   "status": "unused",
-   "target": "Hepatitis C virus NS5B polymerase"
-  },
-  {
-   "angle": "Dock leads vs NS2B-NS3; state plainly there is no approved reference drug",
-   "area": "antiviral",
-   "id": "HP-041",
-   "problem": "Dengue NS2B-NS3 protease — no approved dengue drug",
-   "reference_drug": "none approved (honest — compare vs literature inhibitors)",
-   "status": "unused",
-   "target": "Dengue virus NS2B-NS3 protease"
-  },
-  {
-   "angle": "Dock leads vs ACE zinc site; compare vs lisinopril; note cough is bradykinin-mediated, class-wide",
-   "area": "cardiovascular-renal",
-   "id": "HP-042",
-   "problem": "ACE inhibition — cough-free alternatives",
-   "reference_drug": "lisinopril",
-   "status": "unused",
-   "target": "Angiotensin-converting enzyme (ACE)"
-  },
-  {
-   "angle": "Dock leads vs neprilysin; compare vs sacubitril (prodrug — dock the active sacubitrilat, state this)",
-   "area": "cardiovascular-renal",
-   "id": "HP-043",
-   "problem": "Neprilysin inhibition for heart failure",
-   "reference_drug": "sacubitril",
-   "status": "unused",
-   "target": "Neprilysin (NEP)"
-  },
-  {
-   "angle": "Dock leads vs factor Xa; compare vs rivaroxaban; note bleeding is the class risk",
-   "area": "cardiovascular-renal",
-   "id": "HP-044",
-   "problem": "Factor Xa — oral anticoagulation without routine monitoring",
-   "reference_drug": "rivaroxaban",
-   "status": "unused",
-   "target": "Coagulation factor Xa"
-  },
-  {
-   "angle": "Dock leads vs HIF-PH; compare vs roxadustat; note cardiovascular safety debate",
-   "area": "cardiovascular-renal",
-   "id": "HP-045",
-   "problem": "HIF prolyl-hydroxylase — anaemia of chronic kidney disease",
-   "reference_drug": "roxadustat",
-   "status": "unused",
-   "target": "Hypoxia-inducible factor prolyl hydroxylase (HIF-PH)"
-  },
-  {
-   "angle": "Dock small molecules vs the PCSK9-LDLR interface; compare vs known small-molecule binders, not vs the antibody",
-   "area": "cardiovascular-renal",
-   "id": "HP-046",
-   "problem": "PCSK9 — small-molecule LDL lowering (beyond antibodies)",
-   "reference_drug": "evolocumab (antibody — state docking a small molecule vs an antibody target honestly)",
-   "status": "unused",
-   "target": "Proprotein convertase subtilisin/kexin type 9 (PCSK9)"
-  },
-  {
-   "angle": "Dock leads vs COX-2 selectivity pocket; compare vs celecoxib and vs COX-1 (selectivity ratio is the point)",
-   "area": "inflammation-pain",
-   "id": "HP-047",
-   "problem": "COX-2 selective inhibition without cardiovascular risk",
-   "reference_drug": "celecoxib",
-   "status": "unused",
-   "target": "Cyclooxygenase-2 (COX-2)"
-  },
-  {
-   "angle": "Dock small molecules vs the TNF trimer interface; honest note on biologic comparator",
-   "area": "inflammation-pain",
-   "id": "HP-048",
-   "problem": "TNF-alpha — oral small-molecule alternatives to biologics",
-   "reference_drug": "etanercept (biologic — state this; compare vs small-molecule TNF inhibitors in literature)",
-   "status": "unused",
-   "target": "Tumour necrosis factor alpha (TNF-alpha)"
-  },
-  {
-   "angle": "Dock leads vs JAK2; compare vs ruxolitinib; note JAK selectivity (JAK1 vs JAK2) matters",
-   "area": "inflammation-pain",
-   "id": "HP-049",
-   "problem": "JAK2 — myelofibrosis and inflammatory disease",
-   "reference_drug": "ruxolitinib",
-   "status": "unused",
-   "target": "Janus kinase 2 (JAK2)"
-  },
-  {
-   "angle": "Dock leads vs PDE5; compare vs sildenafil; note PDE selectivity (PDE6 vision effects)",
-   "area": "inflammation-pain",
-   "id": "HP-050",
-   "problem": "PDE5 — pulmonary hypertension",
-   "reference_drug": "sildenafil",
-   "status": "unused",
-   "target": "Phosphodiesterase 5 (PDE5)"
-  },
-  {
-   "angle": "Dock leads vs S. Typhi gyrase; Pakistan-burden framing; compare vs azithromycin target (different — state this)",
-   "area": "pakistan-burden",
-   "id": "HP-051",
-   "problem": "XDR typhoid — ceftriaxone-resistant Salmonella Typhi",
-   "reference_drug": "azithromycin (current fallback — state resistance is rising)",
-   "status": "unused",
-   "target": "Salmonella Typhi DNA gyrase / topoisomerase IV"
-  },
-  {
-   "angle": "Dock leads vs trypanothione reductase; compare vs antimonial (different mechanism — state this)",
-   "area": "pakistan-burden",
-   "id": "HP-052",
-   "problem": "Cutaneous leishmaniasis — oral alternatives to antimonials",
-   "reference_drug": "sodium stibogluconate",
-   "status": "unused",
-   "target": "Leishmania major trypanothione reductase"
-  },
-  {
-   "angle": "Dock leads vs NS5A domain I; compare vs daclatasvir; Pakistan HCV-burden framing",
-   "area": "pakistan-burden",
-   "id": "HP-053",
-   "problem": "Hepatitis C — affordable NS5A inhibition",
-   "reference_drug": "daclatasvir",
-   "status": "unused",
-   "target": "Hepatitis C virus NS5A"
-  },
-  {
-   "angle": "Dock leads vs sorbitol dehydrogenase, the second polyol-pathway step; explicitly distinct from Papers #1/#3 (AR, not SORD)",
-   "area": "pakistan-burden",
-   "id": "HP-054",
-   "problem": "Diabetic kidney disease — aldose-reductase-independent polyol control (NOT the Paper #1/#3 AR angle)",
-   "reference_drug": "none approved (honest — compare vs literature SORD inhibitors)",
-   "status": "unused",
-   "target": "Sorbitol dehydrogenase (SORD)"
-  },
-  {
-   "angle": "Dock leads vs BCL11A; honest note: HbF induction is transcriptional, docking is only a first triage",
-   "area": "pakistan-burden",
-   "id": "HP-055",
-   "problem": "Beta-thalassaemia — fetal haemoglobin induction",
-   "reference_drug": "hydroxyurea",
-   "status": "unused",
-   "target": "BCL11A / gamma-globin repression pathway (target: BCL11A zinc finger)"
-  },
-  {
-   "angle": "Dock leads vs aromatase haem site; compare vs letrozole",
-   "area": "oncology",
-   "id": "HP-056",
-   "problem": "Aromatase inhibition — breast cancer endocrine therapy",
-   "reference_drug": "letrozole",
-   "status": "unused",
-   "target": "Aromatase (CYP19A1)"
-  },
-  {
-   "angle": "Dock leads vs MEK1 allosteric pocket; compare vs trametinib",
-   "area": "oncology",
-   "id": "HP-057",
-   "problem": "MEK1/2 — BRAF-mutant combination therapy",
-   "reference_drug": "trametinib",
-   "status": "unused",
-   "target": "MEK1/2 (MAP2K1/2)"
-  },
-  {
-   "angle": "Dock ATP-competitive leads vs mTOR kinase domain; compare vs everolimus (allosteric — different site, state this)",
-   "area": "oncology",
-   "id": "HP-058",
-   "problem": "mTOR — rapalog alternatives",
-   "reference_drug": "everolimus",
-   "status": "unused",
-   "target": "Mechanistic target of rapamycin (mTOR, kinase domain)"
-  },
-  {
-   "angle": "Dock leads vs HBV capsid dimer interface; state plainly no approved reference drug exists",
-   "area": "antiviral",
-   "id": "HP-059",
-   "problem": "HBV capsid assembly — functional cure angle",
-   "reference_drug": "none approved (compare vs literature capsid modulators)",
-   "status": "unused",
-   "target": "Hepatitis B virus core protein (capsid)"
-  },
-  {
-   "angle": "Dock leads vs thrombin active site; compare vs dabigatran; note bleeding risk class-wide",
-   "area": "cardiovascular-renal",
-   "id": "HP-060",
-   "problem": "Thrombin — direct oral anticoagulation",
-   "reference_drug": "dabigatran",
-   "status": "unused",
-   "target": "Thrombin (factor IIa)"
-  },
-  {
-   "id": "HP-061",
-   "area": "diabetes-metabolic",
-   "problem": "GLP-1 receptor small-molecule agonism for type 2 diabetes and obesity — beyond peptides",
-   "target": "Glucagon-like peptide-1 receptor (GLP-1R)",
-   "reference_drug": "orforglipron (investigational, reference only)",
-   "angle": "Dock small-molecule GLP-1R agonists vs orforglipron under the standardised protocol; honest note that the approved GLP-1 drugs are peptides",
-   "status": "unused"
-  },
-  {
-   "id": "HP-062",
-   "area": "diabetes-metabolic",
-   "problem": "FXR agonism for metabolic dysfunction-associated steatohepatitis (MASH)",
-   "target": "Farnesoid X receptor (FXR)",
-   "reference_drug": "obeticholic acid",
-   "angle": "Screen FXR ligands vs obeticholic acid; PAINS screen mandatory; note the pruritus / LDL trade-off",
-   "status": "unused"
-  },
-  {
-   "id": "HP-063",
-   "area": "antimicrobial-resistance",
-   "problem": "OXA-48 carbapenemase — avibactam-era inhibitor benchmarking",
-   "target": "OXA-48 beta-lactamase",
-   "reference_drug": "avibactam (as part of ceftazidime-avibactam)",
-   "angle": "Dock beta-lactamase inhibitors vs avibactam on the OXA-48 structure; note avibactam is a covalent inhibitor, so report non-covalent docking honestly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-064",
-   "area": "antimicrobial-resistance",
-   "problem": "VIM-2 metallo-beta-lactamase — inhibitor benchmarking where no approved inhibitor exists",
-   "target": "Verona integron-encoded metallo-beta-lactamase 2 (VIM-2)",
-   "reference_drug": "none approved (honest — compare vs literature inhibitors incl. taniborbactam)",
-   "angle": "Dock literature MBL inhibitors vs taniborbactam on VIM-2; metal-aware centre selection (Zn ions) mandatory",
-   "status": "unused"
-  },
-  {
-   "id": "HP-065",
-   "area": "tuberculosis",
-   "problem": "M. tuberculosis DNA gyrase — fluoroquinolone alternatives for MDR-TB",
-   "target": "M. tuberculosis DNA gyrase (GyrA/GyrB)",
-   "reference_drug": "moxifloxacin",
-   "angle": "Dock fluoroquinolones and novel gyrase inhibitors vs moxifloxacin; note resistance mutations in gyrA",
-   "status": "unused"
-  },
-  {
-   "id": "HP-066",
-   "area": "tuberculosis",
-   "problem": "M. tuberculosis pantothenate synthetase (PanC) — a target with no approved drug",
-   "target": "M. tuberculosis pantothenate synthetase (PanC)",
-   "reference_drug": "none approved (honest — compare vs literature PanC inhibitors)",
-   "angle": "Dock literature PanC inhibitors on the PanC structure; state the no-approved-drug gap plainly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-067",
-   "area": "malaria-parasitic",
-   "problem": "Plasmodium falciparum PI4K — next-generation antimalarial target",
-   "target": "Plasmodium falciparum phosphatidylinositol 4-kinase (PfPI4K)",
-   "reference_drug": "MMV390048 (investigational, reference only)",
-   "angle": "Dock PI4K inhibitors vs MMV390048; note the compound's clinical history honestly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-068",
-   "area": "malaria-parasitic",
-   "problem": "Trypanosoma brucei N-myristoyltransferase — sleeping-sickness drug target",
-   "target": "Trypanosoma brucei N-myristoyltransferase (TbNMT)",
-   "reference_drug": "DDD85646 (investigational, reference only)",
-   "angle": "Dock NMT inhibitors vs DDD85646; note the blood-brain barrier requirement for stage-2 disease",
-   "status": "unused"
-  },
-  {
-   "id": "HP-069",
-   "area": "oncology",
-   "problem": "KRAS G12D — the commonest KRAS allele, still largely undrugged",
-   "target": "KRAS G12D",
-   "reference_drug": "MRTX1133 (investigational, reference only)",
-   "angle": "Dock KRAS G12D inhibitors vs MRTX1133; honest note that KRAS is a shallow-pocket target and docking scores must be read with caution",
-   "status": "unused"
-  },
-  {
-   "id": "HP-070",
-   "area": "oncology",
-   "problem": "Mutant IDH1 (R132H) inhibition in glioma and AML",
-   "target": "Isocitrate dehydrogenase 1 R132H (IDH1 R132H)",
-   "reference_drug": "ivosidenib",
-   "angle": "Dock IDH1 inhibitors vs ivosidenib on the mutant structure; note wild-type vs mutant selectivity",
-   "status": "unused"
-  },
-  {
-   "id": "HP-071",
-   "area": "oncology",
-   "problem": "BTK inhibition beyond ibrutinib — covalent vs non-covalent comparators",
-   "target": "Bruton's tyrosine kinase (BTK)",
-   "reference_drug": "ibrutinib",
-   "angle": "Dock BTK inhibitors vs ibrutinib; note ibrutinib is covalent (Cys481) so report the non-covalent docking limit honestly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-072",
-   "area": "antiviral",
-   "problem": "Respiratory syncytial virus (RSV) fusion protein — small-molecule fusion inhibitors",
-   "target": "RSV fusion (F) protein",
-   "reference_drug": "presatovir (investigational, reference only)",
-   "angle": "Dock fusion inhibitors vs presatovir on the prefusion F structure; note the clinical history honestly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-073",
-   "area": "antiviral",
-   "problem": "SARS-CoV-2 papain-like protease (PLpro) — the underexploited second protease",
-   "target": "SARS-CoV-2 papain-like protease (PLpro)",
-   "reference_drug": "none approved (honest — compare vs literature PLpro inhibitors)",
-   "angle": "Dock literature PLpro inhibitors on the PLpro structure; contrast with the Mpro paper (HP-037)",
-   "status": "unused"
-  },
-  {
-   "id": "HP-074",
-   "area": "cardiovascular-renal",
-   "problem": "Mineralocorticoid receptor antagonism in diabetic kidney disease",
-   "target": "Mineralocorticoid receptor (MR)",
-   "reference_drug": "finerenone",
-   "angle": "Dock MR antagonists vs finerenone; note steroidal vs non-steroidal selectivity and hyperkalaemia risk",
-   "status": "unused"
-  },
-  {
-   "id": "HP-075",
-   "area": "cardiovascular-renal",
-   "problem": "Soluble guanylate cyclase stimulation in pulmonary hypertension and heart failure",
-   "target": "Soluble guanylate cyclase (sGC)",
-   "reference_drug": "riociguat",
-   "angle": "Dock sGC stimulators vs riociguat; note the haem-binding site and the stimulator vs activator distinction",
-   "status": "unused"
-  },
-  {
-   "id": "HP-076",
-   "area": "inflammation-pain",
-   "problem": "NLRP3 inflammasome inhibition — a target with no approved drug",
-   "target": "NLRP3 (NACHT domain)",
-   "reference_drug": "MCC950 (investigational, reference only)",
-   "angle": "Dock NLRP3 inhibitors vs MCC950; state the no-approved-drug gap and the blood-brain barrier question plainly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-077",
-   "area": "inflammation-pain",
-   "problem": "PDE4 inhibition in psoriasis and COPD — beyond apremilast",
-   "target": "Phosphodiesterase 4 (PDE4)",
-   "reference_drug": "apremilast",
-   "angle": "Dock PDE4 inhibitors vs apremilast; note isoform selectivity (PDE4B vs PDE4D) and the emesis link",
-   "status": "unused"
-  },
-  {
-   "id": "HP-078",
-   "area": "pakistan-burden",
-   "problem": "Naegleria fowleri (primary amoebic meningoencephalitis, Karachi cases) — CYP51 as a drug target",
-   "target": "Naegleria fowleri sterol 14alpha-demethylase (CYP51)",
-   "reference_drug": "posaconazole (repurposed comparator)",
-   "angle": "Dock azole antifungals vs posaconazole on the Naegleria CYP51 structure; note the Pakistan case burden and the blood-brain barrier requirement",
-   "status": "unused"
-  },
-  {
-   "id": "HP-079",
-   "area": "pakistan-burden",
-   "problem": "M. tuberculosis protein kinase B (PknB) — an essential kinase with no approved inhibitor",
-   "target": "M. tuberculosis serine/threonine protein kinase B (PknB)",
-   "reference_drug": "none approved (honest — compare vs literature PknB inhibitors)",
-   "angle": "Dock literature PknB inhibitors on the PknB structure; state the no-approved-drug gap plainly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-080",
-   "area": "oncology",
-   "problem": "FGFR2 inhibition in cholangiocarcinoma and other FGFR-driven cancers",
-   "target": "Fibroblast growth factor receptor 2 (FGFR2)",
-   "reference_drug": "pemigatinib",
-   "angle": "Dock FGFR inhibitors vs pemigatinib; note FGFR1-3 selectivity and the hyperphosphataemia class effect",
-   "status": "unused"
-  },
-  {
-   "id": "HP-081",
-   "area": "oncology",
-   "problem": "KRAS G12C — sotorasib alternatives in NSCLC",
-   "target": "KRAS G12C (GDP-bound, switch-II pocket)",
-   "reference_drug": "sotorasib",
-   "angle": "Dock KRAS G12C inhibitors vs sotorasib; state the covalent cysteine chemistry honestly — report non-covalent docking only",
-   "status": "unused"
-  },
-  {
-   "id": "HP-082",
-   "area": "oncology",
-   "problem": "BCL-2 — venetoclax alternatives in haematological cancers",
-   "target": "B-cell lymphoma 2 (BCL-2)",
-   "reference_drug": "venetoclax",
-   "angle": "Dock BCL-2 inhibitors vs venetoclax on the BH3 groove; note protein-protein-interface difficulty",
-   "status": "unused"
-  },
-  {
-   "id": "HP-083",
-   "area": "oncology",
-   "problem": "HIF-2alpha — belzutifan alternatives in VHL disease and renal cancer",
-   "target": "Hypoxia-inducible factor 2-alpha (HIF-2alpha, PAS-B pocket)",
-   "reference_drug": "belzutifan",
-   "angle": "Dock HIF-2alpha PAS-B binders vs belzutifan; note the pocket is small and hydrophobic",
-   "status": "unused"
-  },
-  {
-   "id": "HP-084",
-   "area": "oncology",
-   "problem": "c-MET — capmatinib alternatives in MET exon-14 NSCLC",
-   "target": "c-MET kinase",
-   "reference_drug": "capmatinib",
-   "angle": "Dock MET kinase inhibitors vs capmatinib; compare type I vs type II binding",
-   "status": "unused"
-  },
-  {
-   "id": "HP-085",
-   "area": "oncology",
-   "problem": "MDM2-p53 — idasanutlin-era antagonists in wild-type p53 cancers",
-   "target": "MDM2 (p53-binding pocket)",
-   "reference_drug": "idasanutlin (investigational, reference only)",
-   "angle": "Dock MDM2 antagonists vs idasanutlin; state no approved MDM2 drug exists",
-   "status": "unused"
-  },
-  {
-   "id": "HP-086",
-   "area": "oncology",
-   "problem": "RET kinase — selpercatinib alternatives in RET-fusion cancers",
-   "target": "RET kinase",
-   "reference_drug": "selpercatinib",
-   "angle": "Dock RET inhibitors vs selpercatinib; note gatekeeper V804 resistance mutations",
-   "status": "unused"
-  },
-  {
-   "id": "HP-087",
-   "area": "antiviral",
-   "problem": "Influenza PA endonuclease — baloxavir alternatives",
-   "target": "Influenza A polymerase acidic (PA) endonuclease",
-   "reference_drug": "baloxavir marboxil",
-   "angle": "Dock PA endonuclease inhibitors vs baloxavir acid; note the two-metal active site",
-   "status": "unused"
-  },
-  {
-   "id": "HP-088",
-   "area": "antiviral",
-   "problem": "HIV-1 reverse transcriptase — doravirine alternatives",
-   "target": "HIV-1 reverse transcriptase (NNRTI pocket)",
-   "reference_drug": "doravirine",
-   "angle": "Dock NNRTIs vs doravirine on the NNRTI pocket; note resistance mutations K103N/Y181C",
-   "status": "unused"
-  },
-  {
-   "id": "HP-089",
-   "area": "antiviral",
-   "problem": "HBV polymerase — tenofovir alternatives",
-   "target": "Hepatitis B virus polymerase (reverse transcriptase domain)",
-   "reference_drug": "tenofovir disoproxil fumarate",
-   "angle": "Dock HBV polymerase inhibitors vs tenofovir; note no experimental HBV polymerase structure — docking is homology-model based, state this plainly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-090",
-   "area": "antimicrobial-resistance",
-   "problem": "Staphylococcus aureus FtsZ — PC190723-era cell-division inhibitors",
-   "target": "S. aureus FtsZ (cell-division protein)",
-   "reference_drug": "PC190723 (investigational, reference only)",
-   "angle": "Dock FtsZ inhibitors vs PC190723; note the interdomain cleft and the Gram-positive selectivity question",
-   "status": "unused"
-  },
-  {
-   "id": "HP-091",
-   "area": "antimicrobial-resistance",
-   "problem": "Acinetobacter baumannii OXA-23 carbapenemase — inhibitor benchmarking",
-   "target": "OXA-23 beta-lactamase",
-   "reference_drug": "avibactam (as part of ceftazidime-avibactam)",
-   "angle": "Dock beta-lactamase inhibitors vs avibactam on OXA-23; note avibactam is covalent — report non-covalent docking honestly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-092",
-   "area": "antimicrobial-resistance",
-   "problem": "Escherichia coli MurA — fosfomycin alternatives",
-   "target": "E. coli UDP-N-acetylglucosamine enolpyruvyl transferase (MurA)",
-   "reference_drug": "fosfomycin",
-   "angle": "Dock MurA inhibitors vs fosfomycin; note fosfomycin is covalent (Cys115) — report non-covalent docking honestly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-093",
-   "area": "tuberculosis",
-   "problem": "M. tuberculosis KasA — isoniazid-independent mycolic-acid target",
-   "target": "M. tuberculosis beta-ketoacyl-ACP synthase (KasA)",
-   "reference_drug": "thiolactomycin (investigational, reference only)",
-   "angle": "Dock KasA inhibitors vs thiolactomycin; state no approved KasA drug exists",
-   "status": "unused"
-  },
-  {
-   "id": "HP-094",
-   "area": "tuberculosis",
-   "problem": "M. tuberculosis Pks13 — a target with no approved drug",
-   "target": "M. tuberculosis polyketide synthase 13 (Pks13)",
-   "reference_drug": "TAM16 (investigational, reference only)",
-   "angle": "Dock Pks13 inhibitors vs TAM16; state the no-approved-drug gap plainly",
-   "status": "unused"
-  },
-  {
-   "id": "HP-095",
-   "area": "malaria-parasitic",
-   "problem": "P. falciparum DHODH — DSM265-era antimalarials",
-   "target": "Plasmodium falciparum dihydroorotate dehydrogenase (PfDHODH)",
-   "reference_drug": "DSM265 (investigational, reference only)",
-   "angle": "Dock PfDHODH inhibitors vs DSM265; note species selectivity vs human DHODH",
-   "status": "unused"
-  },
-  {
-   "id": "HP-096",
-   "area": "malaria-parasitic",
-   "problem": "P. falciparum cytochrome bc1 — atovaquone resistance",
-   "target": "Plasmodium falciparum cytochrome bc1 (Qo site)",
-   "reference_drug": "atovaquone",
-   "angle": "Dock bc1 Qo-site inhibitors vs atovaquone; note the Y268 resistance mutation",
-   "status": "unused"
-  },
-  {
-   "id": "HP-097",
-   "area": "diabetes-metabolic",
-   "problem": "GPR40/FFAR1 — free-fatty-acid receptor agonism after fasiglifam",
-   "target": "Free fatty acid receptor 1 (GPR40/FFAR1)",
-   "reference_drug": "fasiglifam (TAK-875, discontinued, reference only)",
-   "angle": "Dock FFAR1 agonists vs fasiglifam; state the hepatotoxicity failure plainly — no approved FFAR1 drug",
-   "status": "unused"
-  },
-  {
-   "id": "HP-098",
-   "area": "cardiovascular-renal",
-   "problem": "Factor XIa — asundexian-era anticoagulation without bleeding",
-   "target": "Coagulation factor XIa",
-   "reference_drug": "asundexian (investigational, reference only)",
-   "angle": "Dock FXIa inhibitors vs asundexian; state no approved FXIa drug exists",
-   "status": "unused"
-  },
-  {
-   "id": "HP-099",
-   "area": "cardiovascular-renal",
-   "problem": "Renin — aliskiren alternatives for hypertension",
-   "target": "Renin (aspartic protease)",
-   "reference_drug": "aliskiren",
-   "angle": "Dock renin inhibitors vs aliskiren; note the large active-site cleft",
-   "status": "unused"
-  },
-  {
-   "id": "HP-100",
-   "area": "inflammation-pain",
-   "problem": "TYK2 JH2 pseudokinase — deucravacitinib alternatives",
-   "target": "TYK2 JH2 pseudokinase domain",
-   "reference_drug": "deucravacitinib",
-   "angle": "Dock TYK2 JH2 binders vs deucravacitinib on the JH2 structure (6NZH) — NOT the JH1 ATP site; state the domain distinction",
-   "status": "unused"
-  },
-  {
-   "id": "HP-101",
-   "area": "inflammation-pain",
-   "problem": "RIPK1 — necroptosis inhibition in inflammatory disease",
-   "target": "Receptor-interacting protein kinase 1 (RIPK1)",
-   "reference_drug": "GSK2982772 (investigational, reference only)",
-   "angle": "Dock RIPK1 inhibitors vs GSK2982772; state no approved RIPK1 drug exists",
-   "status": "unused"
-  },
-  {
-   "id": "HP-102",
-   "area": "oncology",
-   "problem": "Aurora kinase A — alisertib alternatives in solid tumours",
-   "target": "Aurora kinase A (AURKA)",
-   "reference_drug": "alisertib (investigational, reference only)",
-   "angle": "Dock AURKA inhibitors vs alisertib; state no approved AURKA drug exists",
-   "status": "unused"
-  },
-  {
-   "angle": "Dock leads vs SGLT1; compare vs sotagliflozin; note SGLT1 vs SGLT2 selectivity honestly",
-   "area": "diabetes-metabolic",
-   "id": "HP-103",
-   "problem": "SGLT1 inhibition for postprandial glucose control — gut + renal dual role",
-   "reference_drug": "sotagliflozin",
-   "status": "unused",
-   "target": "Sodium-glucose cotransporter 1 (SGLT1)"
-  },
-  {
-   "angle": "Dock leads vs ACC; compare vs firsocostat; state liver-targeting limits honestly",
-   "area": "diabetes-metabolic",
-   "id": "HP-104",
-   "problem": "Acetyl-CoA carboxylase (ACC) inhibition for MASLD / type 2 diabetes",
-   "reference_drug": "firsocostat (investigational, reference only)",
-   "status": "unused",
-   "target": "Acetyl-CoA carboxylase 1/2 (ACC1/2)"
-  },
-  {
-   "angle": "Dock leads vs SCD1; compare vs aramchol; note skin/eye on-target risks honestly",
-   "area": "diabetes-metabolic",
-   "id": "HP-105",
-   "problem": "Stearoyl-CoA desaturase 1 (SCD1) inhibition for metabolic disease",
-   "reference_drug": "aramchol (investigational, reference only)",
-   "status": "unused",
-   "target": "Stearoyl-CoA desaturase 1 (SCD1)"
-  },
-  {
-   "angle": "Dock leads vs DGAT1; compare vs pradigastat; state GI-tolerability limits honestly",
-   "area": "diabetes-metabolic",
-   "id": "HP-106",
-   "problem": "DGAT1 inhibition for obesity / postprandial triglycerides",
-   "reference_drug": "pradigastat (discontinued, reference only)",
-   "status": "unused",
-   "target": "Diacylglycerol O-acyltransferase 1 (DGAT1)"
-  },
-  {
-   "angle": "Dock leads vs GCGR; compare vs LY2409021; note LDL/hepatic-steatosis signals honestly",
-   "area": "diabetes-metabolic",
-   "id": "HP-107",
-   "problem": "Glucagon receptor (GCGR) antagonism for fasting hyperglycaemia",
-   "reference_drug": "LY2409021 (discontinued, reference only)",
-   "status": "unused",
-   "target": "Glucagon receptor (GCGR)"
-  },
-  {
-   "angle": "Dock leads vs FBP1; compare vs MB06322; state lactic-acidosis caution honestly",
-   "area": "diabetes-metabolic",
-   "id": "HP-108",
-   "problem": "Fructose-1,6-bisphosphatase (FBPase) inhibition for hepatic glucose output",
-   "reference_drug": "MB06322 (CS-917, discontinued, reference only)",
-   "status": "unused",
-   "target": "Fructose-1,6-bisphosphatase 1 (FBP1)"
-  },
-  {
-   "angle": "Dock leads vs CTX-M-15; compare vs avibactam acylation site",
-   "area": "antimicrobial-resistance",
-   "id": "HP-109",
-   "problem": "CTX-M-15 extended-spectrum beta-lactamase in E. coli",
-   "reference_drug": "avibactam (as part of ceftazidime-avibactam)",
-   "status": "unused",
-   "target": "CTX-M-15 beta-lactamase"
-  },
-  {
-   "angle": "Dock leads vs IMP-1; compare vs taniborbactam; note zinc-chelation PAINS honestly",
-   "area": "antimicrobial-resistance",
-   "id": "HP-110",
-   "problem": "IMP-1 metallo-beta-lactamase — no approved inhibitor",
-   "reference_drug": "taniborbactam (investigational, reference only)",
-   "status": "unused",
-   "target": "Imipenemase 1 (IMP-1) metallo-beta-lactamase"
-  },
-  {
-   "angle": "Dock leads vs LasR ligand pocket; compare vs literature antagonists; anti-virulence framing",
-   "area": "antimicrobial-resistance",
-   "id": "HP-111",
-   "problem": "P. aeruginosa LasR quorum sensing — anti-virulence, not killing",
-   "reference_drug": "none approved (honest — compare vs literature LasR antagonists)",
-   "status": "unused",
-   "target": "Pseudomonas aeruginosa LasR quorum-sensing regulator"
-  },
-  {
-   "angle": "Dock leads vs S. aureus DHFR; compare vs iclaprim; note human-DHFR selectivity honestly",
-   "area": "antimicrobial-resistance",
-   "id": "HP-112",
-   "problem": "S. aureus dihydrofolate reductase — MRSA folate pathway",
-   "reference_drug": "iclaprim (investigational, reference only)",
-   "status": "unused",
-   "target": "Staphylococcus aureus dihydrofolate reductase (DHFR)"
-  },
-  {
-   "angle": "Dock leads vs SrtA active site; compare vs literature inhibitors; anti-virulence framing",
-   "area": "antimicrobial-resistance",
-   "id": "HP-113",
-   "problem": "S. aureus sortase A — anti-virulence cell-wall anchoring",
-   "reference_drug": "none approved (honest — compare vs literature SrtA inhibitors)",
-   "status": "unused",
-   "target": "Staphylococcus aureus sortase A (SrtA)"
-  },
-  {
-   "angle": "Dock leads vs PBP3; compare vs ceftazidime; note efflux/porin limits honestly",
-   "area": "antimicrobial-resistance",
-   "id": "HP-114",
-   "problem": "P. aeruginosa PBP3 — beta-lactam target in a hard pathogen",
-   "reference_drug": "ceftazidime",
-   "status": "unused",
-   "target": "Pseudomonas aeruginosa penicillin-binding protein 3 (PBP3)"
-  },
-  {
-   "angle": "Dock leads vs MmpL3; compare vs SQ109; note proton-motive-force liabilities honestly",
-   "area": "tuberculosis",
-   "id": "HP-115",
-   "problem": "M. tuberculosis MmpL3 — mycolic-acid transporter",
-   "reference_drug": "SQ109 (investigational, reference only)",
-   "status": "unused",
-   "target": "M. tuberculosis MmpL3 mycolic-acid transporter"
-  },
-  {
-   "angle": "Dock leads vs EmbB; compare vs ethambutol; note ethambutol-resistance mutations honestly",
-   "area": "tuberculosis",
-   "id": "HP-116",
-   "problem": "M. tuberculosis EmbB arabinosyltransferase — ethambutol target",
-   "reference_drug": "ethambutol",
-   "status": "unused",
-   "target": "M. tuberculosis arabinosyltransferase EmbB"
-  },
-  {
-   "angle": "Dock leads vs EthR; compare vs literature inhibitors; ethionamide-booster framing",
-   "area": "tuberculosis",
-   "id": "HP-117",
-   "problem": "M. tuberculosis EthR — transcriptional repressor, ethionamide booster target",
-   "reference_drug": "none approved (honest — compare vs literature EthR inhibitors)",
-   "status": "unused",
-   "target": "M. tuberculosis EthR transcriptional regulator"
-  },
-  {
-   "angle": "Dock leads vs GlgE; compare vs literature inhibitors; note suicide-substrate mechanism honestly",
-   "area": "tuberculosis",
-   "id": "HP-118",
-   "problem": "M. tuberculosis GlgE — maltose-1-phosphate pathway, suicide-substrate angle",
-   "reference_drug": "none approved (honest — compare vs literature GlgE inhibitors)",
-   "status": "unused",
-   "target": "M. tuberculosis maltosyltransferase GlgE"
-  },
-  {
-   "angle": "Dock leads vs PfPKG; compare vs ML10; note human-PKG selectivity honestly",
-   "area": "malaria-parasitic",
-   "id": "HP-119",
-   "problem": "P. falciparum cGMP-dependent protein kinase (PfPKG) — transmission-blocking",
-   "reference_drug": "ML10 (investigational, reference only)",
-   "status": "unused",
-   "target": "Plasmodium falciparum cGMP-dependent protein kinase (PfPKG)"
-  },
-  {
-   "angle": "Dock leads vs PfCRT; chloroquine as the failing comparator; chemosensitiser framing",
-   "area": "malaria-parasitic",
-   "id": "HP-120",
-   "problem": "P. falciparum chloroquine resistance transporter (PfCRT) — reversing chloroquine failure",
-   "reference_drug": "chloroquine (failing drug — shows the gap)",
-   "status": "unused",
-   "target": "Plasmodium falciparum chloroquine resistance transporter (PfCRT)"
-  },
-  {
-   "angle": "Dock leads vs PTR1; compare vs methotrexate; note DHFR+PTR1 dual-inhibition logic honestly",
-   "area": "malaria-parasitic",
-   "id": "HP-121",
-   "problem": "T. brucei pteridine reductase 1 (PTR1) — antifolate resistance bypass",
-   "reference_drug": "methotrexate (repurposed comparator)",
-   "status": "unused",
-   "target": "Trypanosoma brucei pteridine reductase 1 (PTR1)"
-  },
-  {
-   "angle": "Dock leads vs SmHDAC8; compare vs literature inhibitors; note human-HDAC selectivity honestly",
-   "area": "malaria-parasitic",
-   "id": "HP-122",
-   "problem": "S. mansoni histone deacetylase 8 (SmHDAC8) — new schistosomiasis target",
-   "reference_drug": "none approved (honest — compare vs literature SmHDAC8 inhibitors)",
-   "status": "unused",
-   "target": "Schistosoma mansoni histone deacetylase 8 (SmHDAC8)"
-  },
-  {
-   "angle": "Dock leads vs falcipain-2; compare vs literature inhibitors; note cysteine-protease PAINS honestly",
-   "area": "malaria-parasitic",
-   "id": "HP-123",
-   "problem": "P. falciparum falcipain-2 — haemoglobin-degrading cysteine protease",
-   "reference_drug": "none approved (honest — compare vs literature falcipain inhibitors)",
-   "status": "unused",
-   "target": "Plasmodium falciparum falcipain-2"
-  },
-  {
-   "angle": "Dock leads vs Wee1; compare vs adavosertib; note myelosuppression limits honestly",
-   "area": "oncology",
-   "id": "HP-124",
-   "problem": "Wee1 kinase inhibition — G2/M checkpoint, synthetic lethality",
-   "reference_drug": "adavosertib (investigational, reference only)",
-   "status": "unused",
-   "target": "Wee1 kinase (WEE1)"
-  },
-  {
-   "angle": "Dock leads vs ATR; compare vs berzosertib; note ATR/ATM selectivity honestly",
-   "area": "oncology",
-   "id": "HP-125",
-   "problem": "ATR kinase inhibition — replication-stress cancers",
-   "reference_drug": "berzosertib (investigational, reference only)",
-   "status": "unused",
-   "target": "Ataxia telangiectasia and Rad3-related kinase (ATR)"
-  },
-  {
-   "angle": "Dock leads vs SHP2 allosteric pocket; compare vs TNO155; note phosphatase-selectivity honestly",
-   "area": "oncology",
-   "id": "HP-126",
-   "problem": "SHP2 (PTPN11) allosteric inhibition — RAS-pathway cancers",
-   "reference_drug": "TNO155 (investigational, reference only)",
-   "status": "unused",
-   "target": "Src homology 2 domain-containing phosphatase 2 (SHP2/PTPN11)"
-  },
-  {
-   "angle": "Dock leads vs EZH2 SET domain; compare vs tazemetostat; note resistance mutations honestly",
-   "area": "oncology",
-   "id": "HP-127",
-   "problem": "EZH2 inhibition — epigenetic therapy for lymphoma and solid tumours",
-   "reference_drug": "tazemetostat",
-   "status": "unused",
-   "target": "Enhancer of zeste homolog 2 (EZH2)"
-  },
-  {
-   "angle": "Dock leads vs SOS1; compare vs BI-3406; note KRAS-mutant combination logic honestly",
-   "area": "oncology",
-   "id": "HP-128",
-   "problem": "SOS1 inhibition — KRAS-pathway, GDP/GTP exchange blockade",
-   "reference_drug": "BI-3406 (investigational, reference only)",
-   "status": "unused",
-   "target": "Son of sevenless homolog 1 (SOS1)"
-  },
-  {
-   "angle": "Dock leads vs c-KIT; compare vs imatinib; note exon-17 resistance mutations honestly",
-   "area": "oncology",
-   "id": "HP-129",
-   "problem": "c-KIT inhibition — GIST and mast-cell disease",
-   "reference_drug": "imatinib",
-   "status": "unused",
-   "target": "KIT proto-oncogene receptor tyrosine kinase (c-KIT)"
-  },
-  {
-   "angle": "Dock leads vs FGFR1; compare vs erdafitinib; note FGFR-family selectivity honestly",
-   "area": "oncology",
-   "id": "HP-130",
-   "problem": "FGFR1 inhibition — FGFR1-amplified squamous and breast cancers",
-   "reference_drug": "erdafitinib",
-   "status": "unused",
-   "target": "Fibroblast growth factor receptor 1 (FGFR1)"
-  },
-  {
-   "angle": "Dock leads vs DOT1L; compare vs pinometostat; note SAM-competitive vs allosteric honestly",
-   "area": "oncology",
-   "id": "HP-150",
-   "problem": "DOT1L inhibition — MLL-rearranged leukaemia epigenetics",
-   "reference_drug": "pinometostat (investigational, reference only)",
-   "status": "unused",
-   "target": "DOT1L histone methyltransferase"
-  },
-  {
-   "angle": "Dock leads vs HIV-1 protease; compare vs darunavir; note resistance mutations honestly",
-   "area": "antiviral",
-   "id": "HP-131",
-   "problem": "HIV-1 protease — darunavir-era benchmarking for new scaffolds",
-   "reference_drug": "darunavir",
-   "status": "unused",
-   "target": "HIV-1 protease"
-  },
-  {
-   "angle": "Dock leads vs HCV NS3/4A; compare vs glecaprevir; note genotype coverage honestly",
-   "area": "antiviral",
-   "id": "HP-132",
-   "problem": "HCV NS3/4A protease — glecaprevir-era benchmarking",
-   "reference_drug": "glecaprevir",
-   "status": "unused",
-   "target": "Hepatitis C virus NS3/4A protease"
-  },
-  {
-   "angle": "Dock leads vs M2 channel; amantadine as the largely-failed comparator; state resistance honestly",
-   "area": "antiviral",
-   "id": "HP-133",
-   "problem": "Influenza A M2 proton channel — amantadine-resistant strains",
-   "reference_drug": "amantadine",
-   "status": "unused",
-   "target": "Influenza A M2 proton channel"
-  },
-  {
-   "angle": "Dock leads vs NSP13; compare vs literature inhibitors; note ATPase-site selectivity honestly",
-   "area": "antiviral",
-   "id": "HP-134",
-   "problem": "SARS-CoV-2 NSP13 helicase — conserved coronavirus target",
-   "reference_drug": "none approved (honest — compare vs literature NSP13 inhibitors)",
-   "status": "unused",
-   "target": "SARS-CoV-2 NSP13 helicase"
-  },
-  {
-   "angle": "Dock leads vs Zika NS2B-NS3; compare vs literature inhibitors; note dengue cross-activity honestly",
-   "area": "antiviral",
-   "id": "HP-135",
-   "problem": "Zika virus NS2B-NS3 protease — flavivirus protease family",
-   "reference_drug": "none approved (honest — compare vs literature flavivirus protease inhibitors)",
-   "status": "unused",
-   "target": "Zika virus NS2B-NS3 protease"
-  },
-  {
-   "angle": "Dock leads vs HRV 3C; compare vs rupintrivir; note picornavirus-family coverage honestly",
-   "area": "antiviral",
-   "id": "HP-136",
-   "problem": "Human rhinovirus 3C protease — common-cold drug target",
-   "reference_drug": "rupintrivir (investigational, reference only)",
-   "status": "unused",
-   "target": "Human rhinovirus 3C protease"
-  },
-  {
-   "angle": "Dock leads vs AT1R; compare vs losartan; note AT1/AT2 selectivity honestly",
-   "area": "cardiovascular-renal",
-   "id": "HP-137",
-   "problem": "AT1 receptor blockade — new scaffolds beyond sartans",
-   "reference_drug": "losartan",
-   "status": "unused",
-   "target": "Angiotensin II type 1 receptor (AT1R)"
-  },
-  {
-   "angle": "Dock leads vs P2Y12; compare vs ticagrelor; note bleeding-risk framing honestly",
-   "area": "cardiovascular-renal",
-   "id": "HP-138",
-   "problem": "P2Y12 receptor — antiplatelet scaffolds beyond thienopyridines",
-   "reference_drug": "ticagrelor",
-   "status": "unused",
-   "target": "P2Y12 ADP receptor"
-  },
-  {
-   "angle": "Dock leads vs V2R; compare vs tolvaptan; note hepatotoxicity caution honestly",
-   "area": "cardiovascular-renal",
-   "id": "HP-139",
-   "problem": "Vasopressin V2 receptor — hyponatraemia / ADPKD angle",
-   "reference_drug": "tolvaptan",
-   "status": "unused",
-   "target": "Vasopressin V2 receptor (AVPR2)"
-  },
-  {
-   "angle": "Dock leads vs ETA; compare vs ambrisentan; note ETA/ETB selectivity honestly",
-   "area": "cardiovascular-renal",
-   "id": "HP-140",
-   "problem": "Endothelin A receptor — pulmonary hypertension scaffolds",
-   "reference_drug": "ambrisentan",
-   "status": "unused",
-   "target": "Endothelin receptor type A (ETA)"
-  },
-  {
-   "angle": "Dock leads vs NHE3; compare vs tenapanor; note gut-restricted framing honestly",
-   "area": "cardiovascular-renal",
-   "id": "HP-148",
-   "problem": "NHE3 inhibition — gut sodium, CKD / hypertension angle",
-   "reference_drug": "tenapanor",
-   "status": "unused",
-   "target": "Sodium-hydrogen exchanger 3 (NHE3)"
-  },
-  {
-   "angle": "Dock leads vs 5-LOX; compare vs zileuton; note hepatotoxicity caution honestly",
-   "area": "inflammation-pain",
-   "id": "HP-141",
-   "problem": "5-lipoxygenase (5-LOX) inhibition — leukotriene pathway, asthma",
-   "reference_drug": "zileuton",
-   "status": "unused",
-   "target": "5-lipoxygenase (ALOX5)"
-  },
-  {
-   "angle": "Dock leads vs mPGES-1; compare vs literature inhibitors; note COX-sparing rationale honestly",
-   "area": "inflammation-pain",
-   "id": "HP-142",
-   "problem": "mPGES-1 inhibition — prostaglandin E2 without COX blockade",
-   "reference_drug": "none approved (honest — compare vs literature mPGES-1 inhibitors)",
-   "status": "unused",
-   "target": "Microsomal prostaglandin E synthase-1 (mPGES-1)"
-  },
-  {
-   "angle": "Dock leads vs SYK; compare vs fostamatinib; note hypertension/diarrhoea limits honestly",
-   "area": "inflammation-pain",
-   "id": "HP-143",
-   "problem": "SYK kinase inhibition — B-cell / mast-cell signalling",
-   "reference_drug": "fostamatinib",
-   "status": "unused",
-   "target": "Spleen tyrosine kinase (SYK)"
-  },
-  {
-   "angle": "Dock leads vs IRAK4; compare vs PF-06650833; note infection-risk framing honestly",
-   "area": "inflammation-pain",
-   "id": "HP-144",
-   "problem": "IRAK4 inhibition — IL-1/TLR signalling, autoimmune angle",
-   "reference_drug": "PF-06650833 (investigational, reference only)",
-   "status": "unused",
-   "target": "Interleukin-1 receptor-associated kinase 4 (IRAK4)"
-  },
-  {
-   "angle": "Dock leads vs TRPV1; capsaicin as topical comparator; note hyperthermia risk honestly",
-   "area": "inflammation-pain",
-   "id": "HP-149",
-   "problem": "TRPV1 modulation — chronic pain without opioid liability",
-   "reference_drug": "capsaicin (topical comparator — state this)",
-   "status": "unused",
-   "target": "Transient receptor potential vanilloid 1 (TRPV1)"
-  },
-  {
-   "angle": "Dock leads vs dengue NS5 MTase; compare vs literature inhibitors; note serotype coverage honestly",
-   "area": "pakistan-burden",
-   "id": "HP-145",
-   "problem": "Dengue NS5 methyltransferase — dengue drug target for Pakistan's outbreaks",
-   "reference_drug": "none approved (honest — compare vs literature NS5 inhibitors)",
-   "status": "unused",
-   "target": "Dengue virus NS5 methyltransferase"
-  },
-  {
-   "angle": "Dock leads vs PKR allosteric site; compare vs mitapivat; note thalassaemia relevance for Pakistan honestly",
-   "area": "pakistan-burden",
-   "id": "HP-146",
-   "problem": "Pyruvate kinase (PKR) activation — beta-thalassaemia / sickle-cell angle",
-   "reference_drug": "mitapivat",
-   "status": "unused",
-   "target": "Red-cell pyruvate kinase (PKR/PKLR)"
-  },
-  {
-   "angle": "Dock leads vs EhTrxR; metronidazole as regimen comparator; note nitroimidazole-resistance honestly",
-   "area": "pakistan-burden",
-   "id": "HP-147",
-   "problem": "E. histolytica thioredoxin reductase — amoebiasis drug target",
-   "reference_drug": "metronidazole (regimen drug, not a TrxR inhibitor — state this)",
-   "status": "unused",
-   "target": "Entamoeba histolytica thioredoxin reductase (EhTrxR)"
-  }
- ],
- "updated": "2026-11-19",
- "version": 2
+  "areas": [
+    "diabetes-metabolic",
+    "antimicrobial-resistance",
+    "tuberculosis",
+    "malaria-parasitic",
+    "oncology",
+    "antiviral",
+    "cardiovascular-renal",
+    "inflammation-pain",
+    "pakistan-burden"
+  ],
+  "notes": "Refill 2026-12-03: HP-151..HP-204 added (54 topics); pool was at 2 unused. HP-139/HP-141 remain unused from v2.",
+  "topics": [
+    {
+      "angle": "Screen natural-product / repurposed leads against DPP-4; compare vs sitagliptin under the standardised protocol",
+      "area": "diabetes-metabolic",
+      "id": "HP-001",
+      "problem": "DPP-4 inhibition for type 2 diabetes — new scaffolds beyond gliptins",
+      "reference_drug": "sitagliptin",
+      "status": "unused",
+      "target": "Dipeptidyl peptidase-4 (DPP-4)"
+    },
+    {
+      "angle": "Test partial-agonist scaffolds (including thymoquinone analogues on this NEW target) vs pioglitazone; PAINS screen mandatory",
+      "area": "diabetes-metabolic",
+      "id": "HP-002",
+      "problem": "PPAR-gamma agonism without weight gain / oedema",
+      "reference_drug": "pioglitazone",
+      "status": "unused",
+      "target": "Peroxisome proliferator-activated receptor gamma (PPAR-gamma)"
+    },
+    {
+      "angle": "Dock candidate leads vs PTP1B; honest note that no approved PTP1B drug exists, so the comparator is a literature inhibitor",
+      "area": "diabetes-metabolic",
+      "id": "HP-003",
+      "problem": "PTP1B inhibition for insulin resistance — no approved drug yet",
+      "reference_drug": "ertiprotafib (failed, reference only)",
+      "status": "unused",
+      "target": "Protein tyrosine phosphatase 1B (PTP1B)"
+    },
+    {
+      "angle": "Screen plant-derived leads (e.g. berberine analogues) vs acarbose",
+      "area": "diabetes-metabolic",
+      "id": "HP-004",
+      "problem": "Alpha-glucosidase inhibition for postprandial glucose control",
+      "reference_drug": "acarbose",
+      "status": "unused",
+      "target": "Alpha-glucosidase (maltase-glucoamylase)"
+    },
+    {
+      "angle": "Test polyphenol / flavonoid leads vs acarbose; state bioavailability limits honestly",
+      "area": "diabetes-metabolic",
+      "id": "HP-005",
+      "problem": "Pancreatic alpha-amylase inhibition — dietary adjuncts for diabetes",
+      "reference_drug": "acarbose",
+      "status": "unused",
+      "target": "Human pancreatic alpha-amylase"
+    },
+    {
+      "angle": "Dock a novel ChEMBL scaffold vs dapagliflozin on SGLT2 only; must state the Paper #3 polyol-escape caveat",
+      "area": "diabetes-metabolic",
+      "id": "HP-006",
+      "problem": "SGLT2 inhibition with a novel scaffold (SGLT2-only, not the dual AR+SGLT2 angle of Paper #3)",
+      "reference_drug": "dapagliflozin",
+      "status": "unused",
+      "target": "Sodium-glucose cotransporter 2 (SGLT2)"
+    },
+    {
+      "angle": "Test glucokinase activator leads vs dorzagliatin; note hypoglycaemia risk class-wide",
+      "area": "diabetes-metabolic",
+      "id": "HP-007",
+      "problem": "Glucokinase activation for type 2 diabetes",
+      "reference_drug": "dorzagliatin",
+      "status": "unused",
+      "target": "Glucokinase (GCK)"
+    },
+    {
+      "angle": "Dock leads vs 11beta-HSD1; honest note: no approved drug in class",
+      "area": "diabetes-metabolic",
+      "id": "HP-008",
+      "problem": "11beta-HSD1 inhibition for metabolic syndrome",
+      "reference_drug": "INCB13739 (investigational, reference only)",
+      "status": "unused",
+      "target": "11beta-hydroxysteroid dehydrogenase type 1"
+    },
+    {
+      "angle": "Screen leads vs febuxostat; note cardiovascular warning on febuxostat",
+      "area": "diabetes-metabolic",
+      "id": "HP-009",
+      "problem": "Xanthine oxidase inhibition for gout — safer than allopurinol in CKD",
+      "reference_drug": "febuxostat",
+      "status": "unused",
+      "target": "Xanthine oxidase"
+    },
+    {
+      "angle": "Dock non-statin scaffolds vs atorvastatin; state that LDL-lowering needs clinical data, docking is only triage",
+      "area": "diabetes-metabolic",
+      "id": "HP-010",
+      "problem": "HMG-CoA reductase — statin alternatives for statin-intolerant patients",
+      "reference_drug": "atorvastatin",
+      "status": "unused",
+      "target": "HMG-CoA reductase"
+    },
+    {
+      "angle": "Screen metal-chelating / non-chelating leads vs NDM-1; compare with meropenem binding as the negative control",
+      "area": "antimicrobial-resistance",
+      "id": "HP-011",
+      "problem": "NDM-1 metallo-beta-lactamase — carbapenem resistance",
+      "reference_drug": "meropenem (failing drug — shows the gap)",
+      "status": "unused",
+      "target": "New Delhi metallo-beta-lactamase 1 (NDM-1)"
+    },
+    {
+      "angle": "Dock leads vs KPC-2; compare vs avibactam acylation site",
+      "area": "antimicrobial-resistance",
+      "id": "HP-012",
+      "problem": "KPC carbapenemase in Klebsiella pneumoniae",
+      "reference_drug": "ceftazidime-avibactam",
+      "status": "used",
+      "target": "Klebsiella pneumoniae carbapenemase (KPC-2)"
+    },
+    {
+      "angle": "Dock leads vs PBP2a allosteric site; compare vs ceftaroline",
+      "area": "antimicrobial-resistance",
+      "id": "HP-013",
+      "problem": "MRSA PBP2a — beta-lactam resistance",
+      "reference_drug": "ceftaroline",
+      "status": "unused",
+      "target": "Penicillin-binding protein 2a (PBP2a)"
+    },
+    {
+      "angle": "Dock leads vs wild-type and trimethoprim-resistant DHFR mutants; state resistance-mutation limits",
+      "area": "antimicrobial-resistance",
+      "id": "HP-014",
+      "problem": "E. coli DHFR — trimethoprim resistance",
+      "reference_drug": "trimethoprim",
+      "status": "unused",
+      "target": "Escherichia coli dihydrofolate reductase (DHFR)"
+    },
+    {
+      "angle": "Dock leads vs GyrB ATP site; compare vs ciprofloxacin (different site — state this honestly)",
+      "area": "antimicrobial-resistance",
+      "id": "HP-015",
+      "problem": "DNA gyrase — fluoroquinolone resistance in Gram-negatives",
+      "reference_drug": "ciprofloxacin",
+      "status": "unused",
+      "target": "DNA gyrase (GyrB subunit)"
+    },
+    {
+      "angle": "Screen leads vs AmpC; compare vs ceftazidime hydrolysis",
+      "area": "antimicrobial-resistance",
+      "id": "HP-016",
+      "problem": "AmpC beta-lactamase — cephalosporin resistance",
+      "reference_drug": "ceftazidime",
+      "status": "unused",
+      "target": "AmpC beta-lactamase (Enterobacter)"
+    },
+    {
+      "angle": "Dock urease inhibitors vs the nickel active site; honest note that eradication needs clinical regimens",
+      "area": "antimicrobial-resistance",
+      "id": "HP-017",
+      "problem": "H. pylori urease — antibiotic-free eradication angle",
+      "reference_drug": "clarithromycin (regimen drug, not a urease inhibitor — state this)",
+      "status": "unused",
+      "target": "Helicobacter pylori urease"
+    },
+    {
+      "angle": "Dock direct InhA inhibitors (no KatG activation needed) vs isoniazid; note KatG-mutant resistance bypass",
+      "area": "tuberculosis",
+      "id": "HP-018",
+      "problem": "InhA — isoniazid resistance in Mycobacterium tuberculosis",
+      "reference_drug": "isoniazid",
+      "status": "unused",
+      "target": "M. tuberculosis enoyl-ACP reductase (InhA)"
+    },
+    {
+      "angle": "Dock leads vs DprE1; compare vs macozinone; honest note: investigational comparator",
+      "area": "tuberculosis",
+      "id": "HP-019",
+      "problem": "DprE1 — next-generation TB drugs",
+      "reference_drug": "macozinone (BTZ043, investigational)",
+      "status": "unused",
+      "target": "M. tuberculosis DprE1"
+    },
+    {
+      "angle": "Dock leads vs AtpE; compare vs bedaquiline; note QT-prolongation class warning",
+      "area": "tuberculosis",
+      "id": "HP-020",
+      "problem": "Mtb ATP synthase — bedaquiline resistance",
+      "reference_drug": "bedaquiline",
+      "status": "unused",
+      "target": "M. tuberculosis ATP synthase (AtpE)"
+    },
+    {
+      "angle": "Dock azole / non-azole leads vs CYP51; state repurposing limits",
+      "area": "tuberculosis",
+      "id": "HP-021",
+      "problem": "Mtb CYP51 — sterol biosynthesis as a TB target",
+      "reference_drug": "posaconazole (repurposed comparator)",
+      "status": "unused",
+      "target": "M. tuberculosis CYP51 (sterol 14alpha-demethylase)"
+    },
+    {
+      "angle": "Dock leads vs PfATP4; note: no experimental PfATP4 structure existed at last check — honest 'no structure' handling if still true",
+      "area": "malaria-parasitic",
+      "id": "HP-022",
+      "problem": "PfATP4 — next-generation antimalarials beyond artemisinin",
+      "reference_drug": "cipargamin (KAE609, investigational)",
+      "status": "unused",
+      "target": "Plasmodium falciparum PfATP4"
+    },
+    {
+      "angle": "Dock leads vs wild-type and quadruple-mutant PfDHFR; state mutation panel used",
+      "area": "malaria-parasitic",
+      "id": "HP-023",
+      "problem": "PfDHFR — pyrimethamine resistance",
+      "reference_drug": "pyrimethamine",
+      "status": "unused",
+      "target": "Plasmodium falciparum dihydrofolate reductase (DHFR)"
+    },
+    {
+      "angle": "Dock leads vs trypanothione reductase; compare vs miltefosine (different mechanism — state this)",
+      "area": "malaria-parasitic",
+      "id": "HP-024",
+      "problem": "Trypanothione reductase — leishmaniasis drug target",
+      "reference_drug": "miltefosine",
+      "status": "unused",
+      "target": "Leishmania trypanothione reductase"
+    },
+    {
+      "angle": "Dock leads vs T. cruzi CYP51; note clinical failure of posaconazole in Chagas — the target itself is questioned",
+      "area": "malaria-parasitic",
+      "id": "HP-025",
+      "problem": "T. cruzi CYP51 — Chagas disease",
+      "reference_drug": "posaconazole",
+      "status": "unused",
+      "target": "Trypanosoma cruzi CYP51"
+    },
+    {
+      "angle": "Dock leads vs TGR; compare vs praziquantel (different target — state this honestly)",
+      "area": "malaria-parasitic",
+      "id": "HP-026",
+      "problem": "Schistosoma TGR — praziquantel alternatives",
+      "reference_drug": "praziquantel",
+      "status": "unused",
+      "target": "Schistosoma mansoni thioredoxin glutathione reductase (TGR)"
+    },
+    {
+      "angle": "Dock leads vs EGFR C797S mutant; compare vs osimertinib; state covalent-vs-reversible difference",
+      "area": "oncology",
+      "id": "HP-027",
+      "problem": "EGFR T790M/C797S — osimertinib resistance in NSCLC",
+      "reference_drug": "osimertinib",
+      "status": "unused",
+      "target": "Epidermal growth factor receptor (EGFR, mutant)"
+    },
+    {
+      "angle": "Dock leads vs HER2 kinase domain; compare vs lapatinib",
+      "area": "oncology",
+      "id": "HP-028",
+      "problem": "HER2-positive breast cancer — lapatinib alternatives",
+      "reference_drug": "lapatinib",
+      "status": "unused",
+      "target": "Human epidermal growth factor receptor 2 (HER2)"
+    },
+    {
+      "angle": "Dock leads vs BRAF V600E; compare vs vemurafenib; note paradoxical activation risk",
+      "area": "oncology",
+      "id": "HP-029",
+      "problem": "BRAF V600E melanoma — vemurafenib resistance",
+      "reference_drug": "vemurafenib",
+      "status": "unused",
+      "target": "BRAF V600E"
+    },
+    {
+      "angle": "Dock leads vs FLT3-ITD; compare vs gilteritinib",
+      "area": "oncology",
+      "id": "HP-030",
+      "problem": "FLT3-ITD acute myeloid leukaemia",
+      "reference_drug": "gilteritinib",
+      "status": "unused",
+      "target": "FMS-like tyrosine kinase 3 (FLT3)"
+    },
+    {
+      "angle": "Dock leads vs VEGFR2; compare vs sorafenib",
+      "area": "oncology",
+      "id": "HP-031",
+      "problem": "VEGFR2 — anti-angiogenic scaffolds",
+      "reference_drug": "sorafenib",
+      "status": "unused",
+      "target": "Vascular endothelial growth factor receptor 2 (VEGFR2)"
+    },
+    {
+      "angle": "Dock leads vs T315I gatekeeper mutant; compare vs ponatinib; note cardiovascular warning on ponatinib",
+      "area": "oncology",
+      "id": "HP-032",
+      "problem": "BCR-ABL T315I — imatinib resistance in CML",
+      "reference_drug": "ponatinib",
+      "status": "unused",
+      "target": "BCR-ABL1 T315I"
+    },
+    {
+      "angle": "Dock leads vs ALK; compare vs alectinib",
+      "area": "oncology",
+      "id": "HP-033",
+      "problem": "ALK-positive NSCLC — next-generation inhibitors",
+      "reference_drug": "alectinib",
+      "status": "unused",
+      "target": "Anaplastic lymphoma kinase (ALK)"
+    },
+    {
+      "angle": "Dock leads vs CDK6; compare vs palbociclib; note neutropenia class effect",
+      "area": "oncology",
+      "id": "HP-034",
+      "problem": "CDK4/6 — breast cancer cell-cycle inhibition",
+      "reference_drug": "palbociclib",
+      "status": "unused",
+      "target": "Cyclin-dependent kinases 4/6 (CDK4/6)"
+    },
+    {
+      "angle": "Dock leads vs PARP1; compare vs olaparib; note PARP-trapping vs catalytic inhibition",
+      "area": "oncology",
+      "id": "HP-035",
+      "problem": "PARP1 — synthetic lethality in BRCA-mutant cancers",
+      "reference_drug": "olaparib",
+      "status": "unused",
+      "target": "Poly(ADP-ribose) polymerase 1 (PARP1)"
+    },
+    {
+      "angle": "Dock leads vs AR-LBD including F876L mutant; compare vs enzalutamide",
+      "area": "oncology",
+      "id": "HP-036",
+      "problem": "Androgen receptor — enzalutamide resistance in prostate cancer",
+      "reference_drug": "enzalutamide",
+      "status": "unused",
+      "target": "Androgen receptor (ligand-binding domain)"
+    },
+    {
+      "angle": "Dock leads vs Mpro; compare vs nirmatrelvir; note ritonavir-boosting is a PK fix, not a target fix",
+      "area": "antiviral",
+      "id": "HP-037",
+      "problem": "SARS-CoV-2 main protease — nirmatrelvir alternatives",
+      "reference_drug": "nirmatrelvir",
+      "status": "unused",
+      "target": "SARS-CoV-2 main protease (Mpro / 3CLpro)"
+    },
+    {
+      "angle": "Dock leads vs N1 including H274Y mutant; compare vs oseltamivir",
+      "area": "antiviral",
+      "id": "HP-038",
+      "problem": "Influenza neuraminidase — oseltamivir resistance",
+      "reference_drug": "oseltamivir",
+      "status": "unused",
+      "target": "Influenza A neuraminidase (N1)"
+    },
+    {
+      "angle": "Dock leads vs integrase strand-transfer site; compare vs dolutegravir",
+      "area": "antiviral",
+      "id": "HP-039",
+      "problem": "HIV-1 integrase — dolutegravir resistance",
+      "reference_drug": "dolutegravir",
+      "status": "unused",
+      "target": "HIV-1 integrase"
+    },
+    {
+      "angle": "Dock leads vs NS5B palm site; compare vs sofosbuvir (nucleotide — different site, state this)",
+      "area": "antiviral",
+      "id": "HP-040",
+      "problem": "HCV NS5B polymerase — sofosbuvir alternatives",
+      "reference_drug": "sofosbuvir",
+      "status": "unused",
+      "target": "Hepatitis C virus NS5B polymerase"
+    },
+    {
+      "angle": "Dock leads vs NS2B-NS3; state plainly there is no approved reference drug",
+      "area": "antiviral",
+      "id": "HP-041",
+      "problem": "Dengue NS2B-NS3 protease — no approved dengue drug",
+      "reference_drug": "none approved (honest — compare vs literature inhibitors)",
+      "status": "unused",
+      "target": "Dengue virus NS2B-NS3 protease"
+    },
+    {
+      "angle": "Dock leads vs ACE zinc site; compare vs lisinopril; note cough is bradykinin-mediated, class-wide",
+      "area": "cardiovascular-renal",
+      "id": "HP-042",
+      "problem": "ACE inhibition — cough-free alternatives",
+      "reference_drug": "lisinopril",
+      "status": "unused",
+      "target": "Angiotensin-converting enzyme (ACE)"
+    },
+    {
+      "angle": "Dock leads vs neprilysin; compare vs sacubitril (prodrug — dock the active sacubitrilat, state this)",
+      "area": "cardiovascular-renal",
+      "id": "HP-043",
+      "problem": "Neprilysin inhibition for heart failure",
+      "reference_drug": "sacubitril",
+      "status": "unused",
+      "target": "Neprilysin (NEP)"
+    },
+    {
+      "angle": "Dock leads vs factor Xa; compare vs rivaroxaban; note bleeding is the class risk",
+      "area": "cardiovascular-renal",
+      "id": "HP-044",
+      "problem": "Factor Xa — oral anticoagulation without routine monitoring",
+      "reference_drug": "rivaroxaban",
+      "status": "unused",
+      "target": "Coagulation factor Xa"
+    },
+    {
+      "angle": "Dock leads vs HIF-PH; compare vs roxadustat; note cardiovascular safety debate",
+      "area": "cardiovascular-renal",
+      "id": "HP-045",
+      "problem": "HIF prolyl-hydroxylase — anaemia of chronic kidney disease",
+      "reference_drug": "roxadustat",
+      "status": "unused",
+      "target": "Hypoxia-inducible factor prolyl hydroxylase (HIF-PH)"
+    },
+    {
+      "angle": "Dock small molecules vs the PCSK9-LDLR interface; compare vs known small-molecule binders, not vs the antibody",
+      "area": "cardiovascular-renal",
+      "id": "HP-046",
+      "problem": "PCSK9 — small-molecule LDL lowering (beyond antibodies)",
+      "reference_drug": "evolocumab (antibody — state docking a small molecule vs an antibody target honestly)",
+      "status": "unused",
+      "target": "Proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+    },
+    {
+      "angle": "Dock leads vs COX-2 selectivity pocket; compare vs celecoxib and vs COX-1 (selectivity ratio is the point)",
+      "area": "inflammation-pain",
+      "id": "HP-047",
+      "problem": "COX-2 selective inhibition without cardiovascular risk",
+      "reference_drug": "celecoxib",
+      "status": "unused",
+      "target": "Cyclooxygenase-2 (COX-2)"
+    },
+    {
+      "angle": "Dock small molecules vs the TNF trimer interface; honest note on biologic comparator",
+      "area": "inflammation-pain",
+      "id": "HP-048",
+      "problem": "TNF-alpha — oral small-molecule alternatives to biologics",
+      "reference_drug": "etanercept (biologic — state this; compare vs small-molecule TNF inhibitors in literature)",
+      "status": "unused",
+      "target": "Tumour necrosis factor alpha (TNF-alpha)"
+    },
+    {
+      "angle": "Dock leads vs JAK2; compare vs ruxolitinib; note JAK selectivity (JAK1 vs JAK2) matters",
+      "area": "inflammation-pain",
+      "id": "HP-049",
+      "problem": "JAK2 — myelofibrosis and inflammatory disease",
+      "reference_drug": "ruxolitinib",
+      "status": "unused",
+      "target": "Janus kinase 2 (JAK2)"
+    },
+    {
+      "angle": "Dock leads vs PDE5; compare vs sildenafil; note PDE selectivity (PDE6 vision effects)",
+      "area": "inflammation-pain",
+      "id": "HP-050",
+      "problem": "PDE5 — pulmonary hypertension",
+      "reference_drug": "sildenafil",
+      "status": "unused",
+      "target": "Phosphodiesterase 5 (PDE5)"
+    },
+    {
+      "angle": "Dock leads vs S. Typhi gyrase; Pakistan-burden framing; compare vs azithromycin target (different — state this)",
+      "area": "pakistan-burden",
+      "id": "HP-051",
+      "problem": "XDR typhoid — ceftriaxone-resistant Salmonella Typhi",
+      "reference_drug": "azithromycin (current fallback — state resistance is rising)",
+      "status": "unused",
+      "target": "Salmonella Typhi DNA gyrase / topoisomerase IV"
+    },
+    {
+      "angle": "Dock leads vs trypanothione reductase; compare vs antimonial (different mechanism — state this)",
+      "area": "pakistan-burden",
+      "id": "HP-052",
+      "problem": "Cutaneous leishmaniasis — oral alternatives to antimonials",
+      "reference_drug": "sodium stibogluconate",
+      "status": "unused",
+      "target": "Leishmania major trypanothione reductase"
+    },
+    {
+      "angle": "Dock leads vs NS5A domain I; compare vs daclatasvir; Pakistan HCV-burden framing",
+      "area": "pakistan-burden",
+      "id": "HP-053",
+      "problem": "Hepatitis C — affordable NS5A inhibition",
+      "reference_drug": "daclatasvir",
+      "status": "unused",
+      "target": "Hepatitis C virus NS5A"
+    },
+    {
+      "angle": "Dock leads vs sorbitol dehydrogenase, the second polyol-pathway step; explicitly distinct from Papers #1/#3 (AR, not SORD)",
+      "area": "pakistan-burden",
+      "id": "HP-054",
+      "problem": "Diabetic kidney disease — aldose-reductase-independent polyol control (NOT the Paper #1/#3 AR angle)",
+      "reference_drug": "none approved (honest — compare vs literature SORD inhibitors)",
+      "status": "unused",
+      "target": "Sorbitol dehydrogenase (SORD)"
+    },
+    {
+      "angle": "Dock leads vs BCL11A; honest note: HbF induction is transcriptional, docking is only a first triage",
+      "area": "pakistan-burden",
+      "id": "HP-055",
+      "problem": "Beta-thalassaemia — fetal haemoglobin induction",
+      "reference_drug": "hydroxyurea",
+      "status": "unused",
+      "target": "BCL11A / gamma-globin repression pathway (target: BCL11A zinc finger)"
+    },
+    {
+      "angle": "Dock leads vs aromatase haem site; compare vs letrozole",
+      "area": "oncology",
+      "id": "HP-056",
+      "problem": "Aromatase inhibition — breast cancer endocrine therapy",
+      "reference_drug": "letrozole",
+      "status": "unused",
+      "target": "Aromatase (CYP19A1)"
+    },
+    {
+      "angle": "Dock leads vs MEK1 allosteric pocket; compare vs trametinib",
+      "area": "oncology",
+      "id": "HP-057",
+      "problem": "MEK1/2 — BRAF-mutant combination therapy",
+      "reference_drug": "trametinib",
+      "status": "unused",
+      "target": "MEK1/2 (MAP2K1/2)"
+    },
+    {
+      "angle": "Dock ATP-competitive leads vs mTOR kinase domain; compare vs everolimus (allosteric — different site, state this)",
+      "area": "oncology",
+      "id": "HP-058",
+      "problem": "mTOR — rapalog alternatives",
+      "reference_drug": "everolimus",
+      "status": "unused",
+      "target": "Mechanistic target of rapamycin (mTOR, kinase domain)"
+    },
+    {
+      "angle": "Dock leads vs HBV capsid dimer interface; state plainly no approved reference drug exists",
+      "area": "antiviral",
+      "id": "HP-059",
+      "problem": "HBV capsid assembly — functional cure angle",
+      "reference_drug": "none approved (compare vs literature capsid modulators)",
+      "status": "unused",
+      "target": "Hepatitis B virus core protein (capsid)"
+    },
+    {
+      "angle": "Dock leads vs thrombin active site; compare vs dabigatran; note bleeding risk class-wide",
+      "area": "cardiovascular-renal",
+      "id": "HP-060",
+      "problem": "Thrombin — direct oral anticoagulation",
+      "reference_drug": "dabigatran",
+      "status": "unused",
+      "target": "Thrombin (factor IIa)"
+    },
+    {
+      "id": "HP-061",
+      "area": "diabetes-metabolic",
+      "problem": "GLP-1 receptor small-molecule agonism for type 2 diabetes and obesity — beyond peptides",
+      "target": "Glucagon-like peptide-1 receptor (GLP-1R)",
+      "reference_drug": "orforglipron (investigational, reference only)",
+      "angle": "Dock small-molecule GLP-1R agonists vs orforglipron under the standardised protocol; honest note that the approved GLP-1 drugs are peptides",
+      "status": "unused"
+    },
+    {
+      "id": "HP-062",
+      "area": "diabetes-metabolic",
+      "problem": "FXR agonism for metabolic dysfunction-associated steatohepatitis (MASH)",
+      "target": "Farnesoid X receptor (FXR)",
+      "reference_drug": "obeticholic acid",
+      "angle": "Screen FXR ligands vs obeticholic acid; PAINS screen mandatory; note the pruritus / LDL trade-off",
+      "status": "unused"
+    },
+    {
+      "id": "HP-063",
+      "area": "antimicrobial-resistance",
+      "problem": "OXA-48 carbapenemase — avibactam-era inhibitor benchmarking",
+      "target": "OXA-48 beta-lactamase",
+      "reference_drug": "avibactam (as part of ceftazidime-avibactam)",
+      "angle": "Dock beta-lactamase inhibitors vs avibactam on the OXA-48 structure; note avibactam is a covalent inhibitor, so report non-covalent docking honestly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-064",
+      "area": "antimicrobial-resistance",
+      "problem": "VIM-2 metallo-beta-lactamase — inhibitor benchmarking where no approved inhibitor exists",
+      "target": "Verona integron-encoded metallo-beta-lactamase 2 (VIM-2)",
+      "reference_drug": "none approved (honest — compare vs literature inhibitors incl. taniborbactam)",
+      "angle": "Dock literature MBL inhibitors vs taniborbactam on VIM-2; metal-aware centre selection (Zn ions) mandatory",
+      "status": "unused"
+    },
+    {
+      "id": "HP-065",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis DNA gyrase — fluoroquinolone alternatives for MDR-TB",
+      "target": "M. tuberculosis DNA gyrase (GyrA/GyrB)",
+      "reference_drug": "moxifloxacin",
+      "angle": "Dock fluoroquinolones and novel gyrase inhibitors vs moxifloxacin; note resistance mutations in gyrA",
+      "status": "unused"
+    },
+    {
+      "id": "HP-066",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis pantothenate synthetase (PanC) — a target with no approved drug",
+      "target": "M. tuberculosis pantothenate synthetase (PanC)",
+      "reference_drug": "none approved (honest — compare vs literature PanC inhibitors)",
+      "angle": "Dock literature PanC inhibitors on the PanC structure; state the no-approved-drug gap plainly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-067",
+      "area": "malaria-parasitic",
+      "problem": "Plasmodium falciparum PI4K — next-generation antimalarial target",
+      "target": "Plasmodium falciparum phosphatidylinositol 4-kinase (PfPI4K)",
+      "reference_drug": "MMV390048 (investigational, reference only)",
+      "angle": "Dock PI4K inhibitors vs MMV390048; note the compound's clinical history honestly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-068",
+      "area": "malaria-parasitic",
+      "problem": "Trypanosoma brucei N-myristoyltransferase — sleeping-sickness drug target",
+      "target": "Trypanosoma brucei N-myristoyltransferase (TbNMT)",
+      "reference_drug": "DDD85646 (investigational, reference only)",
+      "angle": "Dock NMT inhibitors vs DDD85646; note the blood-brain barrier requirement for stage-2 disease",
+      "status": "unused"
+    },
+    {
+      "id": "HP-069",
+      "area": "oncology",
+      "problem": "KRAS G12D — the commonest KRAS allele, still largely undrugged",
+      "target": "KRAS G12D",
+      "reference_drug": "MRTX1133 (investigational, reference only)",
+      "angle": "Dock KRAS G12D inhibitors vs MRTX1133; honest note that KRAS is a shallow-pocket target and docking scores must be read with caution",
+      "status": "unused"
+    },
+    {
+      "id": "HP-070",
+      "area": "oncology",
+      "problem": "Mutant IDH1 (R132H) inhibition in glioma and AML",
+      "target": "Isocitrate dehydrogenase 1 R132H (IDH1 R132H)",
+      "reference_drug": "ivosidenib",
+      "angle": "Dock IDH1 inhibitors vs ivosidenib on the mutant structure; note wild-type vs mutant selectivity",
+      "status": "unused"
+    },
+    {
+      "id": "HP-071",
+      "area": "oncology",
+      "problem": "BTK inhibition beyond ibrutinib — covalent vs non-covalent comparators",
+      "target": "Bruton's tyrosine kinase (BTK)",
+      "reference_drug": "ibrutinib",
+      "angle": "Dock BTK inhibitors vs ibrutinib; note ibrutinib is covalent (Cys481) so report the non-covalent docking limit honestly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-072",
+      "area": "antiviral",
+      "problem": "Respiratory syncytial virus (RSV) fusion protein — small-molecule fusion inhibitors",
+      "target": "RSV fusion (F) protein",
+      "reference_drug": "presatovir (investigational, reference only)",
+      "angle": "Dock fusion inhibitors vs presatovir on the prefusion F structure; note the clinical history honestly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-073",
+      "area": "antiviral",
+      "problem": "SARS-CoV-2 papain-like protease (PLpro) — the underexploited second protease",
+      "target": "SARS-CoV-2 papain-like protease (PLpro)",
+      "reference_drug": "none approved (honest — compare vs literature PLpro inhibitors)",
+      "angle": "Dock literature PLpro inhibitors on the PLpro structure; contrast with the Mpro paper (HP-037)",
+      "status": "unused"
+    },
+    {
+      "id": "HP-074",
+      "area": "cardiovascular-renal",
+      "problem": "Mineralocorticoid receptor antagonism in diabetic kidney disease",
+      "target": "Mineralocorticoid receptor (MR)",
+      "reference_drug": "finerenone",
+      "angle": "Dock MR antagonists vs finerenone; note steroidal vs non-steroidal selectivity and hyperkalaemia risk",
+      "status": "unused"
+    },
+    {
+      "id": "HP-075",
+      "area": "cardiovascular-renal",
+      "problem": "Soluble guanylate cyclase stimulation in pulmonary hypertension and heart failure",
+      "target": "Soluble guanylate cyclase (sGC)",
+      "reference_drug": "riociguat",
+      "angle": "Dock sGC stimulators vs riociguat; note the haem-binding site and the stimulator vs activator distinction",
+      "status": "unused"
+    },
+    {
+      "id": "HP-076",
+      "area": "inflammation-pain",
+      "problem": "NLRP3 inflammasome inhibition — a target with no approved drug",
+      "target": "NLRP3 (NACHT domain)",
+      "reference_drug": "MCC950 (investigational, reference only)",
+      "angle": "Dock NLRP3 inhibitors vs MCC950; state the no-approved-drug gap and the blood-brain barrier question plainly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-077",
+      "area": "inflammation-pain",
+      "problem": "PDE4 inhibition in psoriasis and COPD — beyond apremilast",
+      "target": "Phosphodiesterase 4 (PDE4)",
+      "reference_drug": "apremilast",
+      "angle": "Dock PDE4 inhibitors vs apremilast; note isoform selectivity (PDE4B vs PDE4D) and the emesis link",
+      "status": "unused"
+    },
+    {
+      "id": "HP-078",
+      "area": "pakistan-burden",
+      "problem": "Naegleria fowleri (primary amoebic meningoencephalitis, Karachi cases) — CYP51 as a drug target",
+      "target": "Naegleria fowleri sterol 14alpha-demethylase (CYP51)",
+      "reference_drug": "posaconazole (repurposed comparator)",
+      "angle": "Dock azole antifungals vs posaconazole on the Naegleria CYP51 structure; note the Pakistan case burden and the blood-brain barrier requirement",
+      "status": "unused"
+    },
+    {
+      "id": "HP-079",
+      "area": "pakistan-burden",
+      "problem": "M. tuberculosis protein kinase B (PknB) — an essential kinase with no approved inhibitor",
+      "target": "M. tuberculosis serine/threonine protein kinase B (PknB)",
+      "reference_drug": "none approved (honest — compare vs literature PknB inhibitors)",
+      "angle": "Dock literature PknB inhibitors on the PknB structure; state the no-approved-drug gap plainly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-080",
+      "area": "oncology",
+      "problem": "FGFR2 inhibition in cholangiocarcinoma and other FGFR-driven cancers",
+      "target": "Fibroblast growth factor receptor 2 (FGFR2)",
+      "reference_drug": "pemigatinib",
+      "angle": "Dock FGFR inhibitors vs pemigatinib; note FGFR1-3 selectivity and the hyperphosphataemia class effect",
+      "status": "unused"
+    },
+    {
+      "id": "HP-081",
+      "area": "oncology",
+      "problem": "KRAS G12C — sotorasib alternatives in NSCLC",
+      "target": "KRAS G12C (GDP-bound, switch-II pocket)",
+      "reference_drug": "sotorasib",
+      "angle": "Dock KRAS G12C inhibitors vs sotorasib; state the covalent cysteine chemistry honestly — report non-covalent docking only",
+      "status": "unused"
+    },
+    {
+      "id": "HP-082",
+      "area": "oncology",
+      "problem": "BCL-2 — venetoclax alternatives in haematological cancers",
+      "target": "B-cell lymphoma 2 (BCL-2)",
+      "reference_drug": "venetoclax",
+      "angle": "Dock BCL-2 inhibitors vs venetoclax on the BH3 groove; note protein-protein-interface difficulty",
+      "status": "unused"
+    },
+    {
+      "id": "HP-083",
+      "area": "oncology",
+      "problem": "HIF-2alpha — belzutifan alternatives in VHL disease and renal cancer",
+      "target": "Hypoxia-inducible factor 2-alpha (HIF-2alpha, PAS-B pocket)",
+      "reference_drug": "belzutifan",
+      "angle": "Dock HIF-2alpha PAS-B binders vs belzutifan; note the pocket is small and hydrophobic",
+      "status": "unused"
+    },
+    {
+      "id": "HP-084",
+      "area": "oncology",
+      "problem": "c-MET — capmatinib alternatives in MET exon-14 NSCLC",
+      "target": "c-MET kinase",
+      "reference_drug": "capmatinib",
+      "angle": "Dock MET kinase inhibitors vs capmatinib; compare type I vs type II binding",
+      "status": "unused"
+    },
+    {
+      "id": "HP-085",
+      "area": "oncology",
+      "problem": "MDM2-p53 — idasanutlin-era antagonists in wild-type p53 cancers",
+      "target": "MDM2 (p53-binding pocket)",
+      "reference_drug": "idasanutlin (investigational, reference only)",
+      "angle": "Dock MDM2 antagonists vs idasanutlin; state no approved MDM2 drug exists",
+      "status": "unused"
+    },
+    {
+      "id": "HP-086",
+      "area": "oncology",
+      "problem": "RET kinase — selpercatinib alternatives in RET-fusion cancers",
+      "target": "RET kinase",
+      "reference_drug": "selpercatinib",
+      "angle": "Dock RET inhibitors vs selpercatinib; note gatekeeper V804 resistance mutations",
+      "status": "unused"
+    },
+    {
+      "id": "HP-087",
+      "area": "antiviral",
+      "problem": "Influenza PA endonuclease — baloxavir alternatives",
+      "target": "Influenza A polymerase acidic (PA) endonuclease",
+      "reference_drug": "baloxavir marboxil",
+      "angle": "Dock PA endonuclease inhibitors vs baloxavir acid; note the two-metal active site",
+      "status": "unused"
+    },
+    {
+      "id": "HP-088",
+      "area": "antiviral",
+      "problem": "HIV-1 reverse transcriptase — doravirine alternatives",
+      "target": "HIV-1 reverse transcriptase (NNRTI pocket)",
+      "reference_drug": "doravirine",
+      "angle": "Dock NNRTIs vs doravirine on the NNRTI pocket; note resistance mutations K103N/Y181C",
+      "status": "unused"
+    },
+    {
+      "id": "HP-089",
+      "area": "antiviral",
+      "problem": "HBV polymerase — tenofovir alternatives",
+      "target": "Hepatitis B virus polymerase (reverse transcriptase domain)",
+      "reference_drug": "tenofovir disoproxil fumarate",
+      "angle": "Dock HBV polymerase inhibitors vs tenofovir; note no experimental HBV polymerase structure — docking is homology-model based, state this plainly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-090",
+      "area": "antimicrobial-resistance",
+      "problem": "Staphylococcus aureus FtsZ — PC190723-era cell-division inhibitors",
+      "target": "S. aureus FtsZ (cell-division protein)",
+      "reference_drug": "PC190723 (investigational, reference only)",
+      "angle": "Dock FtsZ inhibitors vs PC190723; note the interdomain cleft and the Gram-positive selectivity question",
+      "status": "unused"
+    },
+    {
+      "id": "HP-091",
+      "area": "antimicrobial-resistance",
+      "problem": "Acinetobacter baumannii OXA-23 carbapenemase — inhibitor benchmarking",
+      "target": "OXA-23 beta-lactamase",
+      "reference_drug": "avibactam (as part of ceftazidime-avibactam)",
+      "angle": "Dock beta-lactamase inhibitors vs avibactam on OXA-23; note avibactam is covalent — report non-covalent docking honestly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-092",
+      "area": "antimicrobial-resistance",
+      "problem": "Escherichia coli MurA — fosfomycin alternatives",
+      "target": "E. coli UDP-N-acetylglucosamine enolpyruvyl transferase (MurA)",
+      "reference_drug": "fosfomycin",
+      "angle": "Dock MurA inhibitors vs fosfomycin; note fosfomycin is covalent (Cys115) — report non-covalent docking honestly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-093",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis KasA — isoniazid-independent mycolic-acid target",
+      "target": "M. tuberculosis beta-ketoacyl-ACP synthase (KasA)",
+      "reference_drug": "thiolactomycin (investigational, reference only)",
+      "angle": "Dock KasA inhibitors vs thiolactomycin; state no approved KasA drug exists",
+      "status": "unused"
+    },
+    {
+      "id": "HP-094",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis Pks13 — a target with no approved drug",
+      "target": "M. tuberculosis polyketide synthase 13 (Pks13)",
+      "reference_drug": "TAM16 (investigational, reference only)",
+      "angle": "Dock Pks13 inhibitors vs TAM16; state the no-approved-drug gap plainly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-095",
+      "area": "malaria-parasitic",
+      "problem": "P. falciparum DHODH — DSM265-era antimalarials",
+      "target": "Plasmodium falciparum dihydroorotate dehydrogenase (PfDHODH)",
+      "reference_drug": "DSM265 (investigational, reference only)",
+      "angle": "Dock PfDHODH inhibitors vs DSM265; note species selectivity vs human DHODH",
+      "status": "unused"
+    },
+    {
+      "id": "HP-096",
+      "area": "malaria-parasitic",
+      "problem": "P. falciparum cytochrome bc1 — atovaquone resistance",
+      "target": "Plasmodium falciparum cytochrome bc1 (Qo site)",
+      "reference_drug": "atovaquone",
+      "angle": "Dock bc1 Qo-site inhibitors vs atovaquone; note the Y268 resistance mutation",
+      "status": "unused"
+    },
+    {
+      "id": "HP-097",
+      "area": "diabetes-metabolic",
+      "problem": "GPR40/FFAR1 — free-fatty-acid receptor agonism after fasiglifam",
+      "target": "Free fatty acid receptor 1 (GPR40/FFAR1)",
+      "reference_drug": "fasiglifam (TAK-875, discontinued, reference only)",
+      "angle": "Dock FFAR1 agonists vs fasiglifam; state the hepatotoxicity failure plainly — no approved FFAR1 drug",
+      "status": "unused"
+    },
+    {
+      "id": "HP-098",
+      "area": "cardiovascular-renal",
+      "problem": "Factor XIa — asundexian-era anticoagulation without bleeding",
+      "target": "Coagulation factor XIa",
+      "reference_drug": "asundexian (investigational, reference only)",
+      "angle": "Dock FXIa inhibitors vs asundexian; state no approved FXIa drug exists",
+      "status": "unused"
+    },
+    {
+      "id": "HP-099",
+      "area": "cardiovascular-renal",
+      "problem": "Renin — aliskiren alternatives for hypertension",
+      "target": "Renin (aspartic protease)",
+      "reference_drug": "aliskiren",
+      "angle": "Dock renin inhibitors vs aliskiren; note the large active-site cleft",
+      "status": "unused"
+    },
+    {
+      "id": "HP-100",
+      "area": "inflammation-pain",
+      "problem": "TYK2 JH2 pseudokinase — deucravacitinib alternatives",
+      "target": "TYK2 JH2 pseudokinase domain",
+      "reference_drug": "deucravacitinib",
+      "angle": "Dock TYK2 JH2 binders vs deucravacitinib on the JH2 structure (6NZH) — NOT the JH1 ATP site; state the domain distinction",
+      "status": "unused"
+    },
+    {
+      "id": "HP-101",
+      "area": "inflammation-pain",
+      "problem": "RIPK1 — necroptosis inhibition in inflammatory disease",
+      "target": "Receptor-interacting protein kinase 1 (RIPK1)",
+      "reference_drug": "GSK2982772 (investigational, reference only)",
+      "angle": "Dock RIPK1 inhibitors vs GSK2982772; state no approved RIPK1 drug exists",
+      "status": "unused"
+    },
+    {
+      "id": "HP-102",
+      "area": "oncology",
+      "problem": "Aurora kinase A — alisertib alternatives in solid tumours",
+      "target": "Aurora kinase A (AURKA)",
+      "reference_drug": "alisertib (investigational, reference only)",
+      "angle": "Dock AURKA inhibitors vs alisertib; state no approved AURKA drug exists",
+      "status": "unused"
+    },
+    {
+      "angle": "Dock leads vs SGLT1; compare vs sotagliflozin; note SGLT1 vs SGLT2 selectivity honestly",
+      "area": "diabetes-metabolic",
+      "id": "HP-103",
+      "problem": "SGLT1 inhibition for postprandial glucose control — gut + renal dual role",
+      "reference_drug": "sotagliflozin",
+      "status": "unused",
+      "target": "Sodium-glucose cotransporter 1 (SGLT1)"
+    },
+    {
+      "angle": "Dock leads vs ACC; compare vs firsocostat; state liver-targeting limits honestly",
+      "area": "diabetes-metabolic",
+      "id": "HP-104",
+      "problem": "Acetyl-CoA carboxylase (ACC) inhibition for MASLD / type 2 diabetes",
+      "reference_drug": "firsocostat (investigational, reference only)",
+      "status": "unused",
+      "target": "Acetyl-CoA carboxylase 1/2 (ACC1/2)"
+    },
+    {
+      "angle": "Dock leads vs SCD1; compare vs aramchol; note skin/eye on-target risks honestly",
+      "area": "diabetes-metabolic",
+      "id": "HP-105",
+      "problem": "Stearoyl-CoA desaturase 1 (SCD1) inhibition for metabolic disease",
+      "reference_drug": "aramchol (investigational, reference only)",
+      "status": "unused",
+      "target": "Stearoyl-CoA desaturase 1 (SCD1)"
+    },
+    {
+      "angle": "Dock leads vs DGAT1; compare vs pradigastat; state GI-tolerability limits honestly",
+      "area": "diabetes-metabolic",
+      "id": "HP-106",
+      "problem": "DGAT1 inhibition for obesity / postprandial triglycerides",
+      "reference_drug": "pradigastat (discontinued, reference only)",
+      "status": "unused",
+      "target": "Diacylglycerol O-acyltransferase 1 (DGAT1)"
+    },
+    {
+      "angle": "Dock leads vs GCGR; compare vs LY2409021; note LDL/hepatic-steatosis signals honestly",
+      "area": "diabetes-metabolic",
+      "id": "HP-107",
+      "problem": "Glucagon receptor (GCGR) antagonism for fasting hyperglycaemia",
+      "reference_drug": "LY2409021 (discontinued, reference only)",
+      "status": "unused",
+      "target": "Glucagon receptor (GCGR)"
+    },
+    {
+      "angle": "Dock leads vs FBP1; compare vs MB06322; state lactic-acidosis caution honestly",
+      "area": "diabetes-metabolic",
+      "id": "HP-108",
+      "problem": "Fructose-1,6-bisphosphatase (FBPase) inhibition for hepatic glucose output",
+      "reference_drug": "MB06322 (CS-917, discontinued, reference only)",
+      "status": "unused",
+      "target": "Fructose-1,6-bisphosphatase 1 (FBP1)"
+    },
+    {
+      "angle": "Dock leads vs CTX-M-15; compare vs avibactam acylation site",
+      "area": "antimicrobial-resistance",
+      "id": "HP-109",
+      "problem": "CTX-M-15 extended-spectrum beta-lactamase in E. coli",
+      "reference_drug": "avibactam (as part of ceftazidime-avibactam)",
+      "status": "unused",
+      "target": "CTX-M-15 beta-lactamase"
+    },
+    {
+      "angle": "Dock leads vs IMP-1; compare vs taniborbactam; note zinc-chelation PAINS honestly",
+      "area": "antimicrobial-resistance",
+      "id": "HP-110",
+      "problem": "IMP-1 metallo-beta-lactamase — no approved inhibitor",
+      "reference_drug": "taniborbactam (investigational, reference only)",
+      "status": "unused",
+      "target": "Imipenemase 1 (IMP-1) metallo-beta-lactamase"
+    },
+    {
+      "angle": "Dock leads vs LasR ligand pocket; compare vs literature antagonists; anti-virulence framing",
+      "area": "antimicrobial-resistance",
+      "id": "HP-111",
+      "problem": "P. aeruginosa LasR quorum sensing — anti-virulence, not killing",
+      "reference_drug": "none approved (honest — compare vs literature LasR antagonists)",
+      "status": "unused",
+      "target": "Pseudomonas aeruginosa LasR quorum-sensing regulator"
+    },
+    {
+      "angle": "Dock leads vs S. aureus DHFR; compare vs iclaprim; note human-DHFR selectivity honestly",
+      "area": "antimicrobial-resistance",
+      "id": "HP-112",
+      "problem": "S. aureus dihydrofolate reductase — MRSA folate pathway",
+      "reference_drug": "iclaprim (investigational, reference only)",
+      "status": "unused",
+      "target": "Staphylococcus aureus dihydrofolate reductase (DHFR)"
+    },
+    {
+      "angle": "Dock leads vs SrtA active site; compare vs literature inhibitors; anti-virulence framing",
+      "area": "antimicrobial-resistance",
+      "id": "HP-113",
+      "problem": "S. aureus sortase A — anti-virulence cell-wall anchoring",
+      "reference_drug": "none approved (honest — compare vs literature SrtA inhibitors)",
+      "status": "unused",
+      "target": "Staphylococcus aureus sortase A (SrtA)"
+    },
+    {
+      "angle": "Dock leads vs PBP3; compare vs ceftazidime; note efflux/porin limits honestly",
+      "area": "antimicrobial-resistance",
+      "id": "HP-114",
+      "problem": "P. aeruginosa PBP3 — beta-lactam target in a hard pathogen",
+      "reference_drug": "ceftazidime",
+      "status": "unused",
+      "target": "Pseudomonas aeruginosa penicillin-binding protein 3 (PBP3)"
+    },
+    {
+      "angle": "Dock leads vs MmpL3; compare vs SQ109; note proton-motive-force liabilities honestly",
+      "area": "tuberculosis",
+      "id": "HP-115",
+      "problem": "M. tuberculosis MmpL3 — mycolic-acid transporter",
+      "reference_drug": "SQ109 (investigational, reference only)",
+      "status": "unused",
+      "target": "M. tuberculosis MmpL3 mycolic-acid transporter"
+    },
+    {
+      "angle": "Dock leads vs EmbB; compare vs ethambutol; note ethambutol-resistance mutations honestly",
+      "area": "tuberculosis",
+      "id": "HP-116",
+      "problem": "M. tuberculosis EmbB arabinosyltransferase — ethambutol target",
+      "reference_drug": "ethambutol",
+      "status": "unused",
+      "target": "M. tuberculosis arabinosyltransferase EmbB"
+    },
+    {
+      "angle": "Dock leads vs EthR; compare vs literature inhibitors; ethionamide-booster framing",
+      "area": "tuberculosis",
+      "id": "HP-117",
+      "problem": "M. tuberculosis EthR — transcriptional repressor, ethionamide booster target",
+      "reference_drug": "none approved (honest — compare vs literature EthR inhibitors)",
+      "status": "unused",
+      "target": "M. tuberculosis EthR transcriptional regulator"
+    },
+    {
+      "angle": "Dock leads vs GlgE; compare vs literature inhibitors; note suicide-substrate mechanism honestly",
+      "area": "tuberculosis",
+      "id": "HP-118",
+      "problem": "M. tuberculosis GlgE — maltose-1-phosphate pathway, suicide-substrate angle",
+      "reference_drug": "none approved (honest — compare vs literature GlgE inhibitors)",
+      "status": "unused",
+      "target": "M. tuberculosis maltosyltransferase GlgE"
+    },
+    {
+      "angle": "Dock leads vs PfPKG; compare vs ML10; note human-PKG selectivity honestly",
+      "area": "malaria-parasitic",
+      "id": "HP-119",
+      "problem": "P. falciparum cGMP-dependent protein kinase (PfPKG) — transmission-blocking",
+      "reference_drug": "ML10 (investigational, reference only)",
+      "status": "unused",
+      "target": "Plasmodium falciparum cGMP-dependent protein kinase (PfPKG)"
+    },
+    {
+      "angle": "Dock leads vs PfCRT; chloroquine as the failing comparator; chemosensitiser framing",
+      "area": "malaria-parasitic",
+      "id": "HP-120",
+      "problem": "P. falciparum chloroquine resistance transporter (PfCRT) — reversing chloroquine failure",
+      "reference_drug": "chloroquine (failing drug — shows the gap)",
+      "status": "unused",
+      "target": "Plasmodium falciparum chloroquine resistance transporter (PfCRT)"
+    },
+    {
+      "angle": "Dock leads vs PTR1; compare vs methotrexate; note DHFR+PTR1 dual-inhibition logic honestly",
+      "area": "malaria-parasitic",
+      "id": "HP-121",
+      "problem": "T. brucei pteridine reductase 1 (PTR1) — antifolate resistance bypass",
+      "reference_drug": "methotrexate (repurposed comparator)",
+      "status": "unused",
+      "target": "Trypanosoma brucei pteridine reductase 1 (PTR1)"
+    },
+    {
+      "angle": "Dock leads vs SmHDAC8; compare vs literature inhibitors; note human-HDAC selectivity honestly",
+      "area": "malaria-parasitic",
+      "id": "HP-122",
+      "problem": "S. mansoni histone deacetylase 8 (SmHDAC8) — new schistosomiasis target",
+      "reference_drug": "none approved (honest — compare vs literature SmHDAC8 inhibitors)",
+      "status": "unused",
+      "target": "Schistosoma mansoni histone deacetylase 8 (SmHDAC8)"
+    },
+    {
+      "angle": "Dock leads vs falcipain-2; compare vs literature inhibitors; note cysteine-protease PAINS honestly",
+      "area": "malaria-parasitic",
+      "id": "HP-123",
+      "problem": "P. falciparum falcipain-2 — haemoglobin-degrading cysteine protease",
+      "reference_drug": "none approved (honest — compare vs literature falcipain inhibitors)",
+      "status": "unused",
+      "target": "Plasmodium falciparum falcipain-2"
+    },
+    {
+      "angle": "Dock leads vs Wee1; compare vs adavosertib; note myelosuppression limits honestly",
+      "area": "oncology",
+      "id": "HP-124",
+      "problem": "Wee1 kinase inhibition — G2/M checkpoint, synthetic lethality",
+      "reference_drug": "adavosertib (investigational, reference only)",
+      "status": "unused",
+      "target": "Wee1 kinase (WEE1)"
+    },
+    {
+      "angle": "Dock leads vs ATR; compare vs berzosertib; note ATR/ATM selectivity honestly",
+      "area": "oncology",
+      "id": "HP-125",
+      "problem": "ATR kinase inhibition — replication-stress cancers",
+      "reference_drug": "berzosertib (investigational, reference only)",
+      "status": "unused",
+      "target": "Ataxia telangiectasia and Rad3-related kinase (ATR)"
+    },
+    {
+      "angle": "Dock leads vs SHP2 allosteric pocket; compare vs TNO155; note phosphatase-selectivity honestly",
+      "area": "oncology",
+      "id": "HP-126",
+      "problem": "SHP2 (PTPN11) allosteric inhibition — RAS-pathway cancers",
+      "reference_drug": "TNO155 (investigational, reference only)",
+      "status": "unused",
+      "target": "Src homology 2 domain-containing phosphatase 2 (SHP2/PTPN11)"
+    },
+    {
+      "angle": "Dock leads vs EZH2 SET domain; compare vs tazemetostat; note resistance mutations honestly",
+      "area": "oncology",
+      "id": "HP-127",
+      "problem": "EZH2 inhibition — epigenetic therapy for lymphoma and solid tumours",
+      "reference_drug": "tazemetostat",
+      "status": "unused",
+      "target": "Enhancer of zeste homolog 2 (EZH2)"
+    },
+    {
+      "angle": "Dock leads vs SOS1; compare vs BI-3406; note KRAS-mutant combination logic honestly",
+      "area": "oncology",
+      "id": "HP-128",
+      "problem": "SOS1 inhibition — KRAS-pathway, GDP/GTP exchange blockade",
+      "reference_drug": "BI-3406 (investigational, reference only)",
+      "status": "unused",
+      "target": "Son of sevenless homolog 1 (SOS1)"
+    },
+    {
+      "angle": "Dock leads vs c-KIT; compare vs imatinib; note exon-17 resistance mutations honestly",
+      "area": "oncology",
+      "id": "HP-129",
+      "problem": "c-KIT inhibition — GIST and mast-cell disease",
+      "reference_drug": "imatinib",
+      "status": "unused",
+      "target": "KIT proto-oncogene receptor tyrosine kinase (c-KIT)"
+    },
+    {
+      "angle": "Dock leads vs FGFR1; compare vs erdafitinib; note FGFR-family selectivity honestly",
+      "area": "oncology",
+      "id": "HP-130",
+      "problem": "FGFR1 inhibition — FGFR1-amplified squamous and breast cancers",
+      "reference_drug": "erdafitinib",
+      "status": "unused",
+      "target": "Fibroblast growth factor receptor 1 (FGFR1)"
+    },
+    {
+      "angle": "Dock leads vs DOT1L; compare vs pinometostat; note SAM-competitive vs allosteric honestly",
+      "area": "oncology",
+      "id": "HP-150",
+      "problem": "DOT1L inhibition — MLL-rearranged leukaemia epigenetics",
+      "reference_drug": "pinometostat (investigational, reference only)",
+      "status": "unused",
+      "target": "DOT1L histone methyltransferase"
+    },
+    {
+      "angle": "Dock leads vs HIV-1 protease; compare vs darunavir; note resistance mutations honestly",
+      "area": "antiviral",
+      "id": "HP-131",
+      "problem": "HIV-1 protease — darunavir-era benchmarking for new scaffolds",
+      "reference_drug": "darunavir",
+      "status": "unused",
+      "target": "HIV-1 protease"
+    },
+    {
+      "angle": "Dock leads vs HCV NS3/4A; compare vs glecaprevir; note genotype coverage honestly",
+      "area": "antiviral",
+      "id": "HP-132",
+      "problem": "HCV NS3/4A protease — glecaprevir-era benchmarking",
+      "reference_drug": "glecaprevir",
+      "status": "unused",
+      "target": "Hepatitis C virus NS3/4A protease"
+    },
+    {
+      "angle": "Dock leads vs M2 channel; amantadine as the largely-failed comparator; state resistance honestly",
+      "area": "antiviral",
+      "id": "HP-133",
+      "problem": "Influenza A M2 proton channel — amantadine-resistant strains",
+      "reference_drug": "amantadine",
+      "status": "unused",
+      "target": "Influenza A M2 proton channel"
+    },
+    {
+      "angle": "Dock leads vs NSP13; compare vs literature inhibitors; note ATPase-site selectivity honestly",
+      "area": "antiviral",
+      "id": "HP-134",
+      "problem": "SARS-CoV-2 NSP13 helicase — conserved coronavirus target",
+      "reference_drug": "none approved (honest — compare vs literature NSP13 inhibitors)",
+      "status": "unused",
+      "target": "SARS-CoV-2 NSP13 helicase"
+    },
+    {
+      "angle": "Dock leads vs Zika NS2B-NS3; compare vs literature inhibitors; note dengue cross-activity honestly",
+      "area": "antiviral",
+      "id": "HP-135",
+      "problem": "Zika virus NS2B-NS3 protease — flavivirus protease family",
+      "reference_drug": "none approved (honest — compare vs literature flavivirus protease inhibitors)",
+      "status": "unused",
+      "target": "Zika virus NS2B-NS3 protease"
+    },
+    {
+      "angle": "Dock leads vs HRV 3C; compare vs rupintrivir; note picornavirus-family coverage honestly",
+      "area": "antiviral",
+      "id": "HP-136",
+      "problem": "Human rhinovirus 3C protease — common-cold drug target",
+      "reference_drug": "rupintrivir (investigational, reference only)",
+      "status": "unused",
+      "target": "Human rhinovirus 3C protease"
+    },
+    {
+      "angle": "Dock leads vs AT1R; compare vs losartan; note AT1/AT2 selectivity honestly",
+      "area": "cardiovascular-renal",
+      "id": "HP-137",
+      "problem": "AT1 receptor blockade — new scaffolds beyond sartans",
+      "reference_drug": "losartan",
+      "status": "unused",
+      "target": "Angiotensin II type 1 receptor (AT1R)"
+    },
+    {
+      "angle": "Dock leads vs P2Y12; compare vs ticagrelor; note bleeding-risk framing honestly",
+      "area": "cardiovascular-renal",
+      "id": "HP-138",
+      "problem": "P2Y12 receptor — antiplatelet scaffolds beyond thienopyridines",
+      "reference_drug": "ticagrelor",
+      "status": "unused",
+      "target": "P2Y12 ADP receptor"
+    },
+    {
+      "angle": "Dock leads vs V2R; compare vs tolvaptan; note hepatotoxicity caution honestly",
+      "area": "cardiovascular-renal",
+      "id": "HP-139",
+      "problem": "Vasopressin V2 receptor — hyponatraemia / ADPKD angle",
+      "reference_drug": "tolvaptan",
+      "status": "unused",
+      "target": "Vasopressin V2 receptor (AVPR2)"
+    },
+    {
+      "angle": "Dock leads vs ETA; compare vs ambrisentan; note ETA/ETB selectivity honestly",
+      "area": "cardiovascular-renal",
+      "id": "HP-140",
+      "problem": "Endothelin A receptor — pulmonary hypertension scaffolds",
+      "reference_drug": "ambrisentan",
+      "status": "unused",
+      "target": "Endothelin receptor type A (ETA)"
+    },
+    {
+      "angle": "Dock leads vs NHE3; compare vs tenapanor; note gut-restricted framing honestly",
+      "area": "cardiovascular-renal",
+      "id": "HP-148",
+      "problem": "NHE3 inhibition — gut sodium, CKD / hypertension angle",
+      "reference_drug": "tenapanor",
+      "status": "unused",
+      "target": "Sodium-hydrogen exchanger 3 (NHE3)"
+    },
+    {
+      "angle": "Dock leads vs 5-LOX; compare vs zileuton; note hepatotoxicity caution honestly",
+      "area": "inflammation-pain",
+      "id": "HP-141",
+      "problem": "5-lipoxygenase (5-LOX) inhibition — leukotriene pathway, asthma",
+      "reference_drug": "zileuton",
+      "status": "unused",
+      "target": "5-lipoxygenase (ALOX5)"
+    },
+    {
+      "angle": "Dock leads vs mPGES-1; compare vs literature inhibitors; note COX-sparing rationale honestly",
+      "area": "inflammation-pain",
+      "id": "HP-142",
+      "problem": "mPGES-1 inhibition — prostaglandin E2 without COX blockade",
+      "reference_drug": "none approved (honest — compare vs literature mPGES-1 inhibitors)",
+      "status": "unused",
+      "target": "Microsomal prostaglandin E synthase-1 (mPGES-1)"
+    },
+    {
+      "angle": "Dock leads vs SYK; compare vs fostamatinib; note hypertension/diarrhoea limits honestly",
+      "area": "inflammation-pain",
+      "id": "HP-143",
+      "problem": "SYK kinase inhibition — B-cell / mast-cell signalling",
+      "reference_drug": "fostamatinib",
+      "status": "unused",
+      "target": "Spleen tyrosine kinase (SYK)"
+    },
+    {
+      "angle": "Dock leads vs IRAK4; compare vs PF-06650833; note infection-risk framing honestly",
+      "area": "inflammation-pain",
+      "id": "HP-144",
+      "problem": "IRAK4 inhibition — IL-1/TLR signalling, autoimmune angle",
+      "reference_drug": "PF-06650833 (investigational, reference only)",
+      "status": "unused",
+      "target": "Interleukin-1 receptor-associated kinase 4 (IRAK4)"
+    },
+    {
+      "angle": "Dock leads vs TRPV1; capsaicin as topical comparator; note hyperthermia risk honestly",
+      "area": "inflammation-pain",
+      "id": "HP-149",
+      "problem": "TRPV1 modulation — chronic pain without opioid liability",
+      "reference_drug": "capsaicin (topical comparator — state this)",
+      "status": "unused",
+      "target": "Transient receptor potential vanilloid 1 (TRPV1)"
+    },
+    {
+      "angle": "Dock leads vs dengue NS5 MTase; compare vs literature inhibitors; note serotype coverage honestly",
+      "area": "pakistan-burden",
+      "id": "HP-145",
+      "problem": "Dengue NS5 methyltransferase — dengue drug target for Pakistan's outbreaks",
+      "reference_drug": "none approved (honest — compare vs literature NS5 inhibitors)",
+      "status": "unused",
+      "target": "Dengue virus NS5 methyltransferase"
+    },
+    {
+      "angle": "Dock leads vs PKR allosteric site; compare vs mitapivat; note thalassaemia relevance for Pakistan honestly",
+      "area": "pakistan-burden",
+      "id": "HP-146",
+      "problem": "Pyruvate kinase (PKR) activation — beta-thalassaemia / sickle-cell angle",
+      "reference_drug": "mitapivat",
+      "status": "unused",
+      "target": "Red-cell pyruvate kinase (PKR/PKLR)"
+    },
+    {
+      "angle": "Dock leads vs EhTrxR; metronidazole as regimen comparator; note nitroimidazole-resistance honestly",
+      "area": "pakistan-burden",
+      "id": "HP-147",
+      "problem": "E. histolytica thioredoxin reductase — amoebiasis drug target",
+      "reference_drug": "metronidazole (regimen drug, not a TrxR inhibitor — state this)",
+      "status": "unused",
+      "target": "Entamoeba histolytica thioredoxin reductase (EhTrxR)"
+    },
+    {
+      "id": "HP-151",
+      "area": "diabetes-metabolic",
+      "problem": "ATP-citrate lyase (ACLY) — cholesterol / fatty-acid synthesis",
+      "target": "ATP-citrate lyase (ACLY)",
+      "reference_drug": "bempedoic acid",
+      "angle": "Dock leads vs ACLY; compare vs bempedoic acid; note LDL-lowering is the clinical readout, docking is only binding",
+      "status": "unused"
+    },
+    {
+      "id": "HP-152",
+      "area": "diabetes-metabolic",
+      "problem": "Thyroid hormone receptor beta (THR-beta) — MASH / lipid metabolism",
+      "target": "Thyroid hormone receptor beta (THRB)",
+      "reference_drug": "resmetirom",
+      "angle": "Dock leads vs THR-beta ligand-binding domain; compare vs resmetirom; MASH angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-153",
+      "area": "diabetes-metabolic",
+      "problem": "Peroxisome proliferator-activated receptor alpha (PPAR-alpha)",
+      "target": "Peroxisome proliferator-activated receptor alpha (PPARA)",
+      "reference_drug": "fenofibrate",
+      "angle": "Dock leads vs PPAR-alpha; compare vs fenofibrate; note fibrate myopathy caution",
+      "status": "unused"
+    },
+    {
+      "id": "HP-154",
+      "area": "diabetes-metabolic",
+      "problem": "Peroxisome proliferator-activated receptor delta (PPAR-delta)",
+      "target": "Peroxisome proliferator-activated receptor delta (PPARD)",
+      "reference_drug": "seladelpar",
+      "angle": "Dock leads vs PPAR-delta; compare vs seladelpar; PBC / lipid angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-155",
+      "area": "diabetes-metabolic",
+      "problem": "Melanocortin-4 receptor (MC4R) — obesity",
+      "target": "Melanocortin-4 receptor (MC4R)",
+      "reference_drug": "setmelanotide",
+      "angle": "Dock leads vs MC4R; compare vs setmelanotide; obesity angle, note setmelanotide is a peptide — small-molecule comparison is a benchmark only",
+      "status": "unused"
+    },
+    {
+      "id": "HP-156",
+      "area": "diabetes-metabolic",
+      "problem": "Glycogen synthase kinase 3 beta (GSK-3beta)",
+      "target": "Glycogen synthase kinase 3 beta (GSK3B)",
+      "reference_drug": "tideglusib",
+      "angle": "Dock leads vs GSK-3beta; compare vs tideglusib (investigational, reference only); diabetes / Alzheimer angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-157",
+      "area": "antimicrobial-resistance",
+      "problem": "Acinetobacter baumannii LpxC — lipid A biosynthesis",
+      "target": "UDP-3-O-acyl-N-acetylglucosamine deacetylase (LpxC)",
+      "reference_drug": "ACHN-975",
+      "angle": "Dock leads vs LpxC; compare vs ACHN-975 (investigational, reference only); Gram-negative outer-membrane angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-158",
+      "area": "antimicrobial-resistance",
+      "problem": "Escherichia coli BamA — outer-membrane protein assembly",
+      "target": "Outer membrane protein assembly factor BamA",
+      "reference_drug": "darobactin A",
+      "angle": "Dock leads vs BamA; compare vs darobactin A (investigational, reference only); note darobactin is a peptide natural product",
+      "status": "unused"
+    },
+    {
+      "id": "HP-159",
+      "area": "antimicrobial-resistance",
+      "problem": "Pseudomonas aeruginosa PqsR (MvfR) quorum-sensing regulator",
+      "target": "Quinolone signal response protein PqsR (MvfR)",
+      "reference_drug": "none approved (honest — compare vs literature PqsR antagonists)",
+      "angle": "Dock leads vs PqsR; compare vs literature antagonists (e.g. M64); quorum-sensing angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-160",
+      "area": "antimicrobial-resistance",
+      "problem": "Staphylococcus aureus ClpP protease",
+      "target": "ATP-dependent Clp protease proteolytic subunit (ClpP)",
+      "reference_drug": "none approved (honest — compare vs literature ADEP activators)",
+      "angle": "Dock leads vs ClpP; compare vs literature ADEP activators; note activation vs inhibition distinction",
+      "status": "unused"
+    },
+    {
+      "id": "HP-161",
+      "area": "antimicrobial-resistance",
+      "problem": "Escherichia coli LptD — lipopolysaccharide transport",
+      "target": "LPS-assembly protein LptD",
+      "reference_drug": "murepavadin",
+      "angle": "Dock leads vs LptD; compare vs murepavadin (investigational, reference only); LPS-transport angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-162",
+      "area": "antimicrobial-resistance",
+      "problem": "Candida albicans lanosterol 14alpha-demethylase (CYP51)",
+      "target": "Lanosterol 14alpha-demethylase (CYP51)",
+      "reference_drug": "fluconazole",
+      "angle": "Dock leads vs CaCYP51; compare vs fluconazole; azole-resistance angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-163",
+      "area": "antimicrobial-resistance",
+      "problem": "Aspergillus fumigatus CYP51A",
+      "target": "Lanosterol 14alpha-demethylase (CYP51A)",
+      "reference_drug": "voriconazole",
+      "angle": "Dock leads vs AfCYP51A; compare vs voriconazole; note L98H mutation context",
+      "status": "unused"
+    },
+    {
+      "id": "HP-164",
+      "area": "antimicrobial-resistance",
+      "problem": "Neisseria gonorrhoeae penicillin-binding protein 2 (PBP2)",
+      "target": "Penicillin-binding protein 2 (PBP2)",
+      "reference_drug": "ceftriaxone",
+      "angle": "Dock leads vs NgPBP2; compare vs ceftriaxone; ceftriaxone-resistance angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-165",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis isocitrate lyase 1 (ICL1) — persistence",
+      "target": "Isocitrate lyase 1 (ICL1)",
+      "reference_drug": "none approved (honest — compare vs literature ICL1 inhibitors)",
+      "angle": "Dock leads vs ICL1; compare vs literature inhibitors (3-nitropropionate class); persistence angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-166",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis dihydrofolate reductase (DHFR)",
+      "target": "Dihydrofolate reductase (DHFR)",
+      "reference_drug": "trimethoprim",
+      "angle": "Dock leads vs MtDHFR; compare vs trimethoprim as repurposed comparator; folate angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-167",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis beta-ketoacyl-ACP synthase III (FabH)",
+      "target": "Beta-ketoacyl-ACP synthase III (FabH)",
+      "reference_drug": "none approved (honest — compare vs literature FabH inhibitors)",
+      "angle": "Dock leads vs FabH; compare vs literature inhibitors; FAS-II angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-168",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis leucyl-tRNA synthetase (LeuRS)",
+      "target": "Leucyl-tRNA synthetase (LeuRS)",
+      "reference_drug": "GSK3036656",
+      "angle": "Dock leads vs LeuRS; compare vs GSK3036656 (GSK656, investigational, reference only); note Phase 2 status",
+      "status": "unused"
+    },
+    {
+      "id": "HP-169",
+      "area": "tuberculosis",
+      "problem": "M. tuberculosis ClpP1P2 protease",
+      "target": "ATP-dependent Clp protease (ClpP1P2)",
+      "reference_drug": "none approved (honest — compare vs literature ADEP activators)",
+      "angle": "Dock leads vs ClpP1P2; compare vs literature ADEP activators; note activation mechanism",
+      "status": "unused"
+    },
+    {
+      "id": "HP-170",
+      "area": "malaria-parasitic",
+      "problem": "Plasmodium falciparum plasmepsin II",
+      "target": "Plasmepsin II",
+      "reference_drug": "none approved (honest — compare vs literature plasmepsin inhibitors)",
+      "angle": "Dock leads vs plasmepsin II; compare vs literature hydroxyethylamine inhibitors (KNI-10006 class)",
+      "status": "unused"
+    },
+    {
+      "id": "HP-171",
+      "area": "malaria-parasitic",
+      "problem": "Plasmodium vivax dihydrofolate reductase (DHFR)",
+      "target": "Dihydrofolate reductase (DHFR)",
+      "reference_drug": "pyrimethamine",
+      "angle": "Dock leads vs PvDHFR; compare vs pyrimethamine; note quadruple-mutant resistance context",
+      "status": "unused"
+    },
+    {
+      "id": "HP-172",
+      "area": "malaria-parasitic",
+      "problem": "Plasmodium falciparum calcium-dependent protein kinase 1 (PfCDPK1)",
+      "target": "Calcium-dependent protein kinase 1 (CDPK1)",
+      "reference_drug": "none approved (honest — compare vs literature CDPK1 inhibitors)",
+      "angle": "Dock leads vs PfCDPK1; compare vs literature purfalcamine-class inhibitors",
+      "status": "unused"
+    },
+    {
+      "id": "HP-173",
+      "area": "malaria-parasitic",
+      "problem": "Trypanosoma cruzi cruzain (cysteine protease)",
+      "target": "Cruzain (cruzipain)",
+      "reference_drug": "K777",
+      "angle": "Dock leads vs cruzain; compare vs K777 (investigational vinyl sulfone, reference only); Chagas angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-174",
+      "area": "malaria-parasitic",
+      "problem": "Toxoplasma gondii calcium-dependent protein kinase 1 (TgCDPK1)",
+      "target": "Calcium-dependent protein kinase 1 (CDPK1)",
+      "reference_drug": "BKI-1294",
+      "angle": "Dock leads vs TgCDPK1; compare vs BKI-1294 (investigational bumped-kinase inhibitor, reference only)",
+      "status": "unused"
+    },
+    {
+      "id": "HP-175",
+      "area": "malaria-parasitic",
+      "problem": "Schistosoma mansoni cathepsin B1 (SmCB1)",
+      "target": "Cathepsin B1 (SmCB1)",
+      "reference_drug": "none approved (honest — compare vs literature SmCB1 inhibitors)",
+      "angle": "Dock leads vs SmCB1; compare vs literature vinyl sulfone inhibitors",
+      "status": "unused"
+    },
+    {
+      "id": "HP-176",
+      "area": "oncology",
+      "problem": "Phosphoinositide 3-kinase alpha (PI3Kalpha)",
+      "target": "Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha (PIK3CA)",
+      "reference_drug": "alpelisib",
+      "angle": "Dock leads vs PI3Kalpha; compare vs alpelisib; PIK3CA-mutant breast cancer angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-177",
+      "area": "oncology",
+      "problem": "Protein kinase B (AKT1)",
+      "target": "Serine/threonine-protein kinase AKT1",
+      "reference_drug": "capivasertib",
+      "angle": "Dock leads vs AKT1; compare vs capivasertib; note ATP-competitive vs allosteric distinction",
+      "status": "unused"
+    },
+    {
+      "id": "HP-178",
+      "area": "oncology",
+      "problem": "Cyclin-dependent kinase 7 (CDK7)",
+      "target": "Cyclin-dependent kinase 7 (CDK7)",
+      "reference_drug": "SY-5609",
+      "angle": "Dock leads vs CDK7; compare vs SY-5609 (investigational, reference only); transcriptional CDK angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-179",
+      "area": "oncology",
+      "problem": "Checkpoint kinase 1 (CHK1)",
+      "target": "Serine/threonine-protein kinase CHK1",
+      "reference_drug": "prexasertib",
+      "angle": "Dock leads vs CHK1; compare vs prexasertib (investigational, reference only); DNA-damage response angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-180",
+      "area": "oncology",
+      "problem": "Ataxia telangiectasia mutated kinase (ATM)",
+      "target": "Serine-protein kinase ATM",
+      "reference_drug": "AZD0156",
+      "angle": "Dock leads vs ATM kinase; compare vs AZD0156 (investigational, reference only); radiosensitisation angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-181",
+      "area": "oncology",
+      "problem": "Menin — MLL-menin interaction",
+      "target": "Menin (MEN1)",
+      "reference_drug": "revumenib",
+      "angle": "Dock leads vs menin MLL-binding pocket; compare vs revumenib; KMT2A-rearranged leukaemia angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-182",
+      "area": "oncology",
+      "problem": "Fibroblast growth factor receptor 3 (FGFR3)",
+      "target": "Fibroblast growth factor receptor 3 (FGFR3)",
+      "reference_drug": "erdafitinib",
+      "angle": "Dock leads vs FGFR3; compare vs erdafitinib; bladder cancer angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-183",
+      "area": "oncology",
+      "problem": "ROS proto-oncogene 1 receptor tyrosine kinase (ROS1)",
+      "target": "ROS proto-oncogene 1 receptor tyrosine kinase (ROS1)",
+      "reference_drug": "crizotinib",
+      "angle": "Dock leads vs ROS1; compare vs crizotinib; NSCLC fusion angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-184",
+      "area": "oncology",
+      "problem": "Tropomyosin receptor kinase A (TRKA / NTRK1)",
+      "target": "High affinity nerve growth factor receptor (NTRK1)",
+      "reference_drug": "larotrectinib",
+      "angle": "Dock leads vs TRKA; compare vs larotrectinib; tumour-agnostic fusion angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-185",
+      "area": "oncology",
+      "problem": "Platelet-derived growth factor receptor alpha (PDGFRalpha)",
+      "target": "Platelet-derived growth factor receptor alpha (PDGFRA)",
+      "reference_drug": "avapritinib",
+      "angle": "Dock leads vs PDGFRalpha; compare vs avapritinib; GIST D842V angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-186",
+      "area": "antiviral",
+      "problem": "SARS-CoV-2 RNA-dependent RNA polymerase (nsp12 RdRp)",
+      "target": "RNA-dependent RNA polymerase (nsp12)",
+      "reference_drug": "remdesivir",
+      "angle": "Dock leads vs nsp12 RdRp; compare vs remdesivir; note remdesivir is a prodrug — dock the active triphosphate analogue honestly",
+      "status": "unused"
+    },
+    {
+      "id": "HP-187",
+      "area": "antiviral",
+      "problem": "Transmembrane protease serine 2 (TMPRSS2) — viral entry",
+      "target": "Transmembrane protease serine 2 (TMPRSS2)",
+      "reference_drug": "camostat",
+      "angle": "Dock leads vs TMPRSS2; compare vs camostat (investigational, reference only); host-protease entry angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-188",
+      "area": "antiviral",
+      "problem": "HIV-1 capsid (CA)",
+      "target": "HIV-1 capsid protein (CA)",
+      "reference_drug": "lenacapavir",
+      "angle": "Dock leads vs HIV-1 capsid hexamer; compare vs lenacapavir; note lenacapavir is a large macrocycle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-189",
+      "area": "antiviral",
+      "problem": "Influenza A hemagglutinin (HA) stem",
+      "target": "Influenza A hemagglutinin (HA)",
+      "reference_drug": "umifenovir",
+      "angle": "Dock leads vs HA stem pocket; compare vs umifenovir (arbidol); broad-spectrum flu angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-190",
+      "area": "antiviral",
+      "problem": "Chikungunya virus nsP2 protease",
+      "target": "Chikungunya virus nsP2 protease",
+      "reference_drug": "none approved (honest — compare vs literature nsP2 inhibitors)",
+      "angle": "Dock leads vs CHIKV nsP2; compare vs literature inhibitors",
+      "status": "unused"
+    },
+    {
+      "id": "HP-191",
+      "area": "antiviral",
+      "problem": "Zika virus NS5 RNA-dependent RNA polymerase",
+      "target": "Zika virus NS5 RdRp",
+      "reference_drug": "none approved (honest — compare vs literature NS5 inhibitors)",
+      "angle": "Dock leads vs ZIKV NS5 RdRp; compare vs literature nucleoside analogues",
+      "status": "unused"
+    },
+    {
+      "id": "HP-192",
+      "area": "antiviral",
+      "problem": "Herpes simplex virus type 1 thymidine kinase",
+      "target": "Herpes simplex virus type 1 thymidine kinase (TK)",
+      "reference_drug": "acyclovir",
+      "angle": "Dock leads vs HSV-1 TK; compare vs acyclovir; note acyclovir is a prodrug activated by TK",
+      "status": "unused"
+    },
+    {
+      "id": "HP-193",
+      "area": "cardiovascular-renal",
+      "problem": "Phosphodiesterase 3A (PDE3A)",
+      "target": "cGMP-inhibited 3',5'-cyclic phosphodiesterase A (PDE3A)",
+      "reference_drug": "cilostazol",
+      "angle": "Dock leads vs PDE3A; compare vs cilostazol; antiplatelet / vasodilator angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-194",
+      "area": "cardiovascular-renal",
+      "problem": "L-type calcium channel Cav1.2",
+      "target": "Voltage-dependent L-type calcium channel subunit alpha-1C (CACNA1C)",
+      "reference_drug": "amlodipine",
+      "angle": "Dock leads vs Cav1.2; compare vs amlodipine; hypertension angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-195",
+      "area": "cardiovascular-renal",
+      "problem": "Epithelial sodium channel (ENaC)",
+      "target": "Epithelial sodium channel (ENaC)",
+      "reference_drug": "amiloride",
+      "angle": "Dock leads vs ENaC; compare vs amiloride; note ENaC is a trimer — dock at the amiloride site",
+      "status": "unused"
+    },
+    {
+      "id": "HP-196",
+      "area": "cardiovascular-renal",
+      "problem": "Aldosterone synthase (CYP11B2)",
+      "target": "Aldosterone synthase (CYP11B2)",
+      "reference_drug": "baxdrostat",
+      "angle": "Dock leads vs CYP11B2; compare vs baxdrostat (investigational, reference only); resistant-hypertension angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-197",
+      "area": "cardiovascular-renal",
+      "problem": "Urate transporter 1 (URAT1 / SLC22A12)",
+      "target": "Urate transporter 1 (URAT1)",
+      "reference_drug": "lesinurad",
+      "angle": "Dock leads vs URAT1; compare vs lesinurad; gout angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-198",
+      "area": "inflammation-pain",
+      "problem": "Complement C5a receptor 1 (C5aR1)",
+      "target": "C5a anaphylatoxin chemotactic receptor 1 (C5AR1)",
+      "reference_drug": "avacopan",
+      "angle": "Dock leads vs C5aR1; compare vs avacopan; ANCA-associated vasculitis angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-199",
+      "area": "inflammation-pain",
+      "problem": "Voltage-gated sodium channel Nav1.8 (SCN10A)",
+      "target": "Sodium channel protein type 10 subunit alpha (SCN10A)",
+      "reference_drug": "suzetrigine",
+      "angle": "Dock leads vs Nav1.8; compare vs suzetrigine (VX-548, approved 2025); acute-pain angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-200",
+      "area": "inflammation-pain",
+      "problem": "Voltage-gated sodium channel Nav1.7 (SCN9A)",
+      "target": "Sodium channel protein type 9 subunit alpha (SCN9A)",
+      "reference_drug": "PF-05089771",
+      "angle": "Dock leads vs Nav1.7; compare vs PF-05089771 (investigational, reference only); note no Nav1.7 drug is approved yet",
+      "status": "unused"
+    },
+    {
+      "id": "HP-201",
+      "area": "inflammation-pain",
+      "problem": "Calcitonin gene-related peptide receptor (CGRP receptor)",
+      "target": "Calcitonin gene-related peptide receptor (CALCRL/RAMP1)",
+      "reference_drug": "rimegepant",
+      "angle": "Dock leads vs CGRP receptor; compare vs rimegepant; migraine angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-202",
+      "area": "pakistan-burden",
+      "problem": "Plasmodium vivax Duffy-binding protein (PvDBP)",
+      "target": "Duffy-binding protein (PvDBP)",
+      "reference_drug": "none approved (honest — compare vs literature PvDBP inhibitors)",
+      "angle": "Dock leads vs PvDBP Duffy-binding domain; compare vs literature inhibitors; vivax malaria angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-203",
+      "area": "pakistan-burden",
+      "problem": "Naegleria fowleri glucokinase (NfGlck)",
+      "target": "Naegleria fowleri glucokinase (NfGlck)",
+      "reference_drug": "none approved (honest — compare vs literature glucokinase inhibitors)",
+      "angle": "Dock leads vs NfGlck; compare vs literature glucokinase inhibitors; primary amoebic meningoencephalitis angle",
+      "status": "unused"
+    },
+    {
+      "id": "HP-204",
+      "area": "pakistan-burden",
+      "problem": "Crimean-Congo haemorrhagic fever virus nucleoprotein",
+      "target": "Crimean-Congo haemorrhagic fever virus nucleoprotein (NP)",
+      "reference_drug": "ribavirin",
+      "angle": "Dock leads vs CCHFV nucleoprotein; compare vs ribavirin; note ribavirin evidence is weak — state this",
+      "status": "unused"
+    }
+  ],
+  "updated": "2026-12-03",
+  "version": 3
 }

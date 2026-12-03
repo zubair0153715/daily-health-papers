@@ -1,0 +1,17 @@
+== 7BV2 HETATM groups ==
+   ('ZN', 'A', '1001') n=1 centroid=[96.33, 117.05, 82.56]
+   ('ZN', 'A', '1002') n=1 centroid=[78.23, 111.51, 90.98]
+   ('POP', 'A', '1003') n=9 centroid=[97.83, 89.82, 103.26]
+   ('MG', 'A', '1004') n=1 centroid=[97.21, 88.49, 100.16]
+   ('MG', 'A', '1005') n=1 centroid=[92.44, 84.16, 100.66]
+   ('F86', 'P', '101') n=24 centroid=[91.52, 92.38, 103.73]
+== 7BV2 audited centre: [91.51679166666668, 92.381875, 103.734]
+   picked group: {'residue': ('F86', 'P', '101'), 'n_atoms': 24}
+  DOCK 7BV2: remdesivir -8.27 poses=[-8.27, -8.07, -7.96] pains=clean
+  DOCK 7BV2: favipiravir -6.6 poses=[-6.6, -6.52, -6.29] pains=clean
+  DOCK 7BV2: ribavirin -7.43 poses=[-7.43, -7.17, -6.71] pains=clean
+== 6M71 catalytic centre (Asp760/Asp761, chain A): [114.44, 113.7, 122.92]
+  DOCK 6M71: remdesivir -6.89 poses=[-6.89, -6.82, -6.78] pains=clean
+  DOCK 6M71: favipiravir -5.19 poses=[-5.19, -5.19, -4.76] pains=clean
+  DOCK 6M71: ribavirin -6.07 poses=[-6.07, -5.88, -5.57] pains=clean
+SAVED: /home/hatch/workspace/goals/pharmacy-research-paper-team-daily-digest-and-manuscripts/hidden_files/dock-HP-186-2026-12-03-redock.json

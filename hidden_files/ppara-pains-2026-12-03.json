@@ -1,0 +1,42 @@
+{
+ "pemafibrate": {
+  "mw": 490.56,
+  "logP": 5.55,
+  "hbd": 1,
+  "hba": 7,
+  "lipinski_violations": 1,
+  "pains": []
+ },
+ "GW7647": {
+  "mw": 502.77,
+  "logP": 7.28,
+  "hbd": 2,
+  "hba": 3,
+  "lipinski_violations": 2,
+  "pains": []
+ },
+ "WY-14643": {
+  "mw": 323.81,
+  "logP": 3.67,
+  "hbd": 2,
+  "hba": 5,
+  "lipinski_violations": 0,
+  "pains": []
+ },
+ "fenofibric acid": {
+  "mw": 318.76,
+  "logP": 3.81,
+  "hbd": 1,
+  "hba": 3,
+  "lipinski_violations": 0,
+  "pains": []
+ },
+ "fenofibrate": {
+  "mw": 360.84,
+  "logP": 4.68,
+  "hbd": 0,
+  "hba": 4,
+  "lipinski_violations": 0,
+  "pains": []
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "structures": {
+  "8WE8": {
+   "center": [
+    150.39,
+    168.14,
+    151.41
+   ],
+   "ligand_residue": [
+    "6UB",
+    "A",
+    "2309"
+   ],
+   "n_atoms": 28,
+   "resolution": 2.9,
+   "method": "cryo-EM",
+   "title": "Human Cav1.2 + amlodipine (calciseptine/pinaverium also present)"
+  },
+  "8HMB": {
+   "center": [
+    167.03,
+    164.69,
+    154.11
+   ],
+   "ligand_residue": [
+    "A1A",
+    "D",
+    "2311"
+   ],
+   "n_atoms": 37,
+   "resolution": 3.3,
+   "method": "cryo-EM",
+   "title": "Human Cav1.2 + benidipine (CIF converted to PDB with gemmi)"
+  }
+ },
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.76,
+   "poses": [
+    -7.76,
+    -7.68,
+    -7.59
+   ],
+   "pdb_id": "8WE8",
+   "label": "isradipine",
+   "pubchem_cid": 3784,
+   "cav12_ic50_nM": 13,
+   "ic50_source": "Preprint Table 1 (Dec 2025), BindingDB-derived",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.87,
+   "poses": [
+    -6.87,
+    -6.74,
+    -6.72
+   ],
+   "pdb_id": "8WE8",
+   "label": "nifedipine",
+   "pubchem_cid": 4485,
+   "cav12_ic50_nM": 22,
+   "ic50_source": "Preprint Table 1 (Dec 2025), BindingDB-derived",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.94,
+   "poses": [
+    -6.94,
+    -6.91,
+    -6.65
+   ],
+   "pdb_id": "8WE8",
+   "label": "amlodipine",
+   "pubchem_cid": 2162,
+   "cav12_ic50_nM": 57,
+   "ic50_source": "Preprint Table 1; cross-checked Hockerman 2011, 57 nM",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.35,
+   "poses": [
+    -7.35,
+    -7.17,
+    -7.16
+   ],
+   "pdb_id": "8WE8",
+   "label": "nisoldipine",
+   "pubchem_cid": 4499,
+   "cav12_ic50_nM": 66,
+   "ic50_source": "Preprint Table 1 (Dec 2025), BindingDB-derived",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.78,
+   "poses": [
+    -8.78,
+    -8.77,
+    -8.77
+   ],
+   "pdb_id": "8WE8",
+   "label": "nicardipine",
+   "pubchem_cid": 4474,
+   "cav12_ic50_nM": 194,
+   "ic50_source": "Preprint Table 1; Hockerman 2011 reports 60 nM (see header)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.91,
+   "poses": [
+    -7.91,
+    -7.84,
+    -7.38
+   ],
+   "pdb_id": "8HMB",
+   "label": "isradipine",
+   "pubchem_cid": 3784,
+   "cav12_ic50_nM": 13,
+   "ic50_source": "Preprint Table 1 (Dec 2025), BindingDB-derived",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.97,
+   "poses": [
+    -6.97,
+    -6.82,
+    -6.63
+   ],
+   "pdb_id": "8HMB",
+   "label": "nifedipine",
+   "pubchem_cid": 4485,
+   "cav12_ic50_nM": 22,
+   "ic50_source": "Preprint Table 1 (Dec 2025), BindingDB-derived",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.55,
+   "poses": [
+    -6.55,
+    -6.29,
+    -6.17
+   ],
+   "pdb_id": "8HMB",
+   "label": "amlodipine",
+   "pubchem_cid": 2162,
+   "cav12_ic50_nM": 57,
+   "ic50_source": "Preprint Table 1; cross-checked Hockerman 2011, 57 nM",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.32,
+   "poses": [
+    -7.32,
+    -7.3,
+    -7.04
+   ],
+   "pdb_id": "8HMB",
+   "label": "nisoldipine",
+   "pubchem_cid": 4499,
+   "cav12_ic50_nM": 66,
+   "ic50_source": "Preprint Table 1 (Dec 2025), BindingDB-derived",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.28,
+   "poses": [
+    -8.28,
+    -8.25,
+    -8.01
+   ],
+   "pdb_id": "8HMB",
+   "label": "nicardipine",
+   "pubchem_cid": 4474,
+   "cav12_ic50_nM": 194,
+   "ic50_source": "Preprint Table 1; Hockerman 2011 reports 60 nM (see header)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.16,
+   "poses": [
+    -9.16,
+    -8.9,
+    -8.67
+   ],
+   "pdb_id": "8HMB",
+   "label": "benidipine",
+   "pubchem_cid": 656668,
+   "cav12_ic50_nM": null,
+   "ic50_source": "8HMB co-crystallised ligand; control re-dock only, no verified Cav1.2 IC50",
+   "pains": []
+  }
+ ]
+}

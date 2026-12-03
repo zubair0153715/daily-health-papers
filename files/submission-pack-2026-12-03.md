@@ -33,3 +33,43 @@ AI-assisted draft — NOT peer-reviewed, NOT published. All claims require indep
 ## Status
 
 Draft only. NOT submitted anywhere. Submission is the author's click after full read-through and approval.
+
+## The Second-Weakest Binder Docks Best: A Vina Benchmark of Six FGFR Inhibitors on the FGFR3 Kinase Domain (8UDU) in Which Docking Rank Ignores Measured IC50
+
+- **File:** `2026-12-03-health-fgfr3-erdafitinib-benchmark.md`
+- **Abstract:** 2022 characters (limit 2,500)
+- **Keywords (8):** FGFR3; erdafitinib; molecular docking; AutoDock Vina; urothelial carcinoma; bladder cancer; kinase inhibitor; ChEMBL
+- **Subject area:** Medicinal Chemistry / Chemical Biology
+- **Licence:** CC BY 4.0 · **Author:** Zubair Ali, ORCID 0009-0001-5921-7509 · **Affiliation:** SMBBMU, Larkana, Pakistan
+
+## The Structure Flips the Rank: A Vina Benchmark of Three Bumped Kinase Inhibitors on Toxoplasma gondii CDPK1 in Which Two Crystal Structures Disagree on the Best Compound
+
+- **File:** `2026-12-03-health-tgcdpk1-bki-benchmark.md`
+- **Abstract:** 2050 characters (limit 2,500)
+- **Keywords (8):** Toxoplasma gondii; CDPK1; bumped kinase inhibitor; molecular docking; AutoDock Vina; toxoplasmosis; BKI-1294; gatekeeper mutation
+- **Subject area:** Medicinal Chemistry / Chemical Biology
+- **Licence:** CC BY 4.0 · **Author:** Zubair Ali, ORCID 0009-0001-5921-7509 · **Affiliation:** SMBBMU, Larkana, Pakistan
+
+## One Structure Ranks Them Exactly, the Other Swaps the Bottom Two: A Vina Benchmark of Four PPARα Agonists Spanning 30,000-Fold in Potency
+
+- **File:** `2026-12-03-health-ppara-fenofibrate-benchmark.md`
+- **Abstract:** 1798 characters (limit 2,500)
+- **Keywords (8):** PPAR-alpha; fenofibrate; pemafibrate; molecular docking; AutoDock Vina; hypertriglyceridemia; fibrate; reporter assay
+- **Subject area:** Medicinal Chemistry / Chemical Biology
+- **Licence:** CC BY 4.0 · **Author:** Zubair Ali, ORCID 0009-0001-5921-7509 · **Affiliation:** SMBBMU, Larkana, Pakistan
+
+## The Best Drug Docks Best, the Other Two Swap: A Vina Benchmark of Three RdRp Prodrugs on SARS-CoV-2 nsp12 in Which Both Structures Agree on the Wrong Order
+
+- **File:** `2026-12-03-health-nsp12-remdesivir-benchmark.md`
+- **Abstract:** 1806 characters (limit 2,500)
+- **Keywords (8):** SARS-CoV-2; nsp12; RNA-dependent RNA polymerase; remdesivir; molecular docking; AutoDock Vina; COVID-19; favipiravir
+- **Subject area:** Medicinal Chemistry / Chemical Biology
+- **Licence:** CC BY 4.0 · **Author:** Zubair Ali, ORCID 0009-0001-5921-7509 · **Affiliation:** SMBBMU, Larkana, Pakistan
+
+## The Least Potent Drug Docks Best on Both Structures: A Vina Benchmark of Five Dihydropyridines on Cav1.2 in Which Docking Rank Is Inversely Related to Measured IC50
+
+- **File:** `2026-12-03-health-cav12-amlodipine-benchmark.md`
+- **Abstract:** 1860 characters (limit 2,500)
+- **Keywords (8):** Cav1.2; amlodipine; dihydropyridine; calcium channel blocker; molecular docking; AutoDock Vina; hypertension; nicardipine
+- **Subject area:** Medicinal Chemistry / Chemical Biology
+- **Licence:** CC BY 4.0 · **Author:** Zubair Ali, ORCID 0009-0001-5921-7509 · **Affiliation:** SMBBMU, Larkana, Pakistan

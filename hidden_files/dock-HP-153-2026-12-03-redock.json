@@ -1,0 +1,190 @@
+{
+ "structures": {
+  "6KB2": {
+   "center": [
+    10.384441176470588,
+    2.1633823529411766,
+    -3.0339705882352943
+   ],
+   "picked_group": {
+    "residue": [
+     "WY1",
+     "A",
+     "501"
+    ],
+    "n_atoms": 34
+   },
+   "resolution": 1.95,
+   "title": "Human PPAR-alpha LBD + Wy14643 (Kamata 2020)"
+  },
+  "6KB3": {
+   "center": [
+    10.6177125,
+    5.96085,
+    -5.8618625
+   ],
+   "picked_group": {
+    "residue": [
+     "2VN",
+     "A",
+     "502"
+    ],
+    "n_atoms": 160
+   },
+   "resolution": 1.45,
+   "title": "Human PPAR-alpha LBD + GW7647 (Kamata 2020)"
+  }
+ },
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.15,
+   "poses": [
+    -9.15,
+    -9.11,
+    -9.11
+   ],
+   "pdb_id": "6KB2",
+   "label": "pemafibrate",
+   "pubchem_cid": 11526038,
+   "pparalpha_ec50_nM": 1,
+   "ec50_source": "Reporter EC50 1 nM (PPAR-alpha agonist guide, Table 2)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.23,
+   "poses": [
+    -8.23,
+    -8.16,
+    -7.97
+   ],
+   "pdb_id": "6KB2",
+   "label": "GW7647",
+   "pubchem_cid": 3392731,
+   "pparalpha_ec50_nM": 6,
+   "ec50_source": "Reporter EC50 6 nM, HEK293T (Table 2)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.67,
+   "poses": [
+    -7.67,
+    -7.61,
+    -7.49
+   ],
+   "pdb_id": "6KB2",
+   "label": "WY-14643",
+   "pubchem_cid": 5694,
+   "pparalpha_ec50_nM": 5000,
+   "ec50_source": "Reporter EC50 5,000 nM, human (Table 2)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.19,
+   "poses": [
+    -8.19,
+    -8.12,
+    -8.04
+   ],
+   "pdb_id": "6KB2",
+   "label": "fenofibric acid",
+   "pubchem_cid": 64929,
+   "pparalpha_ec50_nM": 30000,
+   "ec50_source": "Reporter EC50 30,000 nM, HepG2 (Table 2); GAL4 9,470 nM",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.63,
+   "poses": [
+    -8.63,
+    -8.53,
+    -8.14
+   ],
+   "pdb_id": "6KB2",
+   "label": "fenofibrate",
+   "pubchem_cid": 3339,
+   "pparalpha_ec50_nM": null,
+   "ec50_source": "Prodrug of fenofibric acid; docked for comparison, not ranked",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.21,
+   "poses": [
+    -9.21,
+    -8.74,
+    -8.63
+   ],
+   "pdb_id": "6KB3",
+   "label": "pemafibrate",
+   "pubchem_cid": 11526038,
+   "pparalpha_ec50_nM": 1,
+   "ec50_source": "Reporter EC50 1 nM (PPAR-alpha agonist guide, Table 2)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.17,
+   "poses": [
+    -9.17,
+    -8.88,
+    -8.8
+   ],
+   "pdb_id": "6KB3",
+   "label": "GW7647",
+   "pubchem_cid": 3392731,
+   "pparalpha_ec50_nM": 6,
+   "ec50_source": "Reporter EC50 6 nM, HEK293T (Table 2)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.13,
+   "poses": [
+    -8.13,
+    -7.75,
+    -7.51
+   ],
+   "pdb_id": "6KB3",
+   "label": "WY-14643",
+   "pubchem_cid": 5694,
+   "pparalpha_ec50_nM": 5000,
+   "ec50_source": "Reporter EC50 5,000 nM, human (Table 2)",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.07,
+   "poses": [
+    -8.07,
+    -8.01,
+    -7.93
+   ],
+   "pdb_id": "6KB3",
+   "label": "fenofibric acid",
+   "pubchem_cid": 64929,
+   "pparalpha_ec50_nM": 30000,
+   "ec50_source": "Reporter EC50 30,000 nM, HepG2 (Table 2); GAL4 9,470 nM",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.64,
+   "poses": [
+    -8.64,
+    -8.46,
+    -8.4
+   ],
+   "pdb_id": "6KB3",
+   "label": "fenofibrate",
+   "pubchem_cid": 3339,
+   "pparalpha_ec50_nM": null,
+   "ec50_source": "Prodrug of fenofibric acid; docked for comparison, not ranked",
+   "pains": []
+  }
+ ]
+}

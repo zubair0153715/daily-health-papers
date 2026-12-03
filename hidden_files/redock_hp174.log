@@ -1,0 +1,33 @@
+== 3NYV HETATM groups ==
+   ('MSE', 'A', '112') n=8 centroid=[9.02, 10.12, 61.43]
+   ('MSE', 'A', '165') n=8 centroid=[0.06, 10.2, 56.18]
+   ('MSE', 'A', '208') n=8 centroid=[14.37, 34.52, 57.84]
+   ('MSE', 'A', '288') n=8 centroid=[2.58, 17.58, 40.95]
+   ('MSE', 'A', '295') n=12 centroid=[-8.3, 21.11, 38.36]
+   ('MSE', 'A', '347') n=8 centroid=[23.94, 36.84, 63.09]
+   ('MSE', 'A', '367') n=8 centroid=[24.62, 33.54, 94.0]
+   ('MSE', 'A', '388') n=8 centroid=[19.76, 27.57, 80.68]
+   ('MSE', 'A', '397') n=8 centroid=[21.84, 22.05, 78.92]
+   ('MSE', 'A', '432') n=8 centroid=[30.21, 32.26, 77.22]
+   ('MSE', 'A', '449') n=8 centroid=[31.35, 23.37, 51.86]
+   ('MSE', 'A', '500') n=8 centroid=[29.82, 41.73, 56.69]
+   ('DTQ', 'A', '701') n=22 centroid=[15.24, 14.49, 63.37]
+== 3NYV audited centre: [15.239818181818181, 14.488863636363636, 63.367954545454545]
+   picked group: {'residue': ('DTQ', 'A', '701'), 'n_atoms': 22}
+  DOCK 3NYV: NA-PP1 -9.34 poses=[-9.34, -9.26, -8.2] pains=clean
+  DOCK 3NYV: NA-PP2 -10.16 poses=[-10.16, -9.97, -9.72] pains=clean
+  DOCK 3NYV: NM-PP1 -10.51 poses=[-10.51, -10.44, -10.24] pains=clean
+  DOCK 3NYV: WHI-P180 -8.94 poses=[-8.94, -8.54, -8.16] pains=clean
+== 3I7B HETATM groups ==
+   ('BK1', 'A', '701') n=24 centroid=[19.19, 15.28, 64.17]
+   ('EDO', 'A', '702') n=4 centroid=[11.6, 13.28, 62.07]
+   ('EDO', 'A', '703') n=4 centroid=[18.97, 32.87, 51.61]
+   ('EDO', 'A', '704') n=4 centroid=[45.03, 26.22, 55.65]
+   ('DMS', 'A', '705') n=4 centroid=[10.6, 24.74, 31.7]
+== 3I7B audited centre: [19.1925, 15.275416666666667, 64.16629166666667]
+   picked group: {'residue': ('BK1', 'A', '701'), 'n_atoms': 24}
+  DOCK 3I7B: NA-PP1 -7.9 poses=[-7.9, -7.33, -7.22] pains=clean
+  DOCK 3I7B: NA-PP2 -9.44 poses=[-9.44, -8.76, -7.27] pains=clean
+  DOCK 3I7B: NM-PP1 -9.37 poses=[-9.37, -9.1, -8.71] pains=clean
+  DOCK 3I7B: WHI-P180 -8.64 poses=[-8.64, -7.8, -7.28] pains=clean
+SAVED: /home/hatch/workspace/goals/pharmacy-research-paper-team-daily-digest-and-manuscripts/hidden_files/dock-HP-174-2026-12-03-redock.json

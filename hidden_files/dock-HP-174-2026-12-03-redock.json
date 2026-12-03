@@ -1,0 +1,160 @@
+{
+ "structures": {
+  "3NYV": {
+   "center": [
+    15.239818181818181,
+    14.488863636363636,
+    63.367954545454545
+   ],
+   "picked_group": {
+    "residue": [
+     "DTQ",
+     "A",
+     "701"
+    ],
+    "n_atoms": 22
+   },
+   "resolution": 1.88,
+   "title": "TgCDPK1 in complex with non-specific inhibitor WHI-P180"
+  },
+  "3I7B": {
+   "center": [
+    19.1925,
+    15.275416666666667,
+    64.16629166666667
+   ],
+   "picked_group": {
+    "residue": [
+     "BK1",
+     "A",
+     "701"
+    ],
+    "n_atoms": 24
+   },
+   "resolution": 1.99,
+   "title": "TgCDPK1 in complex with bumped kinase inhibitor NM-PP1"
+  }
+ },
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.34,
+   "poses": [
+    -9.34,
+    -9.26,
+    -8.2
+   ],
+   "pdb_id": "3NYV",
+   "label": "NA-PP1",
+   "pubchem_cid": 4877,
+   "tgcdpk1_ic50_nM": 989,
+   "ic50_source": "Ojo et al., Nat Struct Mol Biol 2010, Table 2",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.16,
+   "poses": [
+    -10.16,
+    -9.97,
+    -9.72
+   ],
+   "pdb_id": "3NYV",
+   "label": "NA-PP2",
+   "pubchem_cid": 5059890,
+   "tgcdpk1_ic50_nM": 18,
+   "ic50_source": "Ojo et al., Nat Struct Mol Biol 2010, Table 2",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.51,
+   "poses": [
+    -10.51,
+    -10.44,
+    -10.24
+   ],
+   "pdb_id": "3NYV",
+   "label": "NM-PP1",
+   "pubchem_cid": 24864847,
+   "tgcdpk1_ic50_nM": 66,
+   "ic50_source": "Ojo et al., Nat Struct Mol Biol 2010, Table 2",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.94,
+   "poses": [
+    -8.94,
+    -8.54,
+    -8.16
+   ],
+   "pdb_id": "3NYV",
+   "label": "WHI-P180",
+   "pubchem_cid": 5687,
+   "tgcdpk1_ic50_nM": null,
+   "ic50_source": "3NYV co-crystallised ligand; control re-dock only",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.9,
+   "poses": [
+    -7.9,
+    -7.33,
+    -7.22
+   ],
+   "pdb_id": "3I7B",
+   "label": "NA-PP1",
+   "pubchem_cid": 4877,
+   "tgcdpk1_ic50_nM": 989,
+   "ic50_source": "Ojo et al., Nat Struct Mol Biol 2010, Table 2",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.44,
+   "poses": [
+    -9.44,
+    -8.76,
+    -7.27
+   ],
+   "pdb_id": "3I7B",
+   "label": "NA-PP2",
+   "pubchem_cid": 5059890,
+   "tgcdpk1_ic50_nM": 18,
+   "ic50_source": "Ojo et al., Nat Struct Mol Biol 2010, Table 2",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.37,
+   "poses": [
+    -9.37,
+    -9.1,
+    -8.71
+   ],
+   "pdb_id": "3I7B",
+   "label": "NM-PP1",
+   "pubchem_cid": 24864847,
+   "tgcdpk1_ic50_nM": 66,
+   "ic50_source": "Ojo et al., Nat Struct Mol Biol 2010, Table 2",
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.64,
+   "poses": [
+    -8.64,
+    -7.8,
+    -7.28
+   ],
+   "pdb_id": "3I7B",
+   "label": "WHI-P180",
+   "pubchem_cid": 5687,
+   "tgcdpk1_ic50_nM": null,
+   "ic50_source": "3NYV co-crystallised ligand; control re-dock only",
+   "pains": []
+  }
+ ]
+}

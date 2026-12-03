@@ -1716,6 +1716,71 @@
    "status": "drafted",
    "draft_url": null,
    "notes": "ChEMBL has no NSP13-specific target (CHEMBL4523582 is Mpro-dominated). Same-assay benchmark (Inniss 2024 FRET) on 9I53, centre on ATP A704 P-loop site (3-ATP audit: averaged centre killed, single-ATP centre used). Spearman rho=-0.5 (n=5): SSYA10-001 0.64 uM scores worst -6.29; myricetin 11.0 uM best -7.27. Spread 0.98. Punicalagin 0.097 uM excluded (Vina 30-min timeout + PAINS). PAINS alerts on 3/5. Flavonoids noncompetitive vs ATP (Corona 2022); myricetin allosteric site 9I1S. ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run."
+  },
+  {
+   "number": 155,
+   "id": "HP-182",
+   "topic_id": "HP-182",
+   "topic": "Fibroblast growth factor receptor 3 (FGFR3)",
+   "date": "2026-12-03",
+   "title": "The Second-Weakest Binder Docks Best: A Vina Benchmark of Six FGFR Inhibitors on the FGFR3 Kinase Domain (8UDU) in Which Docking Rank Ignores Measured IC50",
+   "file": "files/2026-12-03-health-fgfr3-erdafitinib-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "oncology",
+   "note": "8UDU 1.74 A, centre on WIQ Compound 17 (audited). Derazantinib -10.34 best but IC50 4.5 nM; erdafitinib -7.61 worst (IC50 3.0 nM); pipeline re-dock -8.15 (0.54 run spread). Spearman rho=-0.13 (n=6). Futibatinib covalent (non-covalent pose only). Infigratinib 1 PAINS alert. ChEMBL step 2 no_data (EBI 500s); benchmark built from literature IC50s + PubChem SMILES."
+  },
+  {
+   "number": 156,
+   "id": "HP-174",
+   "topic_id": "HP-174",
+   "topic": "Toxoplasma gondii calcium-dependent protein kinase 1 (TgCDPK1)",
+   "date": "2026-12-03",
+   "title": "The Structure Flips the Rank: A Vina Benchmark of Three Bumped Kinase Inhibitors on Toxoplasma gondii CDPK1 in Which Two Crystal Structures Disagree on the Best Compound",
+   "file": "files/2026-12-03-health-tgcdpk1-bki-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "malaria-parasitic",
+   "note": "3NYV 1.88 A (WHI-P180) + 3I7B 1.99 A (NM-PP1), centres audited. 3I7B rank matches IC50 exactly (rho=+1.0, n=3); 3NYV swaps top two (rho=+0.5); both spreads inside Vina noise; 55-fold NA-PP1 gap resolved on both. BKI-1294 NOT docked (no verified structure; PubChem 404, ChEMBL 500 all day). Pipeline killed: ChEMBL resolved to wrong target CHEMBL2074. All PAINS-clean. WHI-P180/NM-PP1 re-dock controls OK."
+  },
+  {
+   "number": 157,
+   "id": "HP-153",
+   "topic_id": "HP-153",
+   "topic": "Peroxisome proliferator-activated receptor alpha (PPAR-alpha)",
+   "date": "2026-12-03",
+   "title": "One Structure Ranks Them Exactly, the Other Swaps the Bottom Two: A Vina Benchmark of Four PPAR\u03b1 Agonists Spanning 30,000-Fold in Potency",
+   "file": "files/2026-12-03-health-ppara-fenofibrate-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "diabetes-metabolic",
+   "note": "6KB2 1.95 A (Wy14643) + 6KB3 1.45 A (GW7647), centres audited (2VN confirmed as GW7647, C29H46N2O3S). 6KB3 rank exact (rho=+1.0, n=4); 6KB2 swaps bottom two (rho=+0.8); both spreads inside Vina noise. Prodrug fenofibrate out-scores its active metabolite on both structures (-8.63/-8.64 vs -8.19/-8.07); pipeline 6KAX fenofibrate -7.56. Potency tracks lipophilicity (GW7647 logP 7.28, 2 Lipinski viol). All PAINS-clean. ChEMBL step 2 no_data."
+  },
+  {
+   "number": 158,
+   "id": "HP-186",
+   "topic_id": "HP-186",
+   "topic": "SARS-CoV-2 RNA-dependent RNA polymerase (nsp12)",
+   "date": "2026-12-03",
+   "title": "The Best Drug Docks Best, the Other Two Swap: A Vina Benchmark of Three RdRp Prodrugs on SARS-CoV-2 nsp12 in Which Both Structures Agree on the Wrong Order",
+   "file": "files/2026-12-03-health-nsp12-remdesivir-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "antiviral",
+   "note": "7BV2 2.5 A (RTP-bound, centre F86) + 6M71 2.9 A (apo, centre Asp760/761). Both structures agree: remdesivir first, favipiravir/ribavirin swapped (rho=+0.5, n=3, both); spreads inside Vina noise; apo penalty ~1.4 kcal/mol uniform. All three are prodrugs (triphosphates not docked). Pipeline killed: ChEMBL wrong target CHEMBL2074, docking skipped, run hung. All PAINS-clean."
+  },
+  {
+   "number": 159,
+   "id": "HP-194",
+   "topic_id": "HP-194",
+   "topic": "Voltage-dependent L-type calcium channel subunit alpha-1C (CACNA1C)",
+   "date": "2026-12-03",
+   "title": "The Least Potent Drug Docks Best on Both Structures: A Vina Benchmark of Five Dihydropyridines on Cav1.2 in Which Docking Rank Is Inversely Related to Measured IC50",
+   "file": "files/2026-12-03-health-cav12-amlodipine-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "cardiovascular-renal",
+   "note": "8WE8 2.9 A (amlodipine) + 8HMB 3.3 A (benidipine, CIF converted via gemmi). CENTRE FIX: _ligand_center picks PT5 lipid on 8WE8; centred explicitly on 6UB amlodipine. Nicardipine (194 nM, least potent) scores best on BOTH structures; rho=-0.4 (8WE8) and -0.3 (8HMB), n=5; spreads 1.91/1.73. With Hockerman nicardipine 60 nM, rho=-0.2. Benidipine control -9.16 on 8HMB. All PAINS-clean. ChEMBL step 2 no_data; 5V2Q is beta/AID complex, not the pore."
   }
  ],
  "used_topic_ids": [
@@ -1864,6 +1929,11 @@
   "HP-119",
   "HP-109",
   "HP-125",
-  "HP-134"
+  "HP-134",
+  "HP-182",
+  "HP-174",
+  "HP-153",
+  "HP-186",
+  "HP-194"
  ]
 }
