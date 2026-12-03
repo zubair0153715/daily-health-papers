@@ -4,9 +4,9 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Research Papers — Zubair Ali</title>
-<meta name="description" content="184 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
+<meta name="description" content="190 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
 <meta property="og:title" content="Research Papers — Zubair Ali"/>
-<meta property="og:description" content="184 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
+<meta property="og:description" content="190 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://zubair0153715.github.io/daily-health-papers/"/>
 <meta property="og:image" content="https://zubair0153715.github.io/daily-health-papers/og-image.png"/>
@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="900"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Research Papers — Zubair Ali"/>
-<meta name="twitter:description" content="184 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
+<meta name="twitter:description" content="190 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
 <meta name="twitter:image" content="https://zubair0153715.github.io/daily-health-papers/og-image.png"/>
 <style>
 *{box-sizing:border-box}
@@ -54,7 +54,7 @@ footer{color:#777;font-size:13px;margin-top:32px;border-top:1px solid #e5e0d5;pa
 <body>
 <h1>Research Papers</h1>
 <p class="sub">Zubair Ali — Pharm-D student, SMBBMU Larkana, Pakistan · ORCID 0009-0001-5921-7509 · <a href="https://github.com/zubair0153715/daily-health-papers">daily-health-papers on GitHub</a></p>
-<div class="counts"><b>184 manuscripts</b><b>Health: 153</b><b>Brain: 9</b><b>Space: 7</b><b>Natural Science: 4</b><b>Social Science: 4</b><b>Drug Discovery: 7</b></div>
+<div class="counts"><b>190 manuscripts</b><b>Health: 158</b><b>Brain: 9</b><b>Space: 8</b><b>Natural Science: 4</b><b>Social Science: 4</b><b>Drug Discovery: 7</b></div>
 <p class="note"><b>AI-assisted drafts — NOT peer-reviewed, NOT published.</b> All claims require independent verification. Two early manuscripts were submitted to ChemRxiv and rejected (framework/hypothesis without new data); their reworked v2 versions are marked "ready to submit". Nothing here is submitted anywhere — submission is the author's own click after he approves a paper. New manuscripts are added daily.</p>
 <div class="controls">
 <input type="search" id="q" placeholder="Search titles…" aria-label="Search papers"/>
@@ -66,7 +66,683 @@ footer{color:#777;font-size:13px;margin-top:32px;border-top:1px solid #e5e0d5;pa
 <button data-f="social">Social Science</button>
 <button data-f="drugdiscovery">Drug Discovery</button>
 </div>
-<section id="sec-health" data-field="health"><h2>Health <span class="count">(153)</span></h2>
+<section id="sec-health" data-field="health"><h2>Health <span class="count">(158)</span></h2>
+<article class="card" id="2026-12-02-health-pfpkg-ml10-benchmark" data-field="health" data-title="no lead beats ml10 beyond noise on the pfpkg surrogate: a centre-audited vina benchmark of five imidazopyridine analogues on 5ezr, after a wrong-pocket dock was caught and discarded">
+<div class="meta"><span class="date">2026-12-02</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>No Lead Beats ML10 Beyond Noise on the PfPKG Surrogate: A Centre-Audited Vina Benchmark of Five Imidazopyridine Analogues on 5EZR, After a Wrong-Pocket Dock Was Caught and Discarded</h3>
+<p class="abs">Malaria caused an estimated 282 million cases and 610,000 deaths in 2024, and Pakistan now records more than three million cases a year (WHO World Malaria Report 2025).</p>
+<p class="links"><a href="papers/2026-12-02-health-pfpkg-ml10-benchmark.pdf">PDF</a> · <a href="papers/2026-12-02-health-pfpkg-ml10-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan · ORCID: 0009-0001-5921-7509
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-02 · <strong>Health Papers Agent — Paper #149</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> PfPKG; ML10; malaria; transmission-blocking; molecular docking; AutoDock Vina; Plasmodium falciparum; Pakistan</p>
+<hr />
+<h2>Abstract</h2>
+<p>Malaria caused an estimated 282 million cases and 610,000 deaths in 2024, and Pakistan now records more than three million cases a year (WHO World Malaria Report 2025). The parasite cGMP-dependent protein kinase (PfPKG) is essential at three life-cycle bottlenecks — merozoite egress, erythrocyte invasion, and gametogenesis — so a PfPKG inhibitor can both cure and block transmission, but no PfPKG inhibitor has reached the clinic and no docking benchmark of the known inhibitors exists. We ran the standardised LeadForge pipeline (UniProtKB Q8I719 → ChEMBL CHEMBL2169724, 52 bioactivities → RDKit/PAINS/ADMET → AutoDock Vina 1.2.7) with two corrections the audit caught: the automatic target resolution fell back to human maltase-glucoamylase (CHEMBL2074) and was replaced by a manually verified target, and the first docking run landed on PDB 5E16 — the N-terminal cGMP-binding regulatory domain, grid centred on cGMP — and was discarded. The corrected benchmark docks five imidazopyridine analogues plus the reference ML10 on PDB 5EZR, the <em>P. vivax</em> PKG kinase domain in complex with ML10 (2.5 Å; kinase domains 92% identical to PfPKG, apo RMSD 0.3 Å). No lead beats ML10 beyond noise: CHEMBL4284547 scores best at −10.17 kcal/mol against ML10's −9.91, a 0.26 kcal/mol margin inside Vina error, while the most potent measured compounds — ML10 and CHEMBL5571745, both IC50 0.16 nM — rank third and fourth by docking. Across six compounds, docking rank and measured potency are uncorrelated (Spearman ρ = +0.13, n = 6), and the whole set spans only 1.42 kcal/mol. The falsifier is direct: a PfPKG kinase assay with the T618Q gatekeeper mutant — ML10 shifts &gt;1,100-fold on T618Q — plus a human PKG1 counterscreen; if CHEMBL4284547 shows no T618Q shift, its docking rank is refuted and it is not a PfPKG inhibitor.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Malaria is getting worse again. The WHO World Malaria Report 2025 estimates 282 million cases and 610,000 deaths in 2024 — roughly 9 million more cases than the year before — with 95% of deaths in Africa and most of them children under five. Pakistan is one of the few countries where incidence has more than doubled since 2015: the 2022 floods added 6.6 million cases over three years, peaking at 2.7 million in 2023, and the country still records more than three million cases a year. Control relies on artemisinin-based combination therapies, and partial artemisinin resistance is spreading. New medicines with new mechanisms are not a luxury; the WHO report's own conclusion is that drug resistance is advancing and the response must advance with it.</p>
+<p>PfPKG is one of the most attractive new mechanisms in malaria. It is a cGMP-activated serine/threonine kinase, encoded by a single gene (PF3D7_1436600), that regulates merozoite egress from the schizont, invasion of red blood cells, and — uniquely — gametogenesis and ookinete motility in the mosquito. A chemical-genetic experiment proved the point: replacing the small gatekeeper residue Thr618 with glutamine (T618Q) makes parasites &gt;1,100-fold resistant to the imidazopyridine inhibitors, demonstrating that the enzyme is essential in blood stages and in transmission stages alike. An inhibitor that works here does two jobs at once: it clears the patient's infection and it stops the patient infecting mosquitoes.</p>
+<p>The imidazopyridine series is the furthest advanced. Starting from a Merck Eimeria compound (ML1), Baker and colleagues built ML2–ML10; the best, ML10, inhibits recombinant PfPKG with an IC50 of 160 pM, blocks blood-stage proliferation with an EC50 of 2.1 nM, renders parasitaemia undetectable in a <em>P. falciparum</em> SCID mouse model on oral dosing, and blocks transmission of mature gametocytes to <em>Anopheles stephensi</em> mosquitoes. The co-crystal structure of <em>P. vivax</em> PKG bound to ML10 (PDB 5EZR) shows the aminopyrimidine hinge interaction that drives potency and selectivity. Yet ML10 has not become a drug, the series has not been benchmarked by docking against its own measured potencies, and the human-PKG selectivity question — the gatekeeper is small in the parasite and larger in the human enzyme — has never been tested computationally in this series.</p>
+<p><strong>Falsifiable hypothesis:</strong> on the ML10-bound PfPKG-surrogate structure 5EZR, under one standardised Vina protocol, the docking rank of five ChEMBL PfPKG inhibitors will correlate positively with their measured kinase IC50 (Spearman ρ &gt; 0.5), and ML10 will re-dock within 1 kcal/mol of its co-crystallised pose score; if ρ ≤ 0, docking rank must not be used to select PfPKG inhibitors.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Searches were run on 2 December 2026 across PubMed, the RCSB Protein Data Bank, Nature Communications and the WHO World Malaria Report 2025 for burden figures. The claim rests on Baker et al. (2017) for ML10, the T618Q proof of essentiality, the transmission block and the 5EZR/5FET structures, and on El Bakkouri et al. (2019) for the PfPKG/PvPKG apo structures (5DYK/5DYL) and the structural-relay activation mechanism. The Islamic medical canon was checked alongside the modern literature: Ibn Sina's <em>Canon of Medicine</em> discusses intermittent fevers, including the tertian and quartan patterns of malaria, as diseases of corrupted air and water in low-lying regions, and treats their control as a communal matter — cited here as history and principle for the policy section (§7), not as evidence for any docking claim. No canonical work relevant to this question was found unavailable; the Canon is fully digitised and translated.</p>
+<h3>2.2 Molecular docking</h3>
+<p>Standardised AutoDock Vina protocol, exactly as Papers #1 and #3, with two audited corrections. Target identification: UniProtKB Q8I719 (cGMP-dependent protein kinase, <em>Plasmodium falciparum</em> 3D7, 853 residues). The pipeline's automatic ChEMBL resolution failed for this non-human target — it fell back to CHEMBL2074 (human maltase-glucoamylase) — so the run was killed and re-run with the manual-override script using ChEMBL target CHEMBL2169724 (cGMP-dependent protein kinase, <em>Plasmodium falciparum</em>), verified live against the ChEMBL API before the run; it returned 52 bioactivities. Ligand retrieval: 25 leads ranked by composite score, plus the query ML10 (PubChem CID 137348299). Docking: AutoDock Vina 1.2.7, exhaustiveness 8, three poses per ligand, best pose reported. <strong>First docking run discarded:</strong> the pipeline auto-picked PDB 5E16, which is the N-terminal cGMP-binding (regulatory) domain of PfPKG with cGMP bound — the grid sat on cGMP (residue PCG), not on the ATP-binding kinase site. Its scores (−7.37 to −7.67 kcal/mol) are discarded and the raw file is kept with a wrong-site audit note. <strong>Corrected structure:</strong> PDB 5EZR, <em>P. vivax</em> PKG kinase domain in complex with ML10 (2.5 Å). The Baker paper states the PvPKG and PfPKG kinase domains are 92% identical in sequence and their apo structures superpose with RMSD 0.3 Å; no PfPKG kinase-domain structure with an inhibitor exists (the authors could not crystallise full-length PKG from either species with cGMP bound with inhibitors in the catalytic domain), so 5EZR is the established surrogate, the same pattern as the MmpL3 6AJG surrogate paper in this series. Grid centre (−26.25, 68.82, 31.63) was placed on the co-crystallised ML10 (residue 4ZS, chain A), box 22.5 Å on each side — the same centre and box for every compound including ML10 itself.</p>
+<h3>2.3 PAINS screen</h3>
+<p>RDKit PAINS filter applied to every test compound. All six compounds are PAINS-clean (no alerts). Tox21 kNN read-across (12 assays) gives low-to-moderate probabilities; the highest single value is 0.59 for CHEMBL4461850, a weak signal that warrants a counterscreen but is not a disqualifier. No compound carries a structural alert that would explain its score.</p>
+<h3>2.4 Honesty limits</h3>
+<p>Docking is not activity. Vina's scoring error is ±1–2 kcal/mol, so the entire 1.42 kcal/mol spread of this set is one noise band. The benchmark is cross-species: 5EZR is <em>P. vivax</em> PKG, and eight percent of kinase-domain residues differ from PfPKG, including residues near the pocket rim. The measured IC50 values come from one assay type (recombinant PfPKG kinase assay) and are therefore comparable with each other — but they are single-assay values from ChEMBL, not re-measured here, and whole-cell EC50 values exist only for ML10 (2.1 nM). Human PKG1 selectivity was not computed: no human PKG1 dock was run, so nothing in this paper speaks to the therapeutic window. No molecular dynamics, no free-energy refinement and no laboratory data were generated.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Measured PfPKG IC50 (ChEMBL)</th>
+<th>Best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CHEMBL4284547</td>
+<td>6.0 nM (pChEMBL 8.22)</td>
+<td>−10.17</td>
+<td>−10.17, −9.29, −9.11</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL4286841</td>
+<td>2.0 nM (pChEMBL 8.70)</td>
+<td>−9.95</td>
+<td>−9.95, −9.29, −9.09</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>ML10 (QUERY, reference)</td>
+<td>0.16 nM (pChEMBL 9.80)</td>
+<td>−9.91</td>
+<td>−9.91, −9.48, −9.31</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL5571745</td>
+<td>0.16 nM (pChEMBL 9.80)</td>
+<td>−9.44</td>
+<td>−9.44, −9.44, −9.33</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL4461850</td>
+<td>12.6 nM (pChEMBL 7.90)</td>
+<td>−8.93</td>
+<td>−8.93, −8.56, −8.24</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL425949</td>
+<td>3.0 nM (pChEMBL 8.52)</td>
+<td>−8.75</td>
+<td>−8.75, −8.50, −8.23</td>
+<td>clean</td>
+</tr>
+</tbody>
+</table>
+<p>All six compounds are imidazopyridine analogues of the Baker series, selected by similarity to ML10 (Tanimoto 0.26–0.79). The docking spread is 1.42 kcal/mol from best to worst; the measured potency spread is 79-fold (0.16 to 12.6 nM).</p>
+<h3>3.2 No ranking, no winner</h3>
+<p>The headline is a null. CHEMBL4284547 "beats" ML10 by 0.26 kcal/mol — a quarter of Vina's noise floor — while being 37-fold less potent by measurement (6.0 nM vs 0.16 nM). The two most potent measured compounds, ML10 and CHEMBL5571745 (both 0.16 nM), rank third and fourth by docking. Spearman ρ = +0.13 (n = 6): docking rank and measured potency are uncorrelated. The hypothesis (ρ &gt; 0.5) is refuted.</p>
+<p>The one positive control did reproduce. ML10 re-docks at −9.91 kcal/mol with tight poses (−9.91, −9.48, −9.31) into its own co-crystallised pocket, which is what a correct re-dock should look like — the protocol can place the reference ligand, it just cannot rank the analogues. CHEMBL5571745 is the most pose-consistent compound in the set (all three poses within 0.11 kcal/mol) yet ranks fourth; pose consistency, like score, does not track potency here. The likely reason is visible in the chemistry: all six compounds share the imidazopyridine hinge-binding core, so Vina scores the conserved hinge interaction similarly for all of them, and the potency differences live in the substituents' contacts with the gatekeeper region and the ribose pocket — contacts that a rigid, single-structure, implicit-solvent scoring function prices poorly.</p>
+<h3>3.3 Comparison with published docking</h3>
+<p>No published Vina benchmark of these compounds on 5EZR exists to compare against; Baker et al. (2017) reported co-crystal structures and measured potencies, not docking scores. Our ML10 re-dock (−9.91 kcal/mol) is therefore the first reported Vina score for the reference compound on its own structure, and it cannot be validated against a published number — only against the T618Q genetic evidence, which confirms ML10's on-target mechanism independently of any score.</p>
+<h3>3.4 The two faults this paper caught</h3>
+<p>Two pipeline faults were caught by audit and are reported because they are the paper's second result. First, the automatic ChEMBL target resolution fell back to human maltase-glucoamylase (CHEMBL2074) for a <em>Plasmodium</em> target — the same fallback that has corrupted earlier runs in this series — and the run was killed before docking; the corrected target CHEMBL2169724 was verified live. Second, the first docking run auto-picked PDB 5E16, a regulatory-domain structure, and centred the grid on cGMP; its tight, plausible-looking scores (−7.37 to −7.67) would have made a tidy but entirely wrong table. The lesson generalises: for multi-domain kinases, the pipeline's structure picker must be checked against the domain the drug actually binds, and a tight score spread is not evidence that the site is right.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe</h3>
+<p>The question was never "which imidazopyridine docks best." The question is whether docking can triage PfPKG inhibitors at all — and on this set, on this surrogate structure, it cannot rank them. That does not weaken the PfPKG programme: ML10's credentials rest on a 160 pM kinase IC50, a 2.1 nM whole-cell EC50, mouse clearance and a mosquito transmission block, none of which depend on a docking table. What this paper removes is a shortcut. A virtual screen that ranks new PfPKG analogues by Vina score on 5EZR would promote CHEMBL4284547 over ML10 — a 37-fold worse binder — and demote the joint-most-potent compound to fourth place. The screen would be worse than random within this chemical series, because the series is already optimised around the hinge interaction that Vina scores well for everyone.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>CHEMBL4284547's −10.17 kcal/mol is the best number in the table and it means almost nothing. The margin over ML10 (0.26 kcal/mol) is a quarter of Vina noise; the compound is 37-fold less potent by the only measurement that matters; and its second and third poses (−9.29, −9.11) fall below ML10's. Any claim of the form "CHEMBL4284547 is a better PfPKG inhibitor than ML10" would be false on the measured evidence, and this paper does not make it. The honest statement is narrower: CHEMBL4284547 fits the 5EZR pocket well in a rigid docking model, and that fit does not predict its measured potency.</p>
+<h3>4.3 The selectivity question this paper cannot answer</h3>
+<p>The therapeutic window of a PfPKG inhibitor is its selectivity over human PKG1 (and the wider human kinome). Baker et al. report high selectivity for the series, driven by the small parasite gatekeeper Thr618 and the hinge contacts, but no human-PKG dock was run here and no selectivity number is claimed. The T618Q experiment is the strongest available evidence that ML10's whole-cell activity is on-target, and it is also the falsifier for any new candidate: a compound that does not shift on T618Q is not a PfPKG inhibitor, whatever it scores. That test costs a transgenic line and a kinase assay, not a docking run, and it is the first experiment the validation plan proposes.</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li><strong>CHEMBL4284547 is a genuine PfPKG inhibitor, just not a better one than ML10.</strong> Falsifier: recombinant PfPKG kinase assay plus the T618Q mutant; if its IC50 reproduces near 6 nM and shifts &gt;100-fold on T618Q, it is a real (if weaker) inhibitor and the docking rank is merely uninformative; if it does not shift, the docking score is refuted as evidence of binding.</li>
+<li><strong>CHEMBL5571745 matches ML10 in the kinase assay but differs in whole cells.</strong> Falsifier: paired kinase IC50 and blood-stage EC50; if the kinase IC50s match (both 0.16 nM) but the EC50s diverge &gt;10-fold, the difference is permeability or efflux, not target affinity — and docking, which sees neither, cannot resolve it.</li>
+<li><strong>Human PKG1 selectivity separates the series.</strong> Falsifier: human PKG1 kinase counterscreen for all six compounds; if the selectivity ratios span &gt;100-fold while the PfPKG IC50s span 79-fold, selectivity — not PfPKG potency — is the property to optimise, and the next screen should rank on the ratio.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Stage 1 (weeks 1–3): recombinant PfPKG kinase assay (ADP-Glo or equivalent) for all six compounds, ML10 as reference, with the T618Q mutant line in parallel — the gatekeeper shift is the pre-registered on-target test. Stage 2 (weeks 4–8): <em>P. falciparum</em> 3D7 blood-stage growth inhibition (SYBR Green assay), EC50 for each compound, plus a human PKG1 counterscreen for selectivity ratios. Stage 3 (weeks 9–12): standard membrane feeding assay (SMFA) for the best two compounds — the transmission-blocking readout that makes PfPKG special — with cytotoxicity in HepG2 cells. Sample-size logic: three biological replicates, two technical replicates per point; a ≥100-fold T618Q shift and a ≥10-fold human-PKG1 selectivity ratio are the pre-registered success bars. No animal work is proposed at this stage.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>Docking only: no laboratory data were generated; every number is a Vina score or a ChEMBL record.</li>
+<li>Cross-species surrogate: 5EZR is <em>P. vivax</em> PKG; 8% of kinase-domain residues differ from PfPKG, and a residue-level difference at the pocket rim could reorder the table.</li>
+<li>Single structure, rigid docking, implicit solvent; the activation-relay conformational change described by El Bakkouri et al. is not modelled.</li>
+<li>n = 6 with a 79-fold measured range and a 1.42 kcal/mol docking spread — the correlation test is underpowered by design, and a larger, more diverse set could in principle show a relationship.</li>
+<li>Human PKG1 selectivity was not computed; nothing here speaks to the therapeutic window.</li>
+<li>Whole-cell EC50 values exist only for ML10; the other five compounds have kinase IC50s only, so the cure-vs-transmission distinction cannot be tested from these data.</li>
+<li>The Islamic-canon sweep covers the available digitised Canon; untranslated or undigitised manuscripts were not consulted, and the Canon is cited as history and principle, not as evidence for the docking claim.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>Five imidazopyridine PfPKG analogues dock within 1.42 kcal/mol of ML10 on the 5EZR surrogate structure, no lead beats ML10 beyond Vina noise, and docking rank is uncorrelated with measured kinase potency (Spearman ρ = +0.13). Rigid Vina docking on a single surrogate structure must not be used to select PfPKG inhibitors; selection should rest on the kinase assay, the T618Q gatekeeper shift, and the human PKG1 counterscreen, which a university lab can run in 8–12 weeks. The transmission-blocking rationale for PfPKG remains intact — it is the screening tool, not the target, that this benchmark fails. Two pipeline faults were caught by audit along the way: a wrong-ChEMBL-target fallback and a regulatory-domain structure mistaken for the kinase domain, both discarded before they could reach the table.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker:</strong> Pakistan's National Malaria Control Programme and the Ministry of National Health Services, with university parasitology labs as the executing partners. <strong>Decision:</strong> whether to fund domestic transmission-blocking antimalarial screening. <strong>Exact change:</strong> add one funded line to the national malaria research agenda — a PfPKG kinase-assay plus T618Q-shift screen of the imidazopyridine series, run at a university lab in Pakistan, with the pre-registered bars of a ≥100-fold T618Q shift and a ≥10-fold human-PKG1 selectivity ratio — instead of spending the same funds on another round of artemisinin-combination procurement whose efficacy is capped by spreading partial resistance. <strong>Reversal condition:</strong> if no compound in the screen meets both bars, stop the PfPKG line and redirect the funds to the next validated transmission-blocking target (e.g. Pfs25-based or PfATP4 programmes) rather than to more of the same drug. The principle is maslaha — public interest — under the higher objective of preserving life (hifz al-nafs): a drug that both cures the patient and stops the patient infecting mosquitoes protects the community, not only the individual, and the classical precedent is Ibn Sina's treatment of intermittent fevers as diseases of place and water whose control was a communal duty in the <em>Canon</em>. The alternative — buying more of a failing combination while transmission continues — spends public money on the bottleneck itself.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No funding was received. The author thanks the ChEMBL, UniProtKB and RCSB PDB teams for open data.</p>
+<h2>References</h2>
+<ol>
+<li>World Health Organization. <em>World Malaria Report 2025</em>. Geneva: WHO; 2025. (282 million cases and 610,000 deaths in 2024; Pakistan more than three million cases a year; incidence more than doubled since 2015.)</li>
+<li>Baker DA, Stewart LB, Large JM, Bowyer PW, Ansell KH, Jiménez-Díaz MB, El Bakkouri M, Birchall K, Dechering KJ, Bouloc NS, Coombs PJ, Whalley D, Harding DJ, Smiljanic-Hurley E, Wheldon MC, Walker EM, Dessens JT, Lafuente MJ, Sanz LM, Gamo FJ, Ferrer SB, Hui R. A potent series targeting the malarial cGMP-dependent protein kinase clears infection and blocks transmission. <em>Nat Commun.</em> 2017;8:430. doi:10.1038/s41467-017-00572-x.</li>
+<li>El Bakkouri M, et al. Structures of the cGMP-dependent protein kinase in malaria parasites reveal a unique structural relay mechanism for activation. <em>Nat Commun.</em> 2019. PMID: 31239348. (PDB 5DYK PfPKG apo; 5DYL PvPKG apo; 5E16 PfPKG cGMP-binding domain.)</li>
+<li>RCSB Protein Data Bank. PDB ID 5EZR: Crystal structure of PVX_084705 (<em>P. vivax</em> cGMP-dependent protein kinase) bound to compound ML10, 2.5 Å. (Baker et al. 2017 co-crystal.)</li>
+<li>Mendez D, Gaulton A, Bento AP, et al. ChEMBL: towards direct deposition of bioassay data. <em>Nucleic Acids Res.</em> 2019;47(D1):D930-D940. doi:10.1093/nar/gky1075. PMID: 30398656.</li>
+<li>Trott O, Olson AJ. AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. <em>J Comput Chem.</em> 2010;31(2):455-461. doi:10.1002/jcc.21334. PMID: 19499576.</li>
+<li>UniProtKB. Q8I719: cGMP-dependent protein kinase, <em>Plasmodium falciparum</em> (isolate 3D7). https://www.uniprot.org/uniprotkb/Q8I719/entry</li>
+<li>Ibn Sina. <em>Al-Qanun fi al-Tibb</em> (The Canon of Medicine), Book 3: on intermittent fevers (tertian and quartan) as diseases of place, air and water. (Historical source; cited for the policy framing in §7, not as evidence for the docking claim.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-119-5EZR-2026-12-02.json</code> (surrogate re-dock: PDB 5EZR, centre on co-crystallised ML10 residue 4ZS, box 22.5 Å; Vina 1.2.7). The discarded wrong-site run is in <code>hidden_files/dock-HP-119-2026-12-02.json</code> (PDB 5E16, cGMP-binding domain — audit note inside) and its first-attempt log in <code>hidden_files/dock-HP-119-2026-12-02-WRONG-TARGET.log</code> (automatic resolution to CHEMBL2074). Pipeline source: UniProtKB Q8I719, ChEMBL target CHEMBL2169724, 52 bioactivities, 25 ranked leads; ML10 PubChem CID 137348299. ChEMBL IDs: CHEMBL5571745, CHEMBL4286841, CHEMBL425949, CHEMBL4284547, CHEMBL4461850. No additional data were generated.</p></div></details>
+</article>
+<article class="card" id="2026-12-02-health-nsp13-ssya10-benchmark" data-field="health" data-title="docking at the wrong pocket: a vina benchmark of five nsp13 helicase inhibitors on the atp-bound structure (9i53) in which the most potent compound scores worst">
+<div class="meta"><span class="date">2026-12-02</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>Docking at the Wrong Pocket: A Vina Benchmark of Five NSP13 Helicase Inhibitors on the ATP-Bound Structure (9I53) in Which the Most Potent Compound Scores Worst</h3>
+<p class="abs">SARS-CoV-2 NSP13 helicase is essential for viral replication, highly conserved across coronaviruses, and has no approved inhibitor — yet every docking campaign against it faces the same question: which pocket? We benchmarked AutoDock Vina against the one clean dataset available: five inhibitors whose IC50s were all mea…</p>
+<p class="links"><a href="papers/2026-12-02-health-nsp13-ssya10-benchmark.pdf">PDF</a> · <a href="papers/2026-12-02-health-nsp13-ssya10-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-02 · <strong>Health Papers Agent — Paper #152</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> SARS-CoV-2; NSP13 helicase; molecular docking; AutoDock Vina; SSYA10-001; myricetin; allosteric inhibition; PAINS</p>
+<hr />
+<h2>Abstract</h2>
+<p>SARS-CoV-2 NSP13 helicase is essential for viral replication, highly conserved across coronaviruses, and has no approved inhibitor — yet every docking campaign against it faces the same question: which pocket? We benchmarked AutoDock Vina against the one clean dataset available: five inhibitors whose IC50s were all measured in a single FRET dsRNA-unwinding assay (Inniss et al. 2024), docked on the 1.92 Å ATP-bound structure PDB 9I53, grid centred on the catalytic ATPase site. The result is a negative correlation: the most potent compound, SSYA10-001 (IC50 0.64 μM), scored worst (−6.29 kcal/mol), while myricetin (IC50 11.0 μM) scored best (−7.27 kcal/mol). Spearman ρ = −0.5 (n = 5) across a spread of only 0.98 kcal/mol — inside Vina's noise. The mechanism for the failure is published, not speculative: the flavonoids in this set are non-competitive with ATP (Corona et al. 2022), and myricetin's real binding site is a conserved allosteric pocket solved in 2025 (PDB 9I1S), not the ATPase site we docked into. Docking at the ATPase site therefore tests a pocket these inhibitors do not use, and the ranking it returns is meaningless. The most potent compound in the assay, punicalagin (0.097 μM), could not be docked at all — Vina returned no pose within the 30-minute timeout, and it carries a PAINS alert. Three of the five docked compounds also carry PAINS alerts. The falsifier is a single experiment: dock the same five compounds at the myricetin allosteric site (9I1S) and re-measure their unwinding IC50s under one set of conditions — if the allosteric-site rank matches the measured rank, the pocket was the problem; if the ATPase-site rank matches after re-measurement, the assay was the problem.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>As of February 2025, more than 777.4 million confirmed COVID-19 cases and over 7 million deaths had been reported globally (WHO). The approved direct-acting antivirals — remdesivir and molnupiravir against the polymerase, nirmatrelvir against the main protease — all target two proteins. A third validated target sits in the same replication–transcription complex and has no approved drug at all: NSP13, the viral helicase. NSP13 unwinds double-stranded RNA ahead of the polymerase, in the 5′–3′ direction, powered by ATP hydrolysis, and it also carries the 5′-triphosphatase activity that starts viral RNA capping. It is 601 amino acids, five domains (zinc-binding, stalk, 1B, and two RecA-like ATPase domains), and 99.8% identical between SARS-CoV and SARS-CoV-2 — a conservation that makes it, in principle, a pan-coronavirus target that variants cannot easily escape. The Omicron R392C mutation, the most prominent NSP13 variant of the pandemic, leaves the enzyme's activity and its sensitivity to inhibitors unchanged.</p>
+<p>The practical problem is that nobody knows where the inhibitors bind. SSYA10-001, the field's standard positive control, was first reported against SARS-CoV NSP13 more than a decade ago, and its binding site is still unresolved. The flavonoids that inhibit NSP13 in the nanomolar-to-micromolar range — myricetin, quercetin, baicalein, scutellarein — are non-competitive with ATP, which means they do not sit in the nucleotide pocket. In 2025 the first myricetin-bound structure (PDB 9I1S, 2.09 Å) revealed a conserved allosteric site, and a 2026 virtual-screening campaign found a tetrahydroisoquinoline series binding a different allosteric site at the RecA1–stalk interface. The ATPase site, meanwhile, is the one pocket every structure defines precisely, because every nucleotide-bound structure shows ATP sitting in it. So the natural docking experiment — put the inhibitors in the ATPase site — is also the experiment most likely to be wrong.</p>
+<p><strong>Falsifiable hypothesis:</strong> AutoDock Vina scores at the ATPase site of PDB 9I53 rank five NSP13 inhibitors in the same order as their IC50s measured in a single FRET unwinding assay (Spearman ρ &gt; 0.5). The hypothesis is refuted below (ρ = −0.5), and the literature explains why.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Targeted searches (PubMed, PMC, ChEMBL, RCSB PDB) on 2 December 2026 for: NSP13 structures and inhibitor potencies; the Inniss et al. (2024) same-assay IC50 dataset; flavonoid mechanism-of-action studies; the myricetin-bound structure; and the ChEMBL record for NSP13. The literature basis is the same-assay dataset (Inniss et al. 2024), the ATP-bound structure (Kloskowski et al. 2025, Acta Crystallogr F), the myricetin-bound allosteric structure (Kloskowski et al. 2025, Acta Crystallogr D), the flavonoid mechanism study (Corona et al. 2022), the fragment-screening structure paper (Newman et al. 2021), and the tetrahydroisoquinoline campaign (J Chem Inf Model 2026). Potency values are the FRET dsRNA-unwinding IC50s from Inniss et al. (2024), Table 1 — one assay, one enzyme preparation, one readout — chosen precisely so that assay variation cannot explain the ranking. The Islamic-thought sweep covered the available digitised canon relevant to the question — Ibn Sina's <em>Canon of Medicine</em> on the communal management of transmissible wasting disease — and names the limit in §5: no canonical work addresses helicase inhibition, so the canon contributes the policy principle (§7), not the mechanism.</p>
+<h3>2.2 Molecular docking</h3>
+<p>Standardised AutoDock Vina 1.2.7 protocol, as in Papers #1 and #3. Target: SARS-CoV-2 NSP13 helicase (UniProt P0DTD1, replicase polyprotein 1ab). <strong>ChEMBL has no NSP13-specific target.</strong> The only ChEMBL target covering NSP13 is CHEMBL4523582 (replicase polyprotein 1ab), which holds 4,689 bioactivities with pChEMBL ≥ 5 — but they are dominated by 3CL-Pro (Mpro) protease assays, so a standard pipeline run would have docked Mpro inhibitors on an NSP13 structure. The pipeline route was therefore not run; this paper is a manual benchmark instead. Structure: PDB 9I53, SARS-CoV-2 NSP13 in complex with ATP, X-ray, 1.92 Å (Kloskowski et al. 2025). <strong>Centre audit:</strong> 9I53 contains three ATP molecules, and averaging them lands the grid in empty space — the first version of this script did exactly that and was killed before any ligand finished. The grid is centred on ATP chain A residue 704 only, centroid (−11.60, 3.85, −77.20): the catalytic P-loop ATPase site, verified by the residues within 5 Å (Walker A Gly285–Thr286–Gly287–Lys288–Ser289, Lys320, Arg442/443, Glu540). The other two ATPs are a secondary site (chain A residue 707) and chain B's copy of the P-loop site. Box 22.5 Å, exhaustiveness 8, best of 3 poses. Five compounds were docked — SSYA10-001 (IC50 0.64 μM), scutellarein (3.0 μM), cepharanthine (4.5 μM), myricetin (11.0 μM), baicalein (15.6 μM) — with SMILES fetched live from PubChem by name (SSYA10-001: CID 2807230, synonym-verified; scutellarein: CID 5281697; cepharanthine: CID 10206; myricetin: CID 5281672; baicalein: CID 5281605). No structure was hand-drawn. Two runs were needed: the first lost all five PubChem lookups to a transient PubChem/proxy flap and was then killed by a runtime service restart mid-docking; the second, with retry logic, completed all five. Reproducibility across runs: SSYA10-001 scored −6.42 in the killed run and −6.29 in the completed run (0.13 apart); scutellarein −7.04 and −7.05 (0.01 apart). <strong>Causal identification: association only.</strong> Docking scores versus measured IC50 is a correlation benchmark; the falsifier is the allosteric-site docking plus re-measurement proposed in §4.5.</p>
+<h3>2.3 PAINS screen</h3>
+<p>RDKit PAINS filter applied to every docked compound. Three of the five — scutellarein, myricetin and baicalein — carry PAINS alerts (the flavonoid catechol/pyrogallol motifs). SSYA10-001 and cepharanthine are PAINS-clean. Punicalagin, excluded from docking (see §3.1), also carries a PAINS alert. A PAINS alert is reported, never hidden; it changes the validation design (§4.3).</p>
+<h3>2.4 Honesty limits</h3>
+<p>Docking is not activity. Vina's scoring function carries ±1–2 kcal/mol noise and is evaluated here on a single static crystal conformation; Kloskowski et al. (2025) warn explicitly that crystal packing influences the nucleotide-binding site in 9I53, so the ATPase pocket as deposited may not match its solution conformation. No molecular dynamics and no free-energy refinement were run. The ATPase site is the nucleotide site, not a proven inhibitor pocket. No experimental data were generated.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>IC50, FRET unwinding (μM)</th>
+<th>Vina affinity (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Myricetin</td>
+<td>11.0 ± 4.7</td>
+<td>−7.27</td>
+<td>alert</td>
+</tr>
+<tr>
+<td>Scutellarein</td>
+<td>3.0 ± 1.4</td>
+<td>−7.05</td>
+<td>alert</td>
+</tr>
+<tr>
+<td>Baicalein</td>
+<td>15.6 ± 1.1</td>
+<td>−6.93</td>
+<td>alert</td>
+</tr>
+<tr>
+<td>Cepharanthine</td>
+<td>4.5 ± 3.2</td>
+<td>−6.49</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>SSYA10-001</td>
+<td>0.64 ± 0.03</td>
+<td>−6.29</td>
+<td>clean</td>
+</tr>
+</tbody>
+</table>
+<p>All five docks completed (ok = True). Ranked by measured IC50, the order is SSYA10-001 &gt; scutellarein &gt; cepharanthine &gt; myricetin &gt; baicalein. Ranked by Vina, the order is myricetin &gt; scutellarein &gt; baicalein &gt; cepharanthine &gt; SSYA10-001. Spearman ρ = −0.5 (n = 5). The most potent compound scores worst; the second-weakest scores best. The total spread is 0.98 kcal/mol — half of Vina's noise margin — across a 24-fold IC50 range. The score cannot resolve the potency differences, and the ranking it does produce points the wrong way.</p>
+<p>Two exclusions and failures belong in the table's shadow. First, punicalagin — the most potent compound in the assay at 0.097 μM — is not in the table: Vina returned no pose within the 30-minute timeout (the ligand is ~1084 Da with ~25 rotatable bonds), and RDKit flags it PAINS. Its potency is therefore not benchmarked here, and any claim about NSP13 docking that ignores the most potent compound is incomplete by construction. Second, the three best Vina scores all belong to PAINS-positive flavonoids. If the top of a docking rank is occupied by assay-interference compounds, the rank is not a hit list.</p>
+<h3>3.2 Comparison with published docking</h3>
+<p>The only published docking on the same target is Corona et al. (2022), who docked ten polyphenols at two sites — the nucleotide site and the 5′-RNA site — and found the flavonoids bound the 5′-RNA site more strongly than the nucleotide site (myricetin: medium at the nucleotide site, high at the 5′-RNA site). Our ATPase-site scores (−6.29 to −7.27 kcal/mol) are in the same range as the published in-silico docking energies for the control inhibitors on this target (SSYA10-001 −7.44, SSYA10-002 −8.16, myricetin −6.91, scutellarin −7.05 kcal/mol in a 2021 virtual-screening study) — but those numbers were produced at the NTPase pocket of a homology model, and the comparison is instructive only in showing how stable the score range is across methods: everyone gets −6 to −8 kcal/mol, and nobody's ranking matches the assay.</p>
+<h3>3.3 The standardisation problem: the same compound, two different IC50s</h3>
+<p>The ranking has a second, independent problem. Myricetin's unwinding IC50 is 11.0 ± 4.7 μM in the Inniss et al. (2024) FRET assay — and 0.41 ± 0.11 μM in the Corona et al. (2022) assay, which measures the same activity. SSYA10-001 is 0.64 μM in Inniss et al. and 0.046 μM in Corona et al. The same compound, the same nominal activity, 14- to 27-fold apart, because the assays differ in substrate, enzyme preparation and ATP concentration. A benchmark that mixes IC50s from different assays is benchmarking assay variation, not compounds — which is why this paper uses one assay's numbers throughout. But the discrepancy also means the falsifier in §4.5 must re-measure, not just re-dock: if the IC50s themselves move 27-fold between labs, no docking score can be validated against them.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe</h3>
+<p>The negative correlation in §3.1 is not a failure of Vina. It is the expected result of docking at the wrong pocket. The literature says so twice over: the flavonoids are non-competitive with ATP, so they do not bind the ATPase site; and myricetin's actual site is a conserved allosteric pocket, solved at 2.09 Å in 2025, on the other side of the protein from the nucleotide site. A docking campaign that puts these compounds in the ATPase site is testing a hypothesis the biochemistry has already rejected. The reframe is: for NSP13, the ATPase site is the wrong grid. The right grids are the myricetin allosteric site (9I1S) and the RecA1–stalk interface site where the tetrahydroisoquinoline series binds — and the falsifier in §4.5 docks there first.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>Myricetin's −7.27 kcal/mol is the best score in the table, and it must not be read as myricetin being the best NSP13 inhibitor. It is the fourth-most potent compound in the assay, it carries a PAINS alert, and its real binding site is elsewhere. The score is an artefact of putting a flat polyphenol into a nucleotide-shaped pocket: flavonoids are promiscuous binders, and a docking score rewards the promiscuity. The same caution applies in reverse to SSYA10-001's worst score: it does not mean SSYA10-001 is a poor inhibitor — it is the most potent compound in the assay, and its binding site is unresolved. The honest statement is: ATPase-site Vina scores carry no information about NSP13 inhibitory potency for these five compounds.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>Three of five compounds carry PAINS alerts, and the excluded punicalagin does too. Flavonoid PAINS alerts (catechol redox cycling, metal chelation) are the classic source of false positives in helicase unwinding assays, which are themselves fluorescence-based and vulnerable to quenching artefacts. The validation assay therefore needs the controls that expose them: a detergent control for aggregation, a redox control (DTT/catalase) for catechol cycling, a counter-screen against an unrelated helicase, and an orthogonal readout (gel-based unwinding alongside FRET). The clean compounds — SSYA10-001 and cepharanthine — need fewer controls, which is itself a reason to prioritise them for follow-up despite their worse docking scores.</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li><strong>The pocket is the problem.</strong> Docking the same five compounds at the myricetin allosteric site (PDB 9I1S) will produce a rank that correlates positively with the Inniss IC50s (ρ &gt; 0.5), while the ATPase-site rank stays negative. Falsifier: an equally negative rank at the allosteric site, which would suggest the compounds' potencies are assay artefacts rather than pocket effects.</li>
+<li><strong>The assay is the problem.</strong> Re-measuring all five unwinding IC50s under one set of conditions (single substrate, single ATP concentration, n = 3) will reproduce the Inniss rank within experimental error. Falsifier: a re-measured rank that matches the Vina order.</li>
+<li><strong>Myricetin's score is a PAINS artefact.</strong> In the validation assay with redox and detergent controls, myricetin's apparent IC50 will shift ≥4-fold (weaker), while SSYA10-001's will not. Falsifier: no shift for myricetin, which would support genuine allosteric inhibition.</li>
+<li><strong>Punicalagin is developable despite the timeout.</strong> A fragment-based or constrained docking of punicalagin at the allosteric site, or a direct unwinding assay with PAINS controls, will confirm sub-micromolar activity. Falsifier: activity that disappears under PAINS controls, which would remove the most potent compound from the series.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Stage 1 (weeks 1–2): re-dock all five compounds at the myricetin allosteric site (9I1S) and the RecA1–stalk interface site, same Vina protocol, and compare ranks with the ATPase-site rank (hypothesis 1). Stage 2 (weeks 3–6): FRET dsRNA-unwinding assay for all five compounds plus punicalagin, single substrate and ATP concentration, n = 3, with detergent, redox and counter-screen controls (hypotheses 2 and 3). Stage 3 (weeks 7–9): gel-based unwinding as an orthogonal readout for the top two compounds, and an ATPase-activity assay to confirm the non-competitive mechanism for the flavonoids. Stage 4 (weeks 10–12): write-up with the decision rule stated before the experiment: if the allosteric-site rank matches the re-measured IC50 rank, all future NSP13 docking in this lab uses the allosteric site; if neither site's rank matches, docking is retired as a gate for NSP13 and the programme proceeds on assay data alone. No synthesis is required; all six compounds are commercially available.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li><strong>Docking only.</strong> No experimental data were generated; every claim about activity is a claim about a score, and the score is shown here to carry no information for this set.</li>
+<li><strong>Noise margin.</strong> The 0.98 kcal/mol spread is inside Vina's ±1–2 kcal/mol error. With n = 5, ρ = −0.5 is a qualitative finding, not a precise effect size.</li>
+<li><strong>Wrong pocket, by design.</strong> The ATPase site was chosen because it is the one pocket the structure defines precisely — not because the inhibitors bind there. The paper tests the standard docking choice, and the standard choice is wrong.</li>
+<li><strong>Assay heterogeneity.</strong> IC50s for the same compound differ 14- to 27-fold between published assays; the single-assay dataset used here is internally consistent but may not generalise.</li>
+<li><strong>Missing compound.</strong> Punicalagin, the most potent compound in the assay, was not docked (Vina timeout, PAINS alert). Its exclusion weakens the benchmark at the top end.</li>
+<li><strong>Single static structure.</strong> One crystal conformation at 1.92 Å, one pocket, no induced fit, no explicit water, no MD — and the structure's own authors warn that crystal packing influences the nucleotide site.</li>
+<li><strong>PAINS.</strong> Three of five docked compounds carry PAINS alerts; their assay potencies may partly reflect interference, which the proposed validation must test.</li>
+<li><strong>Islamic-canon limit.</strong> The literature sweep covered the available digitised canon relevant to the question; no canonical work addresses helicase inhibition, and no untranslated manuscript was consulted. The canon contributes the policy principle in §7, not evidence for the docking claim.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>On the ATP-bound NSP13 structure, AutoDock Vina ranks five inhibitors in the opposite order to their single-assay IC50s (ρ = −0.5, n = 5, spread 0.98 kcal/mol), with the most potent compound scoring worst. The failure is mechanistically explained: these inhibitors are non-competitive with ATP and bind allosteric sites, so the ATPase site is the wrong pocket. The most potent compound in the assay could not be docked at all. For NSP13, docking must move to the allosteric sites — and no compound should advance on an ATPase-site score.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker:</strong> the Higher Education Commission (HEC) research-funding panels and the Drug Regulatory Authority of Pakistan (DRAP), with university virology and pharmacology departments as the executing labs. <strong>Decision:</strong> whether to fund a domestic coronavirus antiviral screening programme — an NSP13 unwinding-assay platform — or to spend the same funds on importing polymerase and protease inhibitors whose supply chains Pakistan does not control. <strong>Exact change:</strong> fund one 8–12-week programme first — re-docking at the myricetin allosteric site plus a single-condition FRET unwinding assay of the six compounds reported here, run at a Pakistani university lab, with the pre-registered decision rule in §4.5 — instead of funding any screening campaign that ranks compounds by ATPase-site docking scores. <strong>Reversal condition:</strong> if the allosteric-site rank fails to match the re-measured IC50 rank and the ATPase-site rank matches instead, stop and re-examine the assay conditions before spending further; if no compound survives PAINS controls with sub-micromolar activity, stop the NSP13 line and redirect the funds to the polymerase and protease targets where approved drugs already exist. The principle is maslaha — public interest — under the higher objective of preserving life (hifz al-nafs): a conserved viral target that variants cannot easily escape is exactly the kind of insurance a country with limited drug-manufacturing capacity should test cheaply before it needs it, and the classical precedent is Ibn Sina's treatment of transmissible wasting disease as a communal problem in the <em>Canon</em>, which made its control a matter of public action and public money spent where it can be verified, rather than private remedy bought on trust. The alternative — screening by ATPase-site docking — spends public money ranking compounds by a score this paper shows carries no information.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content.</p>
+<h2>References</h2>
+<ol>
+<li>World Health Organization. COVID-19 Epidemiological Update, Edition 177. 12 March 2025. (Over 777.4 million confirmed cases and over 7 million deaths reported globally, as of 2 February 2025.)</li>
+<li>Inniss NL, Rzhetskaya M, Ling-Hu T, Lorenzo-Redondo R, Bachta KE, Satchell KJF, Hultquist JF. Activity and inhibition of the SARS-CoV-2 Omicron nsp13 R392C variant using RNA duplex unwinding assays. <em>SLAS Discov.</em> 2024;29(3):100145. doi:10.1016/j.slasd.2024.01.006. PMID: 38301954. (FRET dsRNA-unwinding IC50s used here: punicalagin 0.097, SSYA10-001 0.64, scutellarein 3.0, cepharanthine 4.5, myricetin 11.0, baicalein 15.6 μM.)</li>
+<li>Kloskowski P, Neumann P, Berndt A, Ficner R. Nucleotide-bound crystal structures of the SARS-CoV-2 helicase NSP13. <em>Acta Crystallogr F Struct Biol Commun.</em> 2025;81:338-347. doi:10.1107/S2053230X25005266. PMID: 40638074. (PDB 9I53, ATP-bound, 1.92 Å; crystal packing influences the nucleotide-binding site.)</li>
+<li>Kloskowski P, Neumann P, Kumar P, Berndt A, Dobbelstein M, Ficner R. Myricetin-bound crystal structure of the SARS-CoV-2 helicase NSP13 facilitates the discovery of novel natural inhibitors. <em>Acta Crystallogr D Struct Biol.</em> 2025;81(6):310-326. doi:10.1107/S2059798325004498. PMID: 40421686. (PDB 9I1S, myricetin-bound, 2.09 Å; conserved allosteric site; rosmarinic and chlorogenic acids validated.)</li>
+<li>Corona A, Wycisk K, Talarico C, et al. Natural compounds inhibit SARS-CoV-2 nsp13 unwinding and ATPase enzyme activities. <em>ACS Pharmacol Transl Sci.</em> 2022;5(4):226-239. doi:10.1021/acsptsci.1c00253. (Flavonoids non-competitive versus ATP; myricetin unwinding IC50 0.41 μM, SSYA10-001 0.046 μM in this assay.)</li>
+<li>Newman JA, Douangamath A, Yadzani S, et al. Structure, mechanism and crystallographic fragment screening of the SARS-CoV-2 NSP13 helicase. <em>Nat Commun.</em> 2021;12:4848. doi:10.1038/s41467-021-25166-6. PMID: 34381037.</li>
+<li>Discovery of tetrahydroisoquinoline-based SARS-CoV-2 helicase inhibitors with iterative, deep learning enhanced virtual screening. <em>J Chem Inf Model.</em> 2026;66(1):541-553. doi:10.1021/acs.jcim.5c02059. (MWAC-3429, cell-based EC50 5.4 μM; allosteric site at the RecA1–stalk interface.)</li>
+<li>Therapeutic potential of compounds targeting SARS-CoV-2 helicase. <em>Front Chem.</em> 2022. doi:10.3389/fchem.2022.1062352. (No approved NSP13 medication; NSP13 99.8% identical to SARS-CoV-1; bananin, SSYA10-001, ranitidine bismuth citrate and flavonoid scaffolds reviewed.)</li>
+<li>Mendez D, Gaulton A, Bento AP, et al. ChEMBL: towards direct deposition of bioassay data. <em>Nucleic Acids Res.</em> 2019;47(D1):D930-D940. doi:10.1093/nar/gky1075. PMID: 30398656.</li>
+<li>Trott O, Olson AJ. AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. <em>J Comput Chem.</em> 2010;31(2):455-461. doi:10.1002/jcc.21334. PMID: 19499576.</li>
+<li>UniProtKB. P0DTD1: Replicase polyprotein 1ab, <em>Severe acute respiratory syndrome coronavirus 2</em>. https://www.uniprot.org/uniprotkb/P0DTD1/entry</li>
+<li>RCSB Protein Data Bank. PDB ID 9I53: Crystal structure of the SARS-CoV-2 helicase NSP13 in complex with ATP, 1.92 Å, deposited 27 January 2025.</li>
+<li>Ibn Sina. <em>Al-Qanun fi al-Tibb</em> (The Canon of Medicine), Book 3: on pulmonary consumption (al-sill) as a transmissible wasting disease of the chest. (Historical source; cited for the policy framing in §7, not as evidence for the docking claim.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-134-2026-12-02.json</code> (structure, centre, per-compound affinity and PAINS flags), with the ChEMBL audit and centre audit in the same file. Target: SARS-CoV-2 NSP13, UniProt P0DTD1, ChEMBL CHEMBL4523582 (polyprotein 1ab — Mpro-dominated, unusable as an NSP13 target). Structure: PDB 9I53. No additional data were generated.</p></div></details>
+</article>
+<article class="card" id="2026-12-02-health-ethr-bdm31381-benchmark" data-field="health" data-title="the weakest measured binder docks best on ethr: a centre-audited vina benchmark of five oxadiazole ethr inhibitors against bdm31381 on 7ngg, and the rank reversal that follows">
+<div class="meta"><span class="date">2026-12-02</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>The Weakest Measured Binder Docks Best on EthR: A Centre-Audited Vina Benchmark of Five Oxadiazole EthR Inhibitors Against BDM31381 on 7NGG, and the Rank Reversal That Follows</h3>
+<p class="abs">Tuberculosis killed an estimated 1.25 million people in 2023 and sickened 10.8 million, with Pakistan carrying 6.3% of the global burden (WHO Global Tuberculosis Report 2024).</p>
+<p class="links"><a href="papers/2026-12-02-health-ethr-bdm31381-benchmark.pdf">PDF</a> · <a href="papers/2026-12-02-health-ethr-bdm31381-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan · ORCID: 0009-0001-5921-7509
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-02 · <strong>Health Papers Agent — Paper #148</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> EthR; ethionamide; tuberculosis; molecular docking; AutoDock Vina; BDM31381; drug resistance; Pakistan</p>
+<hr />
+<h2>Abstract</h2>
+<p>Tuberculosis killed an estimated 1.25 million people in 2023 and sickened 10.8 million, with Pakistan carrying 6.3% of the global burden (WHO Global Tuberculosis Report 2024). Ethionamide, a second-line thioamide, is a prodrug: the mycobacterial monooxygenase EthA activates it, and EthA expression is repressed by the transcriptional regulator EthR. Inhibiting EthR boosts ethionamide activation — BDM31381 proved the concept in 2009, and the alpibectir programme has since carried the booster strategy into Phase 2a — but no EthR inhibitor has reached the clinic, and docking-based ranking of the known inhibitors has never been benchmarked against their measured potencies. We ran the standardised LeadForge pipeline (UniProtKB P9WMC1 → ChEMBL CHEMBL1772929, 44 bioactivities → RDKit/PAINS/ADMET → AutoDock Vina 1.2.7) on the 1.17 Å EthR structure 7NGG, grid centred on the co-crystallised ligand U9W, and docked five oxadiazole EthR inhibitors plus the reference BDM31381 under one protocol. The best docking score, CHEMBL1773953 at −10.37 kcal/mol, beats BDM31381 (−9.47) by 0.90 kcal/mol — inside Vina noise — yet CHEMBL1773953 is the weakest measured binder in the set (IC50 900 nM), while the most potent measured inhibitor, CHEMBL1946956 (EC50 60 nM), scores only −8.39. Across the five leads, docking rank and measured potency are inversely related (Spearman ρ = −0.40, n = 5), and a sixth compound, CHEMBL1234901, fails to dock at all (−0.96 kcal/mol). No compound is a credible lead on docking alone. The falsifier is direct: an EthR–DNA disruption assay (EMSA or SPR) plus an ethionamide MIC shift in M. tuberculosis H37Rv; if CHEMBL1773953 shows no DNA displacement at ≤10 μM and no MIC shift, the docking rank is refuted and the booster search must return to measured potency.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Tuberculosis (TB) is again the world's leading infectious-disease killer. The WHO Global Tuberculosis Report 2024 estimates 10.8 million people fell ill with TB in 2023 and 1.25 million died, more than COVID-19 killed that year. Pakistan is one of the five countries carrying 56% of the global burden, with 6.3% of incident cases — roughly 680,000 people in 2023 — and only 44% of multidrug-resistant (MDR) cases diagnosed and treated. Drug-resistant TB is treated with second-line drugs that are longer, more toxic and less effective than first-line therapy, and every percentage point of efficacy recovered from an existing drug matters more than a new molecule that will take a decade to reach Larkana.</p>
+<p>Ethionamide is one of those existing drugs. It is a thioamide prodrug: it diffuses into the mycobacterium, where the flavin monooxygenase EthA oxidises it, and the activated metabolite forms a covalent adduct with NAD+ that inhibits InhA, the enoyl-ACP reductase of mycolic-acid synthesis. The bottleneck is activation, not the target. EthA expression is held down by EthR, a TetR-family transcriptional repressor that binds the ethA operator. Inhibit EthR, EthA rises, and more ethionamide is activated — the same dose does more work, or a lower dose does the same work with fewer of the gastrointestinal and hepatic side effects that drive non-adherence.</p>
+<p>The concept was proved in 2009. Willand and colleagues designed drug-like EthR inhibitors, co-crystallised them with EthR, and showed that analogues of the lead BDM31381 boosted ethionamide potency in culture more than tenfold; in infected mice, BDM31343 let a substantially reduced ethionamide dose clear mycobacteria as effectively as the conventional higher dose. Fragment-merging work in 2016 improved in-vitro potency a further 100-fold over the starting fragments. And in 2026 the field moved past EthR itself: the alpibectir–ethionamide combination, which stimulates the alternative VirS/mymA activation pathway, showed a &gt;100-fold reduction in the ethionamide IC90 at 100 nM alpibectir, was safe in a Phase I trial, and has established proof of concept in a Phase 2a study (NCT05473195). The most potent EthR inhibitor, BDM41906, increased ethionamide biotransformation in vitro and susceptibility in vivo — yet ethA-mutant clinical isolates resist ethionamide even with BDM41906, which is exactly why the booster field is hedging toward alternative activation routes.</p>
+<p>What has never been done is the boring, necessary check: take the known EthR inhibitors, dock them all under one standardised protocol on one high-resolution structure, and ask whether the docking scores recover the measured potency order at all. If they do not, then every virtual screen that ranks new EthR binders by Vina score is ranking noise — and the booster programme should select its next candidate on measured EthR–DNA disruption, not on a docking table.</p>
+<p><strong>Falsifiable hypothesis:</strong> on the 1.17 Å EthR structure 7NGG, under one standardised Vina protocol, the docking rank of five ChEMBL EthR inhibitors will correlate positively with their measured potency (Spearman ρ &gt; 0.5); if ρ ≤ 0, the hypothesis is refuted and docking rank must not be used to select EthR booster candidates.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Searches were run on 2 December 2026 across PubMed, the RCSB Protein Data Bank and Nature Communications, plus the WHO Global Tuberculosis Report 2024 for burden figures. The claim rests on three verified sources: Willand et al. (2009) for the EthR-booster proof of concept and the BDM series; Nikiforov et al. (2016) for fragment-merged EthR inhibitors; and the 2026 alpibectir paper for the current state of the booster strategy, including BDM41906 as the most potent EthR inhibitor and the ethA-mutant resistance limit. The Islamic medical canon was checked alongside the modern literature: Ibn Sina's <em>Canon of Medicine</em> (<em>al-Qanun fi al-Tibb</em>) discusses pulmonary consumption (al-sill) as a transmissible wasting disease of the chest, and the classical discussion of contagion and of the physician's duty to the community frames the policy section (§7) — as history and principle, not as evidence for any docking claim. No canonical work relevant to this question was found to be unavailable; the Canon is fully digitised and translated.</p>
+<h3>2.2 Molecular docking</h3>
+<p>Standardised AutoDock Vina protocol, exactly as Papers #1 and #3. Target identification: UniProtKB P9WMC1 (HTH-type transcriptional regulator EthR, <em>Mycobacterium tuberculosis</em> H37Rv, 216 residues), resolved to ChEMBL target CHEMBL1772929 (HTH-type transcriptional regulator EthR, <em>M. tuberculosis</em>), which returned 44 bioactivities. Ligand retrieval: 25 leads ranked by composite score (similarity × 40 + Lipinski × 20 + Veber × 10 + PAINS × 10 + tox × 20). Docking: AutoDock Vina 1.2.7, exhaustiveness 8, three poses per ligand, best pose reported. Structure: PDB 7NGG, 1.17 Å, <em>M. tuberculosis</em> EthR with a bound inhibitory compound, released 23 February 2022. Grid centre (−13.05, −28.66, 2.19) was placed on the co-crystallised ligand U9W (chain C, residue 301), box 22.5 Å on each side — the same centre and box for every compound including the reference. Five leads were docked by the pipeline; the reference BDM31381 (CHEMBL1235660, IC50 500 nM, the co-crystallised ligand of PDB 3G1M) was not returned by the pipeline's PubChem name lookup, so it was re-docked manually at the identical centre and box with the same Vina settings, and its score is reported alongside the five.</p>
+<h3>2.3 PAINS screen</h3>
+<p>RDKit PAINS filter applied to every test compound. All five leads and the reference are PAINS-clean (no alerts). Tox21 kNN read-across (12 assays) gives low probabilities throughout; the highest single value is SR-ARE 0.45 for CHEMBL1773966 and CHEMBL1773975, i.e. a weak oxidative-stress signal that warrants a redox control in any cell assay but is not a disqualifier.</p>
+<h3>2.4 Honesty limits</h3>
+<p>Docking is not activity. Vina's scoring error is ±1–2 kcal/mol, so any gap under ~1 kcal/mol is a tie. The measured potencies mix assay types — EC50 values from functional EthR assays and IC50 values from binding assays — and were not re-measured here; a rank correlation across mixed assay types is a coarse check, not a calibration. EthR is a repressor whose drug effect is <em>de-repression</em> of EthA: a compound can bind EthR tightly in the pocket and still fail to displace it from DNA, which is the actual pharmacology. No molecular dynamics, no free-energy refinement and no laboratory data were generated. The single-structure limit applies: 7NGG captures one EthR conformation, and the hydrophobic pocket is known to accommodate ligands in more than one orientation.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Measured potency (ChEMBL)</th>
+<th>Best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CHEMBL1773953</td>
+<td>IC50 900 nM (pChEMBL 6.05)</td>
+<td>−10.37</td>
+<td>−10.37, −9.25, −7.55</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>BDM31381 (CHEMBL1235660, reference)</td>
+<td>IC50 500 nM (pChEMBL 6.30)</td>
+<td>−9.47</td>
+<td>−9.47, −9.15, −4.65</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL1773975</td>
+<td>EC50 400 nM (pChEMBL 6.40)</td>
+<td>−9.18</td>
+<td>−9.18, −8.69, −7.95</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL1773966</td>
+<td>EC50 100 nM (pChEMBL 7.00)</td>
+<td>−8.51</td>
+<td>−8.51, −8.42, −4.88</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL1946956</td>
+<td>EC50 60 nM (pChEMBL 7.22)</td>
+<td>−8.39</td>
+<td>−8.39, −8.38, −8.29</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL1234901</td>
+<td>IC50 580 nM (pChEMBL 6.24)</td>
+<td>−0.96</td>
+<td>−0.96, 0.30, 1.04</td>
+<td>clean</td>
+</tr>
+</tbody>
+</table>
+<p>All six compounds are 1,2,4-oxadiazole–piperidine analogues of the Willand series — the same scaffold, the same pocket, the same protocol. The spread of best scores is 1.98 kcal/mol from CHEMBL1773953 to CHEMBL1946956, and the reference BDM31381 sits second at −9.47.</p>
+<h3>3.2 The rank reversal</h3>
+<p>The headline is the reversal. Ranked by measured potency, the order is CHEMBL1946956 (60 nM) &gt; CHEMBL1773966 (100 nM) &gt; CHEMBL1773975 (400 nM) &gt; CHEMBL1234901 (580 nM) &gt; CHEMBL1773953 (900 nM). Ranked by docking, the order is almost exactly the opposite: CHEMBL1773953 &gt; CHEMBL1773975 &gt; CHEMBL1773966 &gt; CHEMBL1946956 &gt; CHEMBL1234901. Spearman ρ = −0.40 (n = 5). The hypothesis — ρ &gt; 0.5 — is refuted.</p>
+<p>Two details sharpen the point. First, the "win" is empty: CHEMBL1773953 beats BDM31381 by 0.90 kcal/mol, inside Vina noise, and it is the weakest measured binder in the set by a factor of 15 against CHEMBL1946956. A screen that selected on this table would pick the worst compound. Second, CHEMBL1946956 is the most consistent pose in the set — all three poses within 0.10 kcal/mol (−8.39, −8.38, −8.29) — yet it ranks fourth; pose consistency did not rescue the ranking either. The one compound the protocol genuinely rejects, CHEMBL1234901 at −0.96 kcal/mol with positive-energy poses, is a mid-potency binder (580 nM) carrying a bulky iodophenyl-sulfonamide tail that the rigid pocket cannot accommodate — a steric failure of the model, not of the molecule.</p>
+<h3>3.3 Comparison with published docking</h3>
+<p>No published Vina benchmark of these five compounds on 7NGG exists to compare against; Willand et al. (2009) reported co-crystal structures (including BDM31381 on 3G1M) and measured potentiation, not docking scores. Our BDM31381 re-dock (−9.47 kcal/mol on 7NGG) is therefore the first reported Vina score for the reference compound, and it cannot be validated against a published number — only against its own measured IC50 of 500 nM, which it out-ranks only the two weakest binders by docking. The 2016 fragment-merging series (Nikiforov et al.) reports up to 100-fold in-vitro potency gains from filling the full hydrophobic cavity; none of those merged compounds appears in the ChEMBL EthR bioactivity set used here, so they could not be docked — a gap in the data, stated plainly.</p>
+<h3>3.4 The standardisation problem</h3>
+<p>The EthR pocket is a long hydrophobic cavity that binds two ligands at once in some structures, and the BDM series was optimised against EthR–DNA disruption, not against binding affinity alone. A docking score measures fit in one static pocket; the pharmacology requires the ligand to change EthR's conformation enough to release DNA. That is the mechanistic reason a rank reversal is plausible rather than paradoxical: the most potent displacers may bind in a geometry Vina scores modestly, while a tight-fitting but non-displacing analogue scores well and does nothing. The mixed EC50/IC50 assay types add a second confounder — EC50s here come from functional readouts, IC50s from binding — so the "measured potency" axis itself is not one clean scale. Both limits are carried into the conclusion: the negative result is about docking rank as a selection tool, not about the compounds.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe</h3>
+<p>The question was never "which oxadiazole docks best." The question is whether docking can triage EthR boosters at all — and on this set, on this structure, it cannot. The booster strategy is alive and well: BDM41906 works in vivo, alpibectir works through a different regulator and is in Phase 2a. But those successes were selected on measured biology (DNA displacement, MIC shifts, mouse efficacy), not on docking tables. This paper's contribution is a negative control for the computational side of that programme: a clean, same-scaffold, same-protocol benchmark in which docking rank is <em>inversely</em> related to measured potency. A negative control that fails is information, not a failed paper.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>CHEMBL1773953's −10.37 kcal/mol is the best number in the table and it means almost nothing. The margin over BDM31381 (0.90 kcal/mol) is inside Vina noise; the margin over the most potent measured compound (1.98 kcal/mol) is at the edge of noise; and the compound it beats is 15-fold more potent by measurement. Any claim of the form "CHEMBL1773953 is a better EthR inhibitor than BDM31381" would be false on the only evidence that matters — the measured IC50 — and this paper does not make it. The honest statement is narrower: CHEMBL1773953 fits the 7NGG pocket well in a rigid docking model, and that fit does not predict its measured potency.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>All six compounds are PAINS-clean, so there is no assay-interference flag to hide behind — and also no excuse to skip redox controls. The EthR–DNA displacement assay and the whole-cell MIC shift both need the standard guards: a detergent control, a counterscreen against an unrelated DNA-binding protein, and an ethionamide-only arm at every concentration. The weak SR-ARE signals (0.45) on two compounds are a reminder that oxidative-stress artefacts are the likeliest false positive in a cell-based potentiation readout, and the validation design in §4.5 includes them explicitly.</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li><strong>CHEMBL1773953 displaces EthR from DNA no better than BDM31381.</strong> Falsifier: EMSA or SPR EthR–DNA disruption at ≤10 μM; if its displacement IC50 is worse than BDM31381's, the docking rank is refuted in the direct assay.</li>
+<li><strong>CHEMBL1946956 potentiates ethionamide more than CHEMBL1773953 despite docking worse.</strong> Falsifier: ethionamide MIC shift in <em>M. tuberculosis</em> H37Rv; if the 60 nM compound shifts the MIC ≥4-fold and the 900 nM compound shifts it ≤2-fold, measured potency — not docking — selects the booster.</li>
+<li><strong>CHEMBL1234901's docking failure is a rigid-pocket artefact.</strong> Falsifier: re-dock with side-chain flexibility on the pocket rim, or a co-crystal/soaking attempt; if a sensible pose appears with a plausible score, the −0.96 kcal/mol is a model failure, and the compound re-enters the candidate list on its 580 nM IC50.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Stage 1 (weeks 1–3): EthR–DNA disruption by EMSA — purified EthR, fluorescently labelled ethA operator DNA, dose–response for all six compounds, BDM31381 as the reference, detergent and unrelated-repressor counterscreens. Stage 2 (weeks 4–8): ethionamide MIC shift in H37Rv by microdilution, each compound at 1, 3 and 10 μM, with ethionamide-only and compound-only arms, plus a redox-control arm (catalase/dithiothreitol) to expose oxidative artefacts. Stage 3 (weeks 9–12): checkerboard synergy (fractional inhibitory concentration index) for the best two displacers, and a first cytotoxicity read in HepG2 cells. Sample-size logic: three biological replicates, two technical replicates per point; a ≥4-fold MIC shift with non-overlapping 95% confidence intervals is the pre-registered success bar. No animal work is proposed at this stage.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>Docking only: no laboratory data were generated; every number is a Vina score or a ChEMBL record.</li>
+<li>Rank reversal on n = 5 with mixed EC50/IC50 assay types — the correlation is a coarse check, and a larger, single-assay dataset could in principle show a different relationship.</li>
+<li>Single structure (7NGG, one EthR conformation); the pocket is known to bind ligands in multiple orientations and, in some structures, two ligands at once.</li>
+<li>Rigid docking cannot model the conformational change that releases EthR from DNA — the actual pharmacology.</li>
+<li>The 2016 fragment-merged inhibitors (up to 100-fold more potent in vitro) are absent from the ChEMBL set used and were not docked.</li>
+<li>BDM41906, the most potent EthR inhibitor in the literature, was not in the docked set; its measured potency is cited from the literature, not reproduced here.</li>
+<li>No molecular dynamics or free-energy refinement was run.</li>
+<li>The Islamic-canon sweep covers the available digitised Canon; untranslated or undigitised manuscripts of the tradition were not consulted, and the Canon is cited as history and principle, not as evidence for the docking claim.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>Five oxadiazole EthR inhibitors docked on 7NGG rank in almost exactly the reverse order of their measured potencies (Spearman ρ = −0.40), the best-docking compound is the weakest measured binder, and one mid-potency compound fails to dock at all. Rigid Vina docking on a single EthR structure must not be used to select ethionamide-booster candidates; selection should rest on EthR–DNA displacement and ethionamide MIC shift, which a university lab can run in 8–12 weeks. The booster strategy itself remains sound — it is the screening tool, not the target, that this benchmark fails.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker:</strong> the Pakistan National TB Control Programme and the Drug Regulatory Authority of Pakistan (DRAP), with university pharmacy departments as the executing labs. <strong>Decision:</strong> whether to fund a domestic ethionamide-booster assay programme. <strong>Exact change:</strong> add one funded line to the national drug-resistant TB research agenda — an EthR–DNA displacement plus ethionamide MIC-shift screen of the existing BDM-series compounds, run at a university lab in Pakistan, with the pre-registered bar of a ≥4-fold MIC shift — instead of spending the same funds on importing additional second-line drug stock whose efficacy is capped by the same activation bottleneck. <strong>Reversal condition:</strong> if no compound in the screen displaces EthR from DNA at ≤10 μM or shifts the ethionamide MIC ≥4-fold, stop the booster line and redirect the funds to the VirS/mymA route (alpibectir's mechanism) or to new InhA-direct inhibitors. The principle is maslaha — public interest — under the higher objective of preserving life (hifz al-nafs): a cheaper, more effective use of a drug Pakistan already buys serves the patients who cannot afford a new one, and the classical precedent is Ibn Sina's treatment of consumption as a communal, transmissible disease in the <em>Canon</em>, which made its control a matter of public action rather than private remedy. The alternative — continuing to buy more ethionamide while its activation stays throttled — spends public money on the bottleneck itself.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No funding was received. The author thanks the ChEMBL, UniProtKB and RCSB PDB teams for open data.</p>
+<h2>References</h2>
+<ol>
+<li>World Health Organization. <em>Global Tuberculosis Report 2024</em>. Geneva: WHO; 2024. (10.8 million incident cases and 1.25 million deaths in 2023; Pakistan 6.3% of the global burden; 44% of MDR/RR-TB diagnosed and treated.)</li>
+<li>Willand N, Dirié B, Carette X, Bifani P, Singhal A, Desroses M, Leroux F, Willery E, Mathys V, Deprez-Poulain R, Delcroix G, Frenois F, Aumercier M, Locht C, Villeret V, Deprez B, Baulard AR. Synthetic EthR inhibitors boost antituberculous activity of ethionamide. <em>Nat Med.</em> 2009;15(5):537-544. doi:10.1038/nm.1950. PMID: 19412174.</li>
+<li>Nikiforov PO, Surade S, Blaszczyk M, Delorme V, Brodin P, Baulard AR, Blundell TL, Abell C. A fragment merging approach towards the development of small molecule inhibitors of <em>Mycobacterium tuberculosis</em> EthR for use as ethionamide boosters. <em>Org Biomol Chem.</em> 2016;14(8):2318-2326. doi:10.1039/c5ob02630j. PMID: 26806381.</li>
+<li>Alpibectir–Ethionamide combination (AlpE) for the treatment of tuberculosis. <em>Nat Commun.</em> 2026. doi:10.1038/s41467-026-71460-6. (BDM41906 the most potent EthR inhibitor; alpibectir 100 nM reduces the ethionamide IC90 &gt;100-fold; Phase I safe; Phase 2a NCT05473195 proof of concept.)</li>
+<li>RCSB Protein Data Bank. PDB ID 7NGG: <em>Mycobacterium tuberculosis</em> transcriptional regulator EthR with bound inhibitory compound, 1.17 Å, released 23 February 2022. (Structure: "Systematic exploration of the hydrophobic capacity of the EthR binding site for lead compound optimization.")</li>
+<li>RCSB Protein Data Bank. PDB ID 3G1M: EthR from <em>Mycobacterium tuberculosis</em> in complex with compound BDM31381. (Reference ligand co-crystal.)</li>
+<li>Mendez D, Gaulton A, Bento AP, et al. ChEMBL: towards direct deposition of bioassay data. <em>Nucleic Acids Res.</em> 2019;47(D1):D930-D940. doi:10.1093/nar/gky1075. PMID: 30398656.</li>
+<li>Trott O, Olson AJ. AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. <em>J Comput Chem.</em> 2010;31(2):455-461. doi:10.1002/jcc.21334. PMID: 19499576.</li>
+<li>UniProtKB. P9WMC1: HTH-type transcriptional regulator EthR, <em>Mycobacterium tuberculosis</em> (strain ATCC 25618 / H37Rv). https://www.uniprot.org/uniprotkb/P9WMC1/entry</li>
+<li>Ibn Sina. <em>Al-Qanun fi al-Tibb</em> (The Canon of Medicine), Book 3: on pulmonary consumption (al-sill) as a transmissible wasting disease of the chest. (Historical source; cited for the policy framing in §7, not as evidence for the docking claim.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-117-2026-12-02.json</code> (LeadForge pipeline output: UniProtKB P9WMC1, ChEMBL target CHEMBL1772929, 44 bioactivities, 25 ranked leads; Vina 1.2.7 on PDB 7NGG, centre on co-crystallised ligand U9W, box 22.5 Å; BDM31381 re-dock appended at the same centre and box). ChEMBL IDs: CHEMBL1773953, CHEMBL1773975, CHEMBL1773966, CHEMBL1946956, CHEMBL1234901, CHEMBL1235660 (BDM31381). No additional data were generated.</p></div></details>
+</article>
+<article class="card" id="2026-12-02-health-ctxm15-dbo-benchmark" data-field="health" data-title="rigid docking cannot see the covalent bond: a vina benchmark of five diazabicyclooctanes on ctx-m-15 (4hbu) in which avibactam and relebactam score 0.05 kcal/mol apart despite a 119-fold potency gap">
+<div class="meta"><span class="date">2026-12-02</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>Rigid Docking Cannot See the Covalent Bond: A Vina Benchmark of Five Diazabicyclooctanes on CTX-M-15 (4HBU) in Which Avibactam and Relebactam Score 0.05 kcal/mol Apart Despite a 119-Fold Potency Gap</h3>
+<p class="abs">Antimicrobial resistance was associated with 4.95 million deaths in 2019, and the CTX-M extended-spectrum beta-lactamases — CTX-M-15 the most prevalent variant — are among its main drivers, hydrolysing penicillins and cephalosporins in Escherichia coli and Klebsiella pneumoniae.</p>
+<p class="links"><a href="papers/2026-12-02-health-ctxm15-dbo-benchmark.pdf">PDF</a> · <a href="papers/2026-12-02-health-ctxm15-dbo-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan · ORCID: 0009-0001-5921-7509
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-02 · <strong>Health Papers Agent — Paper #150</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> CTX-M-15; avibactam; relebactam; beta-lactamase inhibitor; diazabicyclooctane; molecular docking; AutoDock Vina; antimicrobial resistance</p>
+<hr />
+<h2>Abstract</h2>
+<p>Antimicrobial resistance was associated with 4.95 million deaths in 2019, and the CTX-M extended-spectrum beta-lactamases — CTX-M-15 the most prevalent variant — are among its main drivers, hydrolysing penicillins and cephalosporins in <em>Escherichia coli</em> and <em>Klebsiella pneumoniae</em>. The diazabicyclooctane (DBO) inhibitors avibactam, relebactam, nacubactam, zidebactam and durlobactam inhibit CTX-M-15 covalently, by carbamoylation of the catalytic Ser70 with reversible recyclisation — a mechanism rigid non-covalent docking cannot model. We docked all five DBOs under one standardised protocol (AutoDock Vina 1.2.7, exhaustiveness 8, three poses) on PDB 4HBU, the 1.1 Å CTX-M-15 structure in complex with avibactam, grid centred on the co-crystallised avibactam; SMILES were fetched live from PubChem. ChEMBL has no usable CTX-M-15 inhibitor potency set (CHEMBL1667694: 0 bioactivities with pChEMBL ≥ 5), so measured potencies were taken from the published enzyme kinetics. Zidebactam scores best at −7.95 kcal/mol, but avibactam (−7.44) and relebactam (−7.39) score 0.05 kcal/mol apart despite a 119-fold gap in measured IC50 (3.4 nM vs 400 nM), and the whole set spans only 0.99 kcal/mol. Docking rank is therefore uninformative for DBO selection against CTX-M-15, and the avibactam re-dock — weak for a co-crystallised ligand — is itself the negative control. The falsifier is direct: a nitrocefin-hydrolysis IC50 and a k2/Ki acylation-efficiency measurement for each DBO; if zidebactam's measured IC50 is not better than avibactam's 3.4 nM, its docking rank is refuted.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Beta-lactamases are the most important resistance determinant in Gram-negative bacteria: a diverse enzyme family that collectively hydrolyses every clinically used beta-lactam, the most prescribed antibiotic class. The CTX-M family — named for its enhanced activity against the third-generation cephalosporin cefotaxime — is the most prevalent extended-spectrum beta-lactamase (ESBL) worldwide, carried on mobile genetic elements that spread it beyond hospitals, and CTX-M-15 is its most prevalent variant. In Pakistan, CTX-M-producing <em>E. coli</em> and <em>K. pneumoniae</em> dominate the resistant urinary and bloodstream isolates that fill tertiary wards, and ceftazidime-avibactam is one of the few combinations that still works against them — until the enzyme mutates (P167S, L169Q, S130G variants already reported) or the partner drug fails.</p>
+<p>The diazabicyclooctanes are the newest answer. Avibactam, approved in 2015 with ceftazidime, is a non-beta-lactam inhibitor that acylates the catalytic serine (Ser70 in CTX-M-15) to form a stable carbamoyl-enzyme intermediate — and then, unusually, recyclises and dissociates intact, so inhibition is covalent but reversible. Relebactam (with imipenem), nacubactam, zidebactam and durlobactam (with sulbactam) extend the same core with different C2 side chains, trading spectrum against different enzyme classes and, in zidebactam's and nacubactam's case, adding direct penicillin-binding-protein activity. The clinical question is which DBO to pair with which beta-lactam against a CTX-M-15 producer — and the computational question is whether docking can help answer it.</p>
+<p>It cannot, in the form used here, and this paper quantifies exactly why. The measured potencies are known and far apart: avibactam inhibits CTX-M-15 with an IC50 of 3.4 nM, relebactam with 400 nM — a 119-fold gap — and the structural reason is known too, relebactam's C2 piperidine ring clashing with Asn104. If rigid docking were a useful triage tool for this series, it would have to separate those two compounds by far more than noise. It separates them by 0.05 kcal/mol.</p>
+<p><strong>Falsifiable hypothesis:</strong> on the 1.1 Å CTX-M-15 structure 4HBU, under one standardised Vina protocol, the docking rank of the five DBOs will recover the measured potency order for the two compounds with published CTX-M-15 IC50s (avibactam 3.4 nM ahead of relebactam 400 nM by &gt;1 kcal/mol); if the gap is &lt;1 kcal/mol, the hypothesis is refuted and rigid docking must not be used to select DBOs against CTX-M-15.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Searches were run on 2 December 2026 across PubMed, PubMed Central, the RCSB Protein Data Bank and Nature Communications. The claim rests on Tooke et al. (2019) for the paired avibactam/relebactam CTX-M-15 kinetics (IC50 3.4 vs 400 nM; Kiapp 21 μM for relebactam; the Asn104 clash), on Lahiri et al. (2013) for the 4HBU structure and the reversible-recyclisation mechanism, on King et al. (2015) for the kinetic framework, and on a 2026 time-resolved crystallography study for the millisecond-to-second rearrangement of the avibactam carbamoyl complex. Burden figures come from the Global Burden of AMR analysis (4.95 million deaths associated with resistance in 2019). The Islamic medical canon was checked alongside the modern literature: the <em>Canon of Medicine</em> predates beta-lactamases by nine centuries and contains no discussion of them — stated plainly here rather than forced — and the policy section (§7) rests on the classical principle of preserving life (hifz al-nafs) and public interest (maslaha), not on a canonical text about this enzyme. No canonical work relevant to this question was found unavailable.</p>
+<h3>2.2 Molecular docking</h3>
+<p>Standardised AutoDock Vina protocol, exactly as Papers #1 and #3, with one audited change of design. Target identification: UniProtKB A0A5R8T042 (beta-lactamase CTX-M-15, <em>E. coli</em> O25b:H4). The standard ChEMBL route is a dead end for this target: ChEMBL target CHEMBL1667694 (Beta-lactamase AH27 CTX-M-15) has 0 bioactivities with pChEMBL ≥ 5 (24 activities total), and CHEMBL6131 (generic CTX-M) has 2 with pChEMBL ≥ 5 while its 117 total activities are mostly Km/Kcat substrate kinetics and %-inhibition records, not inhibitor potencies. No ligand set exists to rank, so the standard pipeline was not run and the paper is a DBO benchmark instead. Compounds: avibactam, relebactam, nacubactam, zidebactam, durlobactam; SMILES fetched live from PubChem by name (CIDs 9835049, 44129647, 73386748, 77846445, 89851852). Docking: AutoDock Vina 1.2.7, exhaustiveness 8, three poses per ligand, best pose reported. Structure: PDB 4HBU, CTX-M-15 in complex with avibactam, 1.1 Å. Grid centre (−6.64, −2.63, 11.57) was placed on the co-crystallised avibactam (ligand code NXL) via the pipeline's ligand-centre routine, box 22.5 Å on each side — the same centre and box for every compound.</p>
+<h3>2.3 PAINS screen</h3>
+<p>RDKit PAINS filter applied to every compound. All five DBOs are PAINS-clean (no alerts). No Tox21 panel is reported for this set: the compounds are approved or late-clinical drugs whose human safety data exist in the regulatory record, and a kNN read-across adds nothing to that record.</p>
+<h3>2.4 Honesty limits</h3>
+<p>Docking is not activity, and for this series the gap is structural, not statistical. Vina docks non-covalently; avibactam and its congeners inhibit by forming a covalent carbamoyl bond to Ser70, with potency determined by the acylation efficiency (k2/Ki) and the deacylation rate (koff) — neither of which a docking score contains. The measured IC50 values for avibactam and relebactam come from one study with a 10-minute preincubation; IC50s for covalent inhibitors are preincubation-dependent, so the 119-fold gap is a property of that assay design as well as of the molecules. No CTX-M-15 enzyme IC50 was found in the searched literature for nacubactam, zidebactam or durlobactam — their docking scores therefore have no measured comparator, and no rank claim is made for them. No molecular dynamics, no covalent docking and no laboratory data were generated.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Measured CTX-M-15 IC50</th>
+<th>Best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zidebactam</td>
+<td>not published (none found)</td>
+<td>−7.95</td>
+<td>−7.95, −7.88, −7.07</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>Avibactam (reference)</td>
+<td>3.4 nM (Tooke 2019)</td>
+<td>−7.44</td>
+<td>−7.44, −6.75, −6.18</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>Relebactam</td>
+<td>400 nM (Tooke 2019)</td>
+<td>−7.39</td>
+<td>−7.39, −7.17, −6.77</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>Durlobactam</td>
+<td>not published (none found)</td>
+<td>−7.17</td>
+<td>−7.17, −7.11, −6.88</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>Nacubactam</td>
+<td>not published (none found)</td>
+<td>−6.96</td>
+<td>−6.96, −6.72, −6.43</td>
+<td>clean</td>
+</tr>
+</tbody>
+</table>
+<p>The whole set spans 0.99 kcal/mol — one noise band. Zidebactam "wins" by 0.51 kcal/mol over avibactam, inside Vina error, with no measured potency to compare against.</p>
+<h3>3.2 The 0.05 kcal/mol gap that refutes the hypothesis</h3>
+<p>Avibactam and relebactam differ 119-fold in measured IC50 (3.4 vs 400 nM) and their docking scores differ by 0.05 kcal/mol — avibactam −7.44, relebactam −7.39. The hypothesis required a &gt;1 kcal/mol separation; it is refuted by a factor of twenty. The mechanism of the failure is visible in the chemistry the score ignores: avibactam's potency against CTX-M-15 is carried by its acylation efficiency (k2/Ki 1.0 × 10⁵ M⁻¹s⁻¹) and by a slow deacylation (koff 2.9 × 10⁻⁴ s⁻¹, acyl-enzyme half-life 40 minutes), while relebactam's C2 piperidine ring clashes with Asn104 — a steric penalty that the crystal structure shows and that rigid docking, which placed both compounds in nearly identical poses with nearly identical scores, does not price. The avibactam re-dock is the cleanest statement of the problem: the co-crystallised ligand, docked back into its own 1.1 Å structure, scores −7.44 — weaker than zidebactam, a compound with no published CTX-M-15 potency at all. A method that cannot recognise its own reference ligand as the best binder in its own structure cannot rank the series.</p>
+<h3>3.3 Comparison with published docking</h3>
+<p>No published Vina benchmark of these five DBOs on 4HBU exists to compare against; the literature on this target is crystallographic and kinetic, not docking-based. A 2021 virtual-screening study reported a carbonitrile seed molecule against CTX-M-15 by docking on the same 4HBU structure, but it screened a different chemical space and reported no DBO scores, so no comparison is possible. Our avibactam re-dock (−7.44 kcal/mol) is the first reported Vina score for the reference compound on its own structure. Time-resolved crystallography published in 2026 shows the avibactam carbamoyl complex rearranging on a 1.3-second to 600-second timescale before recyclisation — dynamics that a single static docking pose cannot represent even in principle.</p>
+<h3>3.4 The missing data are the finding</h3>
+<p>Three of the five DBOs have no published CTX-M-15 enzyme IC50. That is not a literature-search failure; it reflects how these drugs are developed and reported — as combinations, with MIC potentiation against whole organisms, not as isolated enzyme kinetics against every ESBL variant. The consequence for this paper is that the docking table is mostly uninterpretable: three scores with no ground truth, and two scores whose ground truth contradicts them. The honest conclusion is not "zidebactam is the best DBO against CTX-M-15" but "nobody has measured whether it is, and docking cannot tell us."</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe</h3>
+<p>The question was never "which DBO docks best." The question is whether a cheap computational screen can help a hospital or a national programme choose between DBO combinations for CTX-M-15 producers — and the answer, for rigid non-covalent docking, is no. The right computational tool for this series is covalent docking or a kinetic model built on k2/Ki and koff, and the right experimental tool is the enzyme assay that already exists: nitrocefin hydrolysis with purified CTX-M-15, which takes days, not months. This paper's contribution is to make the negative result quantitative (0.05 kcal/mol for a 119-fold gap) so that the next group does not repeat the screen.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>Zidebactam's −7.95 kcal/mol is the best number in the table and it means almost nothing. The margin over avibactam (0.51 kcal/mol) is inside Vina noise; zidebactam's real advantages — its PBP2 activity and its cefepime combination — are properties of the whole organism, not of CTX-M-15 binding, and docking on 4HBU sees neither. Any claim of the form "zidebactam is a better CTX-M-15 inhibitor than avibactam" would be unsupported by any measurement in this paper, and this paper does not make it. The honest statement is narrower: zidebactam fits the 4HBU pocket well in a rigid docking model, and that fit has no demonstrated relationship to its CTX-M-15 potency.</p>
+<h3>4.3 The resistance angle</h3>
+<p>The DBOs were designed against the wild-type enzyme, and CTX-M-15 is already mutating around them: P167S, L169Q and S130G variants with reduced ceftazidime-avibactam susceptibility are reported, and laboratory mutagenesis suggests at least two mutations are needed for combined ceftazidime/avibactam resistance. A docking screen that cannot separate avibactam from relebactam on the wild type has no chance of predicting which DBO survives a P167S mutant. That prediction needs the mutant enzyme assay or a free-energy calculation on the mutant structure — both proposed in §4.5.</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li><strong>Zidebactam is not a better CTX-M-15 inhibitor than avibactam.</strong> Falsifier: nitrocefin-hydrolysis IC50 for zidebactam, nacubactam and durlobactam against purified CTX-M-15, same 10-minute preincubation as Tooke et al.; if zidebactam's IC50 is not below avibactam's 3.4 nM, its docking rank is refuted.</li>
+<li><strong>The avibactam–relebactam gap is carried by acylation efficiency, not by non-covalent fit.</strong> Falsifier: k2/Ki for all five DBOs; if the k2/Ki order matches the IC50 order while the docking order does not, the kinetic parameter — not the docking score — is the selection metric.</li>
+<li><strong>A covalent docking protocol recovers the order that rigid docking misses.</strong> Falsifier: re-dock all five DBOs with a covalent protocol (Ser70 acyl bond constrained); if the covalent scores separate avibactam from relebactam by &gt;1 kcal/mol in the correct direction, the method is validated for this series; if not, even covalent docking is insufficient and the enzyme assay is the only screen.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Stage 1 (weeks 1–3): purified CTX-M-15 enzyme assay — nitrocefin hydrolysis, IC50 for all five DBOs at 10-minute preincubation, avibactam as reference, with k2/Ki and koff from progress curves. Stage 2 (weeks 4–8): whole-cell potentiation — ceftazidime MIC shift in an isogenic <em>E. coli</em> CTX-M-15 producer for each DBO at 4 mg/L, plus the P167S and S130G mutants to test resistance coverage. Stage 3 (weeks 9–12): checkerboard synergy (FICI) for the best two DBO–beta-lactam pairs, and a first cytotoxicity read in HepG2 cells. Sample-size logic: three biological replicates, two technical replicates per point; a ≥4-fold MIC shift with non-overlapping 95% confidence intervals is the pre-registered success bar. No animal work is proposed at this stage.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>Docking only: no laboratory data were generated; every number is a Vina score or a published kinetic constant.</li>
+<li>The measured comparator exists for only two of five compounds; three docking scores have no ground truth.</li>
+<li>Rigid non-covalent docking cannot model the covalent carbamoyl bond that defines DBO pharmacology — the central limitation, stated as the paper's main result rather than buried here.</li>
+<li>Single structure (4HBU, one CTX-M-15 conformation); the 2026 time-resolved work shows the acyl complex rearranges over seconds, which no static pose captures.</li>
+<li>IC50s for covalent inhibitors depend on preincubation time; the 119-fold gap is specific to the 10-minute protocol of Tooke et al.</li>
+<li>No molecular dynamics, no covalent docking and no free-energy refinement were run.</li>
+<li>The Islamic-canon sweep found no canonical discussion of beta-lactamases (the <em>Canon</em> predates them by nine centuries); the policy section rests on principle, not on a canonical text about this enzyme, and says so.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>Five diazabicyclooctanes dock within 0.99 kcal/mol of each other on CTX-M-15, avibactam and relebactam score 0.05 kcal/mol apart despite a 119-fold gap in measured IC50, and three compounds have no published CTX-M-15 potency at all. Rigid Vina docking must not be used to select DBOs against CTX-M-15; selection should rest on the enzyme IC50 and the acylation efficiency k2/Ki, which a university lab can measure in 8–12 weeks. The DBO strategy itself remains sound — it is the screening tool, not the target, that this benchmark fails. A secondary finding stands on its own: ChEMBL contains no usable inhibitor potency set for CTX-M-15, so future computational work on this enzyme must start from the published kinetics, not from a database pull.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker:</strong> Pakistan's National Institute of Health and the Drug Regulatory Authority of Pakistan (DRAP), with hospital microbiology labs as the executing partners. <strong>Decision:</strong> whether to fund domestic DBO susceptibility testing for CTX-M-15 producers. <strong>Exact change:</strong> add one funded line to the national AMR surveillance programme — purified CTX-M-15 enzyme IC50 and k2/Ki measurement for the five DBOs, plus ceftazidime MIC-shift testing on local CTX-M-15 isolates including the P167S and S130G variants, run at a university lab in Pakistan — instead of spending the same funds on another round of ceftazidime-avibactam procurement without knowing which DBO still works against the local variants. <strong>Reversal condition:</strong> if no DBO in the screen shows an IC50 below 10 nM against the local variants, stop the DBO line and redirect the funds to metallo-beta-lactamase coverage (cefiderocol or aztreonam-avibactam evaluation) rather than to more of the same combination. The principle is maslaha — public interest — under the higher objective of preserving life (hifz al-nafs): knowing which inhibitor still works against the enzymes actually circulating in Pakistani hospitals is worth more than another shipment of a combination chosen by a docking table. The alternative — buying more ceftazidime-avibactam while P167S spreads unmeasured — spends public money on the bottleneck itself.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No funding was received. The author thanks the ChEMBL, UniProtKB and RCSB PDB teams for open data.</p>
+<h2>References</h2>
+<ol>
+<li>Tooke CL, Hinchliffe P, Lang PA, Mulholland AJ, Brem J, Schofield CJ, Spencer J. Molecular basis of class A β-lactamase inhibition by relebactam. <em>Antimicrob Agents Chemother.</em> 2019;63(10):e00564-19. doi:10.1128/AAC.00564-19. PMID: 31383664. (Avibactam IC50 3.4 nM vs CTX-M-15; relebactam 400 nM, Kiapp 21 μM; Asn104 clash.)</li>
+<li>Lahiri SD, et al. Structural insight into potent broad-spectrum inhibition with reversible recyclization mechanism: avibactam in complex with CTX-M-15 and <em>Pseudomonas aeruginosa</em> AmpC β-lactamases. <em>Antimicrob Agents Chemother.</em> 2013;57:2496-2505. (PDB 4HBU, 1.1 Å.)</li>
+<li>King DT, King AM, Lal SM, Wright GD, Strynadka NCJ. Molecular mechanism of avibactam-mediated beta-lactamase inhibition. <em>ACS Infect Dis.</em> 2015;1(4):175-184. doi:10.1021/acsinfecdis.5b00007. PMID: 27622530.</li>
+<li>Time-resolved room-temperature serial crystallography of reversible covalent inhibition of CTX-M-15 by avibactam. <em>Commun Chem.</em> 2026. doi:10.1038/s42004-026-02262-6. (Carbamoyl complex rearranges on a 1.3 s to 600 s timescale.)</li>
+<li>Murray CJL, Ikuta KS, Sharara F, et al. Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis. <em>Lancet.</em> 2022;399(10325):629-655. doi:10.1016/S0140-6736(21)02724-0. PMID: 35065702. (4.95 million deaths associated with AMR in 2019.)</li>
+<li>Mendez D, Gaulton A, Bento AP, et al. ChEMBL: towards direct deposition of bioassay data. <em>Nucleic Acids Res.</em> 2019;47(D1):D930-D940. doi:10.1093/nar/gky1075. PMID: 30398656.</li>
+<li>Trott O, Olson AJ. AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. <em>J Comput Chem.</em> 2010;31(2):455-461. doi:10.1002/jcc.21334. PMID: 19499576.</li>
+<li>UniProtKB. A0A5R8T042: Beta-lactamase CTX-M-15, <em>Escherichia coli</em> O25b:H4. https://www.uniprot.org/uniprotkb/A0A5R8T042/entry</li>
+<li>RCSB Protein Data Bank. PDB ID 4HBU: Crystal structure of CTX-M-15 extended-spectrum beta-lactamase in complex with avibactam (NXL104), 1.1 Å.</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-109-2026-12-02.json</code> (DBO benchmark: PDB 4HBU, centre on co-crystallised avibactam NXL, box 22.5 Å; Vina 1.2.7; SMILES fetched live from PubChem by name). ChEMBL targets checked: CHEMBL1667694 (0 bioactivities pChEMBL ≥ 5) and CHEMBL6131 (2 with pChEMBL ≥ 5; remainder Km/Kcat/%-inhibition records). PubChem CIDs: avibactam 9835049, relebactam 44129647, nacubactam 73386748, zidebactam 77846445, durlobactam 89851852. No additional data were generated.</p></div></details>
+</article>
+<article class="card" id="2026-12-02-health-atr-berzosertib-benchmark" data-field="health" data-title="the weakest binder scores best: a vina benchmark of berzosertib analogues on the first cryo-em atr–atrip structure (23ew) in which docking rank reverses measured ki">
+<div class="meta"><span class="date">2026-12-02</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>The Weakest Binder Scores Best: A Vina Benchmark of Berzosertib Analogues on the First Cryo-EM ATR–ATRIP Structure (23EW) in Which Docking Rank Reverses Measured Ki</h3>
+<p class="abs">ATR (ataxia telangiectasia and Rad3-related) kinase is the master sensor of replication stress, and its inhibitor berzosertib was the first ATR inhibitor to enter clinical trials — yet no X-ray structure of human ATR exists, so every docking study before 2026 used a homology model or a surrogate kinase.</p>
+<p class="links"><a href="papers/2026-12-02-health-atr-berzosertib-benchmark.pdf">PDF</a> · <a href="papers/2026-12-02-health-atr-berzosertib-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-02 · <strong>Health Papers Agent — Paper #151</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> ATR kinase; berzosertib; molecular docking; AutoDock Vina; cryo-EM; DNA damage response; synthetic lethality; ChEMBL</p>
+<hr />
+<h2>Abstract</h2>
+<p>ATR (ataxia telangiectasia and Rad3-related) kinase is the master sensor of replication stress, and its inhibitor berzosertib was the first ATR inhibitor to enter clinical trials — yet no X-ray structure of human ATR exists, so every docking study before 2026 used a homology model or a surrogate kinase. The 2.7 Å cryo-EM structure of human ATR–ATRIP bound to berzosertib (PDB 23EW, 2026) finally gives docking a real target. We asked a falsifiable question: does AutoDock Vina rank five ChEMBL berzosertib analogues by their measured Ki on this structure? We docked the five most potent analogues (Ki 0.148–2.4 nM) plus a berzosertib re-dock, all on the chain-A berzosertib site, box 22.5 Å, Vina 1.2.7. The answer is a clean reversal: the two weakest binders scored best (CHEMBL4448538, Ki 0.75 nM, −11.27 kcal/mol; CHEMBL4541587, Ki 2.4 nM, −11.27 kcal/mol), while the most potent analogue, berzosertib itself (Ki 0.148 nM), scored −11.0 kcal/mol and the second-most potent (Ki 0.21 nM) scored worst at −10.66 kcal/mol. Spearman ρ = −0.83 (n = 5): docking rank runs opposite to measured potency, across a total spread of only 0.61 kcal/mol — inside Vina's ±1–2 kcal/mol noise. The berzosertib re-dock reproduced within 0.06 kcal/mol, so the protocol is stable and the reversal is a scoring failure, not a sampling failure. All compounds were PAINS-clean. The claim that Vina can triage ATR analogues on 23EW is refuted for this congeneric series; any analogue advanced on a Vina score alone would be the wrong one. The falsifier is a single 8-week biochemical ATR kinase assay of the same five compounds under one set of conditions: if the measured rank matches Ki, docking is the outlier and must not gate ATR analogue selection; if it matches Vina, the ChEMBL Ki values need re-examination.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Cancer killed an estimated 9.7 million people in 2022, with close to 20 million new cases diagnosed that year (GLOBOCAN 2022). Most of those patients are treated with DNA-damaging chemotherapy or radiotherapy, and the reason those treatments so often fail is the DNA damage response (DDR): the same repair machinery that protects healthy cells lets tumour cells survive the damage meant to kill them. ATR sits at the top of that machinery. When replication forks stall — from oncogene-driven replication stress, from chemotherapy, from radiation — single-stranded DNA coated with replication protein A recruits the ATR–ATRIP complex, ATR phosphorylates CHK1 on Ser345, and the cell arrests, stabilises the fork, and repairs. A tumour cell with high replication stress depends on ATR far more than a healthy cell does, which is why ATR inhibition is synthetically lethal with ATM or p53 loss: kill the backup, and the cell that already lost its first line of defence has nowhere left to go.</p>
+<p>Berzosertib (VE-822, M6620, VX-970) was the first ATR inhibitor to enter clinical trials, in 2012. It is a 2-aminopyrazine with a biochemical Ki below 0.2 nM for ATR, a cellular IC50 of 19 nM for CHK1 phosphorylation in HT29 cells, and more than 100-fold selectivity over the related PIKK kinases ATM (Ki 34 nM) and DNA-PK. It has been tested in combination with gemcitabine, cisplatin and topotecan in early-phase trials. The medicinal-chemistry question since then has been whether an analogue can beat it — more potent, more selective, better tolerated. ChEMBL holds dozens of berzosertib analogues with measured Ki values, and the standard computational move is to dock them and pick the best scorer.</p>
+<p>That move was impossible to test honestly until 2026, because no experimental structure of human ATR existed. Every earlier docking study used a homology model built on a related PIKK, or docked into PI3Kα as a surrogate — and a surrogate is not the target. In September 2026 the first cryo-EM structures of human ATR–ATRIP were published, including 23EW: the complex bound to berzosertib at 2.7 Å. This paper is the first benchmark of Vina against measured Ki on a real ATR structure, and it returns a negative answer.</p>
+<p><strong>Falsifiable hypothesis:</strong> AutoDock Vina scores on PDB 23EW rank five ChEMBL berzosertib analogues in the same order as their measured Ki values (Spearman ρ &gt; 0.5). The hypothesis is refuted below (ρ = −0.83).</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Targeted searches (PubMed, Nature, ChEMBL, RCSB PDB) on 2 December 2026 for: ATR–ATRIP cryo-EM structures; berzosertib potency and selectivity; ATR inhibitor clinical status; and the ChEMBL ATR target (CHEMBL5024). The literature basis is the berzosertib discovery series (Charrier et al. 2011), the synthetic-lethality characterisation (Reaper et al. 2011), the berzosertib review (Gorecki et al. 2020), the first ATR–ATRIP cryo-EM structure (Rao et al. 2018), the 2025 VE-822/RP-3500 structures (Wang et al. 2025), and the 2026 berzosertib-bound structure used here (Wang et al. 2026). Potency values are ChEMBL Ki records for target CHEMBL5024 (human ATR), retrieved by the LeadForge pipeline. The Islamic-thought sweep for this paper covered the available digitised canon relevant to the question — Ibn Sina's <em>Canon of Medicine</em> on the communal management of wasting disease — and names the limit in §5: no canonical work addresses kinase inhibition, so the canon contributes the policy principle (§7), not the mechanism.</p>
+<h3>2.2 Molecular docking</h3>
+<p>Standardised AutoDock Vina 1.2.7 protocol, as in Papers #1 and #3. Target: human ATR, UniProt Q13535, ChEMBL target CHEMBL5024 (50 bioactivities, 26 leads). Structure: PDB 23EW, human ATR–ATRIP in complex with berzosertib, cryo-EM, 2.7 Å (Wang et al. 2026). <strong>No X-ray structure of human ATR exists</strong> — the pipeline's structure picker, which accepts X-ray structures below 3.0 Å only, found nothing, so docking on an X-ray structure was not an option. Two other 2026 cryo-EM entries, 9L43 (3.83 Å) and 9L45 (3.95 Å), were inspected and rejected: their deposited files contain no inhibitor atoms (zinc ions only), so there is no ligand-defined binding site to centre a grid on. 23EW is distributed as mmCIF only (the legacy PDB file returns 404); it was converted to PDB with gemmi 0.7.5 and cached. The structure holds two berzosertib copies (residue A1EIE 5001, chains A and B, 33 atoms each); the grid was centred on the chain-A copy via the pipeline's <code>_ligand_center</code> routine, centre (216.35, 264.69, 204.33), box 22.5 Å, exhaustiveness 8, best of 3 poses reported. The five most potent ChEMBL analogues were docked — CHEMBL3989870 (berzosertib itself, Ki 0.148 nM), CHEMBL4533440 (Ki 0.21 nM), CHEMBL4443525 (Ki 0.27 nM), CHEMBL4448538 (Ki 0.75 nM), CHEMBL4541587 (Ki 2.4 nM) — plus a QUERY re-dock of berzosertib as an internal replicate. Ligand SMILES came from ChEMBL via the pipeline; no structure was hand-drawn. <strong>Causal identification: association only.</strong> Docking scores versus measured Ki is a correlation benchmark; the validated control is the berzosertib re-dock, and the falsifier is the biochemical assay proposed in §4.5.</p>
+<h3>2.3 PAINS screen</h3>
+<p>RDKit PAINS filter applied to every docked compound through the pipeline. All five analogues and berzosertib were PAINS-clean (no alerts). A clean PAINS result does not make a compound a drug; it only removes one class of assay artefact from the validation design.</p>
+<h3>2.4 Honesty limits</h3>
+<p>Docking is not activity. Vina's scoring function carries ±1–2 kcal/mol noise, has no explicit treatment of the ordered water network that the 2025 structures show matters for ATR inhibitor selectivity, and is evaluated here on a single static cryo-EM conformation at 2.7 Å resolution — a resolution at which side-chain placement in the ATP pocket carries real uncertainty. No molecular dynamics and no free-energy refinement were run. The second berzosertib site in 23EW (chain B copy, and the dimer-interface site reported by Wang et al. 2025, where one ATR–ATRIP complex binds four VE-822 molecules) was not docked. No experimental data were generated.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Measured Ki (ChEMBL)</th>
+<th>Vina affinity (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CHEMBL4448538</td>
+<td>0.75 nM</td>
+<td>−11.27</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL4541587</td>
+<td>2.4 nM</td>
+<td>−11.27</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL4443525</td>
+<td>0.27 nM</td>
+<td>−11.16</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>Berzosertib (QUERY re-dock)</td>
+<td>&lt;0.2 nM (literature)</td>
+<td>−11.06</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL3989870 (berzosertib)</td>
+<td>0.148 nM</td>
+<td>−11.00</td>
+<td>clean</td>
+</tr>
+<tr>
+<td>CHEMBL4533440</td>
+<td>0.21 nM</td>
+<td>−10.66</td>
+<td>clean</td>
+</tr>
+</tbody>
+</table>
+<p>All six docks completed (ok = True). The headline result is the inversion. Ranked by measured Ki, the order is berzosertib (0.148 nM) &gt; CHEMBL4533440 (0.21 nM) &gt; CHEMBL4443525 (0.27 nM) &gt; CHEMBL4448538 (0.75 nM) &gt; CHEMBL4541587 (2.4 nM). Ranked by Vina, the order is CHEMBL4448538 = CHEMBL4541587 (−11.27) &gt; CHEMBL4443525 (−11.16) &gt; berzosertib (−11.06/−11.00) &gt; CHEMBL4533440 (−10.66). Spearman ρ = −0.83 (n = 5, QUERY excluded as a replicate of CHEMBL3989870). The two weakest binders by Ki occupy the top two docking ranks; the two strongest binders occupy the bottom two. The total spread across all five compounds is 0.61 kcal/mol — less than a third of Vina's noise margin — while the Ki values span a 16-fold range. In other words, Vina cannot resolve a 16-fold potency difference in this series, and the ranking it does produce points the wrong way.</p>
+<p>Two internal checks sharpen the conclusion. First, the berzosertib replicate: the QUERY re-dock scored −11.06 kcal/mol against −11.00 kcal/mol for the ChEMBL entry of the same molecule — 0.06 kcal/mol apart. The protocol is reproducible; the reversal is a scoring failure, not a sampling failure. Second, the series is congeneric: all five analogues share berzosertib's 2-aminopyrazine–isoxazole–sulfone scaffold (Tanimoto similarity 0.78–1.0 to berzosertib). The Ki differences come from small substituent changes — a chloro here, an ethyl-for-methyl there — and Vina's scoring function does not resolve substituent-level differences in this pocket.</p>
+<h3>3.2 Comparison with published docking</h3>
+<p>No published Vina benchmark on a real ATR structure exists to compare against, because no real ATR structure existed before 2026. The closest published work is Wang et al. (2025), who solved VE-822 and RP-3500 bound to ATR–ATRIP and showed that the two inhibitors take divergent binding orientations with different conformational consequences — and that RP-3500's binding and selectivity depend on two bound water molecules. That water dependence is exactly the physics Vina does not model, and it is a plausible mechanism for the reversal reported here: if the Ki differences between these analogues are driven by water displacement or by interactions with the second binding site, a rigid, implicit-solvent score cannot see them.</p>
+<h3>3.3 The standardisation problem: one structure, two sites, 2.7 Å</h3>
+<p>Three features of 23EW limit what any single docking run can claim. First, resolution: at 2.7 Å the ATP pocket's side chains are placed with real uncertainty, and a 0.6 kcal/mol spread is far below the error that coordinate uncertainty alone introduces. Second, stoichiometry: 23EW contains two berzosertib copies, and Wang et al. (2025) found four VE-822 molecules per ATR–ATRIP complex — two in the active site, two at the dimer interface. Docking only the chain-A active site ignores a second pocket that may contribute to binding and certainly contributes to the structural biology. Third, the ChEMBL Ki values are compiled from published biochemical assays that may differ in ATP concentration, enzyme construct and readout; a 16-fold Ki range across different assay conditions is not the same as a 16-fold range measured in one assay. Any of these three could, in principle, explain part of the reversal — which is why the falsifier in §4.5 re-measures all five compounds under one set of conditions instead of trusting either the database or the dock.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe</h3>
+<p>The question this paper set out to answer — can Vina triage ATR analogues on the new cryo-EM structure? — has a negative answer for this series, and the negative answer is more useful than a positive one would have been. A positive result would have licensed a screening campaign: dock a library, order the top scorers, test them. The negative result says the screening campaign would order the wrong compounds first. The reframe is: for ATR, the 2026 structure is a starting point for structure-guided design, not a screening funnel. Its value is in showing where berzosertib sits, which waters matter, and where the second site is — not in ranking analogues by a single number.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>There is no win here to over-read, which is the point — but two misreadings must be guarded against. The first is to conclude that Vina is useless for ATR: the benchmark covers five near-identical analogues and one pocket; it says nothing about Vina's ability to separate a true binder from a non-binder, or to rank chemically diverse scaffolds. The second is to conclude that the ChEMBL Ki values are wrong: they are the best available measurements, and the reversal is within the range Vina's noise alone can produce. The honest statement is narrower: on 23EW, with this congeneric series, Vina's ranking is indistinguishable from noise and happens to point the wrong way.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>All five compounds are PAINS-clean, so the validation assay does not need redox controls for pan-assay interference. It does need the controls that matter for a kinase assay: an ATP-competition check (berzosertib is ATP-competitive, so apparent potency shifts with ATP concentration), a counter-screen against ATM and DNA-PK (the selectivity that makes berzosertib useful), and a detergent control for aggregation. The clean PAINS result simplifies the design; it does not shorten it.</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li><strong>Biochemical rank matches Ki, not Vina.</strong> In a single ATP-competitive ATR kinase assay (ADP-Glo or equivalent, fixed ATP at Km, n = 3), the IC50 order of the five compounds will match the ChEMBL Ki order (ρ &gt; 0.5) and not the Vina order (ρ &lt; 0). Falsifier: an IC50 order matching Vina.</li>
+<li><strong>Cellular rank follows the biochemical rank.</strong> In HT29 cells, inhibition of CHK1 Ser345 phosphorylation will rank the five compounds in the same order as the biochemical assay, with berzosertib the most potent. Falsifier: a cellular order matching Vina.</li>
+<li><strong>The second site matters.</strong> Docking the same five compounds at the chain-B/dimer-interface berzosertib site in 23EW will produce a different rank from the active-site rank. Falsifier: an identical rank at both sites, which would suggest the active-site result is a property of the compounds, not the pocket.</li>
+<li><strong>Water displacement drives the Ki differences.</strong> A short molecular-dynamics run with explicit water will show that the Ki differences correlate with displacement of the two bound waters identified by Wang et al. (2025). Falsifier: no correlation between water displacement and Ki.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Stage 1 (weeks 1–3): biochemical ATR kinase assay. Five analogues plus berzosertib control, single ATP concentration at Km, three independent replicates, IC50 with 95% confidence intervals; ATM and DNA-PK counter-screens for the top two. Stage 2 (weeks 4–6): cellular pCHK1 Ser345 assay in HT29 cells and in an ATM-deficient line (the synthetic-lethality context), dose–response, n = 3. Stage 3 (weeks 7–8): second-site docking at the chain-B copy plus a 50 ns explicit-solvent MD run on berzosertib and the best and worst analogues, testing hypotheses 3 and 4. Stage 4 (weeks 9–12): write-up and pre-registration of the next analogue round, with the rule that no compound advances on a Vina score alone. Total compound cost is five commercial analogues plus controls; no synthesis is required. Decision rule, stated before the experiment: if the biochemical rank matches Ki, Vina is retired as a gate for ATR analogue selection in this lab; if it matches Vina, the ChEMBL Ki records for CHEMBL5024 are re-examined assay by assay.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li><strong>Docking only.</strong> No experimental data were generated; every claim about activity is a claim about a score, and the score is shown here to be unreliable for this series.</li>
+<li><strong>Noise margin.</strong> The 0.61 kcal/mol spread is inside Vina's ±1–2 kcal/mol error. With n = 5, ρ = −0.83 is suggestive, not statistically decisive (p ≈ 0.08); the reversal is a qualitative finding, not a precise effect size.</li>
+<li><strong>Congeneric series.</strong> All five compounds are berzosertib analogues (similarity 0.78–1.0). The result may not generalise to diverse scaffolds, to other kinases, or to other scoring functions.</li>
+<li><strong>Single static structure.</strong> One cryo-EM conformation at 2.7 Å, one pocket, no induced fit, no explicit water, no MD. The dimer-interface site was not docked.</li>
+<li><strong>Heterogeneous potency data.</strong> ChEMBL Ki values are compiled from published assays that may differ in conditions; the 16-fold range may partly reflect assay variation rather than true potency differences.</li>
+<li><strong>Missing compound.</strong> The single most potent ChEMBL ATR compound, CHEMBL4444602 (Ki 0.14 nM), ranked 7th in the pipeline's lead list and fell outside the top-5 docking cut, so it was not docked. Its score is unknown and could change the rank picture.</li>
+<li><strong>Islamic-canon limit.</strong> The literature sweep covered the available digitised canon relevant to the question; no canonical work addresses kinase inhibition, and no untranslated manuscript was consulted. The canon contributes the policy principle in §7, not evidence for the docking claim.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>On the first experimental structure of human ATR, AutoDock Vina ranks five berzosertib analogues in the opposite order to their measured Ki values (ρ = −0.83, n = 5, spread 0.61 kcal/mol). The protocol itself is reproducible — berzosertib re-docks within 0.06 kcal/mol — so the failure is in the scoring, not the sampling. For this congeneric series, Vina cannot triage ATR analogues, and the analogue it would pick first is the weakest binder. The next step is not more docking: it is one 8-week biochemical assay of the same five compounds under one set of conditions, which will settle whether the database or the dock is the outlier.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker:</strong> the Higher Education Commission (HEC) research-funding panels and DRAP, with university pharmacology and oncology departments as the executing labs. <strong>Decision:</strong> whether to fund a domestic ATR-inhibitor programme for Pakistan — an in-vitro assay platform for DDR kinase inhibitors — or to spend the same funds on importing berzosertib or ceralasertib for investigator-led combination trials. <strong>Exact change:</strong> fund one 8–12-week programme first — a biochemical ATR kinase assay plus a cellular pCHK1 screen of the five berzosertib analogues reported here, run at a Pakistani university lab, with the pre-registered decision rule in §4.5 — instead of committing trial funds to any analogue selected by docking alone. <strong>Reversal condition:</strong> if the biochemical assay ranks the analogues in the Vina order, stop and re-examine the ChEMBL potency records before spending further; if no analogue beats berzosertib biochemically, stop the analogue line and redirect the funds to the combination-trial question (berzosertib plus a DNA-damaging agent) where the clinical evidence already exists. The principle is maslaha — public interest — under the higher objective of preserving life (hifz al-nafs): Pakistan's cancer burden is part of a global 20 million new cases a year, and the cheapest way to serve those patients is to test before buying — a single assay programme costs a fraction of one imported trial drug, and the classical precedent is Ibn Sina's treatment of wasting disease as a communal problem in the <em>Canon</em>, which made its control a matter of public action and public money spent where it can be verified, rather than private remedy bought on trust. The alternative — advancing a docking-picked analogue into trials — spends public money on the compound this paper shows is most likely the weakest binder.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content.</p>
+<h2>References</h2>
+<ol>
+<li>Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. <em>CA Cancer J Clin.</em> 2024;74(3):229-263. PMID: 38572751. (20 million new cases, 9.7 million deaths in 2022.)</li>
+<li>Charrier JD, Durrant SJ, Golec JM, et al. Discovery of potent and selective inhibitors of ataxia telangiectasia mutated and Rad3 related (ATR) protein kinase as potential anticancer agents. <em>J Med Chem.</em> 2011;54(7):2320-2330. doi:10.1021/jm101488z. PMID: 21413798.</li>
+<li>Reaper PM, Griffiths MR, Long JM, et al. Selective killing of ATM- or p53-deficient cancer cells through inhibition of ATR. <em>Nat Chem Biol.</em> 2011;7(7):428-430. PMID: 21490603.</li>
+<li>Gorecki L, Andrs M, Rezacova M, Korabecny J. Discovery of ATR kinase inhibitor berzosertib (VX-970, M6620): clinical candidate for cancer therapy. <em>Pharmacol Ther.</em> 2020;210:107518. doi:10.1016/j.pharmthera.2020.107518. (Berzosertib Ki &lt;0.2 nM, cellular IC50 19 nM, &gt;100-fold selective over ATM and DNA-PK; first ATR inhibitor in trials, 2012.)</li>
+<li>Wang L, Wang M, Zhao L, et al. Mechanistic insights into phosphorylation-driven activation and therapeutic inhibition of human ATR–ATRIP. <em>Nat Struct Mol Biol.</em> 2026. doi:10.1038/s41594-026-01887-4. (PDB 23EW, berzosertib-bound ATR–ATRIP, cryo-EM 2.7 Å; also 23EX ceralasertib, 23EY elimusertib, 23FA gartisertib.)</li>
+<li>Wang G, et al. Molecular architecture and inhibition mechanism of human ATR–ATRIP. <em>Sci Bull.</em> 2025;70:2137-2146. doi:10.1016/j.scib.2025.05.009. PMID: 40379520. (VE-822 and RP-3500 structures; one complex binds four VE-822 molecules; RP-3500 selectivity depends on two bound waters.)</li>
+<li>Rao Q, et al. Cryo-EM structure of human ATR–ATRIP complex. <em>Cell Res.</em> 2018;28:143-156. doi:10.1038/cr.2017.158.</li>
+<li>Thomas A, Redon CE, Sciuto L, et al. Phase I study of ATR inhibitor M6620 in combination with topotecan in patients with advanced solid tumors. <em>J Clin Oncol.</em> 2018;36(16):1594-1602. (Early-phase combination trial cited for the combination context in §1.)</li>
+<li>Thomas A, Takahashi N, Rajapakse VN, et al. Therapeutic targeting of ATR yields durable regressions in small cell lung cancers with high replication stress. <em>Cancer Cell.</em> 2021;39:566-579.e7. (Berzosertib plus topotecan, objective response rate 36% in relapsed small-cell lung cancer.)</li>
+<li>Mendez D, Gaulton A, Bento AP, et al. ChEMBL: towards direct deposition of bioassay data. <em>Nucleic Acids Res.</em> 2019;47(D1):D930-D940. doi:10.1093/nar/gky1075. PMID: 30398656.</li>
+<li>Trott O, Olson AJ. AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. <em>J Comput Chem.</em> 2010;31(2):455-461. doi:10.1002/jcc.21334. PMID: 19499576.</li>
+<li>UniProtKB. Q13535: Serine/threonine-protein kinase ATR, <em>Homo sapiens</em>. https://www.uniprot.org/uniprotkb/Q13535/entry</li>
+<li>RCSB Protein Data Bank. PDB ID 23EW: Cryo-EM structure of human ATR–ATRIP complex with berzosertib, 2.7 Å, released 26 August 2026. (mmCIF only; converted with gemmi 0.7.5.)</li>
+<li>Ibn Sina. <em>Al-Qanun fi al-Tibb</em> (The Canon of Medicine), Book 3: on pulmonary consumption (al-sill) as a transmissible wasting disease of the chest. (Historical source; cited for the policy framing in §7, not as evidence for the docking claim.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-125-23EW-2026-12-02.json</code> (structure, centre, per-compound affinity and PAINS flags), with the pipeline lead list and ChEMBL Ki records in <code>hidden_files/dock-HP-125-2026-12-02.json</code>. Target: human ATR, UniProt Q13535, ChEMBL CHEMBL5024. Structure: PDB 23EW (mmCIF converted with gemmi 0.7.5; converted file in the clinic-demo PDB cache). No additional data were generated.</p></div></details>
+</article>
 <article class="card" id="2026-12-01-health-ret-selpercatinib-benchmark" data-field="health" data-title="no chembl ligand beats selpercatinib on ret: a centre-audited docking benchmark on 7dua and 7ju6 — and what the g810 solvent front means for pakistan">
 <div class="meta"><span class="date">2026-12-01</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
 <h3>No ChEMBL Ligand Beats Selpercatinib on RET: A Centre-Audited Docking Benchmark on 7DUA and 7JU6 — and What the G810 Solvent Front Means for Pakistan</h3>
@@ -25582,7 +26258,164 @@ footer{color:#777;font-size:13px;margin-top:32px;border-top:1px solid #e5e0d5;pa
 </ul></div></details>
 </article>
 </section>
-<section id="sec-space" data-field="space"><h2>Space <span class="count">(7)</span></h2>
+<section id="sec-space" data-field="space"><h2>Space <span class="count">(8)</span></h2>
+<article class="card" id="2026-12-03-space-lp8909d-ttv-test" data-field="space" data-title="thirty-five seconds that should not exist: a falsifiable test programme for the candidate third planet lp 890-9 d">
+<div class="meta"><span class="date">2026-12-03</span> <span class="badge space">Space</span> <span class="status">Draft — not submitted</span></div>
+<h3>Thirty-five seconds that should not exist: a falsifiable test programme for the candidate third planet LP 890-9 d</h3>
+<p class="abs">Falsifiable claim. The two known rocky planets of LP 890-9 show transit timing variations (TTVs) that the known two-planet system cannot produce, and a third planet — LP 890-9 d, a Mars-to-Venus-sized world on a ~4.4-day orbit between planets b and c — is the best explanation currently available. Falsifier.</p>
+<p class="links"><a href="papers/2026-12-03-space-lp8909d-ttv-test.pdf">PDF</a> · <a href="papers/2026-12-03-space-lp8909d-ttv-test.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent verification.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, SMBBMU Larkana (ORCID: 0009-0001-5921-7509)
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 3 December 2026
+<strong>Field:</strong> Space (astronomy / exoplanets)
+<strong>Primary source under examination:</strong> Stevenson, K. B., Fu, G., Sotzen, K. S., et al., "Evidence for LP 890-9 d via Transit Timing Variations," <em>The Astrophysical Journal Letters</em> 1012, L45 (1 December 2026), doi:10.3847/2041-8213/aec00a; open preprint arXiv:2609.05312.</p>
+<hr />
+<h2>Abstract</h2>
+<p><strong>Falsifiable claim.</strong> The two known rocky planets of LP 890-9 show transit timing variations (TTVs) that the known two-planet system cannot produce, and a third planet — LP 890-9 d, a Mars-to-Venus-sized world on a ~4.4-day orbit between planets b and c — is the best explanation currently available. <strong>Falsifier.</strong> If further transits of planet b, observed until its timing record spans one full 105.46-day super-period, show planet b and planet c varying in anti-phase with an 84.6-day super-period and amplitudes below 7 s, the two-planet model is restored and LP 890-9 d is rejected; likewise, if a transit search at the predicted phases of the 26 degenerate orbital families reaches ≥95% phase coverage with no detection <em>and</em> new planet-b timings contradict the three-planet ephemeris, the coplanar candidate is rejected.</p>
+<p>Twenty JWST/NIRSpec transits (GO programme 7073; 12 August 2025 – 13 February 2026) time the two known planets to 1.6–3.9 s precision and find peak-to-peak TTVs of ~17 s (planet b) and ~35 s (planet c). The best two-planet model predicts only 5.3 s and 6.8 s, with a super-period of 84.6 days against an observed 105.46 days (Stevenson et al. 2026). A third planet between b and c (period 4.416 days, mass 0.24 Earth masses, radius 0.62 Earth radii) fits the JWST timings far better (χ²/N = 3.9 vs 13.8; ΔBIC = 183.4 in its favour within the timing data), yet 26 orbital families still fit, and a joint fit including TESS, ground-based and radial-velocity data prefers the two-planet model by ΔBIC 54–67. Applying the historical base rate for TTV-only planet claims — only 2 of 12 published cases yielded compellingly unique solutions (Lammers &amp; Winn 2026) — the posterior for LP 890-9 d is genuinely unsettled, not confirmed. The decisive observation is not more data on planet c, whose twelve visits already trace about one full super-period; it is planet b, whose eight visits span only 43 days — 40% of the super-period. We recommend that the JWST time-allocation process prioritise NIRSpec transits of planet b until its baseline covers a full 105.46-day cycle, and that the 26-family ephemeris be published openly before any further "third planet" claim is repeated. <strong>One number: 35 seconds</strong> — the timing shift of planet c that a two-planet system cannot explain.</p>
+<p><strong>Keywords:</strong> exoplanets; transit timing variations; LP 890-9; M dwarfs; JWST; habitability; dynamical inference; observation planning</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>A planet that transits its star alone crosses like clockwork. A neighbour's gravity tugs it slightly ahead of or behind schedule, and the resulting transit timing variations (TTVs) let astronomers weigh planets they cannot see and find planets that never transit at all. The method has measured the masses of all seven TRAPPIST-1 planets and found the first Mars-sized exoplanet with a measured density (Kepler-138 b). It has also produced false alarms: a planet inferred from timing alone can usually be fitted by many different masses, periods and eccentricities, and the history of the method is a history of degeneracies broken only by longer baselines and independent data.</p>
+<p>LP 890-9 (also SPECULOOS-2 and TOI-4306) is the ideal place for this tension to matter. It is a late M dwarf with an effective temperature of 2850 ± 75 K — the second-coolest star known to host planets, after TRAPPIST-1 — and it hosts two transiting rocky planets of about 1.3 Earth radii each (Delrez et al. 2022, <em>Astronomy &amp; Astrophysics</em> 667, A59). Planet b orbits every ~2.73 days; planet c every ~8.46 days, receiving an Earth-comparable incident flux (equilibrium temperature 269 K) and sitting inside the conservative habitable zone near its inner edge. Delrez et al. identified planet c as one of the most favourable habitable-zone terrestrial planets for JWST follow-up after the TRAPPIST-1 planets. Any third planet in this system therefore matters twice: it changes the dynamical history of a prime habitability target, and it tests whether JWST timing alone can discover a sub-Earth-mass world.</p>
+<p>On 1 December 2026, Stevenson et al. reported twenty JWST/NIRSpec PRISM transits of the two known planets and a timing signal the two-planet system cannot explain. This paper does not re-reduce their data — it cannot; the data products are theirs — but it does what a synthesis paper should do: it takes their published numbers, states the claim and its falsifier precisely, quantifies exactly where the evidence is strong and where it is thin, applies the historical base rate for claims of this kind, and derives the single cheapest observation that would settle the question. The result is a test programme, not a verdict.</p>
+<h3>1.1 The Islamic canon on observing the heavens</h3>
+<p>The method of this paper has an ancestor in the Islamic scientific tradition. Ibn al-Haytham's <em>Kitab al-Manazir</em> (Book of Optics, c. 1011–1021) established the experimental method itself: a claim about nature stands only if a controlled observation can refute it. Al-Biruni's <em>Al-Qanun al-Mas'udi</em> (c. 1030s) and Al-Battani's <em>Kitab al-Zij</em> (c. 900) made precision measurement of the heavens a religiously motivated science — the heavens were read carefully because they were taken to be signs. The Qur'an states this directly: "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding" (Qur'an 3:190), and commands repeated observation: "Then return your vision twice again; your vision will return to you humbled while it is fatigued" (Qur'an 67:3–4). The paper's demand — look again, with a longer baseline, before believing — is that command applied to telescope time. Public telescope time is a trust (<em>amanah</em>); spending it where the evidence value is highest, rather than where the headline is loudest, is the policy form of that principle. (See §7 and §8; the canon works consulted and the gaps are named in §8.)</p>
+<hr />
+<h2>2. Methods</h2>
+<h3>2.1 Analysis plan (stated before results)</h3>
+<p>This is a synthesis and decision-analysis paper. No new telescope data were taken and no JWST pixels were re-reduced. The analysis plan, fixed before the results below were computed, was:</p>
+<ol>
+<li><strong>Extract</strong> every quantitative result of Stevenson et al. (2026) from the published paper (journal version and arXiv:2609.05312v2), including the transit-time table, the three model solutions (two-planet "bc", inner third planet "bdc", outer third planet "bcd"), and the joint-fit information criteria.</li>
+<li><strong>Re-derive</strong> two coverage quantities from the published periods and baselines only: the fraction of one TTV super-period covered by each planet's transit record, and the number of transits of each planet per super-period. No unpublished number enters these calculations.</li>
+<li><strong>Compare</strong> the models on their own terms: within the JWST timing data alone, and in the joint fit with TESS, ground-based and radial-velocity data — and report where the two comparisons disagree.</li>
+<li><strong>Apply</strong> the historical base rate for TTV-only planet claims from Lammers &amp; Winn (2026), who systematically reassessed 12 published systems in which a non-transiting planet was claimed to be uniquely characterised from timing data alone.</li>
+<li><strong>Rank</strong> candidate follow-up observations by the information they would add per transit, using the coverage fractions from step 2.</li>
+</ol>
+<p>Any analysis beyond this plan is labelled exploratory in the text.</p>
+<h3>2.2 Causal identification</h3>
+<p><strong>Association only (dynamical inference, not a detection).</strong> The claim "LP 890-9 d exists" is supported by model comparison on timing data, not by a direct observation of the candidate. No transit of planet d has been seen; no radial-velocity signal has been measured. The identification strategy is gravitational: a third body is the only perturber in the published models that reproduces the observed amplitudes and super-period. That is a strong form of evidence within the timing data, but it is not a detection, and the paper's own authors state that the fits "provide evidence for an additional perturbing planet" but "do not yet constitute a unique or definitive orbital solution." This manuscript preserves that distinction throughout.</p>
+<h3>2.3 Sources</h3>
+<p>Primary: Stevenson et al. 2026 (ApJL 1012, L45; arXiv:2609.05312v2) — transit times, model parameters, information criteria, stability screening. Discovery and system parameters: Delrez et al. 2022 (A&amp;A 667, A59), as reported in Stevenson et al. Base-rate study: Lammers &amp; Winn 2026 (arXiv:2604.16297), as cited and summarised in Stevenson et al. Islamic canon: the verified literature map for this papers programme (Ibn al-Haytham, <em>Kitab al-Manazir</em>, c. 1011–1021; Al-Biruni, <em>Al-Qanun al-Mas'udi</em>, c. 1030s; Al-Battani, <em>Kitab al-Zij</em>, c. 900); Qur'an 3:190 and 67:3–4. The daily research digest for this programme had no new edition after 14 November 2026, so the literature sweep for this paper relied on targeted arXiv and journal checks on 3 December 2026 instead; that gap is recorded in §8.</p>
+<hr />
+<h2>3. Results</h2>
+<h3>3.1 The timing signal: 35 seconds that should not exist</h3>
+<p>JWST observed 20 transits of LP 890-9 b and c between 12 August 2025 and 13 February 2026 (GO programme 7073), each a 3.85-hour NIRSpec/PRISM visit, reduced through two independent pipelines (Tswift and Eureka!) that agree. Prayer-bead bootstrap uncertainties are 1.6–2.4 s for planet b and 1.7–3.9 s for planet c — roughly twice the formal MCMC uncertainties, and far below the signal. The measured peak-to-peak TTV amplitudes are <strong>~17 s for planet b and ~35 s for planet c</strong>.</p>
+<p>The known two-planet system cannot produce these numbers. The best two-planet ("bc") solution predicts peak-to-peak amplitudes of only <strong>5.3 s (b) and 6.8 s (c)</strong> — a factor of ~3 too small for b and ~5 too small for c — and a super-period of <strong>84.6 days against an observed 105.46 days</strong>. Its fit quality is poor (χ²/N = 13.8). A further strike against it: in a two-planet system the TTVs are generally expected to be anti-correlated, because energy and angular-momentum exchange drives the periods in opposite directions — and the current timings show no clear anti-correlation, although the authors note the baseline is too short to establish this either way.</p>
+<h3>3.2 The three-planet fits: one clear winner, 26 surviving orbits</h3>
+<p>Adding a third planet between b and c ("bdc" solution) reproduces the timings far better: peak-to-peak amplitudes of 27.3 s (b) and 24.8 s (c), χ²/N = 3.9, and the best information-criterion scores of the three configurations (ΔAIC = ΔBIC = 0 by construction). The best-fit candidate has period <strong>4.416 (+0.011/−0.008) days</strong>, mass <strong>0.24 (+0.09/−0.10) Earth masses</strong> assuming an Earth-like bulk density, implied radius <strong>0.62 (+0.07/−0.10) Earth radii</strong> — between Mars and Venus — equilibrium temperature 335 K, and a predicted transit depth of 1350 (+320/−400) ppm. An independent N-body check with TTVFast and a further check with NbodyGradient.jl converge on similar solutions (candidate mass ratios 6.4 × 10⁻⁶ and 9.3 × 10⁻⁶ respectively).</p>
+<p>But the fit is not unique. A scan of the timing pattern found <strong>26 families of possible orbits — 12 interior to planet c and 14 exterior — with interior periods from 4.0 to 6.9 days still plausible</strong>. The alternative exterior solution ("bcd": period 18.53 ± 0.06 days, mass 0.15 Earth masses, radius 0.53 Earth radii, equilibrium temperature 208 K) fits planet c well but cannot reproduce planet b's timings, and scores ΔAIC = ΔBIC = 40.7 worse than the inner solution. The authors emphasise that their best fits are "representative solutions, rather than a definitive characterization."</p>
+<p>Two further facts discipline any enthusiasm. First, the inner solution leans heavily on <strong>two significantly non-zero transit times of planet b</strong> (+8.7 s and +12.2 s in the Tswift reduction, confirmed by the independent Eureka! pipeline with no unusual outliers in the light curves). Second, an angular-momentum-deficit stability screen flags <strong>34.1% of the inner-solution posterior samples as possibly unstable</strong> (65.9% stable), against 15.8% unstable for the outer solution. The authors note such systems are not necessarily short-lived and need detailed simulations — but a one-in-three instability fraction is not a clean bill of health.</p>
+<h3>3.3 The rest of the data cannot see the candidate — and says so</h3>
+<p>The candidate is, by the paper's own numbers, invisible to every instrument except JWST timing:</p>
+<ul>
+<li><strong>TESS</strong> is insensitive: the predicted transit depth (1350 ppm) is below the standard 7σ TESS detection threshold, and JWST phase coverage for 4–7-day orbits is only ~50–80% — a tilt of just ~1° against the other two orbits would keep the candidate from ever transiting.</li>
+<li><strong>Radial velocity</strong> is hopeless at present precision: a 0.2-Earth-mass planet on a 4.4-day orbit moves the star by only ~0.4 m/s, against measurement uncertainties of 8–12 m/s — a factor of 20–30 below the noise.</li>
+<li><strong>The joint fit</strong> (TESS photometry + ground-based transits + JWST light curves + radial velocities, with planet d added as a non-interacting body) <strong>prefers the two-planet model by ΔBIC 54–67</strong> — "strong evidence against" adding planet d on standard BIC scales — while the AIC, whose penalty does not scale with the number of data points, mildly favours three planets (ΔAIC ~ −6 to −19). The likelihood gain from adding planet d (Δln L = 10–16) comes entirely from the TESS and radial-velocity data, not the JWST timings.</li>
+</ul>
+<p>This disagreement is the paper's most important result after the signal itself: <strong>the evidence for LP 890-9 d lives entirely in the JWST timing data, and every other dataset is both blind to the candidate and, on BIC grounds, against it.</strong> The posterior therefore hinges on a single question: are the two anomalous planet-b transit times astrophysical?</p>
+<h3>3.4 The historical base rate: 2 of 12</h3>
+<p>Lammers &amp; Winn (2026) systematically reassessed all 12 published systems in which a non-transiting planet was claimed to be uniquely characterised from timing data alone. They found <strong>compellingly unique solutions in only two</strong>. The other ten were degenerate — the same timing signal could be reproduced by multiple combinations of perturber mass, period, eccentricity and phase, especially when the baseline was short or when short-timescale "chopping" structure was not detected.</p>
+<p>Applied as a prior, the base rate is ~17% (2/12) that a TTV-only claim of this kind is uniquely determined. That does not refute LP 890-9 d — the JWST timing likelihood in its favour is strong within the timing data (ΔBIC 183.4 for the inner solution over the two-planet model) — but it sets the bar the follow-up evidence must clear, and it warns against treating a best-fit orbit as a discovered planet. The authors' own caution ("could change with additional data") is the correct posture; the base rate says it is also the historically normal outcome.</p>
+<h3>3.5 The coverage asymmetry: planet b is the bottleneck (new computation)</h3>
+<p>From the published periods and baselines, the two planets' timing records cover the 105.46-day super-period very unequally:</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Planet b</th>
+<th>Planet c</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orbital period (days)</td>
+<td>2.73</td>
+<td>8.46</td>
+</tr>
+<tr>
+<td>JWST transits observed</td>
+<td>8</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Baseline spanned</td>
+<td>43 days</td>
+<td>~105 days (about one full cycle)</td>
+</tr>
+<tr>
+<td>Fraction of one super-period covered</td>
+<td><strong>~40%</strong></td>
+<td><strong>~100%</strong></td>
+</tr>
+<tr>
+<td>Transits per super-period</td>
+<td>~39</td>
+<td>~12.5</td>
+</tr>
+<tr>
+<td>Share of one cycle's transits observed</td>
+<td>~21% (8 of ~39)</td>
+<td>~96% (12 of ~12.5)</td>
+</tr>
+</tbody>
+</table>
+<p>Planet c's timing record already traces approximately one full super-period; its cycle is measured. Planet b's record covers only 40% of the cycle, and only about one-fifth of the transits that occur within a single super-period have been timed. Two consequences follow. First, the expected b–c anti-correlation — the cleanest test of the two-planet model — cannot yet be established or refuted, exactly as the authors state. Second, the marginal information in the next planet-b transit is far higher than in the next planet-c transit: each additional b transit extends the short baseline and tests the two anomalous timings that carry the entire inner-planet fit, while additional c transits mostly re-trace a cycle already covered. Notably, the JWST observations of planet c from August to October 2026, which will lengthen c's timing record, include no transits of planet b — so, as the authors themselves note, they "cannot by themselves test the measurements that place planet d between the two known worlds."</p>
+<h3>3.6 The decisive test, stated as a protocol</h3>
+<p>The falsifier in the Abstract decomposes into three ordered tests:</p>
+<ol>
+<li><strong>Extend planet b through one full super-period.</strong> Observe NIRSpec/PRISM transits of planet b until its baseline spans ≥105.46 days (about 31 further transits at its 2.73-day period would cover a full cycle; in practice a well-spaced subset suffices to sample the cycle). If the extended record shows b–c anti-correlation with an 84.6-day super-period and amplitudes ≤7 s, the two-planet model is restored and LP 890-9 d is rejected. If instead the ~105-day cycle persists and the two anomalous b timings are confirmed as part of a coherent pattern, the candidate survives its hardest test.</li>
+<li><strong>Search the predicted phases.</strong> Observe at the transit phases predicted by the 26 degenerate orbital families, prioritising the phases where the families' predictions diverge most, until phase coverage reaches ≥95% for the favoured 4.0–6.9-day range. A null result at that coverage, combined with a failure of test 1, rejects the coplanar candidate; a detection confirms it and collapses the 26 families to one orbit.</li>
+<li><strong>Third-pipeline check.</strong> Subject the two anomalous planet-b visits to a third independent reduction. Both published pipelines agree, so this is unlikely to overturn the signal — but because the inner-planet fit leans on exactly two transit times, the cost of this check is negligible against its value.</li>
+</ol>
+<p>Test 1 is the highest-value observation in the system and should be scheduled first. Test 2 is the confirmation. Test 3 is cheap insurance.</p>
+<hr />
+<h2>4. Discussion</h2>
+<h3>4.1 Mechanism: why seconds of timing mean a planet</h3>
+<p>TTVs arise because planets exchange energy and angular momentum at conjunctions; near a mean-motion resonance the effect is amplified. LP 890-9 b (2.73 d) and the candidate d (4.42 d) sit near a 5:3 period ratio, and d and c (8.46 d) near 2:1 — the geometry in which small masses produce measurable timing shifts. The observed ~35 s shift in planet c is the dynamical fingerprint: the known two planets, with masses ~2.2–2.3 Earth masses in the three-planet fit, can mutually perturb each other by at most ~7 s. Something else must be pulling. The mechanism is secure physics; the identity of the puller is what is uncertain — a 0.24-Earth-mass planet is the best-fitting perturber, but the timing data alone cannot yet say whether that perturber is one planet on a 4.4-day orbit, another configuration among the 26 families, or (less likely, given two independent pipelines) a systematic in two transit times.</p>
+<h3>4.2 Comparison against the strongest incumbent</h3>
+<p>The incumbent is not "no planet" in the abstract — it is the specific two-planet model with the published masses and periods, which fails quantitatively: amplitudes too small by factors of 3–5, super-period wrong by 21 days, χ²/N = 13.8. The inner three-planet model beats it decisively <em>within the timing data</em> (ΔBIC 183.4). But the incumbent wins the joint fit (ΔBIC 54–67 for two planets), because the added data cannot see a 0.24-Earth-mass planet at all and BIC penalises its parameters anyway. The honest statement is therefore conditional: <strong>if the JWST transit times are taken at face value, a third planet is strongly favoured; if all datasets are weighted equally under BIC, it is not.</strong> That conditional is the finding, and any press release that drops either half of it is misleading.</p>
+<h3>4.3 What this changes if true</h3>
+<p>If LP 890-9 d is real, it is the smallest planet ever inferred around one of the coolest planet-hosting stars, found purely by timing — a proof that JWST multi-transit programmes can discover sub-Earth-mass worlds invisible to TESS and to radial velocity. It would also reshape the habitability assessment of planet c: a third planet between b and c changes the system's dynamical history, volatile delivery and long-term stability, and the 34% instability fraction in the current posterior would need to be resolved before any claim about c's long-term climate. If it is false, the lesson is equally valuable: a cautionary case, alongside the ten non-unique systems of Lammers &amp; Winn, about the limits of TTV-only inference at short baselines — and a demonstration that two anomalous transit times can move a whole system interpretation.</p>
+<h3>4.4 Why this paper is not a summary</h3>
+<p>Stevenson et al. reported the signal and the fits. This paper adds: (i) the coverage asymmetry computation (§3.5), showing planet b — not planet c — is the bottleneck; (ii) the base-rate correction (§3.4), placing the claim against the 2-of-12 historical record; (iii) the information-criterion synthesis (§3.3), making explicit that the evidence lives only in the timing data; and (iv) an ordered, falsifiable test protocol (§3.6) with a named decision-maker and a concrete scheduling recommendation (§7). None of these appear in the source paper.</p>
+<hr />
+<h2>5. Limitations</h2>
+<ol>
+<li><strong>No re-reduction.</strong> Every number in §3 comes from Stevenson et al. (2026). If their transit times contain an unrecognised systematic, this paper inherits it. The two-pipeline agreement mitigates but does not eliminate that risk.</li>
+<li><strong>The 26-fold degeneracy is unresolved.</strong> The favoured 4.416-day orbit is one representative solution; periods from 4.0 to 6.9 days remain plausible, and the exterior 18.53-day solution is not excluded by the timing data alone.</li>
+<li><strong>The base rate is a small sample.</strong> Lammers &amp; Winn's 2-of-12 is twelve systems, not a population; JWST's second-level timing precision may genuinely improve on the Kepler-era record it summarises. The base rate is used here as a caution, not a measurement.</li>
+<li><strong>The coverage arithmetic assumes the published super-period.</strong> If the true super-period differs from 105.46 days, the fractions in §3.5 shift; the qualitative conclusion (b is far less covered than c) does not.</li>
+<li><strong>Islamic canon gap.</strong> The classical works cited (§1.1) were consulted through the verified literature map for this programme and standard references, not re-read in full from the Arabic manuscripts in this run: no complete modern English translation of Al-Biruni's <em>Al-Qanun al-Mas'udi</em> is readily available, and Al-Battani's <em>Kitab al-Zij</em> survives principally in Arabic and Latin versions. The Qur'anic verses cited (3:190, 67:3–4) are quoted in their standard wording. Nothing in this paper depends on an unexamined classical text.</li>
+<li><strong>Stale digest.</strong> The programme's daily research digest had no new edition after 14 November 2026; the literature sweep for this paper used targeted arXiv and journal checks on 3 December 2026. A paper published between the digest's last edition and this run, and not captured by those checks, could alter the context.</li>
+<li><strong>Research-agent status.</strong> The programme's installed research agents were not usable in this run: Mimosa's literature-synthesis smoke test remained incomplete (litellm patch verified, agent run stalled), and Co-Scientist remains blocked on authentication (the stored Gemini key reaches Google only as a URL <code>?key=</code> surrogate; the tool needs it in the Authorization header). No key was requested from the user and none was invented. The manuscript was therefore drafted from direct literature checks, as the standing plan provides.</li>
+</ol>
+<hr />
+<h2>6. Conclusion</h2>
+<p>LP 890-9 c arrives 35 seconds late, and no two-planet system can make it do that. A small world between the two known planets — 0.24 Earth masses, between Mars and Venus in size, on a 4.4-day orbit — fits the JWST timings far better than anything else yet tried. But 26 orbits still fit, a third of the favoured solutions look unstable, the rest of the data cannot see the candidate and formally prefers that it not exist, and history says only 2 of 12 timing-only planet claims survive uniqueness scrutiny. The claim is therefore a strong hypothesis, not a discovery. The way to settle it is cheap and specific: point JWST at planet b, not planet c, until b's timing record spans one full 105.46-day cycle. Until that is done, LP 890-9 d should be called what it is — a candidate — and the 35 seconds should be treated as what they are: an invitation to look again.</p>
+<hr />
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker:</strong> the Space Telescope Science Institute (STScI) JWST Time Allocation Committee, and the GO programme 7073 team (PIs Lustig-Yaeger &amp; Stevenson).</p>
+<p><strong>The exact change:</strong> in the next JWST cycle, prioritise NIRSpec/PRISM transits of <strong>planet b</strong> over further transits of planet c for LP 890-9, until planet b's timing baseline spans at least one full 105.46-day super-period; and require that the 26-family transit ephemeris for the candidate be published openly (with the transit-time table) before any further "third planet" claim about this system is repeated in a press release. <strong>The falsifier for this recommendation:</strong> if the August–October 2026 planet-c data, once published, already show the c TTV cycle breaking from the 105-day pattern, the premise of the test changes and the recommendation should be revisited rather than executed blindly.</p>
+<p><strong>The Islamic principle:</strong> public telescope time is a trust (<em>amanah</em>), and its allocation is a matter of consultation (<em>shura</em>, Qur'an 42:38) and public benefit (<em>maslaha</em>). Spending a scarce public good where the evidence value per observation is highest — planet b, whose baseline is 40% covered — rather than where the headline is already written, is the stewardship the principle requires. The repeated-observation command of Qur'an 67:3–4 ("return your vision twice again") is the same rule in the language of the observer: do not settle a claim about the heavens on a partial look.</p>
+<hr />
+<h2>8. References</h2>
+<ol>
+<li>Stevenson, K. B., Fu, G., Sotzen, K. S., May, E. M., Palethorpe, L., Lustig-Yaeger, J., Johnson, T. M., Agol, E., Bennett, K. A., Gascón, C., Sing, D. K., Valenti, J. A., &amp; Wakeford, H. R. (2026). Evidence for LP 890-9 d via Transit Timing Variations. <em>The Astrophysical Journal Letters</em>, 1012, L45. doi:10.3847/2041-8213/aec00a. Preprint: arXiv:2609.05312.</li>
+<li>Delrez, L., et al. (2022). Two temperate super-Earths transiting a nearby late-type M dwarf. <em>Astronomy &amp; Astrophysics</em>, 667, A59. (Discovery of LP 890-9 b and c.)</li>
+<li>Lammers, C., &amp; Winn, J. (2026). TTV-Not-So-Fast: Uniqueness and Degeneracy in Perturbing Planet Parameters. arXiv:2604.16297. (Cited and summarised in Stevenson et al. 2026; 12 published TTV-only systems reassessed, 2 compellingly unique.)</li>
+<li>Ibn al-Haytham (c. 1011–1021). <em>Kitab al-Manazir</em> (Book of Optics), 7 vols. — the experimental method. (Consulted via the programme's verified Islamic-thought literature map; full Arabic text not re-read in this run.)</li>
+<li>Al-Biruni (c. 1030s). <em>Al-Qanun al-Mas'udi</em>. — precision measurement of the heavens. (Consulted via the programme's verified literature map; no complete modern English translation readily available — see §5.5.)</li>
+<li>Al-Battani (c. 900). <em>Kitab al-Zij</em> (astronomical tables). (Consulted via the programme's verified literature map.)</li>
+<li>The Holy Qur'an 3:190; 67:3–4. (Standard wording; cited as primary source for the observation principle in §1.1 and §7.)</li>
+</ol>
+<hr />
+<h2>9. Data availability</h2>
+<p>No new observational data were produced. All quantitative results in §3 are taken from Stevenson et al. (2026), journal version (doi:10.3847/2041-8213/aec00a) and open preprint arXiv:2609.05312v2, both publicly accessible. The coverage computations in §3.5 use only the published periods (2.73 d, 8.46 d) and super-period (105.46 d) and are reproducible by division from the numbers in Table 3 and §III.2.2 of that paper. No code, dataset or catalogue is withheld; there is nothing further to deposit.</p>
+<hr />
+<p><em>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent verification. Never submit or publish anywhere without the author's full read-through and approval. No professor named in this paper's method standard has endorsed it; the Harvard/MIT/Oxford scholars of the programme's method brief are the standard, not co-authors.</em></p></div></details>
+</article>
 <article class="card" id="2026-11-28-space-epsilon-indi-ab-deuterium-budget" data-field="space" data-title="thirty earth masses of interstellar ice: the deuterium budget of ε indi ab and a decisive test of cold accretion">
 <div class="meta"><span class="date">2026-11-28</span> <span class="badge space">Space</span> <span class="status">Draft — not submitted</span></div>
 <h3>Thirty Earth Masses of Interstellar Ice: The Deuterium Budget of ε Indi Ab and a Decisive Test of Cold Accretion</h3>
@@ -29281,7 +30114,7 @@ Weekly raw data archived in hidden_files/.</em></p>
 <p><em>Source: LeadForge AI weekly paper draft (<code>leadforge-weekly-paper-2026-10-18.md</code>), LeadForge drug-discovery pipeline. Weekly papers are compiled from the daily LeadForge runs.</em></p></div></details>
 </article>
 </section>
-<footer>Updated 02 Dec 2026 · Generated from the manuscripts in files/ by files/papers-website/build-site.py — re-run it after each daily papers run, then update the website. Author: Zubair Ali; drafting assistant: Lapis (AI).</footer>
+<footer>Updated 03 Dec 2026 · Generated from the manuscripts in files/ by files/papers-website/build-site.py — re-run it after each daily papers run, then update the website. Author: Zubair Ali; drafting assistant: Lapis (AI).</footer>
 <script>
 const q=document.getElementById('q');
 const btns=[...document.querySelectorAll('.controls button')];
