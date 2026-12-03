@@ -1667,7 +1667,8 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "notes": "PDB 7NGG 1.17 A, centre on co-crystallised U9W. CHEMBL1773953 -10.37 (IC50 900 nM, weakest measured) beats BDM31381 -9.47 (IC50 500 nM, manual re-dock, same centre/box); CHEMBL1946956 EC50 60 nM scores only -8.39; Spearman rho -0.40 (n=5); CHEMBL1234901 fails at -0.96. Hypothesis refuted. ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run."
+   "notes": "PDB 7NGG 1.17 A, centre on co-crystallised U9W. CHEMBL1773953 -10.37 (IC50 900 nM, weakest measured) beats BDM31381 -9.47 (IC50 500 nM, manual re-dock, same centre/box); CHEMBL1946956 EC50 60 nM scores only -8.39; Spearman rho -0.40 (n=5); CHEMBL1234901 fails at -0.96. Hypothesis refuted. ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "date": "2026-12-02",
@@ -1679,7 +1680,8 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "notes": "Manual override: auto-resolution fell to CHEMBL2074 (killed, log kept as WRONG-TARGET); corrected CHEMBL2169724, 52 bioactivities. First dock on 5E16 DISCARDED (cGMP-binding regulatory domain, grid on cGMP). Correct re-dock on 5EZR (PvPKG+ML10, 2.5 A; kinase domains 92% identical, RMSD 0.3 A). CHEMBL4284547 -10.17 vs ML10 -9.91 (0.26 inside noise); ML10 & CHEMBL5571745 both IC50 0.16 nM rank 3rd/4th; Spearman rho +0.13 (n=6). ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run."
+   "notes": "Manual override: auto-resolution fell to CHEMBL2074 (killed, log kept as WRONG-TARGET); corrected CHEMBL2169724, 52 bioactivities. First dock on 5E16 DISCARDED (cGMP-binding regulatory domain, grid on cGMP). Correct re-dock on 5EZR (PvPKG+ML10, 2.5 A; kinase domains 92% identical, RMSD 0.3 A). CHEMBL4284547 -10.17 vs ML10 -9.91 (0.26 inside noise); ML10 & CHEMBL5571745 both IC50 0.16 nM rank 3rd/4th; Spearman rho +0.13 (n=6). ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "date": "2026-12-02",
@@ -1691,7 +1693,8 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "notes": "ChEMBL dead end: CHEMBL1667694 0 bioactivities pChEMBL>=5; CHEMBL6131 2 (rest Km/Kcat/%-inhibition). DBO benchmark instead on 4HBU (1.1 A, centre on NXL). Zidebactam -7.95 best; avibactam -7.44 (IC50 3.4 nM) vs relebactam -7.39 (IC50 400 nM) = 0.05 apart for a 119-fold gap; durlobactam -7.17, nacubactam -6.96. No CTX-M-15 IC50 found for zidebactam/nacubactam/durlobactam. ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run."
+   "notes": "ChEMBL dead end: CHEMBL1667694 0 bioactivities pChEMBL>=5; CHEMBL6131 2 (rest Km/Kcat/%-inhibition). DBO benchmark instead on 4HBU (1.1 A, centre on NXL). Zidebactam -7.95 best; avibactam -7.44 (IC50 3.4 nM) vs relebactam -7.39 (IC50 400 nM) = 0.05 apart for a 119-fold gap; durlobactam -7.17, nacubactam -6.96. No CTX-M-15 IC50 found for zidebactam/nacubactam/durlobactam. ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "date": "2026-12-02",
@@ -1703,7 +1706,8 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "notes": "No X-ray ATR structure exists; docked on cryo-EM 23EW (2.7 A, mmCIF converted with gemmi), centre on chain-A berzosertib. Spearman rho=-0.83 (n=5): weakest binders score best (CHEMBL4448538 Ki 0.75 nM and CHEMBL4541587 Ki 2.4 nM both -11.27); berzosertib Ki 0.148 nM scores -11.0; CHEMBL4533440 Ki 0.21 nM worst at -10.66. Spread 0.61 kcal/mol. Berzosertib re-dock reproduces within 0.06. All PAINS-clean. Most potent ChEMBL compound CHEMBL4444602 (Ki 0.14 nM) not docked (rank 7, top-5 cut). ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run."
+   "notes": "No X-ray ATR structure exists; docked on cryo-EM 23EW (2.7 A, mmCIF converted with gemmi), centre on chain-A berzosertib. Spearman rho=-0.83 (n=5): weakest binders score best (CHEMBL4448538 Ki 0.75 nM and CHEMBL4541587 Ki 2.4 nM both -11.27); berzosertib Ki 0.148 nM scores -11.0; CHEMBL4533440 Ki 0.21 nM worst at -10.66. Spread 0.61 kcal/mol. Berzosertib re-dock reproduces within 0.06. All PAINS-clean. Most potent ChEMBL compound CHEMBL4444602 (Ki 0.14 nM) not docked (rank 7, top-5 cut). ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "date": "2026-12-02",
@@ -1715,7 +1719,8 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "notes": "ChEMBL has no NSP13-specific target (CHEMBL4523582 is Mpro-dominated). Same-assay benchmark (Inniss 2024 FRET) on 9I53, centre on ATP A704 P-loop site (3-ATP audit: averaged centre killed, single-ATP centre used). Spearman rho=-0.5 (n=5): SSYA10-001 0.64 uM scores worst -6.29; myricetin 11.0 uM best -7.27. Spread 0.98. Punicalagin 0.097 uM excluded (Vina 30-min timeout + PAINS). PAINS alerts on 3/5. Flavonoids noncompetitive vs ATP (Corona 2022); myricetin allosteric site 9I1S. ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run."
+   "notes": "ChEMBL has no NSP13-specific target (CHEMBL4523582 is Mpro-dominated). Same-assay benchmark (Inniss 2024 FRET) on 9I53, centre on ATP A704 P-loop site (3-ATP audit: averaged centre killed, single-ATP centre used). Spearman rho=-0.5 (n=5): SSYA10-001 0.64 uM scores worst -6.29; myricetin 11.0 uM best -7.27. Spread 0.98. Punicalagin 0.097 uM excluded (Vina 30-min timeout + PAINS). PAINS alerts on 3/5. Flavonoids noncompetitive vs ATP (Corona 2022); myricetin allosteric site 9I1S. ChemRxiv draft FAILED 2026-12-02 ~17:15 PKT: Cloudflare verify-then-reset loop at home page (bot wall); site cooling down until 2026-12-03 12:15 UTC. Retry tomorrow; do not loop in same run.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "number": 155,
@@ -1728,7 +1733,8 @@
    "status": "drafted",
    "draft_url": null,
    "field": "oncology",
-   "note": "8UDU 1.74 A, centre on WIQ Compound 17 (audited). Derazantinib -10.34 best but IC50 4.5 nM; erdafitinib -7.61 worst (IC50 3.0 nM); pipeline re-dock -8.15 (0.54 run spread). Spearman rho=-0.13 (n=6). Futibatinib covalent (non-covalent pose only). Infigratinib 1 PAINS alert. ChEMBL step 2 no_data (EBI 500s); benchmark built from literature IC50s + PubChem SMILES."
+   "note": "8UDU 1.74 A, centre on WIQ Compound 17 (audited). Derazantinib -10.34 best but IC50 4.5 nM; erdafitinib -7.61 worst (IC50 3.0 nM); pipeline re-dock -8.15 (0.54 run spread). Spearman rho=-0.13 (n=6). Futibatinib covalent (non-covalent pose only). Infigratinib 1 PAINS alert. ChEMBL step 2 no_data (EBI 500s); benchmark built from literature IC50s + PubChem SMILES.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "number": 156,
@@ -1741,7 +1747,8 @@
    "status": "drafted",
    "draft_url": null,
    "field": "malaria-parasitic",
-   "note": "3NYV 1.88 A (WHI-P180) + 3I7B 1.99 A (NM-PP1), centres audited. 3I7B rank matches IC50 exactly (rho=+1.0, n=3); 3NYV swaps top two (rho=+0.5); both spreads inside Vina noise; 55-fold NA-PP1 gap resolved on both. BKI-1294 NOT docked (no verified structure; PubChem 404, ChEMBL 500 all day). Pipeline killed: ChEMBL resolved to wrong target CHEMBL2074. All PAINS-clean. WHI-P180/NM-PP1 re-dock controls OK."
+   "note": "3NYV 1.88 A (WHI-P180) + 3I7B 1.99 A (NM-PP1), centres audited. 3I7B rank matches IC50 exactly (rho=+1.0, n=3); 3NYV swaps top two (rho=+0.5); both spreads inside Vina noise; 55-fold NA-PP1 gap resolved on both. BKI-1294 NOT docked (no verified structure; PubChem 404, ChEMBL 500 all day). Pipeline killed: ChEMBL resolved to wrong target CHEMBL2074. All PAINS-clean. WHI-P180/NM-PP1 re-dock controls OK.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "number": 157,
@@ -1754,7 +1761,8 @@
    "status": "drafted",
    "draft_url": null,
    "field": "diabetes-metabolic",
-   "note": "6KB2 1.95 A (Wy14643) + 6KB3 1.45 A (GW7647), centres audited (2VN confirmed as GW7647, C29H46N2O3S). 6KB3 rank exact (rho=+1.0, n=4); 6KB2 swaps bottom two (rho=+0.8); both spreads inside Vina noise. Prodrug fenofibrate out-scores its active metabolite on both structures (-8.63/-8.64 vs -8.19/-8.07); pipeline 6KAX fenofibrate -7.56. Potency tracks lipophilicity (GW7647 logP 7.28, 2 Lipinski viol). All PAINS-clean. ChEMBL step 2 no_data."
+   "note": "6KB2 1.95 A (Wy14643) + 6KB3 1.45 A (GW7647), centres audited (2VN confirmed as GW7647, C29H46N2O3S). 6KB3 rank exact (rho=+1.0, n=4); 6KB2 swaps bottom two (rho=+0.8); both spreads inside Vina noise. Prodrug fenofibrate out-scores its active metabolite on both structures (-8.63/-8.64 vs -8.19/-8.07); pipeline 6KAX fenofibrate -7.56. Potency tracks lipophilicity (GW7647 logP 7.28, 2 Lipinski viol). All PAINS-clean. ChEMBL step 2 no_data.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "number": 158,
@@ -1767,7 +1775,8 @@
    "status": "drafted",
    "draft_url": null,
    "field": "antiviral",
-   "note": "7BV2 2.5 A (RTP-bound, centre F86) + 6M71 2.9 A (apo, centre Asp760/761). Both structures agree: remdesivir first, favipiravir/ribavirin swapped (rho=+0.5, n=3, both); spreads inside Vina noise; apo penalty ~1.4 kcal/mol uniform. All three are prodrugs (triphosphates not docked). Pipeline killed: ChEMBL wrong target CHEMBL2074, docking skipped, run hung. All PAINS-clean."
+   "note": "7BV2 2.5 A (RTP-bound, centre F86) + 6M71 2.9 A (apo, centre Asp760/761). Both structures agree: remdesivir first, favipiravir/ribavirin swapped (rho=+0.5, n=3, both); spreads inside Vina noise; apo penalty ~1.4 kcal/mol uniform. All three are prodrugs (triphosphates not docked). Pipeline killed: ChEMBL wrong target CHEMBL2074, docking skipped, run hung. All PAINS-clean.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   },
   {
    "number": 159,
@@ -1780,7 +1789,8 @@
    "status": "drafted",
    "draft_url": null,
    "field": "cardiovascular-renal",
-   "note": "8WE8 2.9 A (amlodipine) + 8HMB 3.3 A (benidipine, CIF converted via gemmi). CENTRE FIX: _ligand_center picks PT5 lipid on 8WE8; centred explicitly on 6UB amlodipine. Nicardipine (194 nM, least potent) scores best on BOTH structures; rho=-0.4 (8WE8) and -0.3 (8HMB), n=5; spreads 1.91/1.73. With Hockerman nicardipine 60 nM, rho=-0.2. Benidipine control -9.16 on 8HMB. All PAINS-clean. ChEMBL step 2 no_data; 5V2Q is beta/AID complex, not the pore."
+   "note": "8WE8 2.9 A (amlodipine) + 8HMB 3.3 A (benidipine, CIF converted via gemmi). CENTRE FIX: _ligand_center picks PT5 lipid on 8WE8; centred explicitly on 6UB amlodipine. Nicardipine (194 nM, least potent) scores best on BOTH structures; rho=-0.4 (8WE8) and -0.3 (8HMB), n=5; spreads 1.91/1.73. With Hockerman nicardipine 60 nM, rho=-0.2. Benidipine control -9.16 on 8HMB. All PAINS-clean. ChEMBL step 2 no_data; 5V2Q is beta/AID complex, not the pore.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
   }
  ],
  "used_topic_ids": [
