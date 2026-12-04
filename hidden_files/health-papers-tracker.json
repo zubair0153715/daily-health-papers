@@ -1791,6 +1791,62 @@
    "field": "cardiovascular-renal",
    "note": "8WE8 2.9 A (amlodipine) + 8HMB 3.3 A (benidipine, CIF converted via gemmi). CENTRE FIX: _ligand_center picks PT5 lipid on 8WE8; centred explicitly on 6UB amlodipine. Nicardipine (194 nM, least potent) scores best on BOTH structures; rho=-0.4 (8WE8) and -0.3 (8HMB), n=5; spreads 1.91/1.73. With Hockerman nicardipine 60 nM, rho=-0.2. Benidipine control -9.16 on 8HMB. All PAINS-clean. ChEMBL step 2 no_data; 5V2Q is beta/AID complex, not the pore.",
    "chemrxiv": "ChemRxiv draft FAILED 2026-12-03 ~17:17-17:19 PKT: Cloudflare Turnstile verify-then-reset loop at the submit page, persisting past the 17:15 PKT cooldown estimate; fresh-browser move also blocked (Ray IDs a64281e6ac4d7beb, a64282cbdc227beb, a642850d9841a377). No sign-in, no upload, nothing submitted. Retry 2026-12-04."
+  },
+  {
+   "number": 160,
+   "id": "HP-197",
+   "topic_id": "HP-197",
+   "topic": "Urate transporter 1 (URAT1 / SLC22A12)",
+   "date": "2026-12-04",
+   "title": "The Weakest Inhibitor Scores Worst but the Strongest Scores Third: A Vina Benchmark of Four URAT1 Inhibitors on the 2.70 \u00c5 URAT1\u2013Dotinurad Structure 9B1G",
+   "file": "files/2026-12-04-health-urat1-dotinurad-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "cardiovascular-renal",
+   "note": "9B1G 2.70 A (dotinurad, CIF converted via gemmi). Single-assay Wu 2025 Cell Discov 11:33, 14C-urate uptake. rho=+0.4, n=4; spread 1.52. Lesinurad (12 uM) correctly worst; dotinurad (8 nM) 3rd. All PAINS-clean.",
+   "chemrxiv": "ChemRxiv draft FAILED 2026-12-04 15:50 PKT: bot wall \u2014 ChemRxiv blocked automated access before any page opened; site cooling down until 12:19 UTC (17:19 PKT). No sign-in, no upload, nothing submitted. Retry 2026-12-05."
+  },
+  {
+   "number": 161,
+   "id": "HP-191",
+   "topic_id": "HP-191",
+   "topic": "Zika virus NS5 RNA-dependent RNA polymerase (RdRp)",
+   "date": "2026-12-04",
+   "title": "The Best Scorer Is the Third-Best Drug: A Vina Benchmark of Five Nucleoside Antivirals on the Apo Zika NS5 Polymerase Structure 5U04",
+   "file": "files/2026-12-04-health-zika-ns5-nucleoside-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "antiviral",
+   "note": "5U04 1.9 A apo; centre on catalytic GDD Asp665/666. Single-assay Zmurko 2016 PLoS NTD Table 1, virus-yield Vero MR766. rho=+0.6, n=5; spread 1.48. 2'-CMC (3.9 uM) 3rd; ribavirin best. Parents docked, not triphosphates. All PAINS-clean.",
+   "chemrxiv": "ChemRxiv draft NOT ATTEMPTED 2026-12-04: site in cooldown until 12:19 UTC (17:19 PKT) after the #160 attempt hit the bot wall; retry 2026-12-05 per standing rule (never loop on a failed draft in the same run)."
+  },
+  {
+   "number": 162,
+   "id": "HP-192",
+   "topic_id": "HP-192",
+   "topic": "Herpes simplex virus type 1 thymidine kinase (TK)",
+   "date": "2026-12-04",
+   "title": "The Weakest Drug Scores Best: A Vina Benchmark of Seven Nucleoside Antivirals on the HSV-1 Thymidine Kinase Structure 1KI2",
+   "file": "files/2026-12-04-health-hsv1-tk-nucleoside-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "antiviral",
+   "note": "1KI2 2.37 A (ganciclovir). Single-assay De Clercq 1982 AAC Table 1, Vero KOS. rho=+0.14, n=7; spread 1.14. Vidarabine (70 ug/ml) best; brivudin 4th; acyclovir 6th. Substrates, not inhibitors. All PAINS-clean.",
+   "chemrxiv": "ChemRxiv draft NOT ATTEMPTED 2026-12-04: site in cooldown until 12:19 UTC (17:19 PKT) after the #160 attempt hit the bot wall; retry 2026-12-05 per standing rule (never loop on a failed draft in the same run)."
+  },
+  {
+   "number": 163,
+   "id": "HP-199",
+   "topic_id": "HP-199",
+   "topic": "Human Nav1.8 / SCN10A sodium channel",
+   "date": "2026-12-04",
+   "title": "The Ranking Is Reversed \u2014 and the Spread Is Noise: A Vina Benchmark of Four Nav1.8 Inhibitors on the 3.0 \u00c5 Nav1.8\u2013A-803467 Structure 7WFR",
+   "file": "files/2026-12-04-health-nav18-suzetrigine-benchmark.md",
+   "status": "drafted",
+   "draft_url": null,
+   "field": "inflammation-pain",
+   "note": "7WFR 3.0 A class III (A-803467). Cross-lab Vaelli 2024 / Jarvis 2007 / Zhang 2010. rho=-0.8, n=4; spread 0.26. Suzetrigine (0.27 nM) worst; A-887826 best. Wrong-pocket: suzetrigine + VX-150m bind VSD2. All PAINS-clean.",
+   "chemrxiv": "ChemRxiv draft NOT ATTEMPTED 2026-12-04: site in cooldown until 12:19 UTC (17:19 PKT) after the #160 attempt hit the bot wall; retry 2026-12-05 per standing rule (never loop on a failed draft in the same run)."
   }
  ],
  "used_topic_ids": [
@@ -1944,6 +2000,11 @@
   "HP-174",
   "HP-153",
   "HP-186",
-  "HP-194"
+  "HP-194",
+  "HP-191",
+  "HP-169",
+  "HP-192",
+  "HP-197",
+  "HP-199"
  ]
 }

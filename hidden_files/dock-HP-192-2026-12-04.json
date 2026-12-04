@@ -1,0 +1,172 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "Single-assay benchmark: all seven ID50s from De Clercq 1982 AAC 21:661-663 Table 1, Vero column, HSV-1 KOS (brivudin 0.1, cytarabine 0.15, FIAC 0.2, idoxuridine 0.7, acyclovir 0.9, vidarabine 70, BVaraU 200 ug/ml). Docked on PDB 1KI2 (HSV-1 TK with ganciclovir, X-ray 2.37 A, Champness et al. 1998), grid on co-crystallised ganciclovir via _ligand_center. SMILES from PubChem by name. These are TK substrates/prodrugs, not TK inhibitors; cell ID50 conflates TK phosphorylation with downstream polymerase inhibition; AraC is phosphorylated mainly by cellular kinases. BVaraU is the paper's near-inactive Vero control.",
+ "target": {
+  "query": "Herpes simplex virus type 1 thymidine kinase",
+  "uniprot": "P0DTH5"
+ },
+ "structure": "PDB 1KI2 \u2014 HSV-1 thymidine kinase with ganciclovir (X-ray, 2.37 A)",
+ "center": [
+  47.16716666666667,
+  85.40572222222221,
+  55.64
+ ],
+ "box_size": 22.5,
+ "compounds": [
+  {
+   "name": "brivudin",
+   "cid": 446727,
+   "smiles": "C1C(C(OC1N2C=C(C(=O)NC2=O)C=CBr)CO)O",
+   "id50_ug_ml": 0.1,
+   "pains": []
+  },
+  {
+   "name": "cytarabine",
+   "cid": 6253,
+   "smiles": "C1=CN(C(=O)N=C1N)C2C(C(C(O2)CO)O)O",
+   "id50_ug_ml": 0.15,
+   "pains": []
+  },
+  {
+   "name": "FIAC",
+   "cid": 50312,
+   "smiles": "C1=C(C(=NC(=O)N1C2C(C(C(O2)CO)O)F)N)I",
+   "id50_ug_ml": 0.2,
+   "pains": []
+  },
+  {
+   "name": "idoxuridine",
+   "cid": 5905,
+   "smiles": "C1C(C(OC1N2C=C(C(=O)NC2=O)I)CO)O",
+   "id50_ug_ml": 0.7,
+   "pains": []
+  },
+  {
+   "name": "acyclovir",
+   "cid": 135398513,
+   "smiles": "C1=NC2=C(N1COCCO)N=C(NC2=O)N",
+   "id50_ug_ml": 0.9,
+   "pains": []
+  },
+  {
+   "name": "vidarabine",
+   "cid": 21704,
+   "smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)CO)O)O)N",
+   "id50_ug_ml": 70,
+   "pains": []
+  },
+  {
+   "name": "BVaraU",
+   "cid": 5282192,
+   "smiles": "C1=C(C(=O)NC(=O)N1C2C(C(C(O2)CO)O)O)C=CBr",
+   "id50_ug_ml": 200,
+   "pains": []
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.97,
+   "poses": [
+    -7.97,
+    -7.36,
+    -6.86
+   ],
+   "pdb_id": "1KI2",
+   "label": "vidarabine",
+   "cid": 21704,
+   "id50_ug_ml": 70,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.7,
+   "poses": [
+    -7.7,
+    -7.38,
+    -6.41
+   ],
+   "pdb_id": "1KI2",
+   "label": "idoxuridine",
+   "cid": 5905,
+   "id50_ug_ml": 0.7,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.52,
+   "poses": [
+    -7.52,
+    -5.65,
+    -5.51
+   ],
+   "pdb_id": "1KI2",
+   "label": "FIAC",
+   "cid": 50312,
+   "id50_ug_ml": 0.2,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.41,
+   "poses": [
+    -7.41,
+    -7.04,
+    -6.8
+   ],
+   "pdb_id": "1KI2",
+   "label": "brivudin",
+   "cid": 446727,
+   "id50_ug_ml": 0.1,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.38,
+   "poses": [
+    -7.38,
+    -6.85,
+    -6.79
+   ],
+   "pdb_id": "1KI2",
+   "label": "cytarabine",
+   "cid": 6253,
+   "id50_ug_ml": 0.15,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.87,
+   "poses": [
+    -6.87,
+    -6.63,
+    -6.5
+   ],
+   "pdb_id": "1KI2",
+   "label": "acyclovir",
+   "cid": 135398513,
+   "id50_ug_ml": 0.9,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.83,
+   "poses": [
+    -6.83,
+    -6.8,
+    -6.59
+   ],
+   "pdb_id": "1KI2",
+   "label": "BVaraU",
+   "cid": 5282192,
+   "id50_ug_ml": 200,
+   "pains": []
+  }
+ ],
+ "topic": {
+  "target": "Herpes simplex virus type 1 thymidine kinase (TK)",
+  "reference": "acyclovir"
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice."
+}

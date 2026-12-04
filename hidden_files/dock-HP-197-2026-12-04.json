@@ -1,0 +1,109 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "Single-assay benchmark: all four IC50s from Wu et al. 2025 Cell Discov 11:33, 14C-urate uptake on wild-type human URAT1 (dotinurad 8 nM, verinurad 40 nM, benzbromarone ~200 nM, lesinurad ~12 uM). Docked on PDB 9B1G (URAT1-dotinurad, cryo-EM 2.70 A, Dai & Lee 2024), grid on co-crystallised dotinurad via _ligand_center. SMILES from PubChem by name. URAT1 is a transporter: IC50 is uptake inhibition, not enzyme inhibition; the cryo-EM structure is treated as rigid.",
+ "target": {
+  "query": "Urate transporter 1 (URAT1 / SLC22A12)",
+  "uniprot": "Q96S37"
+ },
+ "structure": "PDB 9B1G \u2014 human URAT1 in complex with dotinurad (cryo-EM, 2.70 A)",
+ "center": [
+  123.39972727272726,
+  122.4090909090909,
+  119.28909090909092
+ ],
+ "box_size": 22.5,
+ "compounds": [
+  {
+   "name": "dotinurad",
+   "cid": 51349053,
+   "smiles": "C1N(C2=CC=CC=C2S1(=O)=O)C(=O)C3=CC(=C(C(=C3)Cl)O)Cl",
+   "ic50_nm": 8,
+   "pains": []
+  },
+  {
+   "name": "verinurad",
+   "cid": 54767229,
+   "smiles": "CC(C)(C(=O)O)SC1=C(C=NC=C1)C2=CC=C(C3=CC=CC=C32)C#N",
+   "ic50_nm": 40,
+   "pains": []
+  },
+  {
+   "name": "benzbromarone",
+   "cid": 2333,
+   "smiles": "CCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)Br)O)Br",
+   "ic50_nm": 200,
+   "pains": []
+  },
+  {
+   "name": "lesinurad",
+   "cid": 53465279,
+   "smiles": "C1CC1C2=CC=C(C3=CC=CC=C23)N4C(=NN=C4Br)SCC(=O)O",
+   "ic50_nm": 12000,
+   "pains": []
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.63,
+   "poses": [
+    -9.63,
+    -9.06,
+    -8.87
+   ],
+   "pdb_id": "9B1G",
+   "label": "verinurad",
+   "cid": 54767229,
+   "ic50_nm": 40,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.45,
+   "poses": [
+    -9.45,
+    -9.44,
+    -9.2
+   ],
+   "pdb_id": "9B1G",
+   "label": "benzbromarone",
+   "cid": 2333,
+   "ic50_nm": 200,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.95,
+   "poses": [
+    -8.95,
+    -8.81,
+    -7.79
+   ],
+   "pdb_id": "9B1G",
+   "label": "dotinurad",
+   "cid": 51349053,
+   "ic50_nm": 8,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.11,
+   "poses": [
+    -8.11,
+    -8.01,
+    -7.68
+   ],
+   "pdb_id": "9B1G",
+   "label": "lesinurad",
+   "cid": 53465279,
+   "ic50_nm": 12000,
+   "pains": []
+  }
+ ],
+ "topic": {
+  "target": "Urate transporter 1 (URAT1)",
+  "reference": "lesinurad"
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice."
+}

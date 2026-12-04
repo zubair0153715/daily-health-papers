@@ -1,0 +1,109 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "Cross-lab benchmark: all four IC50s are human Nav1.8 whole-cell patch-clamp values from primary papers \u2014 suzetrigine 0.27 nM and VX-150m 15 nM (Vaelli et al. 2024, Mol Pharmacol 106:298-308); A-803467 8 nM (Jarvis et al. 2007, PNAS 104:8520-8525); A-887826 11 nM (Zhang et al. 2010, Neuropharmacology 59:201-207, HEK293 human Nav1.8, holding potential -60 mV; strongly state-dependent, 1.2 uM at -120 mV). Docked on PDB 7WFR (human Nav1.8 with A-803467, cryo-EM 3.0 A, Huang et al. 2022), grid on co-crystallised A-803467 via _ligand_center. WRONG-POCKET CAVEAT: suzetrigine and VX-150m bind VSD2, not the pore site; docking them at the pore site is a wrong-pocket dock. A-803467 is the only compound with a matching experimental binding site; A-887826 is treated as a pore-site binder by analogy to A-803467 (assumption). SMILES from PubChem by name.",
+ "target": {
+  "query": "Human voltage-gated sodium channel Nav1.8",
+  "uniprot": "Q9Y5Y9"
+ },
+ "structure": "PDB 7WFR \u2014 human Nav1.8 with A-803467 (cryo-EM, 3.0 A)",
+ "center": [
+  124.48653333333334,
+  149.63888888888889,
+  140.86966666666666
+ ],
+ "box_size": 22.5,
+ "compounds": [
+  {
+   "name": "suzetrigine",
+   "cid": 156445116,
+   "smiles": "CC1C(C(OC1(C)C(F)(F)F)C(=O)NC2=CC(=NC=C2)C(=O)N)C3=C(C(=C(C=C3)F)F)OC",
+   "ic50_nM": 0.27,
+   "pains": []
+  },
+  {
+   "name": "A-803467",
+   "cid": 16038374,
+   "smiles": "COC1=CC(=CC(=C1)NC(=O)C2=CC=C(O2)C3=CC=C(C=C3)Cl)OC",
+   "ic50_nM": 8,
+   "pains": []
+  },
+  {
+   "name": "A-887826",
+   "cid": 46919335,
+   "smiles": "CCCCOC1=C(C=C(C=C1)C2=CC(=CN=C2)C(=O)NCC3=C(N=CC=C3)N4CCOCC4)Cl",
+   "ic50_nM": 11,
+   "pains": []
+  },
+  {
+   "name": "VX-150m",
+   "cid": 118126601,
+   "smiles": "CC1=C(C=CC(=C1)F)OC2=C(C=CC(=C2)C(F)(F)F)C(=O)NC3=CC(=O)N(C=C3)COP(=O)(O)O",
+   "ic50_nM": 15,
+   "pains": []
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.21,
+   "poses": [
+    -8.21,
+    -7.64,
+    -7.59
+   ],
+   "pdb_id": "7WFR",
+   "label": "A-887826",
+   "cid": 46919335,
+   "ic50_nM": 11,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.05,
+   "poses": [
+    -8.05,
+    -7.7,
+    -7.63
+   ],
+   "pdb_id": "7WFR",
+   "label": "VX-150m",
+   "cid": 118126601,
+   "ic50_nM": 15,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.99,
+   "poses": [
+    -7.99,
+    -7.67,
+    -7.65
+   ],
+   "pdb_id": "7WFR",
+   "label": "A-803467",
+   "cid": 16038374,
+   "ic50_nM": 8,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.95,
+   "poses": [
+    -7.95,
+    -7.84,
+    -7.44
+   ],
+   "pdb_id": "7WFR",
+   "label": "suzetrigine",
+   "cid": 156445116,
+   "ic50_nM": 0.27,
+   "pains": []
+  }
+ ],
+ "topic": {
+  "target": "Human Nav1.8 / SCN10A sodium channel",
+  "reference": "suzetrigine"
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice."
+}

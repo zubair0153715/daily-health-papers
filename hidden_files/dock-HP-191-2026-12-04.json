@@ -1,0 +1,130 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "Single-assay benchmark: all five EC50s from Zmurko et al. 2016 PLoS NTD 10:e0004695 Table 1, virus-yield reduction assay, Vero cells, ZIKV MR766 (2'-CMC 3.9, 7DMA 9.6, ribavirin 12, favipiravir 24, T-1105 35 uM). Docked on PDB 5U04 (ZIKV NS5 RdRp, X-ray 1.9 A, Godoy et al. 2017). 5U04 is APO, so the grid is centred on the catalytic GDD motif Asp665/Asp666 (verified by parsing the deposited PDB), not on a co-crystallised ligand. SMILES from PubChem by name. All five are nucleoside prodrugs; the active triphosphates were NOT docked.",
+ "target": {
+  "query": "Zika virus NS5 RNA-dependent RNA polymerase",
+  "uniprot": "Q32ZE1"
+ },
+ "structure": "PDB 5U04 \u2014 Zika virus NS5 RdRp domain (X-ray, 1.9 A)",
+ "center": [
+  20.500999999999998,
+  68.18175,
+  96.471375
+ ],
+ "box_size": 22.5,
+ "compounds": [
+  {
+   "name": "2'-C-methylcytidine",
+   "cid": 500902,
+   "smiles": "CC1(C(C(OC1N2C=CC(=NC2=O)N)CO)O)O",
+   "ec50_um": 3.9,
+   "pains": []
+  },
+  {
+   "name": "7-deaza-2'-C-methyladenosine",
+   "cid": 3011893,
+   "smiles": "CC1(C(C(OC1N2C=CC3=C(N=CN=C32)N)CO)O)O",
+   "ec50_um": 9.6,
+   "pains": []
+  },
+  {
+   "name": "ribavirin",
+   "cid": 37542,
+   "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+   "ec50_um": 12,
+   "pains": []
+  },
+  {
+   "name": "favipiravir",
+   "cid": 492405,
+   "smiles": "C1=C(N=C(C(=O)N1)C(=O)N)F",
+   "ec50_um": 24,
+   "pains": []
+  },
+  {
+   "name": "T-1105",
+   "cid": 294642,
+   "smiles": "C1=CN=C(C(=O)N1)C(=O)N",
+   "ec50_um": 35,
+   "pains": []
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.19,
+   "poses": [
+    -6.19,
+    -5.88,
+    -5.5
+   ],
+   "pdb_id": "5U04",
+   "label": "ribavirin",
+   "cid": 37542,
+   "ec50_um": 12,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.02,
+   "poses": [
+    -6.02,
+    -5.91,
+    -5.81
+   ],
+   "pdb_id": "5U04",
+   "label": "7-deaza-2'-C-methyladenosine",
+   "cid": 3011893,
+   "ec50_um": 9.6,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -5.83,
+   "poses": [
+    -5.83,
+    -5.8,
+    -5.59
+   ],
+   "pdb_id": "5U04",
+   "label": "2'-C-methylcytidine",
+   "cid": 500902,
+   "ec50_um": 3.9,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -4.99,
+   "poses": [
+    -4.99,
+    -4.86,
+    -4.77
+   ],
+   "pdb_id": "5U04",
+   "label": "favipiravir",
+   "cid": 492405,
+   "ec50_um": 24,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -4.71,
+   "poses": [
+    -4.71,
+    -4.54,
+    -4.42
+   ],
+   "pdb_id": "5U04",
+   "label": "T-1105",
+   "cid": 294642,
+   "ec50_um": 35,
+   "pains": []
+  }
+ ],
+ "topic": {
+  "target": "Zika virus NS5 RdRp",
+  "reference": "7-deaza-2'-C-methyladenosine"
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice."
+}
