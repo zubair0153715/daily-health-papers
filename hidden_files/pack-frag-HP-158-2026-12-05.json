@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "errors": [],
+ "title": "MRL-494 Beats Five Wrong-Target Controls by Less Than Vina's Noise at the BamA Lateral Gate",
+ "abstract_chars": 2232,
+ "abstract": "Bacterial antimicrobial resistance killed an estimated 1.27 million people directly in 2019, with Escherichia coli the leading pathogen, and the Gram-negative outer membrane is the reason so few new antibiotics reach these bacteria — so the field has turned to BamA, the essential, surface-exposed insertase that builds the outer membrane and can be hit without crossing it. The only reported small-molecule BamA inhibitor with measured antibacterial activity is MRL-494, a bis-guanidine that kills wild-type E. coli at 25 µM, while the natural product darobactin A, a 965 Da bicyclic peptide, kills at 2 µg/mL by binding BamA's lateral gate. We asked a falsifiable question: does AutoDock Vina, docked at the darobactin site of the 2.30 Å structure 7NRE, separate a real BamA inhibitor from compounds that have no business binding BamA, by more than its own noise? We docked MRL-494 and five drug-like ChEMBL leads at the co-crystallised darobactin site, box 22.5 Å, Vina 1.2.7. The answer is a win that does not clear the bar: MRL-494 scored best at −6.83 kcal/mol with tight poses (−6.83, −6.78, −6.71), but the best of the five controls scored −5.68, a gap of 1.15 kcal/mol — inside Vina's ±1–2 kcal/mol noise — and the five controls clustered within 0.64 kcal/mol of each other. Two audits sharpen the result: the five \"leads\" are not BamA leads at all, because ChEMBL holds no BamA target and the pipeline's fallback retrieved human maltase-glucoamylase inhibitors instead, so they serve as negative controls; and the co-crystallised darobactin re-dock itself failed, with Vina timing out after 600 seconds on the 965 Da peptide, so the benchmark has no positive control. The claim that Vina can triage BamA binders at this site is therefore not supported: the real inhibitor wins, but by less than the noise, and the tool cannot even re-dock the drug the structure was solved with. The falsifier is a single 8-week BAM–nanodisc OmpT folding assay of MRL-494 against the best control, CHEMBL120226: if MRL-494 inhibits BAM at a concentration at least 5-fold lower, the docking gap is real and Vina keeps a screening role; if the two inhibit equally, the gap is noise and Vina is retired as a gate for BamA inhibitor selection.",
+ "keywords": [
+  "BamA",
+  "darobactin A",
+  "MRL-494",
+  "Gram-negative bacteria",
+  "antimicrobial resistance",
+  "outer membrane",
+  "molecular docking",
+  "AutoDock Vina"
+ ],
+ "keyword_count": 8,
+ "subject_area": "Medicinal Chemistry / Chemical Biology",
+ "licence": "CC BY 4.0",
+ "author": "Zubair Ali",
+ "orcid": "0009-0001-5921-7509",
+ "affiliation": "SMBBMU, Larkana, Pakistan",
+ "email": "za0153715@gmail.com"
+}

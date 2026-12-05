@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "errors": [],
+ "title": "Larotrectinib Scores Best and the Most Potent Analogue Scores Worst: A Vina Benchmark on the 1.52 Å TRKA Structure 5JFW",
+ "abstract_chars": 1918,
+ "abstract": "NTRK gene fusions drive about 0.30% of solid tumours but more than 90% of secretory breast carcinoma and infantile fibrosarcoma, and larotrectinib — the first tumour-agnostic drug, approved in November 2018 with a 75% response rate — was the first answer. The question now is which analogue to advance next, and docking is the tool most labs reach for first. We asked a falsifiable question: does AutoDock Vina rank larotrectinib and its four closest ChEMBL analogues by their measured TRKA potency on the 1.52 Å crystal structure 5JFW? We docked all five compounds at the co-crystallised PF-05247452 site, box 22.5 Å, Vina 1.2.7. The answer is a reversed ranking with a spread too large to be noise: larotrectinib scored best at −10.25 kcal/mol, 1.74 kcal/mol ahead of the next compound, while selitrectinib — the second-generation macrocycle built to beat resistance, measured at 0.07 nM — scored worst at −6.26 kcal/mol, 3.99 kcal/mol behind the reference drug. Among the four analogues, the rank correlation with measured potency is Spearman ρ = −0.65 (n = 4), and the most potent measured compound, an unnamed macrocycle at 0.015 nM, scored second-worst. All five compounds were PAINS-clean. The honest limit is assay heterogeneity: the analogues' values are ChEMBL biochemical records, mixed Kd and IC50 from different assays, while larotrectinib's anchor is a cellular IC50 — so the reversal is a warning about the pocket, not a verdict on the drugs. The claim that Vina can triage TRKA analogues at the 5JFW site is refuted for this series: the pocket rewards the first drug and punishes its successors. The falsifier is a single 8-week biochemical TRKA kinase assay of the same five compounds under one set of conditions: if the measured rank matches the published values, docking is the outlier and must not gate TRKA analogue selection; if it matches Vina, the published potency records need re-examination.",
+ "keywords": [
+  "NTRK1",
+  "TRKA",
+  "larotrectinib",
+  "NTRK fusion",
+  "tumour-agnostic",
+  "entrectinib",
+  "repotrectinib",
+  "molecular docking",
+  "AutoDock Vina"
+ ],
+ "keyword_count": 9,
+ "subject_area": "Medicinal Chemistry / Chemical Biology",
+ "licence": "CC BY 4.0",
+ "author": "Zubair Ali",
+ "orcid": "0009-0001-5921-7509",
+ "affiliation": "SMBBMU, Larkana, Pakistan",
+ "email": "za0153715@gmail.com"
+}

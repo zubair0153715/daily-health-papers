@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "errors": [],
+ "title": "Vina Separates What Measurement Does Not: A Benchmark of Five V2-Receptor Antagonists on the 2.5 Å Tolvaptan-Bound Structure 9HAP",
+ "abstract_chars": 2097,
+ "abstract": "Hyponatraemia affects 14.5% of hospitalised patients and raises the risk of death in hospital by about half, and autosomal dominant polycystic kidney disease (ADPKD) affects about 1 in 500 to 1 in 1,000 people and is the fourth leading cause of end-stage renal disease. Tolvaptan, the only disease-modifying drug for ADPKD, blocks the vasopressin V2 receptor — but it carries a boxed warning for fatal liver injury and is available only through a restricted monitoring programme, so a better V2 antagonist is worth searching for, and docking is the tool most labs reach for first. We asked a falsifiable question: does AutoDock Vina rank five V2-receptor antagonists by their measured human V2 potency on the 2.5 Å tolvaptan-bound structure 9HAP? We docked tolvaptan and four close analogues from the ChEMBL AVPR2 set at the co-crystallised tolvaptan site, box 22.5 Å, Vina 1.2.7. The answer is a ranking that is wrong in the opposite direction from noise: two analogues beat tolvaptan by 2.86 and 2.49 kcal/mol — outside Vina's ±1–2 kcal/mol noise — while their measured potencies are essentially identical to tolvaptan's (0.5 and 1.0 nM versus 0.43 nM, a 2.3-fold range across the whole series). Spearman ρ = −0.63 (n = 4, p = 0.37). The honest limit is in the control: tolvaptan docked twice, once as the PubChem query and once as its ChEMBL record, scores −6.98 and −7.38 kcal/mol — the same molecule differs by 0.40 kcal/mol from conformer generation alone — and the most lipophilic compound in the series is the second-best scorer while the second-most lipophilic ties for worst, so no single property explains the ranking. All five compounds were PAINS-clean. The claim that Vina can triage V2 antagonists on 9HAP is refuted for this series: it separates compounds the measurements call equipotent. The falsifier is a single radioligand competition assay of the same five compounds under one protocol: if the measured rank matches the published values, docking is the outlier and must not gate V2 antagonist selection; if it matches Vina, the published affinity records need re-examination.",
+ "keywords": [
+  "AVPR2",
+  "vasopressin V2 receptor",
+  "tolvaptan",
+  "ADPKD",
+  "hyponatraemia",
+  "vaptans",
+  "molecular docking",
+  "AutoDock Vina"
+ ],
+ "keyword_count": 8,
+ "subject_area": "Medicinal Chemistry / Chemical Biology",
+ "licence": "CC BY 4.0",
+ "author": "Zubair Ali",
+ "orcid": "0009-0001-5921-7509",
+ "affiliation": "SMBBMU, Larkana, Pakistan",
+ "email": "za0153715@gmail.com"
+}

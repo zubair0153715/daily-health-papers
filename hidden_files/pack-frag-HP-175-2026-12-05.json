@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "errors": [],
+ "title": "The Order Is Right and the Margins Are Noise: A Vina Benchmark of Three Vinyl Sulfone Inhibitors of *Schistosoma mansoni* Cathepsin B1 on the 1.3 Å Structure 3QSD",
+ "abstract_chars": 1787,
+ "abstract": "Schistosomiasis needs a second drug: praziquantel is the only treatment, it does not kill juvenile worms, and cure rates at the standard 40 mg/kg dose are 76.4% for Schistosoma mansoni. The World Health Organization counted 253.7 million people needing preventive treatment in 2024, of whom only 100.5 million were treated. Schistosoma mansoni cathepsin B1 (SmCB1) is the most abundant digestive protease in the parasite gut and a validated target: the vinyl sulfone K11777 cured 5 of 7 infected mice, and two newer vinyl sulfones, WRR-391 and WRR-286, inhibit SmCB1 at subnanomolar concentrations. We asked a falsifiable question: does AutoDock Vina rank three vinyl sulfone SmCB1 inhibitors by their measured second-order inactivation rate constants (k2nd) on the 1.3 Å crystal structure 3QSD? We docked WRR-391, WRR-286 and K11777, plus the co-crystallised epoxide CA074 as a re-dock control, at the CA074 site, box 22.5 Å, Vina 1.2.7. The ranking matched exactly: WRR-391 scored best at −8.09 kcal/mol, WRR-286 second at −7.99, K11777 third at −7.34, Spearman ρ = 1.0 (n = 3). But the margin between the two subnanomolar inhibitors is 0.10 kcal/mol and the full spread is 0.75 kcal/mol, both inside Vina's ±1–2 kcal/mol noise, so the match is encouraging, not proof. All four compounds were PAINS-clean. The honest limit is chemical: vinyl sulfones inhibit SmCB1 by a covalent bond to the catalytic Cys100, which Vina cannot model, so these scores describe only the non-covalent encounter. The falsifier is a single 8-week kinetic assay measuring k2nd for the same three inhibitors under one set of conditions: if the measured order differs from both the published values and Vina, the benchmark fails; if it matches, WRR-286 advances as the lead on selectivity and plasma stability.",
+ "keywords": [
+  "Schistosoma mansoni",
+  "cathepsin B1",
+  "SmCB1",
+  "K11777",
+  "WRR-391",
+  "WRR-286",
+  "vinyl sulfone",
+  "molecular docking",
+  "AutoDock Vina",
+  "schistosomiasis"
+ ],
+ "keyword_count": 10,
+ "subject_area": "Medicinal Chemistry / Chemical Biology",
+ "licence": "CC BY 4.0",
+ "author": "Zubair Ali",
+ "orcid": "0009-0001-5921-7509",
+ "affiliation": "SMBBMU, Larkana, Pakistan",
+ "email": "za0153715@gmail.com"
+}

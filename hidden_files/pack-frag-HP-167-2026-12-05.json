@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "errors": [],
+ "title": "The Most Potent Analogue Scores Worst: AutoDock Vina Reverses the Measured Ranking of Thiolactomycin Analogues on M. tuberculosis FabH (PDB 2QO0)",
+ "abstract_chars": 2051,
+ "abstract": "Tuberculosis killed 1.23 million people in 2024, and Pakistan carries the world's fifth-largest burden — about 670,000 cases and 51,000 deaths a year — with drug-resistant disease rising and treatment lasting six months or more. New targets are needed, and the FAS-II initiator beta-ketoacyl-ACP synthase III (FabH) of Mycobacterium tuberculosis is one of the oldest: it builds the mycolic acids of the cell wall, it has no human counterpart, and its best-known inhibitor, the natural product thiolactomycin, is only a weak inhibitor of it, with a measured IC50 of 75 micromolar against the recombinant enzyme. We asked a falsifiable question: does AutoDock Vina rank thiolactomycin and three more potent published analogues by their measured mtFabH potency on the 1.85 angstrom A246F-mutant structure 2QO0? We docked thiolactomycin and three C5-biphenyl thiolactomycin analogues (measured IC50 3 to 7 micromolar) at the co-crystallised dithiocarbamate ligand site, box 22.5 angstrom, Vina 1.2.7. The ranking is perfectly reversed: the most potent measured analogue (3 micromolar) scores worst at +2.43 kcal/mol, while thiolactomycin, the weakest measured compound, scores best at -6.46 kcal/mol, Spearman rho = -1.0 (n = 4). The spread is 8.89 kcal/mol, far outside Vina's plus-or-minus 1-2 kcal/mol noise, so the reversal is not noise — it is a failure of the structure, the pocket, or both: 2QO0 is a mutant with a bulkier phenylalanine at position 246, and its grid is centred on a long-chain fatty-acid-like ligand, not an inhibitor. All five docked records are PAINS-clean, and two stereochemistry encodings of thiolactomycin itself differ by 0.40 kcal/mol. The claim that Vina on 2QO0 can triage mtFabH inhibitors is refuted for this series. The falsifier is a single 8-week recombinant mtFabH enzyme assay of the same four compounds under one set of conditions: if the measured rank matches the published values, docking on this structure must not gate analogue selection; if it matches Vina, the published potency records need re-examination.",
+ "keywords": [
+  "Mycobacterium tuberculosis",
+  "FabH",
+  "beta-ketoacyl-ACP synthase III",
+  "thiolactomycin",
+  "tuberculosis",
+  "molecular docking",
+  "AutoDock Vina",
+  "mycolic acid"
+ ],
+ "keyword_count": 8,
+ "subject_area": "Medicinal Chemistry / Chemical Biology",
+ "licence": "CC BY 4.0",
+ "author": "Zubair Ali",
+ "orcid": "0009-0001-5921-7509",
+ "affiliation": "SMBBMU, Larkana, Pakistan",
+ "email": "za0153715@gmail.com"
+}

@@ -1,0 +1,1475 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "step": 1,
+   "name": "Target identification",
+   "source": "UniProtKB + ChEMBL (live)",
+   "status": "ok"
+  },
+  {
+   "step": 2,
+   "name": "Known ligand retrieval",
+   "source": "ChEMBL bioactivities for CHEMBL1790 (live)",
+   "status": "ok",
+   "count": 46
+  },
+  {
+   "step": 3,
+   "name": "Query compound verification",
+   "source": "PubChem PUG REST (live)",
+   "status": "ok"
+  },
+  {
+   "step": 4,
+   "name": "Similarity screen vs known actives",
+   "source": "RDKit Morgan fingerprints, Tanimoto",
+   "status": "ok",
+   "count": 25
+  },
+  {
+   "step": 5,
+   "name": "ADMET + safety panel",
+   "source": "RDKit (Lipinski/Veber/PAINS) + ToxGuard Tox21 kNN (12 assays)",
+   "status": "ok"
+  },
+  {
+   "step": 6,
+   "name": "Lead ranking",
+   "source": "composite score: similarity\u00d740 + Lipinski\u00d720 + Veber\u00d710 + PAINS\u00d710 + tox\u00d720",
+   "status": "ok",
+   "count": 26
+  },
+  {
+   "step": 7,
+   "name": "Molecular docking",
+   "source": "AutoDock Vina vs PDB structure (RCSB, live)",
+   "status": "skipped",
+   "pdb_id": null
+  }
+ ],
+ "target": {
+  "query": "Vasopressin V2 receptor (AVPR2)",
+  "uniprot": {
+   "accession": "P30518",
+   "entry": null,
+   "gene": "AVPR2",
+   "protein": "Vasopressin V2 receptor",
+   "organism": "Homo sapiens",
+   "length": 371,
+   "function": "G protein-coupled receptor for arginine vasopressin, an antidiuretic that promotes renal water reabsorption (PubMed:1534149, PubMed:19440390, PubMed:33664408, PubMed:33742150). Ligand binding causes a conformation change that triggers signaling via guanine nucleotide-binding proteins (G proteins) and modulates the activity of downstream effectors, such as adenylate cyclase (cAMP) (PubMed:33664408, PubMed:33742150). AVPR2 is coupled to G(s) G alpha proteins and mediates activation of adenylate cyclase activity (PubMed:33664408, PubMed:33742150)",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P30518/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL1790",
+   "name": "Vasopressin V2 receptor",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 46,
+ "leads": [
+  {
+   "rank": 1,
+   "label": "QUERY",
+   "smiles": "CC1=CC=CC=C1C(=O)NC2=CC(=C(C=C2)C(=O)N3CCCC(C4=C3C=CC(=C4)Cl)O)C",
+   "similarity": 1.0,
+   "score": 98.0,
+   "score_detail": {
+    "similarity_40": 40.0,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.0
+   },
+   "descriptors": {
+    "mw": 448.95,
+    "logp": 5.68,
+    "hbd": 2,
+    "hba": 3,
+    "tpsa": 69.64,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C26H25ClN2O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "measured",
+    "max_similarity": 1.0,
+    "assays": {
+     "NR-AR": 0,
+     "NR-AR-LBD": 0,
+     "NR-AhR": 0,
+     "NR-Aromatase": null,
+     "NR-ER": 0,
+     "NR-ER-LBD": 0,
+     "NR-PPAR-gamma": null,
+     "SR-ARE": 0,
+     "SR-ATAD5": 0,
+     "SR-HSE": 0,
+     "SR-MMP": 1,
+     "SR-p53": 0
+    }
+   },
+   "pubchem": {
+    "cid": 216237,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/216237"
+   },
+   "known_activity": null
+  },
+  {
+   "rank": 2,
+   "label": "CHEMBL344159",
+   "smiles": "Cc1ccccc1C(=O)Nc1ccc(C(=O)N2CCCC(O)c3cc(Cl)ccc32)c(C)c1",
+   "similarity": 1.0,
+   "score": 98.0,
+   "score_detail": {
+    "similarity_40": 40.0,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.0
+   },
+   "descriptors": {
+    "mw": 448.95,
+    "logp": 5.68,
+    "hbd": 2,
+    "hba": 3,
+    "tpsa": 69.64,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C26H25ClN2O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "measured",
+    "assays": {
+     "NR-AR": 0,
+     "NR-AR-LBD": 0,
+     "NR-AhR": 0,
+     "NR-Aromatase": null,
+     "NR-ER": 0,
+     "NR-ER-LBD": 0,
+     "NR-PPAR-gamma": null,
+     "SR-ARE": 0,
+     "SR-ATAD5": 0,
+     "SR-HSE": 0,
+     "SR-MMP": 1,
+     "SR-p53": 0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.37",
+    "activity": "Ki 0.43 nM"
+   }
+  },
+  {
+   "rank": 3,
+   "label": "CHEMBL434654",
+   "smiles": "Cc1ccccc1OCC(=O)Nc1ccc(C(=O)N2CCCCc3cc(Cl)ccc32)c(C)c1",
+   "similarity": 0.506,
+   "score": 79.6,
+   "score_detail": {
+    "similarity_40": 20.2,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.4
+   },
+   "descriptors": {
+    "mw": 462.98,
+    "logp": 5.96,
+    "hbd": 1,
+    "hba": 3,
+    "tpsa": 58.64,
+    "rotatable": 5,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C27H27ClN2O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.131,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.259,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.02",
+    "activity": "IC50 0.95 nM"
+   }
+  },
+  {
+   "rank": 4,
+   "label": "CHEMBL310416",
+   "smiles": "Cc1ccccc1C(=O)Nc1ccc(C(=O)N2Cc3cccn3Cc3ccccc32)c(Cl)c1",
+   "similarity": 0.442,
+   "score": 75.0,
+   "score_detail": {
+    "similarity_40": 17.7,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 17.3
+   },
+   "descriptors": {
+    "mw": 455.95,
+    "logp": 5.91,
+    "hbd": 1,
+    "hba": 2,
+    "tpsa": 54.34,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C27H22ClN3O2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.528,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.25,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.088,
+     "SR-MMP": 0.595,
+     "SR-p53": 0.174
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.00",
+    "activity": "IC50 1.0 nM"
+   }
+  },
+  {
+   "rank": 5,
+   "label": "CHEMBL311931",
+   "smiles": "Cc1cccc(C(=O)Nc2ccc(C(=O)N3Cc4cccn4Cc4ccccc43)c(Cl)c2)c1C",
+   "similarity": 0.39,
+   "score": 72.4,
+   "score_detail": {
+    "similarity_40": 15.6,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 16.8
+   },
+   "descriptors": {
+    "mw": 469.97,
+    "logp": 6.22,
+    "hbd": 1,
+    "hba": 2,
+    "tpsa": 54.34,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C28H24ClN3O2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.457,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.106,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.308,
+     "SR-ATAD5": 0.068,
+     "SR-HSE": 0.076,
+     "SR-MMP": 0.711,
+     "SR-p53": 0.222
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.30",
+    "activity": "IC50 0.5 nM"
+   }
+  },
+  {
+   "rank": 6,
+   "label": "CHEMBL49322",
+   "smiles": "Cc1ccccc1C(=O)Nc1ccc(C(=O)N2Cc3sccc3Cc3ccccc32)cc1",
+   "similarity": 0.377,
+   "score": 72.2,
+   "score_detail": {
+    "similarity_40": 15.1,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 17.1
+   },
+   "descriptors": {
+    "mw": 438.55,
+    "logp": 6.06,
+    "hbd": 1,
+    "hba": 3,
+    "tpsa": 49.41,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C27H22N2O2S"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.531,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.287,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.253,
+     "SR-ATAD5": 0.205,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.476,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.15",
+    "activity": "IC50 0.7 nM"
+   }
+  },
+  {
+   "rank": 7,
+   "label": "CHEMBL49429",
+   "smiles": "Cc1ccc(F)cc1C(=O)Nc1ccc(C(=O)N2Cc3cccn3Cc3ccccc32)c(Cl)c1",
+   "similarity": 0.365,
+   "score": 71.3,
+   "score_detail": {
+    "similarity_40": 14.6,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 16.7
+   },
+   "descriptors": {
+    "mw": 473.94,
+    "logp": 6.05,
+    "hbd": 1,
+    "hba": 2,
+    "tpsa": 54.34,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C27H21ClFN3O2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.486,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.114,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.306,
+     "SR-ATAD5": 0.133,
+     "SR-HSE": 0.091,
+     "SR-MMP": 0.649,
+     "SR-p53": 0.175
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.00",
+    "activity": "IC50 1.0 nM"
+   }
+  },
+  {
+   "rank": 8,
+   "label": "CHEMBL603708",
+   "smiles": "O=C(Nc1ccc(C(=O)N2CCCCc3ccccc32)cc1)c1ccccc1-c1ccccc1",
+   "similarity": 0.351,
+   "score": 70.8,
+   "score_detail": {
+    "similarity_40": 14.0,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 16.8
+   },
+   "descriptors": {
+    "mw": 446.55,
+    "logp": 6.59,
+    "hbd": 1,
+    "hba": 2,
+    "tpsa": 49.41,
+    "rotatable": 4,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C30H26N2O2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.631,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.201,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.437,
+     "SR-ATAD5": 0.14,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.509,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.24",
+    "activity": "Ki 0.57 nM"
+   }
+  },
+  {
+   "rank": 9,
+   "label": "CHEMBL420031",
+   "smiles": "O=C(Nc1ccc(C(=O)N2Cc3cccn3Cc3ccccc32)c(Cl)c1)c1ccc(F)cc1Cl",
+   "similarity": 0.337,
+   "score": 70.3,
+   "score_detail": {
+    "similarity_40": 13.5,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 16.8
+   },
+   "descriptors": {
+    "mw": 494.35,
+    "logp": 6.4,
+    "hbd": 1,
+    "hba": 2,
+    "tpsa": 54.34,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C26H18Cl2FN3O2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.527,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.326,
+     "SR-ATAD5": 0.075,
+     "SR-HSE": 0.156,
+     "SR-MMP": 0.516,
+     "SR-p53": 0.304
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.15",
+    "activity": "IC50 0.7 nM"
+   }
+  },
+  {
+   "rank": 10,
+   "label": "CHEMBL102311",
+   "smiles": "COc1ccccc1C(=O)Nc1ccc(C(=O)N2CCC3(C=CCCC3)Cc3ccccc32)cc1",
+   "similarity": 0.307,
+   "score": 70.3,
+   "score_detail": {
+    "similarity_40": 12.3,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.0
+   },
+   "descriptors": {
+    "mw": 466.58,
+    "logp": 6.27,
+    "hbd": 1,
+    "hba": 3,
+    "tpsa": 58.64,
+    "rotatable": 4,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C30H30N2O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.45,
+     "NR-Aromatase": 0.095,
+     "NR-ER": 0.199,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.067,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.418,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.70",
+    "activity": "IC50 0.2 nM"
+   }
+  },
+  {
+   "rank": 11,
+   "label": "CHEMBL1755",
+   "smiles": "Cc1nc2c([nH]1)-c1ccccc1N(C(=O)c1ccc(NC(=O)c3ccccc3-c3ccccc3)cc1)CC2",
+   "similarity": 0.314,
+   "score": 68.7,
+   "score_detail": {
+    "similarity_40": 12.6,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 16.1
+   },
+   "descriptors": {
+    "mw": 498.59,
+    "logp": 6.51,
+    "hbd": 2,
+    "hba": 3,
+    "tpsa": 78.09,
+    "rotatable": 4,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C32H26N4O2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.65,
+     "NR-Aromatase": 0.198,
+     "NR-ER": 0.145,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.479,
+     "SR-ATAD5": 0.166,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.687,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.44",
+    "activity": "Ki 0.36 nM"
+   }
+  },
+  {
+   "rank": 12,
+   "label": "CHEMBL594026",
+   "smiles": "C[C@H]1CCN(c2ccc(C(=O)N3CCC(F)(F)/C(=C\\C(=O)NCCO)c4ccccc43)c(Cl)c2)C1",
+   "similarity": 0.253,
+   "score": 68.6,
+   "score_detail": {
+    "similarity_40": 10.1,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.5
+   },
+   "descriptors": {
+    "mw": 503.98,
+    "logp": 4.36,
+    "hbd": 2,
+    "hba": 4,
+    "tpsa": 72.88,
+    "rotatable": 5,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C26H28ClF2N3O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.1,
+     "NR-ER": 0.193,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.177,
+     "SR-ATAD5": 0.077,
+     "SR-HSE": 0.076,
+     "SR-MMP": 0.216,
+     "SR-p53": 0.077
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.01",
+    "activity": "EC50 0.98 nM"
+   }
+  },
+  {
+   "rank": 13,
+   "label": "CHEMBL6103295",
+   "smiles": "Cc1cccc(N2CCN(c3nnc4n3-c3ccc(Cl)cc3CC3(C4)OCCO3)CC2)c1C",
+   "similarity": 0.236,
+   "score": 68.6,
+   "score_detail": {
+    "similarity_40": 9.4,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.2
+   },
+   "descriptors": {
+    "mw": 465.99,
+    "logp": 3.71,
+    "hbd": 0,
+    "hba": 6,
+    "tpsa": 55.65,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C25H28ClN5O2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.081,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.109,
+     "NR-ER-LBD": 0.076,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.088,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.12,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.15",
+    "activity": "Ki 0.7 nM"
+   }
+  },
+  {
+   "rank": 14,
+   "label": "CHEMBL594488",
+   "smiles": "C[C@@H]1CCN(c2ccc(C(=O)N3CCC(F)(F)/C(=C\\C(=O)NCCO)c4ccccc43)c(C(F)(F)F)c2)C1",
+   "similarity": 0.223,
+   "score": 67.5,
+   "score_detail": {
+    "similarity_40": 8.9,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.6
+   },
+   "descriptors": {
+    "mw": 537.53,
+    "logp": 4.73,
+    "hbd": 2,
+    "hba": 4,
+    "tpsa": 72.88,
+    "rotatable": 5,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C27H28F5N3O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.076,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.141,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.158,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.465,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.00",
+    "activity": "EC50 1.0 nM"
+   }
+  },
+  {
+   "rank": 15,
+   "label": "CHEMBL6145092",
+   "smiles": "Clc1ccc2c(c1)CC1(Cc3nnc(N4CCC(c5cccc6c5OCC6)CC4)n3-2)OCCO1",
+   "similarity": 0.206,
+   "score": 66.8,
+   "score_detail": {
+    "similarity_40": 8.2,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.6
+   },
+   "descriptors": {
+    "mw": 478.98,
+    "logp": 4.08,
+    "hbd": 0,
+    "hba": 6,
+    "tpsa": 61.64,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C26H27ClN4O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.167,
+     "NR-Aromatase": 0.146,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.147,
+     "SR-ATAD5": 0.076,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.195,
+     "SR-p53": 0.089
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.15",
+    "activity": "Ki 0.7 nM"
+   }
+  },
+  {
+   "rank": 16,
+   "label": "CHEMBL6102315",
+   "smiles": "Clc1ccc2c(c1)CC1(Cc3nnc(N4CCC(c5cccc6c5OCO6)CC4)n3-2)OCCO1",
+   "similarity": 0.204,
+   "score": 66.8,
+   "score_detail": {
+    "similarity_40": 8.2,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.6
+   },
+   "descriptors": {
+    "mw": 480.95,
+    "logp": 3.88,
+    "hbd": 0,
+    "hba": 7,
+    "tpsa": 70.87,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C25H25ClN4O4"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.153,
+     "NR-Aromatase": 0.2,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.099,
+     "SR-ATAD5": 0.075,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.194,
+     "SR-p53": 0.094
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.05",
+    "activity": "Ki 0.9 nM"
+   }
+  },
+  {
+   "rank": 17,
+   "label": "CHEMBL6103298",
+   "smiles": "Clc1ccc2c(c1)CC1(Cc3nnc(N4CCN(c5cccc6c5OCO6)CC4)n3-2)OCCO1",
+   "similarity": 0.177,
+   "score": 66.4,
+   "score_detail": {
+    "similarity_40": 7.1,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.3
+   },
+   "descriptors": {
+    "mw": 481.94,
+    "logp": 2.82,
+    "hbd": 0,
+    "hba": 8,
+    "tpsa": 74.11,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C24H24ClN5O4"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.077,
+     "NR-Aromatase": 0.174,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.115,
+     "SR-ATAD5": 0.08,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.10",
+    "activity": "Ki 0.8 nM"
+   }
+  },
+  {
+   "rank": 18,
+   "label": "CHEMBL6101825",
+   "smiles": "Clc1ccc2c(c1)CC1(Cc3nnc(N4CCN(c5cccc6c5OCC6)CC4)n3-2)OCCO1",
+   "similarity": 0.179,
+   "score": 66.2,
+   "score_detail": {
+    "similarity_40": 7.2,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.0
+   },
+   "descriptors": {
+    "mw": 479.97,
+    "logp": 3.02,
+    "hbd": 0,
+    "hba": 7,
+    "tpsa": 64.88,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C25H26ClN5O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.24,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.11,
+     "NR-ER-LBD": 0.071,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.082,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.082
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.28",
+    "activity": "Ki 0.53 nM"
+   }
+  },
+  {
+   "rank": 19,
+   "label": "CHEMBL363910",
+   "smiles": "Cc1ccn(-c2ccc(C(=O)N3Cc4cccn4Cc4ccccc43)c(Cl)c2)n1",
+   "similarity": 0.236,
+   "score": 65.9,
+   "score_detail": {
+    "similarity_40": 9.4,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 16.5
+   },
+   "descriptors": {
+    "mw": 402.89,
+    "logp": 4.84,
+    "hbd": 0,
+    "hba": 2,
+    "tpsa": 43.06,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C23H19ClN4O"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.191,
+     "NR-Aromatase": 0.109,
+     "NR-ER": 0.29,
+     "NR-ER-LBD": 0.083,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.493,
+     "SR-ATAD5": 0.081,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.5,
+     "SR-p53": 0.329
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.15",
+    "activity": "EC50 0.7 nM"
+   }
+  },
+  {
+   "rank": 20,
+   "label": "CHEMBL543854",
+   "smiles": "Cl.O=C(Nc1ccc(C(=O)N2C[C@H]3COCCN3Cc3ccccc32)c(Cl)c1)c1ccccc1-c1ccccc1",
+   "similarity": 0.33,
+   "score": 49.6,
+   "score_detail": {
+    "similarity_40": 13.2,
+    "lipinski_20": 0,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 16.4
+   },
+   "descriptors": {
+    "mw": 574.51,
+    "logp": 6.54,
+    "hbd": 1,
+    "hba": 4,
+    "tpsa": 61.88,
+    "rotatable": 4,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": true,
+    "formula": "C32H29Cl2N3O3"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.558,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.136,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.485,
+     "SR-ATAD5": 0.069,
+     "SR-HSE": 0.105,
+     "SR-MMP": 0.585,
+     "SR-p53": 0.208
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.05",
+    "activity": "Ki 0.9 nM"
+   }
+  },
+  {
+   "rank": 21,
+   "label": "CHEMBL368354",
+   "smiles": "CN1CCN(CCCCOc2cc(C(=O)N3CCCCc4sccc43)ccc2NC(=O)c2ccccc2-c2ccccc2)CC1",
+   "similarity": 0.257,
+   "score": 48.6,
+   "score_detail": {
+    "similarity_40": 10.3,
+    "lipinski_20": 0,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.3
+   },
+   "descriptors": {
+    "mw": 622.84,
+    "logp": 7.06,
+    "hbd": 1,
+    "hba": 6,
+    "tpsa": 65.12,
+    "rotatable": 10,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": true,
+    "formula": "C37H42N4O3S"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.09,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.335,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.096,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.278,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.25,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.00",
+    "activity": "IC50 1.0 nM"
+   }
+  },
+  {
+   "rank": 22,
+   "label": "CHEMBL2172291",
+   "smiles": "CCN1/C(=C/C=C/C=C/C2=[N+](CC)c3ccc(S(=O)(=O)[O-])cc3C2(C)C)C(C)(CCCC(=O)NCCOCCOCCOCCOCCOCCOCCn2cc(CNC(=O)CCC(=O)NC3CCCN(C(=O)c4ccc(NC(=O)c5ccccc5-c5ccccc5)cc4)c4ccccc43)nn2)c2cc(S(=O)(=O)O)ccc21",
+   "similarity": 0.225,
+   "score": 37.3,
+   "score_detail": {
+    "similarity_40": 9.0,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 18.3
+   },
+   "descriptors": {
+    "mw": 1573.9,
+    "logp": 10.32,
+    "hbd": 5,
+    "hba": 19,
+    "tpsa": 340.62,
+    "rotatable": 42,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C83H100N10O17S2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.158,
+     "NR-Aromatase": 0.072,
+     "NR-ER": 0.0,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.088,
+     "SR-ARE": 0.285,
+     "SR-ATAD5": 0.066,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.369,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.08",
+    "activity": "Ki 0.83 nM"
+   }
+  },
+  {
+   "rank": 23,
+   "label": "CHEMBL4451692",
+   "smiles": "CNC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CSCCCC(=O)N[C@@H](Cc2ccc(Cl)cc2)C(=O)N[C@@H](Cc2cccs2)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)N1",
+   "similarity": 0.167,
+   "score": 35.8,
+   "score_detail": {
+    "similarity_40": 6.7,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.1
+   },
+   "descriptors": {
+    "mw": 1003.65,
+    "logp": -0.85,
+    "hbd": 11,
+    "hba": 12,
+    "tpsa": 329.0,
+    "rotatable": 15,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C44H63ClN12O9S2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.207,
+     "NR-ER-LBD": 0.183,
+     "NR-PPAR-gamma": 0.058,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.062,
+     "SR-p53": 0.058
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.57",
+    "activity": "EC50 0.27 nM"
+   }
+  },
+  {
+   "rank": 24,
+   "label": "CHEMBL4436571",
+   "smiles": "CC(C)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CSCCCC(=O)N[C@@H](Cc2ccc(Cl)cc2)C(=O)N[C@@H](Cc2cccs2)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)N1",
+   "similarity": 0.159,
+   "score": 35.5,
+   "score_detail": {
+    "similarity_40": 6.4,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.1
+   },
+   "descriptors": {
+    "mw": 1031.7,
+    "logp": -0.07,
+    "hbd": 11,
+    "hba": 12,
+    "tpsa": 329.0,
+    "rotatable": 16,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C46H67ClN12O9S2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.206,
+     "NR-ER-LBD": 0.182,
+     "NR-PPAR-gamma": 0.058,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.062,
+     "SR-p53": 0.058
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.35",
+    "activity": "EC50 0.45 nM"
+   }
+  },
+  {
+   "rank": 25,
+   "label": "CHEMBL4532363",
+   "smiles": "CC(C)[C@@H]1NC(=O)[C@H](Cc2cccs2)NC(=O)[C@H](Cc2ccc(Cl)cc2)NC(=O)CCCSC[C@@H](C(=O)N2CCC[C@H]2C(=O)N[C@H](CO)CCCNC(=N)N)NC(=O)[C@H](CC(N)=O)NC1=O",
+   "similarity": 0.161,
+   "score": 35.4,
+   "score_detail": {
+    "similarity_40": 6.4,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.0
+   },
+   "descriptors": {
+    "mw": 976.62,
+    "logp": -0.6,
+    "hbd": 11,
+    "hba": 12,
+    "tpsa": 320.13,
+    "rotatable": 15,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C43H62ClN11O9S2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.206,
+     "NR-ER-LBD": 0.18,
+     "NR-PPAR-gamma": 0.062,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.067,
+     "SR-p53": 0.062
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.85",
+    "activity": "EC50 0.14 nM"
+   }
+  },
+  {
+   "rank": 26,
+   "label": "CHEMBL4459424",
+   "smiles": "CCNC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCSCCC(=O)N[C@@H](Cc2ccc(Cl)cc2)C(=O)N[C@@H](Cc2cccs2)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CC(N)=O)C(=O)N1",
+   "similarity": 0.151,
+   "score": 35.4,
+   "score_detail": {
+    "similarity_40": 6.0,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.4
+   },
+   "descriptors": {
+    "mw": 1017.68,
+    "logp": -0.46,
+    "hbd": 11,
+    "hba": 12,
+    "tpsa": 329.0,
+    "rotatable": 16,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C45H65ClN12O9S2"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.0,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.192,
+     "NR-ER-LBD": 0.181,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.0,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.0,
+     "SR-p53": 0.0
+    }
+   },
+   "known_activity": {
+    "pchembl": "9.72",
+    "activity": "EC50 0.19 nM"
+   }
+  }
+ ],
+ "docking": {
+  "ok": true,
+  "pdb_id": "9HAP",
+  "resolution": 2.5,
+  "center": [
+   151.55,
+   162.05,
+   108.55
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.84,
+    "poses": [
+     -9.84,
+     -9.73,
+     -9.56
+    ],
+    "pdb_id": "9HAP",
+    "label": "CHEMBL310416",
+    "rank": 4
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.47,
+    "poses": [
+     -9.47,
+     -9.18,
+     -8.84
+    ],
+    "pdb_id": "9HAP",
+    "label": "CHEMBL311931",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -7.38,
+    "poses": [
+     -7.38,
+     -7.36,
+     -7.25
+    ],
+    "pdb_id": "9HAP",
+    "label": "CHEMBL344159",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.98,
+    "poses": [
+     -6.98,
+     -6.63,
+     -6.43
+    ],
+    "pdb_id": "9HAP",
+    "label": "QUERY",
+    "rank": 1
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.98,
+    "poses": [
+     -6.98,
+     -6.89,
+     -6.41
+    ],
+    "pdb_id": "9HAP",
+    "label": "CHEMBL434654",
+    "rank": 3
+   }
+  ],
+  "correction_note": "Automated X-ray-only picker unsuitable for AVPR2: its candidates (7DFC/7DFA/4JQI) are arrestin-V2Rpp complexes with no receptor pocket. Structure chosen manually: 9HAP cryo-EM 2.5 A, inactive V2R bound to (R)-tolvaptan (Fouillen et al. Nat Commun 2025, PMID 40274867); mmCIF converted to PDB with gemmi; centre from audited _ligand_center on the 32-atom tolvaptan group."
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice.",
+ "topic": {
+  "target": "Vasopressin V2 receptor (AVPR2)",
+  "reference": "tolvaptan"
+ }
+}
