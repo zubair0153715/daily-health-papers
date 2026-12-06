@@ -1930,7 +1930,7 @@
       "title": "Tideglusib Scores Like a Nanomolar Inhibitor at a Pocket It Never Binds: A Vina Benchmark of GSK-3\u03b2 Inhibitors on the 1.94 \u00c5 Structure 1Q5K",
       "topic": "Glycogen synthase kinase 3 beta (GSK3B)",
       "topic_id": "HP-156",
-      "chemrxiv": null
+      "chemrxiv": "blocked-2026-12-06: ChemRxiv bot wall at site entry (cooldown to 11:39 UTC); no draft created; retry 2026-12-07"
     },
     {
       "date": "2026-12-06",
@@ -1944,7 +1944,7 @@
       "title": "Vina Cannot Tell Camostat from Itself: A Benchmark of TMPRSS2 Entry Inhibitors on the 2.39 \u00c5 Camostat-Bound Structure 7Y0E",
       "topic": "Transmembrane protease serine 2 (TMPRSS2) \u2014 viral entry",
       "topic_id": "HP-187",
-      "chemrxiv": null
+      "chemrxiv": "blocked-2026-12-06: ChemRxiv bot wall at site entry (cooldown to 11:39 UTC); no draft created; retry 2026-12-07"
     },
     {
       "number": 172,
@@ -1955,7 +1955,7 @@
       "file": "files/2026-12-06-health-candida-cyp51-fluconazole-benchmark.md",
       "status": "drafted",
       "draft_url": null,
-      "chemrxiv": null
+      "chemrxiv": "blocked-2026-12-06: ChemRxiv bot wall at site entry (cooldown to 11:39 UTC); no draft created; retry 2026-12-07"
     },
     {
       "number": 173,
@@ -1966,7 +1966,7 @@
       "file": "files/2026-12-06-health-mt-dhfr-trimethoprim-benchmark.md",
       "status": "drafted",
       "draft_url": null,
-      "chemrxiv": null
+      "chemrxiv": "blocked-2026-12-06: ChemRxiv bot wall at site entry (cooldown to 11:39 UTC); no draft created; retry 2026-12-07"
     },
     {
       "number": 174,
@@ -1977,7 +1977,7 @@
       "file": "files/2026-12-06-health-naegleria-glucokinase-benchmark.md",
       "status": "drafted",
       "draft_url": null,
-      "chemrxiv": null
+      "chemrxiv": "blocked-2026-12-06: ChemRxiv bot wall at site entry (cooldown to 11:39 UTC); no draft created; retry 2026-12-07"
     }
   ],
   "used_topic_ids": [
