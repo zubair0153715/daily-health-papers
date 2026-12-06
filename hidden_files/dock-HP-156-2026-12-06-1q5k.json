@@ -1,0 +1,67 @@
+{
+ "pdb_id": "1Q5K",
+ "center": [
+  23.992285714285714,
+  22.827142857142857,
+  8.884190476190478
+ ],
+ "resolution": 1.94,
+ "note": "1Q5K human GSK-3beta + AR-A014418, 1.94 A; centre = AR-A014418 centroid via dock._ligand_center; replaces the pipeline's wrong 1O6L (Akt) auto-pick",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.35,
+   "poses": [
+    -9.35,
+    -9.19,
+    -8.48
+   ],
+   "pdb_id": "1Q5K",
+   "label": "tideglusib (reference)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.49,
+   "poses": [
+    -9.49,
+    -8.91,
+    -8.75
+   ],
+   "pdb_id": "1Q5K",
+   "label": "CHEMBL564450 (IC50 0.14 nM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.19,
+   "poses": [
+    -9.19,
+    -9.13,
+    -8.83
+   ],
+   "pdb_id": "1Q5K",
+   "label": "CHEMBL4077376 (IC50 0.2 nM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.66,
+   "poses": [
+    -8.66,
+    -8.52,
+    -8.41
+   ],
+   "pdb_id": "1Q5K",
+   "label": "CHEMBL491647 (IC50 0.23 nM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.06,
+   "poses": [
+    -10.06,
+    -9.65,
+    -9.3
+   ],
+   "pdb_id": "1Q5K",
+   "label": "CHEMBL5407971 (IC50 0.25 nM)"
+  }
+ ]
+}

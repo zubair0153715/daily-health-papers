@@ -1,0 +1,67 @@
+{
+ "pdb_id": "7Y0E",
+ "center": [
+  -7.2450833333333335,
+  -11.675666666666666,
+  22.28925
+ ],
+ "resolution": 2.39,
+ "note": "7Y0E human TMPRSS2 + camostat, 2.39 A; centre = camostat-GBS centroid via dock._ligand_center; replaces the pipeline's 8V04 auto-pick, whose docks all failed with 'pdb parse failed'",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.7,
+   "poses": [
+    -7.7,
+    -7.47,
+    -7.35
+   ],
+   "pdb_id": "7Y0E",
+   "label": "camostat (reference)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.22,
+   "poses": [
+    -8.22,
+    -7.78,
+    -7.65
+   ],
+   "pdb_id": "7Y0E",
+   "label": "CHEMBL590799 (IC50 3.9 nM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.65,
+   "poses": [
+    -8.65,
+    -8.36,
+    -7.76
+   ],
+   "pdb_id": "7Y0E",
+   "label": "CHEMBL273264 (IC50 0.5 nM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.23,
+   "poses": [
+    -8.23,
+    -7.76,
+    -7.69
+   ],
+   "pdb_id": "7Y0E",
+   "label": "CHEMBL5619680 (IC50 4.2 nM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.32,
+   "poses": [
+    -9.32,
+    -8.64,
+    -8.45
+   ],
+   "pdb_id": "7Y0E",
+   "label": "CHEMBL3219102 (Ki 3.0 nM)"
+  }
+ ]
+}

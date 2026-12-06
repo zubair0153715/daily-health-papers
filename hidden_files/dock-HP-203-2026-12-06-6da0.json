@@ -1,0 +1,61 @@
+{
+ "pdb_id": "6DA0",
+ "center": [
+  71.0,
+  54.57,
+  9.25
+ ],
+ "resolution": 2.2,
+ "note": "6DA0 N. fowleri glucokinase + glucose + AMPPNP, 2.2 A; centre = glucose (BGC) centroid computed from the PDB file; replaces the pipeline run, whose target resolved to human maltase-glucoamylase (CHEMBL2074) and which found no PDB",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.37,
+   "poses": [
+    -9.37,
+    -9.14,
+    -8.83
+   ],
+   "pdb_id": "6DA0",
+   "label": "MMV688271 (IC50 0.70 uM)"
+  },
+  {
+   "ok": false,
+   "error": "ligand prep failed: atom number 15 has None type, mol name: None\natom number 15 has None type, mol name: None\n",
+   "label": "ebselen (IC50 0.88 uM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.74,
+   "poses": [
+    -9.74,
+    -9.36,
+    -8.62
+   ],
+   "pdb_id": "6DA0",
+   "label": "MMV688179 (IC50 2.02 uM)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.04,
+   "poses": [
+    -8.04,
+    -7.95,
+    -7.89
+   ],
+   "pdb_id": "6DA0",
+   "label": "ML205 (IC50 >10 uM, negative control)"
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.12,
+   "poses": [
+    -6.12,
+    -5.9,
+    -5.85
+   ],
+   "pdb_id": "6DA0",
+   "label": "miltefosine (clinical ref, no NfGlck IC50)"
+  }
+ ]
+}
