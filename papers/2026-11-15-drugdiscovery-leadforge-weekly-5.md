@@ -52,7 +52,3 @@ The week's pattern is the same one the screen keeps showing: docking wins are ch
 - LeadForge pipeline: run_pipeline + dock (centre-fix audit + domain check, Nov 2026). Individual daily reports: `leadforge-daily-{DHODH,FabI,TYK2,CDK7,MCL1,PPARG,RSV-F}-2026-11-{09..15}.md`.
 
 *DRAFT ONLY — compiled 2026-11-15 from the week's seven daily LeadForge reports. Not submitted anywhere. Computational triage only; no cure or treatment claims.*
-
----
-
-*Source: LeadForge AI weekly paper draft (`leadforge-weekly-paper-2026-11-15.md`), LeadForge drug-discovery pipeline. Weekly papers are compiled from the daily LeadForge runs.*
