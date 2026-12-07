@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-07",
+  "field": "brain",
+  "title": "Lithium Deficiency as an Early Driver of Alzheimer's Disease: A Sequestration–GSK-3β Vicious Cycle, a Triangulated Effect Size, and a Trial Pakistan Can Run First",
+  "abstract": "Question. Is the loss of endogenous brain lithium an early cause of Alzheimer's disease (AD), rather than a bystander of it — and, if so, can restoring it at micro-dose prevent dementia? Falsifiable claim. Endogenous lithium is a physiological brake on AD pathology: amyloid-β sequesters lithium, the resulting deficiency disinhibits glycogen synthase kinase 3β (GSK-3β), and disinhibited GSK-3β drives further amyloid and phospho-tau accumulation — a self-amplifying cycle that begins before symptoms. Three independent lines of evidence converge on this claim. (1) In post-mortem human prefrontal cortex, lithium was the only metal of 27 significantly reduced in mild cognitive impairment (MCI), and amyloid plaques sequester it (Aron et al., Nature 2025). (2) In a Danish nationwide study of 73,731 dementia cases and 733,653 controls, long-term drinking-water lithium above 15.0 µg/L was associated with a 17% lower dementia incidence than 2.0–5.0 µg/L (incidence rate ratio [IRR] 0.83, 95% CI 0.81–0.85; Kessing et al., JAMA Psychiatry 2017). (3) In a randomised trial of 61 older adults with amnestic MCI, low-dose lithium (serum 0.25–0.5 mEq/L) held cognition stable for 2 years while placebo declined, and significantly reduced cerebrospinal fluid phospho-tau-181 (p = 0.030; Forlenza et al., Br J Psychiatry 2019). In mice, cutting dietary lithium by ~50% accelerated amyloid, tau, microglial activation and memory loss; lithium orotate, a salt that evades amyloid binding, prevented them (Aron et al., 2025). Falsifier. Two results, either one, kill the causal claim: (a) a prospective cohort finds baseline cerebrospinal-fluid or serum lithium does not predict incident MCI after adjustment for amyloid burden; or (b) a pre-registered randomised trial of low-dose lithium orotate in MCI finds no reduction in 3-year conversion to dementia. The human evidence today is association only; the causal evidence is animal. The memorable number: 17%. That is how much lower dementia incidence was in the Danish population drinking the most lithium-rich water — a population-level signal for a mineral that costs almost nothing. Keywords: Alzheimer's disease; lithium; lithium orotate; mild cognitive impairment; GSK-3β; amyloid sequestration; dementia prevention; natural experiment; Pakistan",
+  "md": "2026-12-07-brain-lithium-deficiency-alzheimer.md",
+  "pdf": "2026-12-07-brain-lithium-deficiency-alzheimer.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Question. Is the loss of endogenous brain lithium an early cause of Alzheimer's disease (AD), rather than a bystander of it — and, if so, can restoring it at micro-dose prevent dementia? Falsifiable claim."
+ },
+ {
   "date": "2026-12-06",
   "field": "health",
   "title": "Vina Cannot Tell Camostat from Itself: A Benchmark of TMPRSS2 Entry Inhibitors on the 2.39 Å Camostat-Bound Structure 7Y0E",
