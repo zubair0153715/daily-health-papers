@@ -1,0 +1,148 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "step": 1,
+   "name": "Target identification",
+   "source": "UniProtKB + ChEMBL (live)",
+   "status": "ok"
+  },
+  {
+   "step": 2,
+   "name": "Known ligand retrieval",
+   "source": "ChEMBL bioactivities for n/a (live)",
+   "status": "no_data",
+   "count": 0
+  },
+  {
+   "step": 3,
+   "name": "Query compound verification",
+   "source": "PubChem PUG REST (live)",
+   "status": "ok"
+  },
+  {
+   "step": 4,
+   "name": "Similarity screen vs known actives",
+   "source": "RDKit Morgan fingerprints, Tanimoto",
+   "status": "skipped",
+   "count": 0
+  },
+  {
+   "step": 5,
+   "name": "ADMET + safety panel",
+   "source": "RDKit (Lipinski/Veber/PAINS) + ToxGuard Tox21 kNN (12 assays)",
+   "status": "ok"
+  },
+  {
+   "step": 6,
+   "name": "Lead ranking",
+   "source": "composite score: similarity\u00d740 + Lipinski\u00d720 + Veber\u00d710 + PAINS\u00d710 + tox\u00d720",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "step": 7,
+   "name": "Molecular docking",
+   "source": "AutoDock Vina vs PDB structure (RCSB, live)",
+   "status": "skipped",
+   "pdb_id": null
+  }
+ ],
+ "target": {
+  "query": "Plasmodium falciparum plasmepsin II",
+  "uniprot": {
+   "accession": "Q8I6V3",
+   "entry": null,
+   "gene": "PMII",
+   "protein": "Plasmepsin II",
+   "organism": "Plasmodium falciparum (isolate 3D7)",
+   "length": 453,
+   "function": "During the asexual blood stage, participates in initial cleavage of native host hemoglobin (Hb) resulting in Hb denaturation (PubMed:29943906). May cleave preferentially denatured hemoglobin that has been cleaved by PMI (By similarity). Digestion of host Hb is an essential step which provides the parasite with amino acids for protein synthesis, and regulates osmolarity (Probable)",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/Q8I6V3/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": []
+ },
+ "ligands_found": 0,
+ "leads": [
+  {
+   "rank": 1,
+   "label": "QUERY",
+   "smiles": "CC1=C(C(=CC=C1)C)OCC(=O)NC(CC2=CC=CC=C2)C(C(=O)N3CSC(C3C(=O)NC4C(CC5=CC=CC=C45)O)(C)C)O",
+   "similarity": 1.0,
+   "score": 99.2,
+   "score_detail": {
+    "similarity_40": 40.0,
+    "lipinski_20": 20,
+    "veber_10": 10,
+    "pains_clean_10": 10,
+    "tox_low_20": 19.2
+   },
+   "descriptors": {
+    "mw": 631.8,
+    "logp": 3.23,
+    "hbd": 4,
+    "hba": 7,
+    "tpsa": 128.2,
+    "rotatable": 10,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C35H41N3O6S"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "max_similarity": 0.382,
+    "assays": {
+     "NR-AR": 0.076,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.074,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.083,
+     "NR-ER-LBD": 0.0,
+     "NR-PPAR-gamma": 0.0,
+     "SR-ARE": 0.115,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.0,
+     "SR-MMP": 0.117,
+     "SR-p53": 0.0
+    }
+   },
+   "pubchem": {
+    "cid": 9895503,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9895503"
+   },
+   "known_activity": null
+  }
+ ],
+ "docking": {
+  "ok": true,
+  "pdb_id": "5YIC",
+  "resolution": 1.9,
+  "center": [
+   -24.32,
+   17.25,
+   -10.99
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.12,
+    "poses": [
+     -9.12,
+     -8.94,
+     -8.89
+    ],
+    "pdb_id": "5YIC",
+    "label": "QUERY",
+    "rank": 1
+   }
+  ]
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice.",
+ "topic": {
+  "target": "Plasmodium falciparum plasmepsin II",
+  "reference": "KNI-10006"
+ }
+}

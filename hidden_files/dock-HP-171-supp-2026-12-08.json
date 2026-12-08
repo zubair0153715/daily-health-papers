@@ -1,0 +1,172 @@
+{
+ "wt": {
+  "pdb_id": "2BL9",
+  "center": [
+   89.76,
+   12.9,
+   34.06
+  ],
+  "box_size": 22.5,
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.0,
+    "poses": [
+     -8.0,
+     -6.77,
+     -6.74
+    ],
+    "pdb_id": "2BL9",
+    "label": "Pyrimethamine",
+    "cid": 4993,
+    "descriptors": {
+     "mw": 248.72,
+     "logp": 2.52,
+     "hbd": 2,
+     "hba": 4,
+     "rotatable": 2,
+     "lipinski_violations": 0,
+     "pains": []
+    }
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -7.78,
+    "poses": [
+     -7.78,
+     -6.49,
+     -6.46
+    ],
+    "pdb_id": "2BL9",
+    "label": "Pyr20 (des-chloropyrimethamine)",
+    "cid": 93114,
+    "descriptors": {
+     "mw": 214.27,
+     "logp": 1.87,
+     "hbd": 2,
+     "hba": 4,
+     "rotatable": 2,
+     "lipinski_violations": 0,
+     "pains": []
+    }
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -7.96,
+    "poses": [
+     -7.96,
+     -7.19,
+     -7.13
+    ],
+    "pdb_id": "2BL9",
+    "label": "Cycloguanil",
+    "cid": 9049,
+    "descriptors": {
+     "mw": 251.72,
+     "logp": 1.53,
+     "hbd": 2,
+     "hba": 5,
+     "rotatable": 1,
+     "lipinski_violations": 0,
+     "pains": []
+    }
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.47,
+    "poses": [
+     -8.47,
+     -8.21,
+     -8.05
+    ],
+    "pdb_id": "2BL9",
+    "label": "WR99210",
+    "cid": 121750,
+    "descriptors": {
+     "mw": 394.69,
+     "logp": 3.03,
+     "hbd": 2,
+     "hba": 7,
+     "rotatable": 6,
+     "lipinski_violations": 0,
+     "pains": []
+    }
+   }
+  ]
+ },
+ "mutant": {
+  "pdb_id": "2BLA",
+  "center": [
+   28.906058823529413,
+   2.626294117647059,
+   12.753764705882352
+  ],
+  "box_size": 22.5,
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -7.83,
+    "poses": [
+     -7.83,
+     -6.58,
+     -6.57
+    ],
+    "pdb_id": "2BLA",
+    "label": "Pyrimethamine",
+    "cid": 4993,
+    "descriptors": {
+     "mw": 248.72,
+     "logp": 2.52,
+     "hbd": 2,
+     "hba": 4,
+     "rotatable": 2,
+     "lipinski_violations": 0,
+     "pains": []
+    }
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -7.41,
+    "poses": [
+     -7.41,
+     -6.38,
+     -6.28
+    ],
+    "pdb_id": "2BLA",
+    "label": "Pyr20 (des-chloropyrimethamine)",
+    "cid": 93114,
+    "descriptors": {
+     "mw": 214.27,
+     "logp": 1.87,
+     "hbd": 2,
+     "hba": 4,
+     "rotatable": 2,
+     "lipinski_violations": 0,
+     "pains": []
+    }
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -7.5,
+    "poses": [
+     -7.5,
+     -7.31,
+     -7.13
+    ],
+    "pdb_id": "2BLA",
+    "label": "Cycloguanil"
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.08,
+    "poses": [
+     -8.08,
+     -7.9,
+     -7.82
+    ],
+    "pdb_id": "2BLA",
+    "label": "WR99210"
+   }
+  ]
+ }
+}

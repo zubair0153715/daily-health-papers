@@ -1,0 +1,129 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "step": 1,
+   "name": "Target identification",
+   "source": "UniProtKB + ChEMBL (live)",
+   "status": "ok"
+  },
+  {
+   "step": 2,
+   "name": "Known ligand retrieval",
+   "source": "ChEMBL bioactivities for n/a (live)",
+   "status": "no_data",
+   "count": 0
+  },
+  {
+   "step": 3,
+   "name": "Query compound verification",
+   "source": "PubChem PUG REST (live)",
+   "status": "ok"
+  },
+  {
+   "step": 4,
+   "name": "Similarity screen vs known actives",
+   "source": "RDKit Morgan fingerprints, Tanimoto",
+   "status": "skipped",
+   "count": 0
+  },
+  {
+   "step": 5,
+   "name": "ADMET + safety panel",
+   "source": "RDKit (Lipinski/Veber/PAINS) + ToxGuard Tox21 kNN (12 assays)",
+   "status": "ok"
+  },
+  {
+   "step": 6,
+   "name": "Lead ranking",
+   "source": "composite score: similarity\u00d740 + Lipinski\u00d720 + Veber\u00d710 + PAINS\u00d710 + tox\u00d720",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "step": 7,
+   "name": "Molecular docking",
+   "source": "AutoDock Vina vs PDB structure (RCSB, live)",
+   "status": "skipped",
+   "pdb_id": null
+  }
+ ],
+ "target": {
+  "query": "Crimean-Congo haemorrhagic fever virus nucleoprotein",
+  "uniprot": {
+   "accession": "Q7TAL6",
+   "entry": null,
+   "gene": "",
+   "protein": "Nucleoprotein",
+   "organism": "Orthonairovirus haemorrhagiae",
+   "length": 482,
+   "function": "Binds dsRNA and ssRNA and probably participates in the packaging of viral genome. In the dsRNA binding mode, the nucleocapsid protein specifically binds to the vRNA panhandle secondary structure formed at the termini of viral genome. Does not discriminate between viral and nonviral RNAs through ssRNA binding mode. Displays dsDNA endonuclease activity that is sequence non-specific",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/Q7TAL6/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": []
+ },
+ "ligands_found": 0,
+ "leads": [
+  {
+   "rank": 1,
+   "label": "QUERY",
+   "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+   "similarity": 1.0,
+   "score": 87.8,
+   "score_detail": {
+    "similarity_40": 40.0,
+    "lipinski_20": 20,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 17.8
+   },
+   "descriptors": {
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "tpsa": 143.72,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": false,
+    "formula": "C8H12N4O5"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "measured",
+    "max_similarity": 1.0,
+    "assays": {
+     "NR-AR": 0,
+     "NR-AR-LBD": 0,
+     "NR-AhR": 0,
+     "NR-Aromatase": null,
+     "NR-ER": null,
+     "NR-ER-LBD": 0,
+     "NR-PPAR-gamma": null,
+     "SR-ARE": 0,
+     "SR-ATAD5": 0,
+     "SR-HSE": 0,
+     "SR-MMP": 0,
+     "SR-p53": 1
+    }
+   },
+   "pubchem": {
+    "cid": 37542,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/37542"
+   },
+   "known_activity": null
+  }
+ ],
+ "docking": {
+  "ok": false,
+  "error": "no_pdb_found",
+  "results": []
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice.",
+ "topic": {
+  "target": "Crimean-Congo haemorrhagic fever virus nucleoprotein",
+  "reference": "ribavirin"
+ }
+}

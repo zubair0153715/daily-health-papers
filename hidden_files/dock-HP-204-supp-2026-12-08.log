@@ -1,0 +1,117 @@
+REMOVED spurious bonds: [('C', 'PHE', 247, ' CE1', '<->', 'C', 'LEU', 238, ' CD1'), ('N', 'MET', 375, ' N  ', '<->', 'O', 'ILE', 373, ' O  '), ('O', 'SER', 478, ' OG ', '<->', 'C', 'LEU', 170, ' CD1')]
+SANITIZE OK, atoms: 3626
+WROTE fixed PDB to cache: /home/hatch/workspace/clinic-demo/app/discovery/data/pdb_cache/3U3I.pdb
+WROTE fixed receptor PDBQT: /home/hatch/workspace/clinic-demo/app/discovery/data/pdb_cache/3U3I_rec.pdbqt 587242 bytes
+CA 384 ARG   15.404  -4.310 -23.554
+CA 387 GLU   19.029  -7.863 -22.072
+CA 411 LYS   16.556 -14.084 -19.618
+CA 453 HIS    8.170 -15.366 -25.756
+CA 457 GLN   12.584 -19.440 -26.373
+CENTER (active-site centroid): [14.35, -12.21, -23.47]
+SIMILAR CIDS: 50 [37542, 100252, 451448, 5064, 122108, 15590160, 451447, 460516, 3080793, 6713992, 124970, 11622526, 40629571, 10249157, 10150551, 2962711, 6453729, 45261597, 45273159, 71752067, 90673986, 90673987, 90674299, 134131689, 129126, 321727, 451949, 452722, 512138, 3006926, 3007066, 9794820, 10489511, 10633086, 11267797, 15590161, 44578625, 46876636, 46881223, 69935554, 142769781, 142769782, 142769785, 139820021, 22792963, 152751337, 162422381, 162422382, 162422383, 451754]
+FETCH 37542 Ribavirin
+FETCH 100252 Ribavirin monophosphate
+FETCH 451448 Viramidine
+FETCH 5064 1-Pentofuranosyl-1H-1,2,4-triazole-3-carboxamide
+FETCH 122108 Ribavirin triphosphate
+FETCH 15590160 Ribavirin carboxylic acid
+FETCH 451447 Taribavirin Hydrochloride
+FETCH 460516 Levovirin
+FETCH 3080793 1-(2,3,5-Tri-O-acetyl-beta-D-ribofuranosyl)-1H-1,2,4-triazole-3-carboxamide
+FETCH 6713992 1-[(2R,4R,5R)-3,4-dihydroxy-5-(hydroxymethyl)-2-oxolanyl]-1,2,4-triazole-3-carboxamide
+FETCH 124970 Ribavirin diphosphate
+FETCH 11622526 (2R,3S,4R,5R)-2-(Hydroxymethyl)-5-(1H-1,2,4-triazol-1-yl)tetrahydrofuran-3,4-diol
+FETCH 40629571 1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide
+FETCH 10249157 Levovirin valinate hydrochloride
+FETCH 10150551 Methyl 1-(2,3,5-tri-O-acetyl-beta-D-ribofuranosyl)-1H-1,2,4-triazole-3-carboxylate
+FETCH 2962711 [5-(3-Carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl 2,2-dimethylpropanoate
+FETCH 6453729 1-(4-thio-beta-D-ribofuranosyl)-1,2,4-triazole-3-carboxamide
+FETCH 45261597 5-amino-1-[(3S)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboximidamide;hydrochloride
+FETCH 45273159 1-[(2R,3R,4S,5S)-3,4-dihydroxy-5-(2-hydroxyethylsulfanylmethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide
+FETCH 71752067 Ribavirin 5'-monophosphate (lithium salt)
+FETCH 90673986 lithium [(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl hydrogen phosphate
+FETCH 90673987 dilithium;[[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] phosphate
+FETCH 90674299 trilithium;[[[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl]oxy-oxidophosphoryl] phosphate
+FETCH 134131689 [[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphinothioyl] [[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-sulfanylphosphoryl] hydrogen phosphate
+FETCH 129126 Methyl 1-ribofuranosyl-1,2,4-triazole-3-carboxamidate
+FETCH 321727 Icn 3847
+FETCH 451949 1H-1,2,4-Triazole-3-carboxamide, 1-(tetrahydro-5-(hydroxymethyl)-2-furanyl)-, (2R-cis)-
+FETCH 452722 3'-Deoxyribavirin
+FETCH 512138 1-[1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)tetrahydrofuran-2-yl]-1,2,4-triazol-3-yl]ethanone
+FETCH 3006926 1-(3,4-Dihydroxy-5-hydroxymethyl-tetrahydro-furan-2-yl)-1H-[1,2,4]triazole-3-carbonitrile
+FETCH 3007066 1-(3,4-Dihydroxy-5-hydroxymethyl-tetrahydro-furan-2-yl)-1H-[1,2,4]triazole-3-carbothioic acid amide
+FETCH 9794820 Schembl27533048
+FETCH 10489511 1-[(2S,4R,5S)-4-hydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide
+FETCH 10633086 1-[(2S,3S,4R,5S)-3,4-dihydroxy-5-methyloxolan-2-yl]-1,2,4-triazole-3-carboxamide
+FETCH 11267797 1-[(2R,3R,4S,5R)-5-(dihydroxyphosphinothioyloxymethyl)-3,4-dihydroxyoxolan-2-yl]-1,2,4-triazole-3-carboxamide
+FETCH 15590161 Ribavirin methyl ester
+FETCH 44578625 1-[(2R,3R,4S,5S)-3-hydroxy-5-(hydroxymethyl)-4-methyloxolan-2-yl]-1,2,4-triazole-3-carboxamide
+FETCH 46876636 [(2R,3S,4R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl sulfamate
+FETCH 46881223 Ribaverin
+FETCH 69935554 [(2R,3R,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3-hydroxy-4-methoxyoxolan-2-yl]methyl dihydrogen phosphate
+FETCH 142769781 (2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(5-methyl-1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol
+FETCH 142769782 (2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(5-propan-2-yl-1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol
+FETCH 142769785 (2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol
+FETCH 139820021 (2R,3S,4S,5R)-2-(Hydroxymethyl)-5-(1H-1,2,4-triazol-1-yl)tetrahydrofuran-3,4-diol
+FETCH 22792963 5'-O-Acetylribavirin
+FETCH 152751337 Ribavirin carboxylate
+FETCH 162422381 Ribavirin 5'-monophosphate(2-)
+FETCH 162422382 Ribavirin 5'-diphosphate(3-)
+FETCH 162422383 Ribavirin 5'-triphosphate(4-)
+FETCH 451754 4-amino-1-[(2R,5S)-5-(hydroxymethyl)tetrahydrofuran-2-yl]pyrimidin-2-one; 1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)tetrahydrofuran-2-yl]-1,2,4-triazole-3-carboxamide
+DESC 100252 Ribavirin monophosphate sim 0.903 MW 324.19 logP -2.89 viol 0 PAINS []
+DESC 451448 Viramidine sim 0.86 MW 243.22 logP -2.83 viol 0 PAINS []
+DESC 5064 1-Pentofuranosyl-1H-1,2,4-triazole-3-carboxamide sim 1.0 MW 244.21 logP -3.01 viol 0 PAINS []
+DESC 122108 Ribavirin triphosphate sim 0.823 MW 484.14 logP -2.66 viol 2 PAINS []
+DESC 15590160 Ribavirin carboxylic acid sim 0.878 MW 245.19 logP -2.41 viol 0 PAINS []
+DESC 451447 Taribavirin Hydrochloride sim 0.86 MW 279.68 logP -2.4 viol 0 PAINS []
+DESC 460516 Levovirin sim 1.0 MW 244.21 logP -3.01 viol 0 PAINS []
+DESC 3080793 1-(2,3,5-Tri-O-acetyl-beta-D-ribofuranosyl)-1H-1,2,4-triazole-3-carboxamide sim 0.819 MW 370.32 logP -1.3 viol 0 PAINS []
+DESC 6713992 1-[(2R,4R,5R)-3,4-dihydroxy-5-(hydroxymethyl)-2-oxolanyl]-1,2,4-triazole-3-carboxamide sim 1.0 MW 244.21 logP -3.01 viol 0 PAINS []
+DESC 124970 Ribavirin diphosphate sim 0.847 MW 404.17 logP -2.78 viol 1 PAINS []
+DESC 11622526 (2R,3S,4R,5R)-2-(Hydroxymethyl)-5-(1H-1,2,4-triazol-1-yl)tetrahydrofuran-3,4-diol sim 0.778 MW 201.18 logP -2.11 viol 0 PAINS []
+DESC 40629571 1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide sim 1.0 MW 244.21 logP -3.01 viol 0 PAINS []
+DESC 10249157 Levovirin valinate hydrochloride sim 0.874 MW 379.8 logP -2.06 viol 0 PAINS []
+DESC 10150551 Methyl 1-(2,3,5-tri-O-acetyl-beta-D-ribofuranosyl)-1H-1,2,4-triazole-3-carboxylate sim 0.734 MW 385.33 logP -0.61 viol 1 PAINS []
+DESC 2962711 [5-(3-Carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl 2,2-dimethylpropanoate sim 0.906 MW 328.33 logP -1.41 viol 0 PAINS []
+DESC 6453729 1-(4-thio-beta-D-ribofuranosyl)-1,2,4-triazole-3-carboxamide sim 0.493 MW 260.27 logP -2.29 viol 0 PAINS []
+DESC 45261597 5-amino-1-[(3S)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboximidamide;hydrochloride sim 0.766 MW 294.7 logP -2.82 viol 1 PAINS []
+DESC 45273159 1-[(2R,3R,4S,5S)-3,4-dihydroxy-5-(2-hydroxyethylsulfanylmethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide sim 0.867 MW 304.33 logP -2.28 viol 0 PAINS []
+DESC 71752067 Ribavirin 5'-monophosphate (lithium salt) sim 0.903 MW 336.05 logP -10.15 viol 0 PAINS []
+DESC 90673986 lithium [(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl hydrogen phosphate sim 0.903 MW 330.12 logP -6.52 viol 0 PAINS []
+DESC 90673987 dilithium;[[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] phosphate sim 0.847 MW 416.03 logP -10.03 viol 1 PAINS []
+DESC 90674299 trilithium;[[[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl]oxy-oxidophosphoryl] phosphate sim 0.823 MW 501.94 logP -13.54 viol 2 PAINS []
+DESC 134131689 [[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphinothioyl] [[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-sulfanylphosphoryl] hydrogen phosphate sim 0.726 MW 742.47 logP -3.57 viol 3 PAINS []
+DESC 129126 Methyl 1-ribofuranosyl-1,2,4-triazole-3-carboxamidate sim 0.782 MW 258.23 logP -2.14 viol 0 PAINS []
+DESC 321727 Icn 3847 sim 0.903 MW 324.19 logP -2.89 viol 0 PAINS []
+DESC 451949 1H-1,2,4-Triazole-3-carboxamide, 1-(tetrahydro-5-(hydroxymethyl)-2-furanyl)-, (2R-cis)- sim 0.771 MW 212.21 logP -0.95 viol 0 PAINS []
+DESC 452722 3'-Deoxyribavirin sim 0.908 MW 228.21 logP -1.98 viol 0 PAINS []
+DESC 512138 1-[1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)tetrahydrofuran-2-yl]-1,2,4-triazol-3-yl]ethanone sim 0.879 MW 243.22 logP -1.91 viol 0 PAINS []
+DESC 3006926 1-(3,4-Dihydroxy-5-hydroxymethyl-tetrahydro-furan-2-yl)-1H-[1,2,4]triazole-3-carbonitrile sim 0.846 MW 226.19 logP -2.24 viol 0 PAINS []
+DESC 3007066 1-(3,4-Dihydroxy-5-hydroxymethyl-tetrahydro-furan-2-yl)-1H-[1,2,4]triazole-3-carbothioic acid amide sim 0.871 MW 260.27 logP -2.48 viol 0 PAINS []
+DESC 9794820 Schembl27533048 sim 1.0 MW 244.21 logP -3.01 viol 0 PAINS []
+DESC 10489511 1-[(2S,4R,5S)-4-hydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide sim 0.855 MW 228.21 logP -1.98 viol 0 PAINS []
+DESC 10633086 1-[(2S,3S,4R,5S)-3,4-dihydroxy-5-methyloxolan-2-yl]-1,2,4-triazole-3-carboxamide sim 0.973 MW 228.21 logP -1.98 viol 0 PAINS []
+DESC 11267797 1-[(2R,3R,4S,5R)-5-(dihydroxyphosphinothioyloxymethyl)-3,4-dihydroxyoxolan-2-yl]-1,2,4-triazole-3-carboxamide sim 0.91 MW 340.25 logP -2.78 viol 0 PAINS []
+DESC 15590161 Ribavirin methyl ester sim 0.857 MW 259.22 logP -2.32 viol 0 PAINS []
+DESC 44578625 1-[(2R,3R,4S,5S)-3-hydroxy-5-(hydroxymethyl)-4-methyloxolan-2-yl]-1,2,4-triazole-3-carboxamide sim 0.838 MW 242.23 logP -1.74 viol 0 PAINS []
+DESC 46876636 [(2R,3S,4R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl sulfamate sim 0.903 MW 323.29 logP -3.78 viol 0 PAINS []
+DESC 46881223 Ribaverin sim 0.359 MW 260.21 logP -3.76 viol 0 PAINS []
+DESC 69935554 [(2R,3R,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3-hydroxy-4-methoxyoxolan-2-yl]methyl dihydrogen phosphate sim 0.85 MW 338.21 logP -2.24 viol 0 PAINS []
+DESC 142769781 (2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(5-methyl-1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol sim 0.637 MW 283.24 logP -1.75 viol 0 PAINS []
+DESC 142769782 (2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(5-propan-2-yl-1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol sim 0.623 MW 311.3 logP -0.94 viol 0 PAINS []
+DESC 142769785 (2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol sim 0.651 MW 269.22 logP -2.06 viol 0 PAINS []
+DESC 139820021 (2R,3S,4S,5R)-2-(Hydroxymethyl)-5-(1H-1,2,4-triazol-1-yl)tetrahydrofuran-3,4-diol sim 0.778 MW 201.18 logP -2.11 viol 0 PAINS []
+DESC 22792963 5'-O-Acetylribavirin sim 0.927 MW 286.24 logP -2.44 viol 0 PAINS []
+DESC 152751337 Ribavirin carboxylate sim 0.878 MW 244.18 logP -3.75 viol 0 PAINS []
+DESC 162422381 Ribavirin 5'-monophosphate(2-) sim 0.903 MW 322.17 logP -4.16 viol 0 PAINS []
+DESC 162422382 Ribavirin 5'-diphosphate(3-) sim 0.847 MW 401.14 logP -4.67 viol 1 PAINS []
+DESC 162422383 Ribavirin 5'-triphosphate(4-) sim 0.823 MW 480.11 logP -5.19 viol 1 PAINS []
+DESC 451754 4-amino-1-[(2R,5S)-5-(hydroxymethyl)tetrahydrofuran-2-yl]pyrimidin-2-one; 1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)tetrahydrofuran-2-yl]-1,2,4-triazole-3-carboxamide sim 0.757 MW 455.43 logP -3.52 viol 2 PAINS []
+PICKED: [5064, 69935554, 3006926, 44578625]
+DOCK ribavirin -6.35 True
+DOCK 5064 -6.23 True
+DOCK 69935554 -6.91 True
+DOCK 3006926 -6.29 True
+DOCK 44578625 -6.12 True
+SAVED ../hidden_files/dock-HP-204-supp-2026-12-08.json

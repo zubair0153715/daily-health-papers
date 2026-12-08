@@ -1,0 +1,423 @@
+{
+ "pdb_id": "5YIC",
+ "center": [
+  -24.32,
+  17.25,
+  -10.99
+ ],
+ "box_size": 22.5,
+ "query": {
+  "label": "KNI-10006",
+  "cid": 9895503,
+  "affinity_kcal_mol": -9.12,
+  "poses": [
+   -9.12,
+   -8.94,
+   -8.89
+  ]
+ },
+ "analogues": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.37,
+   "poses": [
+    -8.37,
+    -8.28,
+    -8.03
+   ],
+   "pdb_id": "5YIC",
+   "label": "CID-9872768",
+   "cid": 9872768,
+   "title": "Kni-1689",
+   "similarity_to_kni10006": 0.822,
+   "descriptors": {
+    "mw": 568.74,
+    "logp": 2.73,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 11,
+    "lipinski_violations": 1,
+    "pains": [],
+    "formula": "C30H40N4O5S"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.27,
+   "poses": [
+    -9.27,
+    -9.08,
+    -9.06
+   ],
+   "pdb_id": "5YIC",
+   "label": "CID-5743210",
+   "cid": 5743210,
+   "title": "(2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-[2-(4-methylpiperazin-1-yl)-2-oxo-ethoxy]phenyl]methyl]pentanamide",
+   "similarity_to_kni10006": 0.651,
+   "descriptors": {
+    "mw": 758.96,
+    "logp": 4.23,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "formula": "C46H54N4O6"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.35,
+   "poses": [
+    -8.35,
+    -8.12,
+    -7.84
+   ],
+   "pdb_id": "5YIC",
+   "label": "CID-6326381",
+   "cid": 6326381,
+   "title": "tert-butyl N-[(1S,2S,4R)-1-benzyl-2-hydroxy-5-[[(1S,2R)-2-hydroxyindan-1-yl]amino]-5-oxo-4-[[4-[2-(1-oxo-1,4-thiazinan-4-yl)ethoxy]phenyl]methyl]pentyl]carbamate",
+   "similarity_to_kni10006": 0.616,
+   "descriptors": {
+    "mw": 705.92,
+    "logp": 3.95,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 14,
+    "lipinski_violations": 1,
+    "pains": [],
+    "formula": "C39H51N3O7S"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.26,
+   "poses": [
+    -10.26,
+    -9.86,
+    -9.82
+   ],
+   "pdb_id": "5YIC",
+   "label": "CID-5481481",
+   "cid": 5481481,
+   "title": "L-756423",
+   "similarity_to_kni10006": 0.607,
+   "descriptors": {
+    "mw": 652.84,
+    "logp": 4.22,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 11,
+    "lipinski_violations": 1,
+    "pains": [],
+    "formula": "C39H48N4O5"
+   }
+  }
+ ],
+ "candidates_screened": [
+  [
+   9872768,
+   {
+    "title": "Kni-1689",
+    "smiles": "CC1=CC(=CC(=C1OCC(=O)NC(CC2=CC=CC=C2)C(C(=O)N3CSC(C3C(=O)NCC(=C)C)(C)C)O)C)N",
+    "formula": "C30H40N4O5S",
+    "mw": 568.74,
+    "logp": 2.73,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 11,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.822
+   }
+  ],
+  [
+   456040,
+   {
+    "title": "Noa-Asn-Apns-Dmt-NH-tBu",
+    "smiles": "CC1(C(N(CS1)C(=O)C(C(CC2=CC=CC=C2)NC(=O)C(CC(=O)N)NC(=O)COC3=CC=CC4=CC=CC=C43)O)C(=O)NC(C)(C)C)C",
+    "formula": "C36H45N5O7S",
+    "mw": 691.85,
+    "logp": 2.26,
+    "hbd": 5,
+    "hba": 8,
+    "rotatable": 13,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.785
+   }
+  ],
+  [
+   5743210,
+   {
+    "title": "(2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-[2-(4-methylpiperazin-1-yl)-2-oxo-ethoxy]phenyl]methyl]pentanamide",
+    "smiles": "CN1CCN(CC1)C(=O)COC2=CC=C(C=C2)CC(CC(CN3C(CC(C3=O)CC4=CC=CC=C4)CC5=CC=CC=C5)O)C(=O)NC6C(CC7=CC=CC=C67)O",
+    "formula": "C46H54N4O6",
+    "mw": 758.96,
+    "logp": 4.23,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.651
+   }
+  ],
+  [
+   5743205,
+   {
+    "title": "(2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]pentanamide",
+    "smiles": "C1COCCN1C(=O)COC2=CC=C(C=C2)CC(CC(CN3C(CC(C3=O)CC4=CC=CC=C4)CC5=CC=CC=C5)O)C(=O)NC6C(CC7=CC=CC=C67)O",
+    "formula": "C45H51N3O7",
+    "mw": 745.92,
+    "logp": 4.31,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.64
+   }
+  ],
+  [
+   5743206,
+   {
+    "title": "(2R,4S)-2-benzyl-5-[(3S,5R)-3-benzyl-5-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide",
+    "smiles": "C1COCCN1C(=O)COC2=CC=C(C=C2)CC3CC(C(=O)N3CC(CC(CC4=CC=CC=C4)C(=O)NC5C(CC6=CC=CC=C56)O)O)CC7=CC=CC=C7",
+    "formula": "C45H51N3O7",
+    "mw": 745.92,
+    "logp": 4.31,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.639
+   }
+  ],
+  [
+   16075549,
+   {
+    "title": "(4S,2R)-N-((1S,2R)-2-Hydroxyindanyl)-5-((3S,5R)-3-{[3-(carbamoylmethoxy)phenyl]methyl}-2-oxo-5-benzylpyrrolidinyl)-4-hydroxy-2-benzylpentanamide",
+    "smiles": "C1C(C(=O)N(C1CC2=CC=CC=C2)CC(CC(CC3=CC=CC=C3)C(=O)NC4C(CC5=CC=CC=C45)O)O)CC6=CC(=CC=C6)OCC(=O)N",
+    "formula": "C41H45N3O6",
+    "mw": 675.83,
+    "logp": 3.94,
+    "hbd": 4,
+    "hba": 6,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.637
+   }
+  ],
+  [
+   5743211,
+   {
+    "title": "(2R,4S)-2-{[4-(carbamoylmethoxy)phenyl]methyl}-5-[(3S,5R)-3,5-dibenzyl-2-oxopyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]pentanamide",
+    "smiles": "C1C(C(=O)N(C1CC2=CC=CC=C2)CC(CC(CC3=CC=C(C=C3)OCC(=O)N)C(=O)NC4C(CC5=CC=CC=C45)O)O)CC6=CC=CC=C6",
+    "formula": "C41H45N3O6",
+    "mw": 675.83,
+    "logp": 3.94,
+    "hbd": 4,
+    "hba": 6,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.628
+   }
+  ],
+  [
+   5743201,
+   {
+    "title": "(2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-(2-morpholinoethoxy)phenyl]methyl]pentanamide",
+    "smiles": "C1COCCN1CCOC2=CC=C(C=C2)CC(CC(CN3C(CC(C3=O)CC4=CC=CC=C4)CC5=CC=CC=C5)O)C(=O)NC6C(CC7=CC=CC=C67)O",
+    "formula": "C45H53N3O6",
+    "mw": 731.93,
+    "logp": 4.78,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 16,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.623
+   }
+  ],
+  [
+   16075548,
+   {
+    "title": "(4S,2R)-N-((1S,2R)-2-Hydroxyindanyl)-5-((3S,5R)-3-{[3-(cyanomethoxy)phenyl]methyl}-2-oxo-5-benzylpyrrolidinyl)-4-hydroxy-2-benzylpentanamide",
+    "smiles": "C1C(C(=O)N(C1CC2=CC=CC=C2)CC(CC(CC3=CC=CC=C3)C(=O)NC4C(CC5=CC=CC=C45)O)O)CC6=CC(=CC=C6)OCC#N",
+    "formula": "C41H43N3O5",
+    "mw": 657.81,
+    "logp": 4.98,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 14,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.622
+   }
+  ],
+  [
+   6326381,
+   {
+    "title": "tert-butyl N-[(1S,2S,4R)-1-benzyl-2-hydroxy-5-[[(1S,2R)-2-hydroxyindan-1-yl]amino]-5-oxo-4-[[4-[2-(1-oxo-1,4-thiazinan-4-yl)ethoxy]phenyl]methyl]pentyl]carbamate",
+    "smiles": "CC(C)(C)OC(=O)NC(CC1=CC=CC=C1)C(CC(CC2=CC=C(C=C2)OCCN3CCS(=O)CC3)C(=O)NC4C(CC5=CC=CC=C45)O)O",
+    "formula": "C39H51N3O7S",
+    "mw": 705.92,
+    "logp": 3.95,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 14,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.616
+   }
+  ],
+  [
+   6326385,
+   {
+    "title": "tert-butyl N-[(1S,2S,4R)-1-benzyl-2-hydroxy-5-[[(1S,2R)-2-hydroxyindan-1-yl]amino]-4-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]-5-oxo-pentyl]carbamate",
+    "smiles": "CC(C)(C)OC(=O)NC(CC1=CC=CC=C1)C(CC(CC2=CC=C(C=C2)OCC(=O)N3CCOCC3)C(=O)NC4C(CC5=CC=CC=C45)O)O",
+    "formula": "C39H49N3O8",
+    "mw": 687.83,
+    "logp": 3.74,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 13,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.615
+   }
+  ],
+  [
+   5743208,
+   {
+    "title": "(2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-[2-(2-methoxyethoxy)ethoxy]phenyl]methyl]pentanamide",
+    "smiles": "COCCOCCOC1=CC=C(C=C1)CC(CC(CN2C(CC(C2=O)CC3=CC=CC=C3)CC4=CC=CC=C4)O)C(=O)NC5C(CC6=CC=CC=C56)O",
+    "formula": "C44H52N2O7",
+    "mw": 720.91,
+    "logp": 5.12,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 19,
+    "lipinski_violations": 2,
+    "pains": [],
+    "similarity_to_kni10006": 0.614
+   }
+  ],
+  [
+   5743203,
+   {
+    "title": "(2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-2-[[4-(2-hydroxyethoxy)phenyl]methyl]-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide",
+    "smiles": "C1C(C(=O)N(C1CC2=CC=CC=C2)CC(CC(CC3=CC=C(C=C3)OCCO)C(=O)NC4C(CC5=CC=CC=C45)O)O)CC6=CC=CC=C6",
+    "formula": "C41H46N2O6",
+    "mw": 662.83,
+    "logp": 4.44,
+    "hbd": 4,
+    "hba": 6,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.613
+   }
+  ],
+  [
+   5743204,
+   {
+    "title": "(2R,4S)-2-benzyl-5-[(3S,5R)-3-benzyl-5-[[4-(2-hydroxyethoxy)phenyl]methyl]-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide",
+    "smiles": "C1C(C(=O)N(C1CC2=CC=C(C=C2)OCCO)CC(CC(CC3=CC=CC=C3)C(=O)NC4C(CC5=CC=CC=C45)O)O)CC6=CC=CC=C6",
+    "formula": "C41H46N2O6",
+    "mw": 662.83,
+    "logp": 4.44,
+    "hbd": 4,
+    "hba": 6,
+    "rotatable": 15,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.612
+   }
+  ],
+  [
+   6326380,
+   {
+    "title": "tert-butyl N-[(2S,3S,5R)-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-1-phenyl-5-({4-[2-(thiomorpholin-4-yl)ethoxy]phenyl}methyl)pentan-2-yl]carbamate",
+    "smiles": "CC(C)(C)OC(=O)NC(CC1=CC=CC=C1)C(CC(CC2=CC=C(C=C2)OCCN3CCSCC3)C(=O)NC4C(CC5=CC=CC=C45)O)O",
+    "formula": "C39H51N3O6S",
+    "mw": 689.92,
+    "logp": 4.93,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 14,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.611
+   }
+  ],
+  [
+   5481481,
+   {
+    "title": "L-756423",
+    "smiles": "CC(C)(C)NC(=O)C1CN(CCN1CC(CC(CC2=CC=CC=C2)C(=O)NC3C(CC4=CC=CC=C34)O)O)CC5=CC6=CC=CC=C6O5",
+    "formula": "C39H48N4O5",
+    "mw": 652.84,
+    "logp": 4.22,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 11,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.607
+   }
+  ],
+  [
+   5488192,
+   {
+    "title": "(2S)-4-(1-benzofuran-2-ylmethyl)-1-[(2S,4R)-4-benzyl-2-hydroxy-5-[[(2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]amino]-5-oxopentyl]-N-tert-butylpiperazine-2-carboxamide",
+    "smiles": "CC(C)(C)NC(=O)C1CN(CCN1CC(CC(CC2=CC=CC=C2)C(=O)NC3C(CC4=CC=CC=C34)O)O)CC5=CC6=CC=CC=C6O5",
+    "formula": "C39H48N4O5",
+    "mw": 652.84,
+    "logp": 4.22,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 11,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.607
+   }
+  ],
+  [
+   6326378,
+   {
+    "title": "tert-butyl N-[(2S,3S,5R)-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-5-({4-[2-(4-methylpiperazin-1-yl)ethoxy]phenyl}methyl)-1-phenylpentan-2-yl]carbamate",
+    "smiles": "CC(C)(C)OC(=O)NC(CC1=CC=CC=C1)C(CC(CC2=CC=C(C=C2)OCCN3CCN(CC3)C)C(=O)NC4C(CC5=CC=CC=C45)O)O",
+    "formula": "C40H54N4O6",
+    "mw": 686.89,
+    "logp": 4.13,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 14,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.607
+   }
+  ],
+  [
+   6326379,
+   {
+    "title": "tert-butyl N-[(2S,3S,5R)-5-[(4-{2-[bis(2-methoxyethyl)amino]ethoxy}phenyl)methyl]-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-1-phenylpentan-2-yl]carbamate",
+    "smiles": "CC(C)(C)OC(=O)NC(CC1=CC=CC=C1)C(CC(CC2=CC=C(C=C2)OCCN(CCOC)CCOC)C(=O)NC3C(CC4=CC=CC=C34)O)O",
+    "formula": "C41H57N3O8",
+    "mw": 719.92,
+    "logp": 4.48,
+    "hbd": 4,
+    "hba": 9,
+    "rotatable": 20,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_kni10006": 0.597
+   }
+  ]
+ ]
+}

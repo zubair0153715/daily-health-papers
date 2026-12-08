@@ -1,0 +1,921 @@
+{
+ "pdb_id": "3U3I",
+ "center": [
+  14.35,
+  -12.21,
+  -23.47
+ ],
+ "box_size": 22.5,
+ "center_definition": "centroid of CA atoms of active-site residues R384, E387, K411, H453, Q457 (Guo et al. PNAS 2012, PMC3324003 Fig. 5; alanine mutants each significantly reduced endonuclease activity)",
+ "query": {
+  "label": "ribavirin",
+  "cid": 37542
+ },
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.35,
+   "poses": [
+    -6.35,
+    -6.35,
+    -6.27
+   ],
+   "pdb_id": "3U3I",
+   "label": "ribavirin",
+   "cid": 37542,
+   "title": "ribavirin",
+   "descriptors": {
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "formula": "C8H12N4O5"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.23,
+   "poses": [
+    -6.23,
+    -6.22,
+    -6.16
+   ],
+   "pdb_id": "3U3I",
+   "label": "CID-5064",
+   "cid": 5064,
+   "title": "1-Pentofuranosyl-1H-1,2,4-triazole-3-carboxamide",
+   "similarity_to_ribavirin": 1.0,
+   "descriptors": {
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "formula": "C8H12N4O5"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.91,
+   "poses": [
+    -6.91,
+    -6.82,
+    -6.53
+   ],
+   "pdb_id": "3U3I",
+   "label": "CID-69935554",
+   "cid": 69935554,
+   "title": "[(2R,3R,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3-hydroxy-4-methoxyoxolan-2-yl]methyl dihydrogen phosphate",
+   "similarity_to_ribavirin": 0.85,
+   "descriptors": {
+    "mw": 338.21,
+    "logp": -2.24,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 6,
+    "lipinski_violations": 0,
+    "pains": [],
+    "formula": "C9H15N4O8P"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.29,
+   "poses": [
+    -6.29,
+    -6.22,
+    -5.89
+   ],
+   "pdb_id": "3U3I",
+   "label": "CID-3006926",
+   "cid": 3006926,
+   "title": "1-(3,4-Dihydroxy-5-hydroxymethyl-tetrahydro-furan-2-yl)-1H-[1,2,4]triazole-3-carbonitrile",
+   "similarity_to_ribavirin": 0.846,
+   "descriptors": {
+    "mw": 226.19,
+    "logp": -2.24,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "pains": [],
+    "formula": "C8H10N4O4"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.12,
+   "poses": [
+    -6.12,
+    -5.96,
+    -5.84
+   ],
+   "pdb_id": "3U3I",
+   "label": "CID-44578625",
+   "cid": 44578625,
+   "title": "1-[(2R,3R,4S,5S)-3-hydroxy-5-(hydroxymethyl)-4-methyloxolan-2-yl]-1,2,4-triazole-3-carboxamide",
+   "similarity_to_ribavirin": 0.838,
+   "descriptors": {
+    "mw": 242.23,
+    "logp": -1.74,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "formula": "C9H14N4O4"
+   }
+  }
+ ],
+ "candidates_screened": [
+  [
+   5064,
+   {
+    "title": "1-Pentofuranosyl-1H-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+    "formula": "C8H12N4O5",
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 1.0
+   }
+  ],
+  [
+   460516,
+   {
+    "title": "Levovirin",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+    "formula": "C8H12N4O5",
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 1.0
+   }
+  ],
+  [
+   6713992,
+   {
+    "title": "1-[(2R,4R,5R)-3,4-dihydroxy-5-(hydroxymethyl)-2-oxolanyl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+    "formula": "C8H12N4O5",
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 1.0
+   }
+  ],
+  [
+   40629571,
+   {
+    "title": "1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+    "formula": "C8H12N4O5",
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 1.0
+   }
+  ],
+  [
+   9794820,
+   {
+    "title": "Schembl27533048",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+    "formula": "C8H12N4O5",
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 1.0
+   }
+  ],
+  [
+   10633086,
+   {
+    "title": "1-[(2S,3S,4R,5S)-3,4-dihydroxy-5-methyloxolan-2-yl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "CC1C(C(C(O1)N2C=NC(=N2)C(=O)N)O)O",
+    "formula": "C8H12N4O4",
+    "mw": 228.21,
+    "logp": -1.98,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.973
+   }
+  ],
+  [
+   22792963,
+   {
+    "title": "5'-O-Acetylribavirin",
+    "smiles": "CC(=O)OCC1C(C(C(O1)N2C=NC(=N2)C(=O)N)O)O",
+    "formula": "C10H14N4O6",
+    "mw": 286.24,
+    "logp": -2.44,
+    "hbd": 3,
+    "hba": 8,
+    "rotatable": 4,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.927
+   }
+  ],
+  [
+   11267797,
+   {
+    "title": "1-[(2R,3R,4S,5R)-5-(dihydroxyphosphinothioyloxymethyl)-3,4-dihydroxyoxolan-2-yl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=S)(O)O)O)O)C(=O)N",
+    "formula": "C8H13N4O7PS",
+    "mw": 340.25,
+    "logp": -2.78,
+    "hbd": 5,
+    "hba": 8,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.91
+   }
+  ],
+  [
+   452722,
+   {
+    "title": "3'-Deoxyribavirin",
+    "smiles": "C1C(OC(C1O)N2C=NC(=N2)C(=O)N)CO",
+    "formula": "C8H12N4O4",
+    "mw": 228.21,
+    "logp": -1.98,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.908
+   }
+  ],
+  [
+   2962711,
+   {
+    "title": "[5-(3-Carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl 2,2-dimethylpropanoate",
+    "smiles": "CC(C)(C)C(=O)OCC1C(C(C(O1)N2C=NC(=N2)C(=O)N)O)O",
+    "formula": "C13H20N4O6",
+    "mw": 328.33,
+    "logp": -1.41,
+    "hbd": 3,
+    "hba": 8,
+    "rotatable": 4,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.906
+   }
+  ],
+  [
+   100252,
+   {
+    "title": "Ribavirin monophosphate",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=O)(O)O)O)O)C(=O)N",
+    "formula": "C8H13N4O8P",
+    "mw": 324.19,
+    "logp": -2.89,
+    "hbd": 5,
+    "hba": 8,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.903
+   }
+  ],
+  [
+   71752067,
+   {
+    "title": "Ribavirin 5'-monophosphate (lithium salt)",
+    "smiles": "[Li+].[Li+].C1=NC(=NN1C2C(C(C(O2)COP(=O)([O-])[O-])O)O)C(=O)N",
+    "formula": "C8H11Li2N4O8P",
+    "mw": 336.05,
+    "logp": -10.15,
+    "hbd": 3,
+    "hba": 10,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.903
+   }
+  ],
+  [
+   90673986,
+   {
+    "title": "lithium [(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl hydrogen phosphate",
+    "smiles": "[Li+].C1=NC(=NN1C2C(C(C(O2)COP(=O)(O)[O-])O)O)C(=O)N",
+    "formula": "C8H12LiN4O8P",
+    "mw": 330.12,
+    "logp": -6.52,
+    "hbd": 4,
+    "hba": 9,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.903
+   }
+  ],
+  [
+   321727,
+   {
+    "title": "Icn 3847",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=O)(O)O)O)O)C(=O)N",
+    "formula": "C8H13N4O8P",
+    "mw": 324.19,
+    "logp": -2.89,
+    "hbd": 5,
+    "hba": 8,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.903
+   }
+  ],
+  [
+   46876636,
+   {
+    "title": "[(2R,3S,4R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl sulfamate",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COS(=O)(=O)N)O)O)C(=O)N",
+    "formula": "C8H13N5O7S",
+    "mw": 323.29,
+    "logp": -3.78,
+    "hbd": 4,
+    "hba": 9,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.903
+   }
+  ],
+  [
+   162422381,
+   {
+    "title": "Ribavirin 5'-monophosphate(2-)",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=O)([O-])[O-])O)O)C(=O)N",
+    "formula": "C8H11N4O8P-2",
+    "mw": 322.17,
+    "logp": -4.16,
+    "hbd": 3,
+    "hba": 10,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.903
+   }
+  ],
+  [
+   512138,
+   {
+    "title": "1-[1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)tetrahydrofuran-2-yl]-1,2,4-triazol-3-yl]ethanone",
+    "smiles": "CC(=O)C1=NN(C=N1)C2C(C(C(O2)CO)O)O",
+    "formula": "C9H13N3O5",
+    "mw": 243.22,
+    "logp": -1.91,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.879
+   }
+  ],
+  [
+   15590160,
+   {
+    "title": "Ribavirin carboxylic acid",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)O",
+    "formula": "C8H11N3O6",
+    "mw": 245.19,
+    "logp": -2.41,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.878
+   }
+  ],
+  [
+   152751337,
+   {
+    "title": "Ribavirin carboxylate",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)[O-]",
+    "formula": "C8H10N3O6-",
+    "mw": 244.18,
+    "logp": -3.75,
+    "hbd": 3,
+    "hba": 8,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.878
+   }
+  ],
+  [
+   10249157,
+   {
+    "title": "Levovirin valinate hydrochloride",
+    "smiles": "CC(C)C(C(=O)OCC1C(C(C(O1)N2C=NC(=N2)C(=O)N)O)O)N.Cl",
+    "formula": "C13H22ClN5O6",
+    "mw": 379.8,
+    "logp": -2.06,
+    "hbd": 4,
+    "hba": 9,
+    "rotatable": 6,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.874
+   }
+  ],
+  [
+   3007066,
+   {
+    "title": "1-(3,4-Dihydroxy-5-hydroxymethyl-tetrahydro-furan-2-yl)-1H-[1,2,4]triazole-3-carbothioic acid amide",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=S)N",
+    "formula": "C8H12N4O4S",
+    "mw": 260.27,
+    "logp": -2.48,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.871
+   }
+  ],
+  [
+   45273159,
+   {
+    "title": "1-[(2R,3R,4S,5S)-3,4-dihydroxy-5-(2-hydroxyethylsulfanylmethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CSCCO)O)O)C(=O)N",
+    "formula": "C10H16N4O5S",
+    "mw": 304.33,
+    "logp": -2.28,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 6,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.867
+   }
+  ],
+  [
+   451448,
+   {
+    "title": "Viramidine",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=N)N",
+    "formula": "C8H13N5O4",
+    "mw": 243.22,
+    "logp": -2.83,
+    "hbd": 5,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.86
+   }
+  ],
+  [
+   451447,
+   {
+    "title": "Taribavirin Hydrochloride",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=N)N.Cl",
+    "formula": "C8H14ClN5O4",
+    "mw": 279.68,
+    "logp": -2.4,
+    "hbd": 5,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.86
+   }
+  ],
+  [
+   15590161,
+   {
+    "title": "Ribavirin methyl ester",
+    "smiles": "COC(=O)C1=NN(C=N1)C2C(C(C(O2)CO)O)O",
+    "formula": "C9H13N3O6",
+    "mw": 259.22,
+    "logp": -2.32,
+    "hbd": 3,
+    "hba": 8,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.857
+   }
+  ],
+  [
+   10489511,
+   {
+    "title": "1-[(2S,4R,5S)-4-hydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1C(C(OC1N2C=NC(=N2)C(=O)N)CO)O",
+    "formula": "C8H12N4O4",
+    "mw": 228.21,
+    "logp": -1.98,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.855
+   }
+  ],
+  [
+   69935554,
+   {
+    "title": "[(2R,3R,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3-hydroxy-4-methoxyoxolan-2-yl]methyl dihydrogen phosphate",
+    "smiles": "COC1C(C(OC1N2C=NC(=N2)C(=O)N)COP(=O)(O)O)O",
+    "formula": "C9H15N4O8P",
+    "mw": 338.21,
+    "logp": -2.24,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 6,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.85
+   }
+  ],
+  [
+   124970,
+   {
+    "title": "Ribavirin diphosphate",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=O)(O)OP(=O)(O)O)O)O)C(=O)N",
+    "formula": "C8H14N4O11P2",
+    "mw": 404.17,
+    "logp": -2.78,
+    "hbd": 6,
+    "hba": 10,
+    "rotatable": 7,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_ribavirin": 0.847
+   }
+  ],
+  [
+   90673987,
+   {
+    "title": "dilithium;[[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] phosphate",
+    "smiles": "[Li+].[Li+].C1=NC(=NN1C2C(C(C(O2)COP(=O)(O)OP(=O)([O-])[O-])O)O)C(=O)N",
+    "formula": "C8H12Li2N4O11P2",
+    "mw": 416.03,
+    "logp": -10.03,
+    "hbd": 4,
+    "hba": 12,
+    "rotatable": 7,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_ribavirin": 0.847
+   }
+  ],
+  [
+   162422382,
+   {
+    "title": "Ribavirin 5'-diphosphate(3-)",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=O)([O-])OP(=O)([O-])[O-])O)O)C(=O)N",
+    "formula": "C8H11N4O11P2-3",
+    "mw": 401.14,
+    "logp": -4.67,
+    "hbd": 3,
+    "hba": 13,
+    "rotatable": 7,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_ribavirin": 0.847
+   }
+  ],
+  [
+   3006926,
+   {
+    "title": "1-(3,4-Dihydroxy-5-hydroxymethyl-tetrahydro-furan-2-yl)-1H-[1,2,4]triazole-3-carbonitrile",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C#N",
+    "formula": "C8H10N4O4",
+    "mw": 226.19,
+    "logp": -2.24,
+    "hbd": 3,
+    "hba": 7,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.846
+   }
+  ],
+  [
+   44578625,
+   {
+    "title": "1-[(2R,3R,4S,5S)-3-hydroxy-5-(hydroxymethyl)-4-methyloxolan-2-yl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "CC1C(OC(C1O)N2C=NC(=N2)C(=O)N)CO",
+    "formula": "C9H14N4O4",
+    "mw": 242.23,
+    "logp": -1.74,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.838
+   }
+  ],
+  [
+   122108,
+   {
+    "title": "Ribavirin triphosphate",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)C(=O)N",
+    "formula": "C8H15N4O14P3",
+    "mw": 484.14,
+    "logp": -2.66,
+    "hbd": 7,
+    "hba": 12,
+    "rotatable": 9,
+    "lipinski_violations": 2,
+    "pains": [],
+    "similarity_to_ribavirin": 0.823
+   }
+  ],
+  [
+   90674299,
+   {
+    "title": "trilithium;[[[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl]oxy-oxidophosphoryl] phosphate",
+    "smiles": "[Li+].[Li+].[Li+].C1=NC(=NN1C2C(C(C(O2)COP(=O)(O)OP(=O)([O-])OP(=O)([O-])[O-])O)O)C(=O)N",
+    "formula": "C8H12Li3N4O14P3",
+    "mw": 501.94,
+    "logp": -13.54,
+    "hbd": 4,
+    "hba": 15,
+    "rotatable": 9,
+    "lipinski_violations": 2,
+    "pains": [],
+    "similarity_to_ribavirin": 0.823
+   }
+  ],
+  [
+   162422383,
+   {
+    "title": "Ribavirin 5'-triphosphate(4-)",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])O)O)C(=O)N",
+    "formula": "C8H11N4O14P3-4",
+    "mw": 480.11,
+    "logp": -5.19,
+    "hbd": 3,
+    "hba": 16,
+    "rotatable": 9,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_ribavirin": 0.823
+   }
+  ],
+  [
+   3080793,
+   {
+    "title": "1-(2,3,5-Tri-O-acetyl-beta-D-ribofuranosyl)-1H-1,2,4-triazole-3-carboxamide",
+    "smiles": "CC(=O)OCC1C(C(C(O1)N2C=NC(=N2)C(=O)N)OC(=O)C)OC(=O)C",
+    "formula": "C14H18N4O8",
+    "mw": 370.32,
+    "logp": -1.3,
+    "hbd": 1,
+    "hba": 10,
+    "rotatable": 6,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.819
+   }
+  ],
+  [
+   129126,
+   {
+    "title": "Methyl 1-ribofuranosyl-1,2,4-triazole-3-carboxamidate",
+    "smiles": "COC(=N)C1=NN(C=N1)C2C(C(C(O2)CO)O)O",
+    "formula": "C9H14N4O5",
+    "mw": 258.23,
+    "logp": -2.14,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.782
+   }
+  ],
+  [
+   11622526,
+   {
+    "title": "(2R,3S,4R,5R)-2-(Hydroxymethyl)-5-(1H-1,2,4-triazol-1-yl)tetrahydrofuran-3,4-diol",
+    "smiles": "C1=NN(C=N1)C2C(C(C(O2)CO)O)O",
+    "formula": "C7H11N3O4",
+    "mw": 201.18,
+    "logp": -2.11,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.778
+   }
+  ],
+  [
+   139820021,
+   {
+    "title": "(2R,3S,4S,5R)-2-(Hydroxymethyl)-5-(1H-1,2,4-triazol-1-yl)tetrahydrofuran-3,4-diol",
+    "smiles": "C1=NN(C=N1)C2C(C(C(O2)CO)O)O",
+    "formula": "C7H11N3O4",
+    "mw": 201.18,
+    "logp": -2.11,
+    "hbd": 3,
+    "hba": 6,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.778
+   }
+  ],
+  [
+   451949,
+   {
+    "title": "1H-1,2,4-Triazole-3-carboxamide, 1-(tetrahydro-5-(hydroxymethyl)-2-furanyl)-, (2R-cis)-",
+    "smiles": "C1CC(OC1CO)N2C=NC(=N2)C(=O)N",
+    "formula": "C8H12N4O3",
+    "mw": 212.21,
+    "logp": -0.95,
+    "hbd": 2,
+    "hba": 5,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.771
+   }
+  ],
+  [
+   45261597,
+   {
+    "title": "5-amino-1-[(3S)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboximidamide;hydrochloride",
+    "smiles": "C(C1C(C(C(O1)N2C(=NC(=N2)C(=N)N)N)O)O)O.Cl",
+    "formula": "C8H15ClN6O4",
+    "mw": 294.7,
+    "logp": -2.82,
+    "hbd": 6,
+    "hba": 8,
+    "rotatable": 3,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_ribavirin": 0.766
+   }
+  ],
+  [
+   451754,
+   {
+    "title": "4-amino-1-[(2R,5S)-5-(hydroxymethyl)tetrahydrofuran-2-yl]pyrimidin-2-one; 1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)tetrahydrofuran-2-yl]-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1CC(OC1CO)N2C=CC(=NC2=O)N.C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+    "formula": "C17H25N7O8",
+    "mw": 455.43,
+    "logp": -3.52,
+    "hbd": 6,
+    "hba": 12,
+    "rotatable": 5,
+    "lipinski_violations": 2,
+    "pains": [],
+    "similarity_to_ribavirin": 0.757
+   }
+  ],
+  [
+   10150551,
+   {
+    "title": "Methyl 1-(2,3,5-tri-O-acetyl-beta-D-ribofuranosyl)-1H-1,2,4-triazole-3-carboxylate",
+    "smiles": "CC(=O)OCC1C(C(C(O1)N2C=NC(=N2)C(=O)OC)OC(=O)C)OC(=O)C",
+    "formula": "C15H19N3O9",
+    "mw": 385.33,
+    "logp": -0.61,
+    "hbd": 0,
+    "hba": 11,
+    "rotatable": 6,
+    "lipinski_violations": 1,
+    "pains": [],
+    "similarity_to_ribavirin": 0.734
+   }
+  ],
+  [
+   134131689,
+   {
+    "title": "[[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphinothioyl] [[(2R,3S,4R,5R)-5-(3-carbamoyl-1,2,4-triazol-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-sulfanylphosphoryl] hydrogen phosphate",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)COP(=S)(O)OP(=O)(O)OP(=O)(OCC3C(C(C(O3)N4C=NC(=N4)C(=O)N)O)O)S)O)O)C(=O)N",
+    "formula": "C16H25N8O16P3S2",
+    "mw": 742.47,
+    "logp": -3.57,
+    "hbd": 9,
+    "hba": 19,
+    "rotatable": 14,
+    "lipinski_violations": 3,
+    "pains": [],
+    "similarity_to_ribavirin": 0.726
+   }
+  ],
+  [
+   142769785,
+   {
+    "title": "(2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol",
+    "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C3=NOC=N3",
+    "formula": "C9H11N5O5",
+    "mw": 269.22,
+    "logp": -2.06,
+    "hbd": 3,
+    "hba": 9,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.651
+   }
+  ],
+  [
+   142769781,
+   {
+    "title": "(2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(5-methyl-1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol",
+    "smiles": "CC1=NC(=NO1)C2=NN(C=N2)C3C(C(C(O3)CO)O)O",
+    "formula": "C10H13N5O5",
+    "mw": 283.24,
+    "logp": -1.75,
+    "hbd": 3,
+    "hba": 9,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.637
+   }
+  ],
+  [
+   142769782,
+   {
+    "title": "(2R,3S,4R,5R)-2-(hydroxymethyl)-5-[3-(5-propan-2-yl-1,2,4-oxadiazol-3-yl)-1,2,4-triazol-1-yl]oxolane-3,4-diol",
+    "smiles": "CC(C)C1=NC(=NO1)C2=NN(C=N2)C3C(C(C(O3)CO)O)O",
+    "formula": "C12H17N5O5",
+    "mw": 311.3,
+    "logp": -0.94,
+    "hbd": 3,
+    "hba": 9,
+    "rotatable": 4,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.623
+   }
+  ],
+  [
+   6453729,
+   {
+    "title": "1-(4-thio-beta-D-ribofuranosyl)-1,2,4-triazole-3-carboxamide",
+    "smiles": "C1=NC(=NN1C2C(C(C(S2)CO)O)O)C(=O)N",
+    "formula": "C8H12N4O4S",
+    "mw": 260.27,
+    "logp": -2.29,
+    "hbd": 4,
+    "hba": 7,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.493
+   }
+  ],
+  [
+   46881223,
+   {
+    "title": "Ribaverin",
+    "smiles": "C1=NC(=NN1OC2C(C(C(O2)CO)O)O)C(=O)N",
+    "formula": "C8H12N4O6",
+    "mw": 260.21,
+    "logp": -3.76,
+    "hbd": 4,
+    "hba": 8,
+    "rotatable": 4,
+    "lipinski_violations": 0,
+    "pains": [],
+    "similarity_to_ribavirin": 0.359
+   }
+  ]
+ ]
+}

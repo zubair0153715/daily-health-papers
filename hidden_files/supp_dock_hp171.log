@@ -1,0 +1,8 @@
+MUT_CENTER 2BLA [28.906058823529413, 2.626294117647059, 12.753764705882352]
+DOCK-WT Pyrimethamine -8.0 True
+DOCK-WT Pyr20 (des-chloropyrimethamine) -7.78 True
+DOCK-WT Cycloguanil -7.96 True
+DOCK-WT WR99210 -8.47 True
+DOCK-MUT Pyrimethamine -7.83 True
+DOCK-MUT Pyr20 (des-chloropyrimethamine) -7.41 True
+SAVED ../hidden_files/dock-HP-171-supp-2026-12-08.json

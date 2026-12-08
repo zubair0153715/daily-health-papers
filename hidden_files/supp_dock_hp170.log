@@ -1,0 +1,44 @@
+FETCH 5481481 L-756423
+FETCH 456040 Noa-Asn-Apns-Dmt-NH-tBu
+FETCH 5488192 (2S)-4-(1-benzofuran-2-ylmethyl)-1-[(2S,4R)-4-benzyl-2-hydroxy-5-[[(2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]amino]-5-oxopentyl]-N-tert-butylpiperazine-2-carboxamide
+FETCH 6326379 tert-butyl N-[(2S,3S,5R)-5-[(4-{2-[bis(2-methoxyethyl)amino]ethoxy}phenyl)methyl]-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-1-phenylpentan-2-yl]carbamate
+FETCH 6326380 tert-butyl N-[(2S,3S,5R)-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-1-phenyl-5-({4-[2-(thiomorpholin-4-yl)ethoxy]phenyl}methyl)pentan-2-yl]carbamate
+FETCH 6326385 tert-butyl N-[(1S,2S,4R)-1-benzyl-2-hydroxy-5-[[(1S,2R)-2-hydroxyindan-1-yl]amino]-4-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]-5-oxo-pentyl]carbamate
+FETCH 5743201 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-(2-morpholinoethoxy)phenyl]methyl]pentanamide
+FETCH 5743203 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-2-[[4-(2-hydroxyethoxy)phenyl]methyl]-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide
+FETCH 5743204 (2R,4S)-2-benzyl-5-[(3S,5R)-3-benzyl-5-[[4-(2-hydroxyethoxy)phenyl]methyl]-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide
+FETCH 5743205 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]pentanamide
+FETCH 5743206 (2R,4S)-2-benzyl-5-[(3S,5R)-3-benzyl-5-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide
+FETCH 5743208 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-[2-(2-methoxyethoxy)ethoxy]phenyl]methyl]pentanamide
+FETCH 5743210 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-[2-(4-methylpiperazin-1-yl)-2-oxo-ethoxy]phenyl]methyl]pentanamide
+FETCH 5743211 (2R,4S)-2-{[4-(carbamoylmethoxy)phenyl]methyl}-5-[(3S,5R)-3,5-dibenzyl-2-oxopyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]pentanamide
+FETCH 6326378 tert-butyl N-[(2S,3S,5R)-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-5-({4-[2-(4-methylpiperazin-1-yl)ethoxy]phenyl}methyl)-1-phenylpentan-2-yl]carbamate
+FETCH 6326381 tert-butyl N-[(1S,2S,4R)-1-benzyl-2-hydroxy-5-[[(1S,2R)-2-hydroxyindan-1-yl]amino]-5-oxo-4-[[4-[2-(1-oxo-1,4-thiazinan-4-yl)ethoxy]phenyl]methyl]pentyl]carbamate
+FETCH 9872768 Kni-1689
+FETCH 16075548 (4S,2R)-N-((1S,2R)-2-Hydroxyindanyl)-5-((3S,5R)-3-{[3-(cyanomethoxy)phenyl]methyl}-2-oxo-5-benzylpyrrolidinyl)-4-hydroxy-2-benzylpentanamide
+FETCH 16075549 (4S,2R)-N-((1S,2R)-2-Hydroxyindanyl)-5-((3S,5R)-3-{[3-(carbamoylmethoxy)phenyl]methyl}-2-oxo-5-benzylpyrrolidinyl)-4-hydroxy-2-benzylpentanamide
+DESC 5481481 L-756423 sim 0.607 MW 652.84 logP 4.22 viol 1 PAINS []
+DESC 456040 Noa-Asn-Apns-Dmt-NH-tBu sim 0.785 MW 691.85 logP 2.26 viol 1 PAINS []
+DESC 5488192 (2S)-4-(1-benzofuran-2-ylmethyl)-1-[(2S,4R)-4-benzyl-2-hydroxy-5-[[(2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]amino]-5-oxopentyl]-N-tert-butylpiperazine-2-carboxamide sim 0.607 MW 652.84 logP 4.22 viol 1 PAINS []
+DESC 6326379 tert-butyl N-[(2S,3S,5R)-5-[(4-{2-[bis(2-methoxyethyl)amino]ethoxy}phenyl)methyl]-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-1-phenylpentan-2-yl]carbamate sim 0.597 MW 719.92 logP 4.48 viol 1 PAINS []
+DESC 6326380 tert-butyl N-[(2S,3S,5R)-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-1-phenyl-5-({4-[2-(thiomorpholin-4-yl)ethoxy]phenyl}methyl)pentan-2-yl]carbamate sim 0.611 MW 689.92 logP 4.93 viol 1 PAINS []
+DESC 6326385 tert-butyl N-[(1S,2S,4R)-1-benzyl-2-hydroxy-5-[[(1S,2R)-2-hydroxyindan-1-yl]amino]-4-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]-5-oxo-pentyl]carbamate sim 0.615 MW 687.83 logP 3.74 viol 1 PAINS []
+DESC 5743201 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-(2-morpholinoethoxy)phenyl]methyl]pentanamide sim 0.623 MW 731.93 logP 4.78 viol 1 PAINS []
+DESC 5743203 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-2-[[4-(2-hydroxyethoxy)phenyl]methyl]-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide sim 0.613 MW 662.83 logP 4.44 viol 1 PAINS []
+DESC 5743204 (2R,4S)-2-benzyl-5-[(3S,5R)-3-benzyl-5-[[4-(2-hydroxyethoxy)phenyl]methyl]-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide sim 0.612 MW 662.83 logP 4.44 viol 1 PAINS []
+DESC 5743205 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]pentanamide sim 0.64 MW 745.92 logP 4.31 viol 1 PAINS []
+DESC 5743206 (2R,4S)-2-benzyl-5-[(3S,5R)-3-benzyl-5-[[4-(2-morpholino-2-oxo-ethoxy)phenyl]methyl]-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]pentanamide sim 0.639 MW 745.92 logP 4.31 viol 1 PAINS []
+DESC 5743208 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-[2-(2-methoxyethoxy)ethoxy]phenyl]methyl]pentanamide sim 0.614 MW 720.91 logP 5.12 viol 2 PAINS []
+DESC 5743210 (2R,4S)-5-[(3S,5R)-3,5-dibenzyl-2-oxo-pyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxyindan-1-yl]-2-[[4-[2-(4-methylpiperazin-1-yl)-2-oxo-ethoxy]phenyl]methyl]pentanamide sim 0.651 MW 758.96 logP 4.23 viol 1 PAINS []
+DESC 5743211 (2R,4S)-2-{[4-(carbamoylmethoxy)phenyl]methyl}-5-[(3S,5R)-3,5-dibenzyl-2-oxopyrrolidin-1-yl]-4-hydroxy-N-[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]pentanamide sim 0.628 MW 675.83 logP 3.94 viol 1 PAINS []
+DESC 6326378 tert-butyl N-[(2S,3S,5R)-3-hydroxy-5-{[(1S,2R)-2-hydroxy-2,3-dihydro-1H-inden-1-yl]carbamoyl}-5-({4-[2-(4-methylpiperazin-1-yl)ethoxy]phenyl}methyl)-1-phenylpentan-2-yl]carbamate sim 0.607 MW 686.89 logP 4.13 viol 1 PAINS []
+DESC 6326381 tert-butyl N-[(1S,2S,4R)-1-benzyl-2-hydroxy-5-[[(1S,2R)-2-hydroxyindan-1-yl]amino]-5-oxo-4-[[4-[2-(1-oxo-1,4-thiazinan-4-yl)ethoxy]phenyl]methyl]pentyl]carbamate sim 0.616 MW 705.92 logP 3.95 viol 1 PAINS []
+DESC 9872768 Kni-1689 sim 0.822 MW 568.74 logP 2.73 viol 1 PAINS []
+DESC 16075548 (4S,2R)-N-((1S,2R)-2-Hydroxyindanyl)-5-((3S,5R)-3-{[3-(cyanomethoxy)phenyl]methyl}-2-oxo-5-benzylpyrrolidinyl)-4-hydroxy-2-benzylpentanamide sim 0.622 MW 657.81 logP 4.98 viol 1 PAINS []
+DESC 16075549 (4S,2R)-N-((1S,2R)-2-Hydroxyindanyl)-5-((3S,5R)-3-{[3-(carbamoylmethoxy)phenyl]methyl}-2-oxo-5-benzylpyrrolidinyl)-4-hydroxy-2-benzylpentanamide sim 0.637 MW 675.83 logP 3.94 viol 1 PAINS []
+PICKED: [9872768, 5743210, 6326381, 5481481]
+DOCK 9872768 -8.37 True
+DOCK 5743210 -9.27 True
+DOCK 6326381 -8.35 True
+DOCK 5481481 -10.26 True
+SAVED ../hidden_files/dock-HP-170-supp-2026-12-08.json
