@@ -1,0 +1,108 @@
+{
+ "ok": true,
+ "pdb_id": "3N7R",
+ "resolution": 2.9,
+ "center": [
+  29.19,
+  6.17,
+  88.2
+ ],
+ "note": "corrected run; pipeline run resolved target to CALCA peptide and skipped docking (no_pdb_found)",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -12.43,
+   "poses": [
+    -12.43,
+    -11.34,
+    -10.61
+   ],
+   "pdb_id": "3N7R",
+   "label": "ubrogepant",
+   "smiles": "C[C@@H]1[C@@H](C[C@@H](C(=O)N1CC(F)(F)F)NC(=O)C2=CC3=C(C[C@@]4(C3)C5=C(NC4=O)N=CC=C5)N=C2)C6=CC=CC=C6",
+   "pubchem_formula": "C29H26F3N5O3",
+   "chembl_ki": {
+    "chembl_id": "CHEMBL6329",
+    "ki_nM": null,
+    "n": 0
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -12.06,
+   "poses": [
+    -12.06,
+    -11.47,
+    -11.35
+   ],
+   "pdb_id": "3N7R",
+   "label": "atogepant",
+   "smiles": "C[C@@H]1[C@@H](C[C@@H](C(=O)N1CC(F)(F)F)NC(=O)C2=CC3=C(C[C@@]4(C3)C5=C(NC4=O)N=CC=C5)N=C2)C6=C(C=CC(=C6F)F)F",
+   "pubchem_formula": "C29H23F6N5O3",
+   "chembl_ki": {
+    "chembl_id": "CHEMBL6329",
+    "ki_nM": null,
+    "n": 0
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.81,
+   "poses": [
+    -10.81,
+    -10.51,
+    -9.98
+   ],
+   "pdb_id": "3N7R",
+   "label": "olcegepant",
+   "smiles": "C1CN(CCC1N2CC3=CC=CC=C3NC2=O)C(=O)N[C@H](CC4=CC(=C(C(=C4)Br)O)Br)C(=O)N[C@@H](CCCCN)C(=O)N5CCN(CC5)C6=CC=NC=C6",
+   "pubchem_formula": "C38H47Br2N9O5",
+   "chembl_ki": {
+    "chembl_id": "CHEMBL6329",
+    "ki_nM": null,
+    "n": 0
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.05,
+   "poses": [
+    -9.05,
+    -8.97,
+    -8.81
+   ],
+   "pdb_id": "3N7R",
+   "label": "telcagepant",
+   "smiles": "C1C[C@H](C(=O)N(C[C@@H]1C2=C(C(=CC=C2)F)F)CC(F)(F)F)NC(=O)N3CCC(CC3)N4C5=C(NC4=O)N=CC=C5",
+   "pubchem_formula": "C26H27F5N6O3",
+   "chembl_ki": {
+    "chembl_id": "CHEMBL6329",
+    "ki_nM": null,
+    "n": 0
+   },
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.87,
+   "poses": [
+    -8.87,
+    -7.63,
+    -7.54
+   ],
+   "pdb_id": "3N7R",
+   "label": "rimegepant",
+   "smiles": "C1C[C@H](C2=C(C=CC=N2)[C@H]([C@@H]1C3=C(C(=CC=C3)F)F)N)OC(=O)N4CCC(CC4)N5C6=C(NC5=O)N=CC=C6",
+   "pubchem_formula": "C28H28F2N6O3",
+   "chembl_ki": {
+    "chembl_id": "CHEMBL6329",
+    "ki_nM": null,
+    "n": 0
+   },
+   "pains": []
+  }
+ ]
+}
