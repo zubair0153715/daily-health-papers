@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-10",
+  "field": "social",
+  "title": "The Khaldunian Curve in Pakistan: Six Years of Rate Hikes Bought No Revenue",
+  "abstract": "In 1377 Ibn Khaldun wrote that \"at the beginning of the dynasty, taxation yields a large revenue from small assessments. At the end of the dynasty, taxation yields a small revenue from large assessments\" (Muqaddimah, ch. 3, §36). We test that claim on Pakistan's Federal Board of Revenue (FBR) data for fiscal years 2001–2025. Falsifiable claim: raising the statutory tax burden on a narrow base does not raise Pakistan's tax-to-GDP ratio; the ratio falls or stays flat as the burden rises. Falsifier: if FBR tax-to-GDP exceeds 11% in FY2026–27 while the general sales tax stays at 18% and the super tax remains, and growth in the Active Taxpayer List stalls, the rate channel is falsified — rates alone did it. Identification: association only. Results: FBR tax-to-GDP averaged 9.65% in the low-burden peak era FY2017–18, fell to a mean of 8.70% (range 8.4–9.2%) in the burden-rise era FY2019–24 — a fall of 0.95 percentage points — even as the GST rose 17%→18% (Feb 2023), a 10% super tax was imposed (TY2022), and federal excise on cigarettes rose 13%→20%. Total tax-to-GDP (federal + provincial) was 11.3% in FY2018 and 11.2% in FY2025: seven years of rate hikes bought −0.1 points. Over 25 years collections grew 29.9× in nominal terms while nominal GDP grew 27.1×, moving the ratio only from 9.3% to 10.3%. The one break in the pattern is FY2025, when the ratio jumped to 10.3% (real collection growth +20.7% against real GDP growth of 2.7%) — driven not by rates but by base-broadening: the Active Taxpayer List rose from 2.5 million (2021) to 8.012 million (Nov 2026), +220%. That is itself Khaldunian: the early-dynancy configuration is a light rate on a wide base. One clean number: FBR tax-to-GDP stayed below 10% for 24 straight fiscal years (FY2001–FY2024). Policy: the Finance Minister and FBR should freeze statutory rate increases for three years and shift the revenue target to base metrics, with a conditional GST step-down once the taxpayer list crosses 10 million. Principle: 'adl (Qur'an 4:135) and maslaha (Al-Shatibi, Al-Muwafaqat).",
+  "md": "2026-12-10-social-khaldunian-fiscal-curve-pakistan.md",
+  "pdf": "2026-12-10-social-khaldunian-fiscal-curve-pakistan.pdf",
+  "status": "Draft — not submitted",
+  "summary": "In 1377 Ibn Khaldun wrote that \"at the beginning of the dynasty, taxation yields a large revenue from small assessments. At the end of the dynasty, taxation yields a small revenue from large assessments\" (Muqaddimah, ch. 3, §36)."
+ },
+ {
   "date": "2026-12-09",
   "field": "natural",
   "title": "The Anomaly Is Ending: Karakoram Glaciers Have Shifted from Balance to Loss Since 2020, and Indus Water Planning Must Follow",
@@ -8,6 +18,56 @@
   "pdf": "2026-12-09-natural-karakoram-anomaly-decay.pdf",
   "status": "Draft — not submitted",
   "summary": "Question. Is the Karakoram Anomaly — the near-balance of Karakoram glaciers while the Himalaya loses mass — still alive, or has it decayed since 2020? Claim. It has decayed. Three independent modern estimates of the Karakoram's region-wide specific mass balance now agree on a small but definite loss: Yu et al."
+ },
+ {
+  "date": "2026-12-09",
+  "field": "health",
+  "title": "The Most Potent ROS1 Inhibitor Docks Second: A Vina Benchmark of Four ROS1 Inhibitors Against Crizotinib on 7Z5X",
+  "abstract": "ROS1 fusions drive 1–2% of non-small-cell lung cancer, and crizotinib — the first ROS1 inhibitor — produced a 72% objective response rate in PROFILE 1001, yet resistance through the G2032R solvent-front mutation and poor brain penetration limit its durability. We asked whether docking can rank crizotinib against known ROS1 inhibitors at one pocket: at the human ROS1 kinase domain (PDB 7Z5X, 2.04 Å), we docked crizotinib and four ChEMBL ROS1 inhibitors with AutoDock Vina under one protocol. The best scorer was CHEMBL3286830 (−8.70 kcal/mol), ahead of crizotinib (−8.17) by only 0.53 kcal/mol — well inside Vina's ±1–2 kcal/mol noise — while the most potent measured inhibitor in the set, CHEMBL3128069 (Ki 0.02 nM), docked second at −8.43. The docking order tracks measured potency only moderately (Spearman rho 0.60, n = 4), and the whole spread is 1.94 kcal/mol. All five compounds are PAINS-clean. The claim would be refuted if a ROS1 biochemical assay found the docking order reproduced in measured Ki values, or if re-docking at a G2032R-mutant structure scored crizotinib ahead of the two leads by more than 2 kcal/mol.",
+  "md": "2026-12-09-health-ros1-crizotinib-benchmark.md",
+  "pdf": "2026-12-09-health-ros1-crizotinib-benchmark.pdf",
+  "status": "Draft — not submitted",
+  "summary": "ROS1 fusions drive 1–2% of non-small-cell lung cancer, and crizotinib — the first ROS1 inhibitor — produced a 72% objective response rate in PROFILE 1001, yet resistance through the G2032R solvent-front mutation and poor brain penetration limit its durability."
+ },
+ {
+  "date": "2026-12-09",
+  "field": "health",
+  "title": "Two Sub-Nanomolar PDGFRA Inhibitors Out-Dock Avapritinib by 1.6 kcal/mol on Wild-Type PDGFRA (5GRN) — Inside Vina Noise, and on the Wrong Genotype",
+  "abstract": "Gastrointestinal stromal tumours (GIST) driven by the PDGFRA D842V mutation are primarily resistant to imatinib and every other approved tyrosine kinase inhibitor except avapritinib, which produced an 88% objective response rate in the NAVIGATOR trial and is the only approved drug for this genotype — yet acquired resistance through secondary mutations such as G680R already limits its durability. We asked whether docking can rank avapritinib against known PDGFRA inhibitors at one pocket: at the wild-type human PDGFRA kinase domain (PDB 5GRN, 1.77 Å), we docked avapritinib and four ChEMBL PDGFRA inhibitors with AutoDock Vina under one protocol. Two sub-nanomolar leads out-scored avapritinib — CHEMBL3940697 at −11.17 kcal/mol and CHEMBL3913766 at −11.11, against avapritinib's −9.55 — a gap of 1.62 and 1.56 kcal/mol, inside Vina's ±1–2 kcal/mol noise. The docking order correlates only weakly with measured potency (Spearman rho 0.40, n = 4): the weakest measured inhibitor in the set, CHEMBL3913766 (IC50 0.32 nM), docks second best. All five compounds are PAINS-clean. The claim would be refuted if a PDGFRA D842V biochemical assay found the docking order reproduced in measured IC50 values, or if re-docking at a D842V-mutant structure scored avapritinib ahead of the two leads by more than 2 kcal/mol.",
+  "md": "2026-12-09-health-pdgfra-avapritinib-benchmark.md",
+  "pdf": "2026-12-09-health-pdgfra-avapritinib-benchmark.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Gastrointestinal stromal tumours (GIST) driven by the PDGFRA D842V mutation are primarily resistant to imatinib and every other approved tyrosine kinase inhibitor except avapritinib, which produced an 88% objective response rate in the NAVIGATOR trial and is the only approved drug for this genotype — yet acquired resis…"
+ },
+ {
+  "date": "2026-12-09",
+  "field": "health",
+  "title": "Ceftriaxone and Cefixime Are Indistinguishable by Docking on Gonococcal PBP2 (6P55) — and Vina Cannot Price the Acylation That Defines Resistance",
+  "abstract": "Ceftriaxone is the last option for empirical monotherapy of gonorrhoea, and resistance is now spreading: 9.7% of 2,984 isolates in eight WHO surveillance countries in 2021–24 were ceftriaxone-resistant, reaching 47% in Cambodia, driven by mosaic penA alleles encoding penicillin-binding protein 2 (PBP2) variants. We asked whether docking can rank ceftriaxone against other beta-lactams at one pocket: at the wild-type N. gonorrhoeae PBP2 transpeptidase domain (PDB 6P55, 1.74 Å), we docked ceftriaxone, cefixime, cefotaxime and penicillin G with AutoDock Vina under one protocol. Cefixime (−8.63 kcal/mol) and ceftriaxone (−8.61) are indistinguishable — a 0.02 kcal/mol gap, far inside Vina's ±1–2 kcal/mol noise — and the whole table spans only 0.97 kcal/mol. The first pipeline run for this topic was discarded: it resolved the ChEMBL target to human maltase-glucoamylase and docked four maltase inhibitors, a fault caught by the target audit. All four beta-lactams are PAINS-clean. The claim would be refuted if a PBP2 acylation assay (second-order rate constant k2/Ks) found the docking order reproduced in measured acylation rates, or if docking at a mosaic PBP2 structure scored ceftriaxone worse than cefixime by more than 2 kcal/mol.",
+  "md": "2026-12-09-health-pbp2-ceftriaxone-benchmark.md",
+  "pdf": "2026-12-09-health-pbp2-ceftriaxone-benchmark.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Ceftriaxone is the last option for empirical monotherapy of gonorrhoea, and resistance is now spreading: 9.7% of 2,984 isolates in eight WHO surveillance countries in 2021–24 were ceftriaxone-resistant, reaching 47% in Cambodia, driven by mosaic penA alleles encoding penicillin-binding protein 2 (PBP2) variants."
+ },
+ {
+  "date": "2026-12-09",
+  "field": "health",
+  "title": "Four Sub-Nanomolar Aldosterone Synthase Inhibitors Out-Dock Baxdrostat on CYP11B2 (4DVQ) — and the Ranking Is Exactly Reversed",
+  "abstract": "Resistant hypertension — blood pressure uncontrolled on three or more drugs including a diuretic — is driven in many patients by aldosterone excess, and baxdrostat, a selective aldosterone synthase (CYP11B2) inhibitor, lowered systolic pressure by 11.0 mmHg over placebo in the phase 2 BrigHTN trial and by 8.7–9.8 mmHg in the phase 3 BaxHTN trial, without suppressing cortisol. We asked whether docking can rank baxdrostat against known CYP11B2 inhibitors at one pocket: at human aldosterone synthase (PDB 4DVQ, 2.49 Å), we docked baxdrostat and four ChEMBL CYP11B2 inhibitors with AutoDock Vina under one protocol. All four leads out-scored baxdrostat — CHEMBL5843772 at −11.20 kcal/mol against baxdrostat's −9.76, a gap of 1.44 kcal/mol, inside Vina's ±1–2 kcal/mol noise — but the docking order is exactly reversed against measured potency (Spearman rho −0.80, n = 4): the best docker is the weakest measured inhibitor (EC50 0.029 nM) and the worst docker is the most potent (EC50 0.012 nM). All five compounds are PAINS-clean. The claim would be refuted if a CYP11B2 biochemical assay found the docking order reproduced in measured IC50 values, or if re-docking with the haem iron explicitly modelled scored baxdrostat ahead of the four leads by more than 2 kcal/mol.",
+  "md": "2026-12-09-health-cyp11b2-baxdrostat-benchmark.md",
+  "pdf": "2026-12-09-health-cyp11b2-baxdrostat-benchmark.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Resistant hypertension — blood pressure uncontrolled on three or more drugs including a diuretic — is driven in many patients by aldosterone excess, and baxdrostat, a selective aldosterone synthase (CYP11B2) inhibitor, lowered systolic pressure by 11.0 mmHg over placebo in the phase 2 BrigHTN trial and by 8.7–9.8 mmHg…"
+ },
+ {
+  "date": "2026-12-09",
+  "field": "health",
+  "title": "Ubrogepant Out-Docks Rimegepant by 3.56 kcal/mol on the CGRP Receptor (3N7R) — a Resolved Ranking That Is Still Wrong",
+  "abstract": "Gepants — small-molecule antagonists of the calcitonin gene-related peptide (CGRP) receptor — treat migraine without vasoconstriction, and rimegepant, the only gepant approved for both acute and preventive treatment, gives complete pain relief at 2 hours in 31–33% of patients versus 15% on placebo. We asked whether docking can rank rimegepant against the other approved and clinical gepants at one pocket: at the CLR/RAMP1 ectodomain of the human CGRP receptor (PDB 3N7R, 2.90 Å), we docked rimegepant, atogepant, ubrogepant, telcagepant and olcegepant with AutoDock Vina under one protocol. Ubrogepant scored best (−12.43 kcal/mol) and rimegepant worst (−8.87) — a gap of 3.56 kcal/mol, above Vina's ±1–2 kcal/mol noise, so the ranking is resolved — but it does not track measured potency at all (Spearman rho 0.10, n = 5): the most potent measured antagonist, olcegepant (Ki 0.014 nM), docks third, and rimegepant (Ki 0.027 nM, third most potent) docks last. All five compounds are PAINS-clean. The claim would be refuted if a CGRP receptor binding assay found the docking order reproduced in measured Ki values, or if re-docking at a full-length receptor structure scored rimegepant ahead of ubrogepant by more than 2 kcal/mol.",
+  "md": "2026-12-09-health-cgrp-rimegepant-benchmark.md",
+  "pdf": "2026-12-09-health-cgrp-rimegepant-benchmark.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Gepants — small-molecule antagonists of the calcitonin gene-related peptide (CGRP) receptor — treat migraine without vasoconstriction, and rimegepant, the only gepant approved for both acute and preventive treatment, gives complete pain relief at 2 hours in 31–33% of patients versus 15% on placebo."
  },
  {
   "date": "2026-12-08",
