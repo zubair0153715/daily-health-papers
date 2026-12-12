@@ -2305,7 +2305,7 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "draft_note": "ChemRxiv draft pending 2026-12-12: site cooldown until 17:21 PKT today (from 2026-12-11 HP-180 attempt); attempt after cooldown ends."
+   "draft_note": "ChemRxiv draft FAILED 2026-12-12 ~17:24 PKT: Cloudflare verify-then-reset loop on chemrxiv.org homepage (Ray ID a68cb57f0e2ae8ef), no sign-in/upload/submit; remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
   },
   {
    "date": "2026-12-12",
@@ -2317,7 +2317,7 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "draft_note": "ChemRxiv draft pending 2026-12-12: site cooldown until 17:21 PKT today (from 2026-12-11 HP-180 attempt); attempt after cooldown ends."
+   "draft_note": "ChemRxiv draft FAILED 2026-12-12 ~17:24 PKT: Cloudflare verify-then-reset loop on chemrxiv.org homepage (Ray ID a68cb57f0e2ae8ef), no sign-in/upload/submit; remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
   },
   {
    "date": "2026-12-12",
@@ -2329,7 +2329,7 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "draft_note": "ChemRxiv draft pending 2026-12-12: site cooldown until 17:21 PKT today (from 2026-12-11 HP-180 attempt); attempt after cooldown ends."
+   "draft_note": "ChemRxiv draft FAILED 2026-12-12 ~17:24 PKT: Cloudflare verify-then-reset loop on chemrxiv.org homepage (Ray ID a68cb57f0e2ae8ef), no sign-in/upload/submit; remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
   },
   {
    "date": "2026-12-12",
@@ -2341,7 +2341,7 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "draft_note": "ChemRxiv draft pending 2026-12-12: site cooldown until 17:21 PKT today (from 2026-12-11 HP-180 attempt); attempt after cooldown ends."
+   "draft_note": "ChemRxiv draft FAILED 2026-12-12 ~17:24 PKT: Cloudflare verify-then-reset loop on chemrxiv.org homepage (Ray ID a68cb57f0e2ae8ef), no sign-in/upload/submit; remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
   },
   {
    "date": "2026-12-12",
@@ -2353,7 +2353,7 @@
    "platform": "ChemRxiv",
    "status": "drafted",
    "draft_url": null,
-   "draft_note": "ChemRxiv draft pending 2026-12-12: site cooldown until 17:21 PKT today (from 2026-12-11 HP-180 attempt); attempt after cooldown ends."
+   "draft_note": "ChemRxiv draft FAILED 2026-12-12 ~17:24 PKT: Cloudflare verify-then-reset loop on chemrxiv.org homepage (Ray ID a68cb57f0e2ae8ef), no sign-in/upload/submit; remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
   }
  ],
  "used_topic_ids": [
