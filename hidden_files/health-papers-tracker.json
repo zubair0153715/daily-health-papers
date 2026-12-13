@@ -2354,6 +2354,66 @@
    "status": "drafted",
    "draft_url": null,
    "draft_note": "ChemRxiv draft FAILED 2026-12-12 ~17:24 PKT: Cloudflare verify-then-reset loop on chemrxiv.org homepage (Ray ID a68cb57f0e2ae8ef), no sign-in/upload/submit; remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
+  },
+  {
+   "date": "2026-12-13",
+   "topic_id": "HP-157",
+   "topic": "Acinetobacter baumannii LpxC — lipid A biosynthesis",
+   "title": "ACHN-975 Docks First at a Surrogate LpxC Pocket but by Less Than the Noise, and Acinetobacter Can Live Without the Target: A Vina Benchmark for Lipid A Biosynthesis (6IH0)",
+   "file": "files/2026-12-13-health-lpxc-achn975-acinetobacter-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft FAILED 2026-12-13 ~16:06 PKT: site cooling down until 12:25 UTC (17:25 PKT) after blocking automated access; initial access blocked before sign-in/upload, no Ray ID, no draft created, submit NOT pressed. Remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
+  },
+  {
+   "date": "2026-12-13",
+   "topic_id": "HP-173",
+   "topic": "Trypanosoma cruzi cruzain (cysteine protease)",
+   "title": "K777 Docks Second to Itself: A Vina Benchmark at Trypanosoma cruzi Cruzain (3I06) and the Covalent-Bond Confounder Docking Cannot See",
+   "file": "files/2026-12-13-health-cruzain-k777-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft FAILED 2026-12-13 ~16:06 PKT: site cooling down until 12:25 UTC (17:25 PKT) after blocking automated access; initial access blocked before sign-in/upload, no Ray ID, no draft created, submit NOT pressed. Remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
+  },
+  {
+   "date": "2026-12-13",
+   "topic_id": "HP-163",
+   "topic": "Aspergillus fumigatus CYP51A",
+   "title": "Voriconazole Docks Fifth of Six Azoles at the Aspergillus fumigatus CYP51B Pocket (4UYM) — and the Target That Matters, CYP51A, Has No Crystal Structure",
+   "file": "files/2026-12-13-health-aspergillus-cyp51-voriconazole-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft FAILED 2026-12-13 ~16:06 PKT: site cooling down until 12:25 UTC (17:25 PKT) after blocking automated access; initial access blocked before sign-in/upload, no Ray ID, no draft created, submit NOT pressed. Remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
+  },
+  {
+   "date": "2026-12-13",
+   "topic_id": "HP-178",
+   "topic": "Cyclin-dependent kinase 7 (CDK7)",
+   "title": "SY-5609 Docks First by 0.88 kcal/mol, Inside the Noise: A Vina Benchmark at the Engineered Human CDK7 ATP Pocket (8R9A)",
+   "file": "files/2026-12-13-health-cdk7-sy5609-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft FAILED 2026-12-13 ~16:06 PKT: site cooling down until 12:25 UTC (17:25 PKT) after blocking automated access; initial access blocked before sign-in/upload, no Ray ID, no draft created, submit NOT pressed. Remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
+  },
+  {
+   "date": "2026-12-13",
+   "topic_id": "HP-190",
+   "topic": "Chikungunya virus nsP2 protease",
+   "title": "The Most Potent Inhibitor Docks Last: RA-0002034 and Three Micromolar Natural Products at the Chikungunya Virus nsP2 Protease (3TRK)",
+   "file": "files/2026-12-13-health-chikungunya-nsp2-ra0002034-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft FAILED 2026-12-13 ~16:06 PKT: site cooling down until 12:25 UTC (17:25 PKT) after blocking automated access; initial access blocked before sign-in/upload, no Ray ID, no draft created, submit NOT pressed. Remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
   }
  ],
  "used_topic_ids": [
@@ -2552,6 +2612,11 @@
   "HP-160",
   "HP-179",
   "HP-159",
-  "HP-155"
+  "HP-155",
+  "HP-157",
+  "HP-173",
+  "HP-163",
+  "HP-178",
+  "HP-190"
  ]
 }

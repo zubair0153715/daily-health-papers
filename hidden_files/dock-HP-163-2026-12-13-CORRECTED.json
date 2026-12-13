@@ -1,0 +1,1678 @@
+{
+ "ok": true,
+ "pdb_id": "4UYM",
+ "center": [
+  135.543,
+  196.724,
+  3.934
+ ],
+ "hetatm_audit": {
+  "('HEM', 'A', '580')": {
+   "atoms": 43,
+   "centroid": [
+    131.862,
+    194.076,
+    1.07
+   ],
+   "dist_to_centre": 5.3628
+  },
+  "('VOR', 'A', '590')": {
+   "atoms": 25,
+   "centroid": [
+    135.543,
+    196.724,
+    3.934
+   ],
+   "dist_to_centre": 0.0
+  },
+  "('HEM', 'B', '580')": {
+   "atoms": 43,
+   "centroid": [
+    136.803,
+    250.196,
+    12.714
+   ],
+   "dist_to_centre": 54.2024
+  },
+  "('VOR', 'B', '590')": {
+   "atoms": 25,
+   "centroid": [
+    139.654,
+    247.202,
+    9.36
+   ],
+   "dist_to_centre": 50.9349
+  },
+  "('HOH', 'A', '2001')": {
+   "atoms": 1,
+   "centroid": [
+    136.576,
+    216.24,
+    -0.315
+   ],
+   "dist_to_centre": 19.9999
+  },
+  "('HOH', 'A', '2002')": {
+   "atoms": 1,
+   "centroid": [
+    151.444,
+    195.882,
+    3.513
+   ],
+   "dist_to_centre": 15.9293
+  },
+  "('HOH', 'A', '2003')": {
+   "atoms": 1,
+   "centroid": [
+    143.107,
+    190.226,
+    -4.534
+   ],
+   "dist_to_centre": 13.0823
+  },
+  "('HOH', 'A', '2004')": {
+   "atoms": 1,
+   "centroid": [
+    139.434,
+    189.791,
+    -4.911
+   ],
+   "dist_to_centre": 11.8928
+  },
+  "('HOH', 'A', '2005')": {
+   "atoms": 1,
+   "centroid": [
+    110.716,
+    186.549,
+    10.147
+   ],
+   "dist_to_centre": 27.5408
+  },
+  "('HOH', 'A', '2006')": {
+   "atoms": 1,
+   "centroid": [
+    152.725,
+    185.21,
+    0.054
+   ],
+   "dist_to_centre": 21.0442
+  },
+  "('HOH', 'A', '2007')": {
+   "atoms": 1,
+   "centroid": [
+    142.54,
+    187.071,
+    3.435
+   ],
+   "dist_to_centre": 11.9328
+  },
+  "('HOH', 'A', '2008')": {
+   "atoms": 1,
+   "centroid": [
+    144.857,
+    186.064,
+    1.542
+   ],
+   "dist_to_centre": 14.3567
+  },
+  "('HOH', 'A', '2009')": {
+   "atoms": 1,
+   "centroid": [
+    145.357,
+    188.837,
+    12.751
+   ],
+   "dist_to_centre": 15.3712
+  },
+  "('HOH', 'A', '2010')": {
+   "atoms": 1,
+   "centroid": [
+    140.492,
+    199.847,
+    14.989
+   ],
+   "dist_to_centre": 12.5088
+  },
+  "('HOH', 'A', '2011')": {
+   "atoms": 1,
+   "centroid": [
+    139.588,
+    191.233,
+    11.168
+   ],
+   "dist_to_centre": 9.9424
+  },
+  "('HOH', 'A', '2012')": {
+   "atoms": 1,
+   "centroid": [
+    138.2,
+    189.926,
+    12.882
+   ],
+   "dist_to_centre": 11.5476
+  },
+  "('HOH', 'A', '2013')": {
+   "atoms": 1,
+   "centroid": [
+    141.456,
+    186.242,
+    5.98
+   ],
+   "dist_to_centre": 12.2077
+  },
+  "('HOH', 'A', '2014')": {
+   "atoms": 1,
+   "centroid": [
+    145.96,
+    185.386,
+    14.84
+   ],
+   "dist_to_centre": 18.8685
+  },
+  "('HOH', 'A', '2015')": {
+   "atoms": 1,
+   "centroid": [
+    126.755,
+    181.781,
+    -5.946
+   ],
+   "dist_to_centre": 19.953
+  },
+  "('HOH', 'A', '2016')": {
+   "atoms": 1,
+   "centroid": [
+    119.377,
+    184.441,
+    -2.542
+   ],
+   "dist_to_centre": 21.3103
+  },
+  "('HOH', 'A', '2017')": {
+   "atoms": 1,
+   "centroid": [
+    122.283,
+    186.755,
+    -0.956
+   ],
+   "dist_to_centre": 17.2947
+  },
+  "('HOH', 'A', '2018')": {
+   "atoms": 1,
+   "centroid": [
+    116.428,
+    179.433,
+    -0.408
+   ],
+   "dist_to_centre": 26.138
+  },
+  "('HOH', 'A', '2019')": {
+   "atoms": 1,
+   "centroid": [
+    112.853,
+    181.638,
+    -2.802
+   ],
+   "dist_to_centre": 28.0673
+  },
+  "('HOH', 'A', '2020')": {
+   "atoms": 1,
+   "centroid": [
+    140.087,
+    176.705,
+    12.371
+   ],
+   "dist_to_centre": 22.1946
+  },
+  "('HOH', 'A', '2021')": {
+   "atoms": 1,
+   "centroid": [
+    107.6,
+    182.992,
+    -5.393
+   ],
+   "dist_to_centre": 32.5014
+  },
+  "('HOH', 'A', '2022')": {
+   "atoms": 1,
+   "centroid": [
+    113.534,
+    186.483,
+    8.711
+   ],
+   "dist_to_centre": 24.7402
+  },
+  "('HOH', 'A', '2023')": {
+   "atoms": 1,
+   "centroid": [
+    106.062,
+    195.438,
+    2.218
+   ],
+   "dist_to_centre": 29.5584
+  },
+  "('HOH', 'A', '2024')": {
+   "atoms": 1,
+   "centroid": [
+    105.55,
+    193.199,
+    10.984
+   ],
+   "dist_to_centre": 31.0111
+  },
+  "('HOH', 'A', '2025')": {
+   "atoms": 1,
+   "centroid": [
+    123.373,
+    218.635,
+    -7.716
+   ],
+   "dist_to_centre": 27.6389
+  },
+  "('HOH', 'A', '2026')": {
+   "atoms": 1,
+   "centroid": [
+    111.964,
+    201.134,
+    13.459
+   ],
+   "dist_to_centre": 25.8095
+  },
+  "('HOH', 'A', '2027')": {
+   "atoms": 1,
+   "centroid": [
+    104.451,
+    200.517,
+    12.174
+   ],
+   "dist_to_centre": 32.3879
+  },
+  "('HOH', 'A', '2028')": {
+   "atoms": 1,
+   "centroid": [
+    109.706,
+    210.395,
+    12.399
+   ],
+   "dist_to_centre": 30.4317
+  },
+  "('HOH', 'A', '2029')": {
+   "atoms": 1,
+   "centroid": [
+    104.375,
+    201.678,
+    15.882
+   ],
+   "dist_to_centre": 33.745
+  },
+  "('HOH', 'A', '2030')": {
+   "atoms": 1,
+   "centroid": [
+    114.659,
+    209.09,
+    16.156
+   ],
+   "dist_to_centre": 27.174
+  },
+  "('HOH', 'A', '2031')": {
+   "atoms": 1,
+   "centroid": [
+    109.739,
+    217.079,
+    12.097
+   ],
+   "dist_to_centre": 33.8643
+  },
+  "('HOH', 'A', '2032')": {
+   "atoms": 1,
+   "centroid": [
+    114.115,
+    216.65,
+    11.568
+   ],
+   "dist_to_centre": 30.2402
+  },
+  "('HOH', 'A', '2033')": {
+   "atoms": 1,
+   "centroid": [
+    102.934,
+    213.902,
+    11.425
+   ],
+   "dist_to_centre": 37.6101
+  },
+  "('HOH', 'A', '2034')": {
+   "atoms": 1,
+   "centroid": [
+    116.368,
+    215.497,
+    12.009
+   ],
+   "dist_to_centre": 28.0232
+  },
+  "('HOH', 'A', '2035')": {
+   "atoms": 1,
+   "centroid": [
+    123.74,
+    215.031,
+    7.869
+   ],
+   "dist_to_centre": 22.1345
+  },
+  "('HOH', 'A', '2036')": {
+   "atoms": 1,
+   "centroid": [
+    123.264,
+    198.446,
+    8.974
+   ],
+   "dist_to_centre": 13.3841
+  },
+  "('HOH', 'A', '2037')": {
+   "atoms": 1,
+   "centroid": [
+    114.838,
+    187.84,
+    10.816
+   ],
+   "dist_to_centre": 23.5578
+  },
+  "('HOH', 'A', '2038')": {
+   "atoms": 1,
+   "centroid": [
+    123.708,
+    193.272,
+    10.411
+   ],
+   "dist_to_centre": 13.9258
+  },
+  "('HOH', 'A', '2039')": {
+   "atoms": 1,
+   "centroid": [
+    114.227,
+    184.678,
+    19.088
+   ],
+   "dist_to_centre": 28.7943
+  },
+  "('HOH', 'A', '2040')": {
+   "atoms": 1,
+   "centroid": [
+    118.038,
+    184.579,
+    22.74
+   ],
+   "dist_to_centre": 28.4181
+  },
+  "('HOH', 'A', '2041')": {
+   "atoms": 1,
+   "centroid": [
+    112.306,
+    196.387,
+    19.574
+   ],
+   "dist_to_centre": 28.012
+  },
+  "('HOH', 'A', '2042')": {
+   "atoms": 1,
+   "centroid": [
+    130.884,
+    205.914,
+    26.682
+   ],
+   "dist_to_centre": 24.9729
+  },
+  "('HOH', 'A', '2043')": {
+   "atoms": 1,
+   "centroid": [
+    131.422,
+    207.729,
+    24.934
+   ],
+   "dist_to_centre": 24.0646
+  },
+  "('HOH', 'A', '2044')": {
+   "atoms": 1,
+   "centroid": [
+    141.794,
+    209.676,
+    14.737
+   ],
+   "dist_to_centre": 17.9874
+  },
+  "('HOH', 'A', '2045')": {
+   "atoms": 1,
+   "centroid": [
+    123.779,
+    194.371,
+    26.129
+   ],
+   "dist_to_centre": 25.2299
+  },
+  "('HOH', 'A', '2046')": {
+   "atoms": 1,
+   "centroid": [
+    127.067,
+    180.993,
+    24.086
+   ],
+   "dist_to_centre": 26.9335
+  },
+  "('HOH', 'A', '2047')": {
+   "atoms": 1,
+   "centroid": [
+    123.73,
+    179.568,
+    33.157
+   ],
+   "dist_to_centre": 35.8868
+  },
+  "('HOH', 'A', '2048')": {
+   "atoms": 1,
+   "centroid": [
+    125.243,
+    176.271,
+    17.276
+   ],
+   "dist_to_centre": 26.5032
+  },
+  "('HOH', 'A', '2049')": {
+   "atoms": 1,
+   "centroid": [
+    122.919,
+    175.017,
+    17.787
+   ],
+   "dist_to_centre": 28.6786
+  },
+  "('HOH', 'A', '2050')": {
+   "atoms": 1,
+   "centroid": [
+    127.345,
+    176.834,
+    19.301
+   ],
+   "dist_to_centre": 26.4379
+  },
+  "('HOH', 'A', '2051')": {
+   "atoms": 1,
+   "centroid": [
+    138.872,
+    174.725,
+    11.907
+   ],
+   "dist_to_centre": 23.635
+  },
+  "('HOH', 'A', '2052')": {
+   "atoms": 1,
+   "centroid": [
+    129.265,
+    177.013,
+    18.271
+   ],
+   "dist_to_centre": 25.1692
+  },
+  "('HOH', 'A', '2053')": {
+   "atoms": 1,
+   "centroid": [
+    135.221,
+    186.092,
+    23.91
+   ],
+   "dist_to_centre": 22.6317
+  },
+  "('HOH', 'A', '2054')": {
+   "atoms": 1,
+   "centroid": [
+    124.497,
+    196.458,
+    10.157
+   ],
+   "dist_to_centre": 12.6809
+  },
+  "('HOH', 'A', '2055')": {
+   "atoms": 1,
+   "centroid": [
+    122.905,
+    196.528,
+    6.746
+   ],
+   "dist_to_centre": 12.9482
+  },
+  "('HOH', 'A', '2056')": {
+   "atoms": 1,
+   "centroid": [
+    125.037,
+    208.098,
+    6.851
+   ],
+   "dist_to_centre": 15.7558
+  },
+  "('HOH', 'A', '2057')": {
+   "atoms": 1,
+   "centroid": [
+    122.47,
+    216.08,
+    -8.17
+   ],
+   "dist_to_centre": 26.3068
+  },
+  "('HOH', 'A', '2058')": {
+   "atoms": 1,
+   "centroid": [
+    121.859,
+    214.954,
+    -10.93
+   ],
+   "dist_to_centre": 27.2122
+  },
+  "('HOH', 'A', '2059')": {
+   "atoms": 1,
+   "centroid": [
+    109.532,
+    214.796,
+    -5.935
+   ],
+   "dist_to_centre": 33.1744
+  },
+  "('HOH', 'A', '2060')": {
+   "atoms": 1,
+   "centroid": [
+    103.786,
+    214.672,
+    -6.047
+   ],
+   "dist_to_centre": 37.8183
+  },
+  "('HOH', 'A', '2061')": {
+   "atoms": 1,
+   "centroid": [
+    107.768,
+    212.986,
+    -5.199
+   ],
+   "dist_to_centre": 33.4557
+  },
+  "('HOH', 'A', '2062')": {
+   "atoms": 1,
+   "centroid": [
+    102.228,
+    212.961,
+    -7.52
+   ],
+   "dist_to_centre": 38.7903
+  },
+  "('HOH', 'A', '2063')": {
+   "atoms": 1,
+   "centroid": [
+    96.187,
+    200.907,
+    -10.58
+   ],
+   "dist_to_centre": 42.1545
+  },
+  "('HOH', 'A', '2064')": {
+   "atoms": 1,
+   "centroid": [
+    95.054,
+    198.697,
+    -9.363
+   ],
+   "dist_to_centre": 42.6617
+  },
+  "('HOH', 'A', '2065')": {
+   "atoms": 1,
+   "centroid": [
+    104.162,
+    189.659,
+    -3.595
+   ],
+   "dist_to_centre": 33.0353
+  },
+  "('HOH', 'A', '2066')": {
+   "atoms": 1,
+   "centroid": [
+    102.964,
+    193.394,
+    -8.41
+   ],
+   "dist_to_centre": 34.9974
+  },
+  "('HOH', 'A', '2067')": {
+   "atoms": 1,
+   "centroid": [
+    133.216,
+    206.569,
+    -8.661
+   ],
+   "dist_to_centre": 16.1544
+  },
+  "('HOH', 'A', '2068')": {
+   "atoms": 1,
+   "centroid": [
+    133.074,
+    208.676,
+    -3.415
+   ],
+   "dist_to_centre": 14.246
+  },
+  "('HOH', 'A', '2069')": {
+   "atoms": 1,
+   "centroid": [
+    130.977,
+    210.317,
+    -2.373
+   ],
+   "dist_to_centre": 15.6649
+  },
+  "('HOH', 'A', '2070')": {
+   "atoms": 1,
+   "centroid": [
+    134.231,
+    206.989,
+    -2.056
+   ],
+   "dist_to_centre": 11.9569
+  },
+  "('HOH', 'A', '2071')": {
+   "atoms": 1,
+   "centroid": [
+    155.562,
+    188.268,
+    -11.534
+   ],
+   "dist_to_centre": 26.6745
+  },
+  "('HOH', 'A', '2072')": {
+   "atoms": 1,
+   "centroid": [
+    133.346,
+    200.209,
+    -9.72
+   ],
+   "dist_to_centre": 14.2616
+  },
+  "('HOH', 'A', '2073')": {
+   "atoms": 1,
+   "centroid": [
+    124.697,
+    215.445,
+    -11.631
+   ],
+   "dist_to_centre": 26.6526
+  },
+  "('HOH', 'A', '2074')": {
+   "atoms": 1,
+   "centroid": [
+    121.099,
+    203.18,
+    -22.713
+   ],
+   "dist_to_centre": 30.9894
+  },
+  "('HOH', 'A', '2075')": {
+   "atoms": 1,
+   "centroid": [
+    130.61,
+    189.484,
+    -14.364
+   ],
+   "dist_to_centre": 20.2868
+  },
+  "('HOH', 'A', '2076')": {
+   "atoms": 1,
+   "centroid": [
+    130.233,
+    175.863,
+    -4.392
+   ],
+   "dist_to_centre": 23.08
+  },
+  "('HOH', 'A', '2077')": {
+   "atoms": 1,
+   "centroid": [
+    126.031,
+    198.164,
+    -8.216
+   ],
+   "dist_to_centre": 15.497
+  },
+  "('HOH', 'A', '2078')": {
+   "atoms": 1,
+   "centroid": [
+    136.888,
+    192.124,
+    -4.21
+   ],
+   "dist_to_centre": 9.4493
+  },
+  "('HOH', 'A', '2079')": {
+   "atoms": 1,
+   "centroid": [
+    123.759,
+    189.325,
+    -0.347
+   ],
+   "dist_to_centre": 14.5575
+  },
+  "('HOH', 'A', '2080')": {
+   "atoms": 1,
+   "centroid": [
+    103.05,
+    210.6,
+    3.248
+   ],
+   "dist_to_centre": 35.3381
+  },
+  "('HOH', 'A', '2081')": {
+   "atoms": 1,
+   "centroid": [
+    101.554,
+    217.149,
+    -0.284
+   ],
+   "dist_to_centre": 39.8772
+  },
+  "('HOH', 'A', '2082')": {
+   "atoms": 1,
+   "centroid": [
+    101.962,
+    212.9,
+    -5.18
+   ],
+   "dist_to_centre": 38.3716
+  },
+  "('HOH', 'A', '2083')": {
+   "atoms": 1,
+   "centroid": [
+    119.732,
+    220.936,
+    1.424
+   ],
+   "dist_to_centre": 29.0258
+  },
+  "('HOH', 'A', '2084')": {
+   "atoms": 1,
+   "centroid": [
+    115.803,
+    228.024,
+    -2.681
+   ],
+   "dist_to_centre": 37.5912
+  },
+  "('HOH', 'A', '2085')": {
+   "atoms": 1,
+   "centroid": [
+    123.454,
+    227.667,
+    -0.133
+   ],
+   "dist_to_centre": 33.4685
+  },
+  "('HOH', 'A', '2086')": {
+   "atoms": 1,
+   "centroid": [
+    126.144,
+    222.46,
+    -2.153
+   ],
+   "dist_to_centre": 28.0664
+  },
+  "('HOH', 'A', '2087')": {
+   "atoms": 1,
+   "centroid": [
+    132.216,
+    214.16,
+    7.919
+   ],
+   "dist_to_centre": 18.1924
+  },
+  "('HOH', 'B', '2001')": {
+   "atoms": 1,
+   "centroid": [
+    136.571,
+    238.7,
+    18.58
+   ],
+   "dist_to_centre": 44.4698
+  },
+  "('HOH', 'B', '2002')": {
+   "atoms": 1,
+   "centroid": [
+    147.528,
+    242.207,
+    22.708
+   ],
+   "dist_to_centre": 50.6442
+  },
+  "('HOH', 'B', '2003')": {
+   "atoms": 1,
+   "centroid": [
+    146.062,
+    252.449,
+    17.541
+   ],
+   "dist_to_centre": 58.3189
+  },
+  "('HOH', 'B', '2004')": {
+   "atoms": 1,
+   "centroid": [
+    111.893,
+    246.529,
+    0.504
+   ],
+   "dist_to_centre": 55.2413
+  },
+  "('HOH', 'B', '2005')": {
+   "atoms": 1,
+   "centroid": [
+    113.989,
+    244.803,
+    0.343
+   ],
+   "dist_to_centre": 52.8114
+  },
+  "('HOH', 'B', '2006')": {
+   "atoms": 1,
+   "centroid": [
+    150.287,
+    253.73,
+    12.684
+   ],
+   "dist_to_centre": 59.5286
+  },
+  "('HOH', 'B', '2007')": {
+   "atoms": 1,
+   "centroid": [
+    147.147,
+    256.567,
+    6.619
+   ],
+   "dist_to_centre": 61.0169
+  },
+  "('HOH', 'B', '2008')": {
+   "atoms": 1,
+   "centroid": [
+    160.673,
+    249.039,
+    5.077
+   ],
+   "dist_to_centre": 58.0492
+  },
+  "('HOH', 'B', '2009')": {
+   "atoms": 1,
+   "centroid": [
+    144.206,
+    252.018,
+    1.581
+   ],
+   "dist_to_centre": 56.018
+  },
+  "('HOH', 'B', '2010')": {
+   "atoms": 1,
+   "centroid": [
+    142.432,
+    253.591,
+    0.327
+   ],
+   "dist_to_centre": 57.3963
+  },
+  "('HOH', 'B', '2011')": {
+   "atoms": 1,
+   "centroid": [
+    150.012,
+    259.666,
+    -8.326
+   ],
+   "dist_to_centre": 65.7371
+  },
+  "('HOH', 'B', '2012')": {
+   "atoms": 1,
+   "centroid": [
+    126.672,
+    262.745,
+    7.737
+   ],
+   "dist_to_centre": 66.7228
+  },
+  "('HOH', 'B', '2013')": {
+   "atoms": 1,
+   "centroid": [
+    129.242,
+    258.871,
+    15.807
+   ],
+   "dist_to_centre": 63.584
+  },
+  "('HOH', 'B', '2014')": {
+   "atoms": 1,
+   "centroid": [
+    115.615,
+    258.572,
+    15.56
+   ],
+   "dist_to_centre": 66.0111
+  },
+  "('HOH', 'B', '2015')": {
+   "atoms": 1,
+   "centroid": [
+    119.409,
+    261.047,
+    6.997
+   ],
+   "dist_to_centre": 66.3862
+  },
+  "('HOH', 'B', '2016')": {
+   "atoms": 1,
+   "centroid": [
+    107.086,
+    249.214,
+    6.596
+   ],
+   "dist_to_centre": 59.7668
+  },
+  "('HOH', 'B', '2017')": {
+   "atoms": 1,
+   "centroid": [
+    110.636,
+    250.864,
+    2.33
+   ],
+   "dist_to_centre": 59.6159
+  },
+  "('HOH', 'B', '2018')": {
+   "atoms": 1,
+   "centroid": [
+    125.704,
+    227.753,
+    22.619
+   ],
+   "dist_to_centre": 37.5332
+  },
+  "('HOH', 'B', '2019')": {
+   "atoms": 1,
+   "centroid": [
+    114.536,
+    245.833,
+    2.345
+   ],
+   "dist_to_centre": 53.4369
+  },
+  "('HOH', 'B', '2020')": {
+   "atoms": 1,
+   "centroid": [
+    115.326,
+    226.822,
+    21.286
+   ],
+   "dist_to_centre": 40.1958
+  },
+  "('HOH', 'B', '2021')": {
+   "atoms": 1,
+   "centroid": [
+    107.714,
+    244.093,
+    8.025
+   ],
+   "dist_to_centre": 55.0908
+  },
+  "('HOH', 'B', '2022')": {
+   "atoms": 1,
+   "centroid": [
+    110.88,
+    238.04,
+    3.777
+   ],
+   "dist_to_centre": 48.1174
+  },
+  "('HOH', 'B', '2023')": {
+   "atoms": 1,
+   "centroid": [
+    105.088,
+    237.709,
+    3.368
+   ],
+   "dist_to_centre": 51.0644
+  },
+  "('HOH', 'B', '2024')": {
+   "atoms": 1,
+   "centroid": [
+    101.922,
+    247.411,
+    4.706
+   ],
+   "dist_to_centre": 60.8286
+  },
+  "('HOH', 'B', '2025')": {
+   "atoms": 1,
+   "centroid": [
+    116.078,
+    238.622,
+    0.131
+   ],
+   "dist_to_centre": 46.3549
+  },
+  "('HOH', 'B', '2026')": {
+   "atoms": 1,
+   "centroid": [
+    114.689,
+    231.251,
+    4.073
+   ],
+   "dist_to_centre": 40.3362
+  },
+  "('HOH', 'B', '2027')": {
+   "atoms": 1,
+   "centroid": [
+    104.792,
+    235.152,
+    4.978
+   ],
+   "dist_to_centre": 49.2281
+  },
+  "('HOH', 'B', '2028')": {
+   "atoms": 1,
+   "centroid": [
+    117.368,
+    231.681,
+    3.404
+   ],
+   "dist_to_centre": 39.4029
+  },
+  "('HOH', 'B', '2029')": {
+   "atoms": 1,
+   "centroid": [
+    124.661,
+    231.137,
+    6.957
+   ],
+   "dist_to_centre": 36.2189
+  },
+  "('HOH', 'B', '2030')": {
+   "atoms": 1,
+   "centroid": [
+    122.32,
+    237.451,
+    -1.425
+   ],
+   "dist_to_centre": 43.1537
+  },
+  "('HOH', 'B', '2031')": {
+   "atoms": 1,
+   "centroid": [
+    117.078,
+    245.218,
+    -3.612
+   ],
+   "dist_to_centre": 52.4361
+  },
+  "('HOH', 'B', '2032')": {
+   "atoms": 1,
+   "centroid": [
+    118.737,
+    259.146,
+    2.734
+   ],
+   "dist_to_centre": 64.6558
+  },
+  "('HOH', 'B', '2033')": {
+   "atoms": 1,
+   "centroid": [
+    120.177,
+    259.512,
+    5.226
+   ],
+   "dist_to_centre": 64.6538
+  },
+  "('HOH', 'B', '2034')": {
+   "atoms": 1,
+   "centroid": [
+    119.884,
+    259.816,
+    0.511
+   ],
+   "dist_to_centre": 65.0962
+  },
+  "('HOH', 'B', '2035')": {
+   "atoms": 1,
+   "centroid": [
+    114.993,
+    246.591,
+    -2.639
+   ],
+   "dist_to_centre": 54.3342
+  },
+  "('HOH', 'B', '2036')": {
+   "atoms": 1,
+   "centroid": [
+    115.621,
+    250.979,
+    -7.196
+   ],
+   "dist_to_centre": 58.8587
+  },
+  "('HOH', 'B', '2037')": {
+   "atoms": 1,
+   "centroid": [
+    146.761,
+    243.994,
+    -10.303
+   ],
+   "dist_to_centre": 50.626
+  },
+  "('HOH', 'B', '2038')": {
+   "atoms": 1,
+   "centroid": [
+    125.748,
+    250.655,
+    -14.071
+   ],
+   "dist_to_centre": 57.6945
+  },
+  "('HOH', 'B', '2039')": {
+   "atoms": 1,
+   "centroid": [
+    117.467,
+    270.97,
+    -6.651
+   ],
+   "dist_to_centre": 77.1443
+  },
+  "('HOH', 'B', '2040')": {
+   "atoms": 1,
+   "centroid": [
+    124.089,
+    271.474,
+    -3.133
+   ],
+   "dist_to_centre": 75.9519
+  },
+  "('HOH', 'B', '2041')": {
+   "atoms": 1,
+   "centroid": [
+    136.031,
+    270.773,
+    6.185
+   ],
+   "dist_to_centre": 74.0849
+  },
+  "('HOH', 'B', '2042')": {
+   "atoms": 1,
+   "centroid": [
+    143.55,
+    259.964,
+    -8.761
+   ],
+   "dist_to_centre": 64.9967
+  },
+  "('HOH', 'B', '2043')": {
+   "atoms": 1,
+   "centroid": [
+    129.418,
+    251.355,
+    6.956
+   ],
+   "dist_to_centre": 55.0563
+  },
+  "('HOH', 'B', '2044')": {
+   "atoms": 1,
+   "centroid": [
+    128.02,
+    249.241,
+    4.454
+   ],
+   "dist_to_centre": 53.0556
+  },
+  "('HOH', 'B', '2045')": {
+   "atoms": 1,
+   "centroid": [
+    131.004,
+    240.129,
+    14.354
+   ],
+   "dist_to_centre": 44.8685
+  },
+  "('HOH', 'B', '2046')": {
+   "atoms": 1,
+   "centroid": [
+    133.816,
+    236.537,
+    14.256
+   ],
+   "dist_to_centre": 41.1656
+  },
+  "('HOH', 'B', '2047')": {
+   "atoms": 1,
+   "centroid": [
+    124.657,
+    230.409,
+    23.01
+   ],
+   "dist_to_centre": 40.213
+  },
+  "('HOH', 'B', '2048')": {
+   "atoms": 1,
+   "centroid": [
+    128.128,
+    230.275,
+    25.261
+   ],
+   "dist_to_centre": 40.4413
+  },
+  "('HOH', 'B', '2049')": {
+   "atoms": 1,
+   "centroid": [
+    117.289,
+    226.405,
+    19.86
+   ],
+   "dist_to_centre": 38.3119
+  },
+  "('HOH', 'B', '2050')": {
+   "atoms": 1,
+   "centroid": [
+    124.562,
+    231.352,
+    26.047
+   ],
+   "dist_to_centre": 42.5285
+  },
+  "('HOH', 'B', '2051')": {
+   "atoms": 1,
+   "centroid": [
+    124.403,
+    232.922,
+    29.987
+   ],
+   "dist_to_centre": 45.9692
+  },
+  "('HOH', 'B', '2052')": {
+   "atoms": 1,
+   "centroid": [
+    115.57,
+    245.962,
+    30.883
+   ],
+   "dist_to_centre": 59.5781
+  },
+  "('HOH', 'B', '2053')": {
+   "atoms": 1,
+   "centroid": [
+    103.796,
+    247.57,
+    29.204
+   ],
+   "dist_to_centre": 65.0519
+  },
+  "('HOH', 'B', '2054')": {
+   "atoms": 1,
+   "centroid": [
+    101.768,
+    248.797,
+    28.855
+   ],
+   "dist_to_centre": 66.8834
+  },
+  "('HOH', 'B', '2055')": {
+   "atoms": 1,
+   "centroid": [
+    120.392,
+    250.21,
+    21.688
+   ],
+   "dist_to_centre": 58.3568
+  },
+  "('HOH', 'B', '2056')": {
+   "atoms": 1,
+   "centroid": [
+    135.94,
+    235.038,
+    17.201
+   ],
+   "dist_to_centre": 40.5481
+  },
+  "('HOH', 'B', '2057')": {
+   "atoms": 1,
+   "centroid": [
+    133.347,
+    234.345,
+    16.328
+   ],
+   "dist_to_centre": 39.6709
+  },
+  "('HOH', 'B', '2058')": {
+   "atoms": 1,
+   "centroid": [
+    137.338,
+    237.217,
+    15.525
+   ],
+   "dist_to_centre": 42.1577
+  },
+  "('HOH', 'B', '2059')": {
+   "atoms": 1,
+   "centroid": [
+    136.92,
+    243.752,
+    16.967
+   ],
+   "dist_to_centre": 48.8201
+  },
+  "('HOH', 'B', '2060')": {
+   "atoms": 1,
+   "centroid": [
+    139.176,
+    236.321,
+    10.712
+   ],
+   "dist_to_centre": 40.337
+  },
+  "('HOH', 'B', '2061')": {
+   "atoms": 1,
+   "centroid": [
+    138.794,
+    243.312,
+    23.447
+   ],
+   "dist_to_centre": 50.6141
+  },
+  "('HOH', 'B', '2062')": {
+   "atoms": 1,
+   "centroid": [
+    143.117,
+    235.098,
+    32.441
+   ],
+   "dist_to_centre": 48.4005
+  },
+  "('HOH', 'B', '2063')": {
+   "atoms": 1,
+   "centroid": [
+    134.561,
+    229.619,
+    29.813
+   ],
+   "dist_to_centre": 41.8663
+  },
+  "('HOH', 'B', '2064')": {
+   "atoms": 1,
+   "centroid": [
+    130.399,
+    226.879,
+    31.126
+   ],
+   "dist_to_centre": 40.9293
+  },
+  "('HOH', 'B', '2065')": {
+   "atoms": 1,
+   "centroid": [
+    131.864,
+    238.663,
+    33.812
+   ],
+   "dist_to_centre": 51.6249
+  },
+  "('HOH', 'B', '2066')": {
+   "atoms": 1,
+   "centroid": [
+    141.215,
+    256.161,
+    35.575
+   ],
+   "dist_to_centre": 67.573
+  },
+  "('HOH', 'B', '2067')": {
+   "atoms": 1,
+   "centroid": [
+    141.524,
+    262.112,
+    17.468
+   ],
+   "dist_to_centre": 67.0414
+  },
+  "('HOH', 'B', '2068')": {
+   "atoms": 1,
+   "centroid": [
+    138.704,
+    268.298,
+    20.458
+   ],
+   "dist_to_centre": 73.5248
+  },
+  "('HOH', 'B', '2069')": {
+   "atoms": 1,
+   "centroid": [
+    143.273,
+    250.427,
+    17.482
+   ],
+   "dist_to_centre": 55.9226
+  },
+  "('HOH', 'B', '2070')": {
+   "atoms": 1,
+   "centroid": [
+    122.249,
+    251.207,
+    20.307
+   ],
+   "dist_to_centre": 58.4226
+  },
+  "('HOH', 'B', '2071')": {
+   "atoms": 1,
+   "centroid": [
+    120.447,
+    225.598,
+    13.586
+   ],
+   "dist_to_centre": 33.9817
+  },
+  "('HOH', 'B', '2072')": {
+   "atoms": 1,
+   "centroid": [
+    123.076,
+    220.408,
+    20.977
+   ],
+   "dist_to_centre": 31.7305
+  },
+  "('HOH', 'B', '2073')": {
+   "atoms": 1,
+   "centroid": [
+    118.265,
+    222.503,
+    22.83
+   ],
+   "dist_to_centre": 36.3338
+  },
+  "('HOH', 'B', '2074')": {
+   "atoms": 1,
+   "centroid": [
+    137.2,
+    235.02,
+    7.712
+   ],
+   "dist_to_centre": 38.5177
+  },
+  "('HOH', 'B', '2075')": {
+   "atoms": 1,
+   "centroid": [
+    136.122,
+    239.262,
+    4.577
+   ],
+   "dist_to_centre": 42.5469
+  },
+  "('HOH', 'B', '2076')": {
+   "atoms": 1,
+   "centroid": [
+    100.938,
+    239.408,
+    16.679
+   ],
+   "dist_to_centre": 56.4079
+  }
+ },
+ "header": [
+  "TITLE     CRYSTAL STRUCTURE OF STEROL 14-ALPHA DEMETHYLASE (CYP51B) FROM A",
+  "TITLE    2 PATHOGENIC FILAMENTOUS FUNGUS ASPERGILLUS FUMIGATUS IN COMPLEX WITH",
+  "TITLE    3 VORICONAZOLE",
+  "COMPND    MOL_ID: 1;",
+  "COMPND   2 MOLECULE: 14-ALPHA STEROL DEMETHYLASE;",
+  "COMPND   3 CHAIN: A, B;",
+  "COMPND   4 FRAGMENT: CATALYTIC DOMAIN, RESIDUES 50-519;",
+  "COMPND   5 SYNONYM: STEROL 14-ALPHA DEMETHYLASE, CYP51B;",
+  "COMPND   6 EC: 1.14.13.70;",
+  "COMPND   7 ENGINEERED: YES;",
+  "COMPND   8 MUTATION: YES",
+  "SOURCE    MOL_ID: 1;",
+  "SOURCE   2 ORGANISM_SCIENTIFIC: ASPERGILLUS FUMIGATUS;",
+  "SOURCE   3 ORGANISM_TAXID: 746128;",
+  "SOURCE   4 GENE: ERG 11;",
+  "SOURCE   5 EXPRESSION_SYSTEM: ESCHERICHIA COLI;",
+  "SOURCE   6 EXPRESSION_SYSTEM_TAXID: 562;",
+  "SOURCE   7 EXPRESSION_SYSTEM_STRAIN: HMS174;",
+  "SOURCE   8 EXPRESSION_SYSTEM_VECTOR_TYPE: PLASMID;",
+  "SOURCE   9 EXPRESSION_SYSTEM_PLASMID: PCW",
+  "REMARK   2 RESOLUTION.    2.55 ANGSTROMS."
+ ],
+ "note": "corrected run; pipeline resolved Gibberella zeae CYP51A + human maltase-glucoamylase CHEMBL2074, docking skipped. No A. fumigatus CYP51A experimental structure; docked at same-species paralogue CYP51B voriconazole complex 4UYM. Receptor prep strips HEM/haem Fe.",
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.62,
+   "poses": [
+    -9.62,
+    -9.57,
+    -9.29
+   ],
+   "pdb_id": "4UYM",
+   "label": "isavuconazole",
+   "smiles": "C[C@@H](C1=NC(=CS1)C2=CC=C(C=C2)C#N)[C@](CN3C=NC=N3)(C4=C(C=CC(=C4)F)F)O",
+   "pubchem_cid": 6918485,
+   "pubchem_formula": "C22H17F2N5OS",
+   "pubchem_mw": "437.5",
+   "mw": 437.48,
+   "logp": 4.24,
+   "hbd": 1,
+   "hba": 6,
+   "rotatable": 6,
+   "lipinski_violations": 0,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.45,
+   "poses": [
+    -9.45,
+    -9.21,
+    -8.16
+   ],
+   "pdb_id": "4UYM",
+   "label": "posaconazole",
+   "smiles": "CC[C@@H]([C@H](C)O)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OC[C@H]5C[C@](OC5)(CN6C=NC=N6)C7=C(C=C(C=C7)F)F",
+   "pubchem_cid": 468595,
+   "pubchem_formula": "C37H42F2N8O4",
+   "pubchem_mw": "700.8",
+   "mw": 700.79,
+   "logp": 4.57,
+   "hbd": 1,
+   "hba": 9,
+   "rotatable": 12,
+   "lipinski_violations": 1,
+   "pains": [
+    "anil_di_alk_A(478)",
+    "anil_di_alk_C(246)"
+   ]
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -9.3,
+   "poses": [
+    -9.3,
+    -9.17,
+    -8.89
+   ],
+   "pdb_id": "4UYM",
+   "label": "itraconazole",
+   "smiles": "CCC(C)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OC[C@H]5CO[C@](O5)(CN6C=NC=N6)C7=C(C=C(C=C7)Cl)Cl",
+   "pubchem_cid": 55283,
+   "pubchem_formula": "C35H38Cl2N8O4",
+   "pubchem_mw": "705.6",
+   "mw": 705.65,
+   "logp": 5.58,
+   "hbd": 0,
+   "hba": 9,
+   "rotatable": 11,
+   "lipinski_violations": 2,
+   "pains": [
+    "anil_di_alk_A(478)",
+    "anil_di_alk_C(246)"
+   ]
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.73,
+   "poses": [
+    -7.73,
+    -7.58,
+    -7.57
+   ],
+   "pdb_id": "4UYM",
+   "label": "miconazole",
+   "smiles": "C1=CC(=C(C=C1Cl)Cl)COC(CN2C=CN=C2)C3=C(C=C(C=C3)Cl)Cl",
+   "pubchem_cid": 4189,
+   "pubchem_formula": "C18H14Cl4N2O",
+   "pubchem_mw": "416.1",
+   "mw": 416.13,
+   "logp": 6.45,
+   "hbd": 0,
+   "hba": 2,
+   "rotatable": 6,
+   "lipinski_violations": 1,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.63,
+   "poses": [
+    -7.63,
+    -7.51,
+    -7.46
+   ],
+   "pdb_id": "4UYM",
+   "label": "voriconazole",
+   "smiles": "C[C@@H](C1=NC=NC=C1F)[C@](CN2C=NC=N2)(C3=C(C=C(C=C3)F)F)O",
+   "pubchem_cid": 71616,
+   "pubchem_formula": "C16H14F3N5O",
+   "pubchem_mw": "349.31",
+   "mw": 349.32,
+   "logp": 2.18,
+   "hbd": 1,
+   "hba": 5,
+   "rotatable": 5,
+   "lipinski_violations": 0,
+   "pains": []
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.4,
+   "poses": [
+    -6.4,
+    -6.4,
+    -6.35
+   ],
+   "pdb_id": "4UYM",
+   "label": "fluconazole",
+   "smiles": "C1=CC(=C(C=C1F)F)C(CN2C=NC=N2)(CN3C=NC=N3)O",
+   "pubchem_cid": 3365,
+   "pubchem_formula": "C13H12F2N6O",
+   "pubchem_mw": "306.27",
+   "mw": 306.28,
+   "logp": 0.74,
+   "hbd": 1,
+   "hba": 5,
+   "rotatable": 5,
+   "lipinski_violations": 0,
+   "pains": []
+  }
+ ]
+}

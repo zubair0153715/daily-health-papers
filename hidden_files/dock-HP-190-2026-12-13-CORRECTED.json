@@ -1,0 +1,213 @@
+{
+ "ok": true,
+ "manual_override": true,
+ "audit": "Pipeline misidentified target as human PHB1 P35232; corrected to CHIKV nsP2pro PDB 3TRK apo, dyad centre Cys1013/His1083; _ligand_center MSE pick rejected; SGC-NSP2PRO-1 excluded (no PubChem record by name/IUPAC).",
+ "target": {
+  "query": "Chikungunya virus nsP2 protease",
+  "uniprot": "Q8JUX6 (3TRK entity)"
+ },
+ "structure": "PDB 3TRK CHIKV nsP2 protease X-ray 2.40 A chain A 1004-1324",
+ "center": [
+  -4.5150625,
+  26.856749999999998,
+  26.104625
+ ],
+ "box_size": 22.5,
+ "compounds": [
+  {
+   "name": "RA-0002034",
+   "cid": 139018657,
+   "smiles": "CCOC1=CC=CC=C1C2=NNC(=C2)C(=O)NCC=CS(=O)(=O)C",
+   "ic50_um": 0.058,
+   "note": "covalent, IC50 58+-17 nM, Merten et al PNAS 2024",
+   "pains": [],
+   "descriptors": {
+    "mw": 349.41,
+    "logp": 1.76,
+    "hbd": 2,
+    "hba": 5,
+    "tpsa": 101.15,
+    "rotatable": 7,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C16H19N3O4S"
+   }
+  },
+  {
+   "name": "wedelolactone",
+   "cid": 5281813,
+   "smiles": "COC1=CC(=C2C(=C1)OC(=O)C3=C2OC4=CC(=C(C=C43)O)O)O",
+   "ic50_um": 2.3,
+   "note": "IC50 2.3+-0.4 uM, PMC10855909",
+   "pains": [
+    "PAINS alert"
+   ],
+   "descriptors": {
+    "mw": 314.25,
+    "logp": 2.82,
+    "hbd": 3,
+    "hba": 7,
+    "tpsa": 113.27,
+    "rotatable": 1,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C16H10O7"
+   }
+  },
+  {
+   "name": "hesperetin",
+   "cid": 72281,
+   "smiles": "COC1=C(C=C(C=C1)C2CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+   "ic50_um": 2.5,
+   "note": "IC50 2.5+-0.4 uM noncompetitive, Eberle et al PLoS One 2021",
+   "pains": [],
+   "descriptors": {
+    "mw": 302.28,
+    "logp": 2.52,
+    "hbd": 3,
+    "hba": 6,
+    "tpsa": 96.22,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C16H14O6"
+   }
+  },
+  {
+   "name": "hesperidin",
+   "cid": 10621,
+   "smiles": "CC1C(C(C(C(O1)OCC2C(C(C(C(O2)OC3=CC(=C4C(=O)CC(OC4=C3)C5=CC(=C(C=C5)OC)O)O)O)O)O)O)O)O",
+   "ic50_um": 7.1,
+   "note": "IC50 7.1+-1.1 uM noncompetitive, Eberle et al PLoS One 2021",
+   "pains": [],
+   "descriptors": {
+    "mw": 610.57,
+    "logp": -1.16,
+    "hbd": 8,
+    "hba": 15,
+    "tpsa": 234.29,
+    "rotatable": 7,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C28H34O15"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -8.04,
+   "poses": [
+    -8.04,
+    -8.03,
+    -7.52
+   ],
+   "pdb_id": "3TRK",
+   "label": "hesperidin",
+   "cid": 10621,
+   "ic50_um": 7.1,
+   "pains": [],
+   "descriptors": {
+    "mw": 610.57,
+    "logp": -1.16,
+    "hbd": 8,
+    "hba": 15,
+    "tpsa": 234.29,
+    "rotatable": 7,
+    "lipinski_violations": 3,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C28H34O15"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.4,
+   "poses": [
+    -7.4,
+    -7.29,
+    -7.29
+   ],
+   "pdb_id": "3TRK",
+   "label": "wedelolactone",
+   "cid": 5281813,
+   "ic50_um": 2.3,
+   "pains": [
+    "PAINS alert"
+   ],
+   "descriptors": {
+    "mw": 314.25,
+    "logp": 2.82,
+    "hbd": 3,
+    "hba": 7,
+    "tpsa": 113.27,
+    "rotatable": 1,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C16H10O7"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.96,
+   "poses": [
+    -6.96,
+    -6.68,
+    7.71
+   ],
+   "pdb_id": "3TRK",
+   "label": "hesperetin",
+   "cid": 72281,
+   "ic50_um": 2.5,
+   "pains": [],
+   "descriptors": {
+    "mw": 302.28,
+    "logp": 2.52,
+    "hbd": 3,
+    "hba": 6,
+    "tpsa": 96.22,
+    "rotatable": 2,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C16H14O6"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -6.77,
+   "poses": [
+    -6.77,
+    -6.61,
+    -6.44
+   ],
+   "pdb_id": "3TRK",
+   "label": "RA-0002034",
+   "cid": 139018657,
+   "ic50_um": 0.058,
+   "pains": [],
+   "descriptors": {
+    "mw": 349.41,
+    "logp": 1.76,
+    "hbd": 2,
+    "hba": 5,
+    "tpsa": 101.15,
+    "rotatable": 7,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C16H19N3O4S"
+   }
+  }
+ ],
+ "topic": {
+  "target": "Chikungunya virus nsP2 protease",
+  "reference": "RA-0002034"
+ },
+ "disclaimer": "Computational research only. Vina is noncovalent; RA-0002034 potency is covalent. Wet-lab validation required."
+}
