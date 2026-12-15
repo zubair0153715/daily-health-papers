@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-15",
+  "field": "social",
+  "title": "The Default Is the Intervention: Why Opt-In Appointment Reminders Dilute Their Own Effect in Pakistani Clinics, and the Trial That Would Prove It",
+  "abstract": "Appointment reminders work, but the way patients are enrolled into them may waste most of the effect. A meta-analysis of 21 randomised studies found text notifications cut no-shows by 25% relative (risk ratio 0.75; 15% vs 21%) [1], and a Cochrane review found attendance rose with text reminders (RR 1.14, 95% CI 1.03–1.26) [2]. Yet in a large safety-net system where patients had to opt in by replying to an invitation, only 18,138 of 47,390 invited patients (38.3%) ended up enrolled [3]. This paper's own computation shows what that dilution costs: at a 25% baseline no-show rate, a reminder with RR 0.75 delivers a 6.25-percentage-point reduction if everyone receives it, but only 2.39 points under 38.3% opt-in uptake — and the trial needed to detect the diluted effect needs 4,975 patients per arm instead of 686. Falsifiable claim: in Pakistani public outpatient clinics, default enrolment (reminder sent unless the patient opts out) will cut no-shows at least twice as much, in percentage points, as opt-in enrolment of the identical reminder. Falsifier: a randomised trial in which the default arm's intention-to-treat reduction is less than twice the opt-in arm's, or in which default enrolment raises complaints/opt-outs enough to offset attendance gains. Association only for the transport of foreign effect sizes to Pakistan; causality for Pakistan requires the trial specified here. One clean number: 38.3% — the share of invited patients an opt-in system actually reaches.",
+  "md": "2026-12-15-social-default-reminders-pakistan-clinics.md",
+  "pdf": "2026-12-15-social-default-reminders-pakistan-clinics.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Appointment reminders work, but the way patients are enrolled into them may waste most of the effect. A meta-analysis of 21 randomised studies found text notifications cut no-shows by 25% relative (risk ratio 0.75; 15% vs 21%) [1], and a Cochrane review found attendance rose with text reminders (RR 1.14, 95% CI 1.03–1.…"
+ },
+ {
   "date": "2026-12-14",
   "field": "natural",
   "title": "One Contour Beats Eleven Layers: In Shigar Valley, 5.12% of the Land Holds 88.89% of the Flood Record — and Flood Policy Should Be Built on That Strip, Not on a Third of the Catchment",
@@ -8,6 +18,26 @@
   "pdf": "2026-12-14-natural-shigar-one-contour-eleven-layers.pdf",
   "status": "Draft — not submitted",
   "summary": "Question. For screening-level flash-flood policy in a data-scarce Karakoram catchment, does an eleven-factor susceptibility model tell a decision-maker anything that one elevation contour does not? Claim."
+ },
+ {
+  "date": "2026-12-14",
+  "field": "health",
+  "title": "The Amiloride Site Has No Pore Structure to Dock Into: ENaC, a Gamma-Subunit Dead End, and an Honest Negative",
+  "abstract": "The epithelial sodium channel (ENaC) is the rate-limiting step for sodium reabsorption in the distal nephron, colon and airways, and amiloride blocks it at submicromolar concentrations — yet amiloride remains a modest, decades-old potassium-sparing diuretic, and no modern ENaC blocker has displaced it. We asked whether a standard computational pipeline could rank amiloride against known ENaC ligands at an experimental structure of the amiloride site. It could not. The pipeline resolved ENaC to the gamma subunit alone (UniProt P51170, SCNN1G), found no ChEMBL bioactivities for that subunit target (CHEMBL1628484, 0 records), verified amiloride in PubChem (CID 16231), and found no ligand-bound X-ray structure to dock into, so docking was skipped and no score was generated. Manual audit explains why: human ENaC is an alpha-beta-gamma heterotrimer, the amiloride site lies in the transmembrane pore formed by all three subunits, and the deposited cryo-EM structures do not resolve that pore — in 6BQN the transmembrane helices are built as poly-UNK because the density was not good enough to model them accurately, and 6WTH is the extracellular domain. Docking amiloride into an extracellular-domain structure, or into poly-UNK helices, would produce a number with no physical meaning, inside Vina's ±1–2 kcal/mol noise in any case. The next step is electrophysiology — two-electrode voltage clamp or patch clamp of alpha-beta-gamma ENaC with amiloride controls — not a docking run. This claim would be refuted if a pore-resolved ENaC structure with bound amiloride or a close analogue were deposited and re-docking at its audited centre separated blockers from inactive analogues by more than 2 kcal/mol.",
+  "md": "2026-12-14-health-enac-amiloride-no-pore-structure.md",
+  "pdf": "2026-12-14-health-enac-amiloride-no-pore-structure.pdf",
+  "status": "Draft — not submitted",
+  "summary": "The epithelial sodium channel (ENaC) is the rate-limiting step for sodium reabsorption in the distal nephron, colon and airways, and amiloride blocks it at submicromolar concentrations — yet amiloride remains a modest, decades-old potassium-sparing diuretic, and no modern ENaC blocker has displaced it."
+ },
+ {
+  "date": "2026-12-14",
+  "field": "health",
+  "title": "No Structure, No Docking Score: Dengue Virus NS4B, JNJ-A07, and a Pipeline That Docked the Wrong Protein",
+  "abstract": "Dengue is a recurrent, seasonal emergency in Pakistan, and dengue virus non-structural protein 4B (NS4B) is a validated antiviral target because the pan-serotype inhibitor JNJ-A07 binds NS4B and its NS4A-2K-NS4B precursor and blocks formation of the vesicle packets where viral RNA is replicated. No antiviral drug is approved for dengue, and JNJ-A07 is an investigational reference compound, not a medicine. We asked whether a standard computational pipeline could rank JNJ-A07 against known ligands at an experimental NS4B structure. It could not, for two independent reasons. First, NS4B is a multi-pass transmembrane protein with no high-resolution experimental structure, so there is no defensible docking receptor or binding-site centre. Second, our own pipeline audit caught a target-identification failure: the run resolved the query to the dengue virus type 1 genome polyprotein (UniProt P17763), then retrieved ligands for human maltase-glucoamylase (ChEMBL CHEMBL2074, 55 bioactivities), and docked JNJ-A07 and four maltase-glucoamylase ligands into PDB 4GSX, which is the dengue virus serotype 1 envelope protein E, not NS4B. The resulting scores (JNJ-A07 -5.22 kcal/mol; comparators -4.75 to -3.82 kcal/mol) therefore measure nothing about NS4B and are reported only as an audit trail, inside Vina's ±1–2 kcal/mol noise in any case. The honest result is negative: docking cannot rank NS4B inhibitors today. The next step is a cell-based dengue replication assay across serotypes with resistance-mutation controls, not a bigger docking run. This claim would be refuted if a high-resolution experimental NS4B or NS4A-2K-NS4B structure with a bound inhibitor were deposited and re-docking at its audited centre separated JNJ-A07 from inactive analogues by more than 2 kcal/mol.",
+  "md": "2026-12-14-health-dengue-ns4b-jnja07-no-structure-audit.md",
+  "pdf": "2026-12-14-health-dengue-ns4b-jnja07-no-structure-audit.pdf",
+  "status": "Draft — not submitted",
+  "summary": "Dengue is a recurrent, seasonal emergency in Pakistan, and dengue virus non-structural protein 4B (NS4B) is a validated antiviral target because the pan-serotype inhibitor JNJ-A07 binds NS4B and its NS4A-2K-NS4B precursor and blocks formation of the vesicle packets where viral RNA is replicated."
  },
  {
   "date": "2026-12-13",
