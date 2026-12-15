@@ -2414,6 +2414,83 @@
    "status": "drafted",
    "draft_url": null,
    "draft_note": "ChemRxiv draft FAILED 2026-12-13 ~16:06 PKT: site cooling down until 12:25 UTC (17:25 PKT) after blocking automated access; initial access blocked before sign-in/upload, no Ray ID, no draft created, submit NOT pressed. Remaining 4 not attempted (same wall). Retry tomorrow; submit remains author's click."
+  },
+  {
+   "date": "2026-12-14",
+   "topic_id": "HP-229",
+   "topic": "Dengue virus NS4B protein",
+   "title": "No Structure, No Docking Score: Dengue Virus NS4B, JNJ-A07, and a Pipeline That Docked the Wrong Protein",
+   "file": "files/2026-12-14-health-dengue-ns4b-jnja07-no-structure-audit.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null
+  },
+  {
+   "date": "2026-12-14",
+   "topic_id": "HP-195",
+   "topic": "Epithelial sodium channel (ENaC)",
+   "title": "The Amiloride Site Has No Pore Structure to Dock Into: ENaC, a Gamma-Subunit Dead End, and an Honest Negative",
+   "file": "files/2026-12-14-health-enac-amiloride-no-pore-structure.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null
+  },
+  {
+   "date": "2026-12-15",
+   "topic_id": "HP-221",
+   "topic": "Hormone-sensitive lipase (LIPE)",
+   "title": "No Dockable Structure, No Selective Reference, and Human Genetics Pointing the Other Way: An Audit of Hormone-Sensitive Lipase (LIPE) Inhibition with CAY10499",
+   "file": "files/2026-12-15-health-hsl-lipe-cay10499-no-dockable-structure-audit.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null
+  },
+  {
+   "date": "2026-12-15",
+   "topic_id": "HP-215",
+   "topic": "Acetylcholinesterase (AChE)",
+   "title": "Donepezil Docks First by 0.06 kcal/mol, Inside the Noise: A Vina Benchmark at the Peripheral Site of Human Acetylcholinesterase (4M0E)",
+   "file": "files/2026-12-15-health-ache-donepezil-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null
+  },
+  {
+   "date": "2026-12-15",
+   "topic_id": "HP-211",
+   "topic": "Heat shock protein 90 alpha (HSP90AA1)",
+   "title": "Ganetespib Docks First by 1.61 kcal/mol at Human HSP90α, Inside the Noise: A Vina Benchmark at the N-Terminal ATP Pocket (5J2X)",
+   "file": "files/2026-12-15-health-hsp90aa1-ganetespib-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null
+  },
+  {
+   "date": "2026-12-15",
+   "topic_id": "HP-220",
+   "topic": "Fatty acid amide hydrolase (FAAH)",
+   "title": "PF-04457845 Docks First by 1.20 kcal/mol and Is the Least Potent by IC50: A Vina Benchmark at Humanized-Rat FAAH (3LJ6) Where Every Compound Is Covalent",
+   "file": "files/2026-12-15-health-faah-pf04457845-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null
+  },
+  {
+   "date": "2026-12-15",
+   "topic_id": "HP-161",
+   "topic": "Escherichia coli LptD — lipopolysaccharide transport",
+   "title": "Murepavadin Does Not Dock to Escherichia coli LptD: A Species, Site and Structure Audit of a Pseudomonas-Specific Antibiotic",
+   "file": "files/2026-12-15-health-lptd-murepavadin-species-mismatch-audit.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null
   }
  ],
  "used_topic_ids": [
@@ -2617,6 +2694,16 @@
   "HP-173",
   "HP-163",
   "HP-178",
-  "HP-190"
+  "HP-190",
+  "HP-229",
+  "HP-195",
+  "HP-224",
+  "HP-234",
+  "HP-232",
+  "HP-221",
+  "HP-215",
+  "HP-211",
+  "HP-220",
+  "HP-161"
  ]
 }
