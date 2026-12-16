@@ -1,0 +1,131 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "step": 1,
+   "name": "Target identification",
+   "source": "UniProtKB + ChEMBL (live)",
+   "status": "ok"
+  },
+  {
+   "step": 2,
+   "name": "Known ligand retrieval",
+   "source": "ChEMBL bioactivities for n/a (live)",
+   "status": "no_data",
+   "count": 0
+  },
+  {
+   "step": 3,
+   "name": "Query compound verification",
+   "source": "PubChem PUG REST (live)",
+   "status": "ok"
+  },
+  {
+   "step": 4,
+   "name": "Similarity screen vs known actives",
+   "source": "RDKit Morgan fingerprints, Tanimoto",
+   "status": "skipped",
+   "count": 0
+  },
+  {
+   "step": 5,
+   "name": "ADMET + safety panel",
+   "source": "RDKit (Lipinski/Veber/PAINS) + ToxGuard Tox21 kNN (12 assays)",
+   "status": "ok"
+  },
+  {
+   "step": 6,
+   "name": "Lead ranking",
+   "source": "composite score: similarity\u00d740 + Lipinski\u00d720 + Veber\u00d710 + PAINS\u00d710 + tox\u00d720",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "step": 7,
+   "name": "Molecular docking",
+   "source": "AutoDock Vina vs PDB structure (RCSB, live)",
+   "status": "skipped",
+   "pdb_id": null
+  }
+ ],
+ "target": {
+  "query": "Cytochrome b (Mycobacterium tuberculosis qcrB)",
+  "uniprot": {
+   "accession": "P9WP37",
+   "entry": null,
+   "gene": "qcrB",
+   "protein": "Cytochrome bc1 complex cytochrome b subunit",
+   "organism": "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)",
+   "length": 549,
+   "function": "Cytochrome b subunit of the cytochrome bc1 complex, an essential component of the respiratory electron transport chain required for ATP synthesis. The bc1 complex catalyzes the oxidation of ubiquinol and the reduction of cytochrome c in the respiratory chain. The bc1 complex operates through a Q-cycle mechanism that couples electron transfer to generation of the proton gradient that drives ATP synthesis. The cytochrome b subunit contains two ubiquinol reactive sites: the oxidation (QP) site and the reduction (QN) site",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P9WP37/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": []
+ },
+ "ligands_found": 0,
+ "leads": [
+  {
+   "rank": 1,
+   "label": "QUERY",
+   "smiles": "CCC1=C(N2C=C(C=CC2=N1)Cl)C(=O)NCC3=CC=C(C=C3)N4CCC(CC4)C5=CC=C(C=C5)OC(F)(F)F",
+   "similarity": 1.0,
+   "score": 67.6,
+   "score_detail": {
+    "similarity_40": 40.0,
+    "lipinski_20": 0,
+    "veber_10": 10,
+    "pains_clean_10": 0,
+    "tox_low_20": 17.6
+   },
+   "descriptors": {
+    "mw": 557.02,
+    "logp": 6.76,
+    "hbd": 1,
+    "hba": 4,
+    "tpsa": 58.87,
+    "rotatable": 7,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": true,
+    "formula": "C29H28ClF3N4O2"
+   },
+   "pains": [
+    "PAINS alert"
+   ],
+   "tox": {
+    "mode": "knn_readacross",
+    "max_similarity": 0.337,
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.0,
+     "NR-AhR": 0.287,
+     "NR-Aromatase": 0.104,
+     "NR-ER": 0.122,
+     "NR-ER-LBD": 0.084,
+     "NR-PPAR-gamma": 0.208,
+     "SR-ARE": 0.221,
+     "SR-ATAD5": 0.0,
+     "SR-HSE": 0.17,
+     "SR-MMP": 0.226,
+     "SR-p53": 0.0
+    }
+   },
+   "pubchem": {
+    "cid": 68234908,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/68234908"
+   },
+   "known_activity": null
+  }
+ ],
+ "docking": {
+  "ok": false,
+  "error": "no_pdb_found",
+  "results": []
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice.",
+ "topic": {
+  "target": "Cytochrome b (Mycobacterium tuberculosis qcrB)",
+  "reference": "telacebec"
+ }
+}

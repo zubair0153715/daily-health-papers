@@ -1,0 +1,239 @@
+{
+ "ok": true,
+ "topic": "HP-225 Mtb QcrB / telacebec",
+ "structure": "PDB 7E1W cryo-EM 2.67 A, Mtb complex III + M. smegmatis complex IV hybrid, Q203 (HUU) bound",
+ "centre": [
+  216.62,
+  224.344,
+  196.622
+ ],
+ "box_size": 22.5,
+ "exhaustiveness": 8,
+ "audit": {
+  "stock_ligand_center_pick": [
+   196.98,
+   236.41,
+   251.59
+  ],
+  "stock_pick_is": "cardiolipin CDL (95 atoms) - WRONG, lipid not in _CENTRE_EXCLUDE",
+  "huu_chainB_centroid": [
+   216.62,
+   224.344,
+   196.622
+  ],
+  "huu_atom_count": 39,
+  "distance_stock_pick_to_huu_A": 59.6,
+  "largest_hetatm_groups": [
+   [
+    [
+     "CDL",
+     "M",
+     "502"
+    ],
+    95
+   ],
+   [
+    [
+     "CDL",
+     "A",
+     "505"
+    ],
+    95
+   ],
+   [
+    [
+     "CDL",
+     "D",
+     "201"
+    ],
+    88
+   ],
+   [
+    [
+     "CDL",
+     "P",
+     "201"
+    ],
+    88
+   ],
+   [
+    [
+     "CDL",
+     "F",
+     "602"
+    ],
+    81
+   ]
+  ],
+  "residues_within_4.5A_of_huu": [
+   "ALAB178",
+   "ALAB179",
+   "ALAB317",
+   "GLNB305",
+   "GLUB314",
+   "GLYB175",
+   "HISA375",
+   "ILEB183",
+   "LEUA356",
+   "LEUB171",
+   "LEUB180",
+   "LEUB194",
+   "METB187",
+   "METB310",
+   "METB342",
+   "PHEB158",
+   "PROB306",
+   "SERB304",
+   "THRB184",
+   "THRB313",
+   "TYRB161",
+   "TYRB164"
+  ]
+ },
+ "results": [
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.39,
+   "poses": [
+    -10.39,
+    -10.14,
+    -10.08
+   ],
+   "best_pose_centroid": [
+    217.46,
+    223.14,
+    197.47
+   ],
+   "best_pose_centroid_dist_to_huu_A": 1.7,
+   "label": "telacebec (Q203, reference)",
+   "pubchem_cid": 68234908,
+   "smiles": "CCC1=C(N2C=C(C=CC2=N1)Cl)C(=O)NCC3=CC=C(C=C3)N4CCC(CC4)C5=CC=C(C=C5)OC(F)(F)F",
+   "descriptors": {
+    "mw": 557.02,
+    "logp": 6.76,
+    "hbd": 1,
+    "hba": 4,
+    "rotatable": 7,
+    "lipinski_violations": 2,
+    "pains": [
+     "anil_di_alk_E(186)"
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -10.83,
+   "poses": [
+    -10.83,
+    -10.3,
+    -9.21
+   ],
+   "best_pose_centroid": [
+    217.66,
+    223.07,
+    197.35
+   ],
+   "best_pose_centroid_dist_to_huu_A": 1.8,
+   "label": "TB47",
+   "pubchem_cid": 122188597,
+   "smiles": "CC1=NN2C=CC(=CC2=C1C(=O)NCC3=CC=C(C=C3)N4CCC(CC4)C5=CC=C(C=C5)OC(F)(F)F)OC",
+   "descriptors": {
+    "mw": 538.57,
+    "logp": 5.86,
+    "hbd": 1,
+    "hba": 5,
+    "rotatable": 7,
+    "lipinski_violations": 2,
+    "pains": [
+     "anil_di_alk_E(186)"
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.2,
+   "poses": [
+    -7.2,
+    -7.0,
+    -6.92
+   ],
+   "best_pose_centroid": [
+    213.32,
+    225.23,
+    201.96
+   ],
+   "best_pose_centroid_dist_to_huu_A": 6.34,
+   "label": "bedaquiline (control, ATP synthase)",
+   "pubchem_cid": 5388906,
+   "smiles": "CN(C)CCC(C1=CC=CC2=CC=CC=C21)(C(C3=CC=CC=C3)C4=C(N=C5C=CC(=CC5=C4)Br)OC)O",
+   "descriptors": {
+    "mw": 555.52,
+    "logp": 7.13,
+    "hbd": 1,
+    "hba": 4,
+    "rotatable": 8,
+    "lipinski_violations": 2,
+    "pains": "clean"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -7.86,
+   "poses": [
+    -7.86,
+    -7.47,
+    -7.33
+   ],
+   "best_pose_centroid": [
+    216.07,
+    223.15,
+    196.66
+   ],
+   "best_pose_centroid_dist_to_huu_A": 1.32,
+   "label": "clofazimine (control, non-QcrB)",
+   "pubchem_cid": 2794,
+   "smiles": "CC(C)N=C1C=C2C(=NC3=CC=CC=C3N2C4=CC=C(C=C4)Cl)C=C1NC5=CC=C(C=C5)Cl",
+   "descriptors": {
+    "mw": 473.41,
+    "logp": 7.49,
+    "hbd": 1,
+    "hba": 3,
+    "rotatable": 4,
+    "lipinski_violations": 1,
+    "pains": "clean"
+   }
+  },
+  {
+   "ok": true,
+   "affinity_kcal_mol": -5.53,
+   "poses": [
+    -5.53,
+    -5.4,
+    -5.36
+   ],
+   "best_pose_centroid": [
+    220.52,
+    220.14,
+    192.17
+   ],
+   "best_pose_centroid_dist_to_huu_A": 7.27,
+   "label": "isoniazid (control, InhA)",
+   "pubchem_cid": 3767,
+   "smiles": "C1=CN=CC=C1C(=O)NN",
+   "descriptors": {
+    "mw": 137.14,
+    "logp": -0.31,
+    "hbd": 2,
+    "hba": 3,
+    "rotatable": 1,
+    "lipinski_violations": 0,
+    "pains": "clean"
+   }
+  }
+ ],
+ "faults": [
+  "stock picker X-ray-only -> no_pdb_found (false negative)",
+  "ChEMBL 0 targets/bioactivities for P9WP37",
+  "stock _ligand_center picks cardiolipin CDL, not HUU"
+ ]
+}

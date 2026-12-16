@@ -1,0 +1,115 @@
+{
+ "chembl_target": "CHEMBL1921666",
+ "uniprot": "P0A0K8",
+ "pdb_id": "5CPH",
+ "center": [
+  5.55,
+  5.41,
+  -2.19
+ ],
+ "center_raw": [
+  5.553470588235294,
+  5.408176470588236,
+  -2.1891764705882353
+ ],
+ "results": [
+  {
+   "label": "CHEMBL3314588",
+   "smiles": "CO[C@H]1CN(c2nc(-c3cncc(NCCN4CCN(C)CC4)n3)c(C(=O)O)s2)CC[C@H]1NC(=O)c1[nH]c(C)c(Cl)c1Cl",
+   "standard_type": "IC50",
+   "standard_value_nM": "1.2",
+   "pchembl": "8.92",
+   "assay": "Inhibition of ATPase activity of Staphylococcus aureus GyrB",
+   "mw": 652.61,
+   "logp": 2.92,
+   "lipinski_violations": 2,
+   "hbd": 4,
+   "hba": 11,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.69,
+    "poses": [
+     -7.69,
+     -7.67,
+     -7.45
+    ],
+    "pdb_id": "5CPH"
+   }
+  },
+  {
+   "label": "CHEMBL2059380",
+   "smiles": "CCNC(=O)c1cc2c(-n3ccc(C(F)(F)F)n3)c(-c3cc(-c4n[nH]c(=O)o4)cnc3OC)cnc2[nH]1",
+   "standard_type": "IC50",
+   "standard_value_nM": "2.0",
+   "pchembl": "8.70",
+   "assay": "Inhibition of Staphylococcus aureus DNA gyrase B expressed in Escherichia coli BL21(DE3) cells assessed ATP hydrolysis activity after 18 to 24 hrs by malachite green reagent assay",
+   "mw": 514.42,
+   "logp": 2.93,
+   "lipinski_violations": 1,
+   "hbd": 3,
+   "hba": 8,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.53,
+    "poses": [
+     -8.53,
+     -8.47,
+     -8.32
+    ],
+    "pdb_id": "5CPH"
+   }
+  },
+  {
+   "label": "CHEMBL1923440",
+   "smiles": "Cc1[nH]c(C(=O)N[C@@H]2CCN(c3ncc(C(=O)O)s3)C[C@@H]2F)c(Cl)c1Cl",
+   "standard_type": "IC50",
+   "standard_value_nM": "4.0",
+   "pchembl": "8.40",
+   "assay": "Inhibition of ATPase activity of recombinant Staphylococcus aureus DNA gyrase B hybrid tetramer enzyme reconstituted from Escherichia coli GyrA by ammonium molybdate/malachite green phosphate assay",
+   "mw": 421.28,
+   "logp": 3.13,
+   "lipinski_violations": 0,
+   "hbd": 3,
+   "hba": 5,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.39,
+    "poses": [
+     -7.39,
+     -7.06,
+     -6.85
+    ],
+    "pdb_id": "5CPH"
+   }
+  },
+  {
+   "label": "CHEMBL3809400",
+   "smiles": "C=CCn1c(=O)ccc2c(-c3cnc(-c4cccnc4)s3)n[nH]c21",
+   "standard_type": "IC50",
+   "standard_value_nM": "4.0",
+   "pchembl": "8.40",
+   "assay": "Inhibition of Staphylococcus aureus DNA gyraseB ATPase activity using linear pBR322 DNA substrate incubated for 30 mins by fluorescence polarization assay",
+   "mw": 335.39,
+   "logp": 3.1,
+   "lipinski_violations": 0,
+   "hbd": 1,
+   "hba": 5,
+   "pains": [
+    "dyes5A(27)"
+   ],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.25,
+    "poses": [
+     -8.25,
+     -7.04,
+     -6.7
+    ],
+    "pdb_id": "5CPH"
+   }
+  }
+ ]
+}

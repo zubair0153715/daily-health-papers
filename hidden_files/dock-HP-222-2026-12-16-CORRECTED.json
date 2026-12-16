@@ -1,0 +1,163 @@
+{
+ "topic": "HP-222 PYGL correction",
+ "fault": "Pipeline: chembl_targets=[] (0 ligands) despite CHEMBL2568=P06737; auto-picked 3DDS AMP-site anthranilimide centroid for indole-site inhibitor CP-91149; CP-91149 scored -9.42 kcal/mol at the wrong site.",
+ "structure": {
+  "pdb_id": "1EXV",
+  "resolution_A": 2.4,
+  "protein": "human liver glycogen phosphorylase a (PYGL, P06737)",
+  "site": "indole / new allosteric site (dimer interface)",
+  "centre": [
+   96.35,
+   91.87,
+   78.24
+  ],
+  "centre_ligand": "700 (CP-403700) chain A residue 862, 30 atoms"
+ },
+ "protocol": "AutoDock Vina, box 22.5 A, exhaustiveness 8, 3 poses",
+ "results": [
+  {
+   "name": "CP-91149",
+   "pubchem_cid": 9843900,
+   "smiles": "CN(C)C(=O)[C@H](O)[C@H](Cc1ccccc1)NC(=O)c1cc2cc(Cl)ccc2[nH]1",
+   "literature": "HLGPa IC50 0.13 uM +7.5mM glucose (Martin 1998)",
+   "descriptors": {
+    "mw": 399.88,
+    "logp": 2.61,
+    "hbd": 3,
+    "hba": 3,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_1EXV_indole_site": {
+    "ok": true,
+    "affinity_kcal_mol": -9.8,
+    "poses": [
+     -9.8,
+     -8.69,
+     -8.68
+    ],
+    "pdb_id": "1EXV"
+   }
+  },
+  {
+   "name": "CP-316819",
+   "pubchem_cid": 10273347,
+   "smiles": "CN(C(=O)[C@@H]([C@H](CC1=CC=CC=C1)NC(=O)C2=CC3=C(N2)C=CC(=C3)Cl)O)OC",
+   "literature": "indole analogue, GP IC50 ~100 nM (Baker 2005)",
+   "descriptors": {
+    "mw": 415.88,
+    "logp": 2.54,
+    "hbd": 3,
+    "hba": 4,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_1EXV_indole_site": {
+    "ok": true,
+    "affinity_kcal_mol": -8.97,
+    "poses": [
+     -8.97,
+     -8.39,
+     -8.14
+    ],
+    "pdb_id": "1EXV"
+   }
+  },
+  {
+   "name": "ingliforib",
+   "pubchem_cid": 6451325,
+   "smiles": "C1[C@H]([C@H](CN1C(=O)[C@@H]([C@H](CC2=CC=CC=C2)NC(=O)C3=CC4=C(N3)C=CC(=C4)Cl)O)O)O",
+   "literature": "indole GP inhibitor, phase II reported; not approved",
+   "descriptors": {
+    "mw": 457.91,
+    "logp": 1.09,
+    "hbd": 5,
+    "hba": 5,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_1EXV_indole_site": {
+    "ok": true,
+    "affinity_kcal_mol": -10.07,
+    "poses": [
+     -10.07,
+     -9.99,
+     -9.66
+    ],
+    "pdb_id": "1EXV"
+   }
+  },
+  {
+   "name": "CP-320626",
+   "pubchem_cid": 444746,
+   "smiles": "C1CN(CCC1O)C(=O)[C@H](CC2=CC=C(C=C2)F)NC(=O)C3=CC4=C(N3)C=CC(=C4)Cl",
+   "literature": "HLGPa IC50 0.205 uM +glucose (Oikonomakos 2000)",
+   "descriptors": {
+    "mw": 443.91,
+    "logp": 3.28,
+    "hbd": 3,
+    "hba": 3,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_1EXV_indole_site": {
+    "ok": true,
+    "affinity_kcal_mol": -10.99,
+    "poses": [
+     -10.99,
+     -10.18,
+     -10.03
+    ],
+    "pdb_id": "1EXV"
+   }
+  },
+  {
+   "name": "CP-403700",
+   "pubchem_cid": 445459,
+   "smiles": "C1C(CN1C(=O)[C@H](CC2=CC=CC=C2)NC(=O)C3=CC4=C(N3)C=CC(=C4)Cl)C(=O)O",
+   "literature": "co-crystallised ligand in 1EXV (re-dock control)",
+   "descriptors": {
+    "mw": 425.87,
+    "logp": 2.71,
+    "hbd": 3,
+    "hba": 3,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_1EXV_indole_site": {
+    "ok": true,
+    "affinity_kcal_mol": -10.1,
+    "poses": [
+     -10.1,
+     -10.06,
+     -10.01
+    ],
+    "pdb_id": "1EXV"
+   }
+  },
+  {
+   "name": "caffeine",
+   "pubchem_cid": 2519,
+   "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+   "literature": "weak inhibitor-site ligand, HLGPa IC50 ~26 uM (Martin 1998)",
+   "descriptors": {
+    "mw": 194.19,
+    "logp": -1.03,
+    "hbd": 0,
+    "hba": 3,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_1EXV_indole_site": {
+    "ok": true,
+    "affinity_kcal_mol": -6.27,
+    "poses": [
+     -6.27,
+     -6.25,
+     -4.88
+    ],
+    "pdb_id": "1EXV"
+   }
+  }
+ ]
+}

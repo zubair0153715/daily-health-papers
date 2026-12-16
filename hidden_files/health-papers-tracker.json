@@ -2496,6 +2496,66 @@
    "status": "drafted",
    "draft_url": null,
    "draft_note": "ChemRxiv draft failed 2026-12-15: Cloudflare verify-then-reset loop on chemrxiv.org (HP-221 attempted; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-16",
+   "topic_id": "HP-207",
+   "topic": "Cyclin-dependent kinase 9 (CDK9)",
+   "title": "Atuveciclib Docks Last, 0.99 kcal/mol Behind the Best Comparator and Inside the Noise: A Vina Benchmark at the ATP Site of Human CDK9/Cyclin T1 (3BLR)",
+   "file": "files/2026-12-16-health-cdk9-atuveciclib-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-16: Cloudflare verify-then-reset loop on chemrxiv.org (HP-207 attempted 16:15-16:18 PKT, Ray ID a6ad48744e367ae5; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-16",
+   "topic_id": "HP-235",
+   "topic": "Orexin receptor type 2 (OX2R / HCRTR2)",
+   "title": "Two Analogues Beat Suvorexant by Less Than the Noise: A Vina Benchmark at Human Orexin Receptor Type 2 (5WQC) That Cannot Rank Known Antagonists",
+   "file": "files/2026-12-16-health-ox2r-suvorexant-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-16: Cloudflare verify-then-reset loop on chemrxiv.org (HP-207 attempted 16:15-16:18 PKT, Ray ID a6ad48744e367ae5; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-16",
+   "topic_id": "HP-226",
+   "topic": "Staphylococcus aureus DNA gyrase B (GyrB)",
+   "title": "Novobiocin Docks Last by 1.25 kcal/mol, Inside the Noise: A Vina Benchmark at the ATP Site of Staphylococcus aureus GyrB (5CPH)",
+   "file": "files/2026-12-16-health-saureus-gyrb-novobiocin-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-16: Cloudflare verify-then-reset loop on chemrxiv.org (HP-207 attempted 16:15-16:18 PKT, Ray ID a6ad48744e367ae5; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-16",
+   "topic_id": "HP-225",
+   "topic": "Mycobacterium tuberculosis cytochrome bc1 QcrB",
+   "title": "TB47 and Telacebec Dock 2.5–3.0 kcal/mol Ahead of Non-QcrB Controls at the Mycobacterium tuberculosis QcrB Qp Pocket (7E1W) — After the Pipeline Missed the Structure and Picked Cardiolipin",
+   "file": "files/2026-12-16-health-mtb-qcrb-telacebec-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-16: Cloudflare verify-then-reset loop on chemrxiv.org (HP-207 attempted 16:15-16:18 PKT, Ray ID a6ad48744e367ae5; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-16",
+   "topic_id": "HP-222",
+   "topic": "Glycogen phosphorylase, liver form (PYGL)",
+   "title": "A Good Score at the Wrong Site: CP-91149 Docks at −9.42 kcal/mol at the AMP Site and −9.80 kcal/mol at Its Own Indole Site of Human Liver Glycogen Phosphorylase (PYGL)",
+   "file": "files/2026-12-16-health-pygl-glycogen-phosphorylase-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-16: Cloudflare verify-then-reset loop on chemrxiv.org (HP-207 attempted 16:15-16:18 PKT, Ray ID a6ad48744e367ae5; site-wide block, remaining 4 not attempted). Retry next run."
   }
  ],
  "used_topic_ids": [
@@ -2709,6 +2769,11 @@
   "HP-215",
   "HP-211",
   "HP-220",
-  "HP-161"
+  "HP-161",
+  "HP-207",
+  "HP-235",
+  "HP-226",
+  "HP-225",
+  "HP-222"
  ]
 }
