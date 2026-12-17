@@ -1,0 +1,1001 @@
+{
+ "topic": "HP-208 PLK1 correction",
+ "chembl_audit": {
+  "CHEMBL2074": {
+   "error": "HTTP Error 504: Gateway Time-out"
+  },
+  "CHEMBL3024": {
+   "error": "HTTP Error 504: Gateway Time-out"
+  }
+ },
+ "structure": {
+  "pdb_id": "2YAC",
+  "resolution_A": 2.2,
+  "protein": "human PLK1 kinase domain (P53350), residues 36-345 per DBREF",
+  "site": "ATP site, co-crystallised onvansertib (937)",
+  "centre": [
+   -43.75,
+   11.33,
+   9.52
+  ],
+  "header_lines": [
+   "HEADER    TRANSFERASE                             18-FEB-11   2YAC",
+   "TITLE     CRYSTAL STRUCTURE OF POLO-LIKE KINASE 1 IN COMPLEX WITH NMS-P937",
+   "COMPND    MOL_ID: 1;",
+   "COMPND   2 MOLECULE: SERINE/THREONINE-PROTEIN KINASE PLK1;",
+   "COMPND   3 CHAIN: A;",
+   "COMPND   4 FRAGMENT: KINASE DOMAIN RESIDUES 36-345;",
+   "COMPND   5 SYNONYM: POLO-LIKE KINASE 1, PLK-1, SERINE/THREONINE-PROTEIN KINASE",
+   "COMPND   6 13, STPK13, PLK1 KINASE;",
+   "COMPND   7 EC: 2.7.11.21;",
+   "COMPND   8 ENGINEERED: YES",
+   "SOURCE    MOL_ID: 1;",
+   "SOURCE   2 ORGANISM_SCIENTIFIC: HOMO SAPIENS;",
+   "SOURCE   3 ORGANISM_COMMON: HUMAN;",
+   "SOURCE   4 ORGANISM_TAXID: 9606;",
+   "SOURCE   5 EXPRESSION_SYSTEM: SPODOPTERA FRUGIPERDA;",
+   "SOURCE   6 EXPRESSION_SYSTEM_COMMON: FALL ARMYWORM;",
+   "SOURCE   7 EXPRESSION_SYSTEM_TAXID: 7108;",
+   "SOURCE   8 EXPRESSION_SYSTEM_CELL_LINE: HIGH FIVE;",
+   "SOURCE   9 EXPRESSION_SYSTEM_VECTOR_TYPE: BACULOVIRUS",
+   "REMARK   2",
+   "REMARK   2 RESOLUTION.    2.20 ANGSTROMS.",
+   "DBREF  2YAC A   36   345  UNP    P53350   PLK1_HUMAN      36    345",
+   "SEQADV 2YAC GLY A   35  UNP  P53350              EXPRESSION TAG",
+   "HETNAM     937 1-(2-HYDROXYETHYL)-8-[[5-(4-METHYLPIPERAZIN-1-YL)-2-",
+   "HETNAM   2 937  (TRIFLUOROMETHOXY)PHENYL]AMINO]-4,5-DIHYDROPYRIMIDO[5,",
+   "HETNAM   3 937  4-G]INDAZOLE-3-CARBOXAMIDE",
+   "HETNAM      ZN ZINC ION",
+   "HETNAM     TLA L(+)-TARTARIC ACID"
+  ],
+  "het_centroids": {
+   "('937', 'A', '501')": {
+    "n_atoms": 38,
+    "centroid": [
+     -43.75,
+     11.33,
+     9.52
+    ],
+    "distance_to_centre_A": 0.0
+   },
+   "('HOH', 'A', '2001')": {
+    "n_atoms": 1,
+    "centroid": [
+     -61.3,
+     18.89,
+     21.84
+    ],
+    "distance_to_centre_A": 22.73
+   },
+   "('HOH', 'A', '2002')": {
+    "n_atoms": 1,
+    "centroid": [
+     -61.4,
+     28.39,
+     14.12
+    ],
+    "distance_to_centre_A": 24.97
+   },
+   "('HOH', 'A', '2003')": {
+    "n_atoms": 1,
+    "centroid": [
+     -43.72,
+     2.63,
+     10.83
+    ],
+    "distance_to_centre_A": 8.8
+   },
+   "('HOH', 'A', '2004')": {
+    "n_atoms": 1,
+    "centroid": [
+     -55.31,
+     14.97,
+     7.54
+    ],
+    "distance_to_centre_A": 12.28
+   },
+   "('HOH', 'A', '2005')": {
+    "n_atoms": 1,
+    "centroid": [
+     -46.24,
+     5.04,
+     11.06
+    ],
+    "distance_to_centre_A": 6.93
+   },
+   "('HOH', 'A', '2006')": {
+    "n_atoms": 1,
+    "centroid": [
+     -47.97,
+     9.86,
+     22.65
+    ],
+    "distance_to_centre_A": 13.87
+   },
+   "('HOH', 'A', '2007')": {
+    "n_atoms": 1,
+    "centroid": [
+     -50.3,
+     23.72,
+     3.32
+    ],
+    "distance_to_centre_A": 15.33
+   },
+   "('HOH', 'A', '2008')": {
+    "n_atoms": 1,
+    "centroid": [
+     -45.34,
+     16.19,
+     33.6
+    ],
+    "distance_to_centre_A": 24.62
+   },
+   "('HOH', 'A', '2009')": {
+    "n_atoms": 1,
+    "centroid": [
+     -43.38,
+     10.19,
+     32.86
+    ],
+    "distance_to_centre_A": 23.37
+   },
+   "('HOH', 'A', '2010')": {
+    "n_atoms": 1,
+    "centroid": [
+     -40.6,
+     13.62,
+     38.9
+    ],
+    "distance_to_centre_A": 29.64
+   },
+   "('HOH', 'A', '2011')": {
+    "n_atoms": 1,
+    "centroid": [
+     -40.51,
+     11.24,
+     32.51
+    ],
+    "distance_to_centre_A": 23.22
+   },
+   "('HOH', 'A', '2012')": {
+    "n_atoms": 1,
+    "centroid": [
+     -35.22,
+     13.13,
+     35.84
+    ],
+    "distance_to_centre_A": 27.73
+   },
+   "('HOH', 'A', '2013')": {
+    "n_atoms": 1,
+    "centroid": [
+     -36.88,
+     19.01,
+     -7.48
+    ],
+    "distance_to_centre_A": 19.88
+   },
+   "('HOH', 'A', '2014')": {
+    "n_atoms": 1,
+    "centroid": [
+     -31.18,
+     16.02,
+     30.87
+    ],
+    "distance_to_centre_A": 25.22
+   },
+   "('HOH', 'A', '2015')": {
+    "n_atoms": 1,
+    "centroid": [
+     -32.81,
+     15.96,
+     23.7
+    ],
+    "distance_to_centre_A": 18.5
+   },
+   "('HOH', 'A', '2016')": {
+    "n_atoms": 1,
+    "centroid": [
+     -37.03,
+     15.1,
+     22.86
+    ],
+    "distance_to_centre_A": 15.41
+   },
+   "('HOH', 'A', '2017')": {
+    "n_atoms": 1,
+    "centroid": [
+     -37.56,
+     17.2,
+     16.08
+    ],
+    "distance_to_centre_A": 10.76
+   },
+   "('HOH', 'A', '2018')": {
+    "n_atoms": 1,
+    "centroid": [
+     -37.35,
+     26.3,
+     10.25
+    ],
+    "distance_to_centre_A": 16.3
+   },
+   "('HOH', 'A', '2019')": {
+    "n_atoms": 1,
+    "centroid": [
+     -35.78,
+     24.12,
+     8.05
+    ],
+    "distance_to_centre_A": 15.15
+   },
+   "('HOH', 'A', '2020')": {
+    "n_atoms": 1,
+    "centroid": [
+     -27.24,
+     24.24,
+     1.64
+    ],
+    "distance_to_centre_A": 22.4
+   },
+   "('HOH', 'A', '2021')": {
+    "n_atoms": 1,
+    "centroid": [
+     -32.05,
+     26.4,
+     2.63
+    ],
+    "distance_to_centre_A": 20.29
+   },
+   "('HOH', 'A', '2022')": {
+    "n_atoms": 1,
+    "centroid": [
+     -31.14,
+     20.98,
+     -3.27
+    ],
+    "distance_to_centre_A": 20.39
+   },
+   "('HOH', 'A', '2023')": {
+    "n_atoms": 1,
+    "centroid": [
+     -49.59,
+     27.6,
+     28.67
+    ],
+    "distance_to_centre_A": 25.8
+   },
+   "('HOH', 'A', '2024')": {
+    "n_atoms": 1,
+    "centroid": [
+     -50.46,
+     13.94,
+     29.36
+    ],
+    "distance_to_centre_A": 21.1
+   },
+   "('HOH', 'A', '2025')": {
+    "n_atoms": 1,
+    "centroid": [
+     -37.56,
+     22.84,
+     4.83
+    ],
+    "distance_to_centre_A": 13.89
+   },
+   "('HOH', 'A', '2026')": {
+    "n_atoms": 1,
+    "centroid": [
+     -44.76,
+     17.5,
+     1.87
+    ],
+    "distance_to_centre_A": 9.88
+   },
+   "('HOH', 'A', '2027')": {
+    "n_atoms": 1,
+    "centroid": [
+     -41.39,
+     7.56,
+     0.83
+    ],
+    "distance_to_centre_A": 9.76
+   },
+   "('HOH', 'A', '2028')": {
+    "n_atoms": 1,
+    "centroid": [
+     -43.37,
+     5.99,
+     0.02
+    ],
+    "distance_to_centre_A": 10.91
+   },
+   "('HOH', 'A', '2029')": {
+    "n_atoms": 1,
+    "centroid": [
+     -42.76,
+     2.46,
+     8.11
+    ],
+    "distance_to_centre_A": 9.03
+   },
+   "('HOH', 'A', '2030')": {
+    "n_atoms": 1,
+    "centroid": [
+     -32.38,
+     0.49,
+     0.04
+    ],
+    "distance_to_centre_A": 18.35
+   },
+   "('HOH', 'A', '2031')": {
+    "n_atoms": 1,
+    "centroid": [
+     -25.71,
+     17.73,
+     -11.25
+    ],
+    "distance_to_centre_A": 28.25
+   },
+   "('HOH', 'A', '2032')": {
+    "n_atoms": 1,
+    "centroid": [
+     -33.71,
+     -0.23,
+     -8.08
+    ],
+    "distance_to_centre_A": 23.33
+   },
+   "('HOH', 'A', '2033')": {
+    "n_atoms": 1,
+    "centroid": [
+     -33.09,
+     -3.63,
+     -5.93
+    ],
+    "distance_to_centre_A": 24.0
+   },
+   "('HOH', 'A', '2034')": {
+    "n_atoms": 1,
+    "centroid": [
+     -36.74,
+     6.72,
+     -5.43
+    ],
+    "distance_to_centre_A": 17.15
+   },
+   "('HOH', 'A', '2035')": {
+    "n_atoms": 1,
+    "centroid": [
+     -37.01,
+     15.68,
+     -7.08
+    ],
+    "distance_to_centre_A": 18.44
+   },
+   "('HOH', 'A', '2036')": {
+    "n_atoms": 1,
+    "centroid": [
+     -29.95,
+     16.15,
+     -5.03
+    ],
+    "distance_to_centre_A": 20.63
+   },
+   "('HOH', 'A', '2037')": {
+    "n_atoms": 1,
+    "centroid": [
+     -25.58,
+     22.9,
+     3.15
+    ],
+    "distance_to_centre_A": 22.47
+   },
+   "('HOH', 'A', '2038')": {
+    "n_atoms": 1,
+    "centroid": [
+     -18.55,
+     22.71,
+     13.17
+    ],
+    "distance_to_centre_A": 27.89
+   },
+   "('HOH', 'A', '2039')": {
+    "n_atoms": 1,
+    "centroid": [
+     -31.57,
+     13.57,
+     16.77
+    ],
+    "distance_to_centre_A": 14.35
+   },
+   "('HOH', 'A', '2040')": {
+    "n_atoms": 1,
+    "centroid": [
+     -26.69,
+     7.1,
+     14.75
+    ],
+    "distance_to_centre_A": 18.34
+   },
+   "('HOH', 'A', '2041')": {
+    "n_atoms": 1,
+    "centroid": [
+     -28.95,
+     6.51,
+     13.4
+    ],
+    "distance_to_centre_A": 16.04
+   },
+   "('HOH', 'A', '2042')": {
+    "n_atoms": 1,
+    "centroid": [
+     -26.41,
+     10.3,
+     12.93
+    ],
+    "distance_to_centre_A": 17.71
+   },
+   "('HOH', 'A', '2043')": {
+    "n_atoms": 1,
+    "centroid": [
+     -38.76,
+     8.18,
+     12.49
+    ],
+    "distance_to_centre_A": 6.61
+   },
+   "('HOH', 'A', '2044')": {
+    "n_atoms": 1,
+    "centroid": [
+     -35.25,
+     4.16,
+     10.29
+    ],
+    "distance_to_centre_A": 11.15
+   },
+   "('HOH', 'A', '2045')": {
+    "n_atoms": 1,
+    "centroid": [
+     -49.55,
+     13.14,
+     -2.06
+    ],
+    "distance_to_centre_A": 13.08
+   },
+   "('HOH', 'A', '2046')": {
+    "n_atoms": 1,
+    "centroid": [
+     -34.76,
+     18.89,
+     -6.17
+    ],
+    "distance_to_centre_A": 19.6
+   },
+   "('HOH', 'A', '2047')": {
+    "n_atoms": 1,
+    "centroid": [
+     -38.52,
+     22.55,
+     -0.01
+    ],
+    "distance_to_centre_A": 15.63
+   },
+   "('HOH', 'A', '2048')": {
+    "n_atoms": 1,
+    "centroid": [
+     -38.81,
+     16.27,
+     13.71
+    ],
+    "distance_to_centre_A": 8.15
+   },
+   "('HOH', 'A', '2049')": {
+    "n_atoms": 1,
+    "centroid": [
+     -33.82,
+     11.2,
+     17.61
+    ],
+    "distance_to_centre_A": 12.81
+   },
+   "('HOH', 'A', '2050')": {
+    "n_atoms": 1,
+    "centroid": [
+     -35.56,
+     12.7,
+     23.18
+    ],
+    "distance_to_centre_A": 15.99
+   },
+   "('HOH', 'A', '2051')": {
+    "n_atoms": 1,
+    "centroid": [
+     -31.88,
+     16.85,
+     21.34
+    ],
+    "distance_to_centre_A": 17.64
+   },
+   "('HOH', 'A', '2052')": {
+    "n_atoms": 1,
+    "centroid": [
+     -15.44,
+     19.59,
+     18.28
+    ],
+    "distance_to_centre_A": 30.77
+   },
+   "('HOH', 'A', '2053')": {
+    "n_atoms": 1,
+    "centroid": [
+     -21.36,
+     21.06,
+     26.48
+    ],
+    "distance_to_centre_A": 29.73
+   },
+   "('HOH', 'A', '2054')": {
+    "n_atoms": 1,
+    "centroid": [
+     -14.17,
+     17.11,
+     17.68
+    ],
+    "distance_to_centre_A": 31.23
+   },
+   "('HOH', 'A', '2055')": {
+    "n_atoms": 1,
+    "centroid": [
+     -25.0,
+     14.49,
+     25.23
+    ],
+    "distance_to_centre_A": 24.67
+   },
+   "('HOH', 'A', '2056')": {
+    "n_atoms": 1,
+    "centroid": [
+     -23.78,
+     7.12,
+     26.23
+    ],
+    "distance_to_centre_A": 26.38
+   },
+   "('HOH', 'A', '2057')": {
+    "n_atoms": 1,
+    "centroid": [
+     -27.03,
+     12.52,
+     25.43
+    ],
+    "distance_to_centre_A": 23.11
+   },
+   "('HOH', 'A', '2058')": {
+    "n_atoms": 1,
+    "centroid": [
+     -32.43,
+     3.11,
+     8.82
+    ],
+    "distance_to_centre_A": 14.01
+   },
+   "('HOH', 'A', '2059')": {
+    "n_atoms": 1,
+    "centroid": [
+     -28.12,
+     -0.26,
+     15.68
+    ],
+    "distance_to_centre_A": 20.41
+   },
+   "('HOH', 'A', '2060')": {
+    "n_atoms": 1,
+    "centroid": [
+     -17.02,
+     15.35,
+     10.9
+    ],
+    "distance_to_centre_A": 27.07
+   },
+   "('HOH', 'A', '2061')": {
+    "n_atoms": 1,
+    "centroid": [
+     -16.96,
+     11.29,
+     16.65
+    ],
+    "distance_to_centre_A": 27.73
+   },
+   "('HOH', 'A', '2062')": {
+    "n_atoms": 1,
+    "centroid": [
+     -23.67,
+     7.48,
+     14.52
+    ],
+    "distance_to_centre_A": 21.05
+   },
+   "('HOH', 'A', '2063')": {
+    "n_atoms": 1,
+    "centroid": [
+     -21.98,
+     -6.12,
+     5.68
+    ],
+    "distance_to_centre_A": 28.17
+   },
+   "('HOH', 'A', '2064')": {
+    "n_atoms": 1,
+    "centroid": [
+     -28.13,
+     -14.46,
+     13.74
+    ],
+    "distance_to_centre_A": 30.45
+   },
+   "('HOH', 'A', '2065')": {
+    "n_atoms": 1,
+    "centroid": [
+     -34.11,
+     -10.99,
+     15.78
+    ],
+    "distance_to_centre_A": 25.1
+   },
+   "('HOH', 'A', '2066')": {
+    "n_atoms": 1,
+    "centroid": [
+     -22.55,
+     -5.57,
+     22.21
+    ],
+    "distance_to_centre_A": 29.94
+   },
+   "('HOH', 'A', '2067')": {
+    "n_atoms": 1,
+    "centroid": [
+     -15.97,
+     0.22,
+     12.81
+    ],
+    "distance_to_centre_A": 30.1
+   },
+   "('HOH', 'A', '2068')": {
+    "n_atoms": 1,
+    "centroid": [
+     -22.66,
+     0.73,
+     -7.35
+    ],
+    "distance_to_centre_A": 29.02
+   },
+   "('HOH', 'A', '2069')": {
+    "n_atoms": 1,
+    "centroid": [
+     -10.43,
+     2.86,
+     11.4
+    ],
+    "distance_to_centre_A": 34.43
+   },
+   "('HOH', 'A', '2070')": {
+    "n_atoms": 1,
+    "centroid": [
+     -13.67,
+     13.15,
+     10.25
+    ],
+    "distance_to_centre_A": 30.15
+   },
+   "('HOH', 'A', '2071')": {
+    "n_atoms": 1,
+    "centroid": [
+     -16.15,
+     12.88,
+     9.7
+    ],
+    "distance_to_centre_A": 27.65
+   },
+   "('HOH', 'A', '2072')": {
+    "n_atoms": 1,
+    "centroid": [
+     -18.28,
+     17.14,
+     9.4
+    ],
+    "distance_to_centre_A": 26.13
+   },
+   "('HOH', 'A', '2073')": {
+    "n_atoms": 1,
+    "centroid": [
+     -21.06,
+     17.49,
+     -6.38
+    ],
+    "distance_to_centre_A": 28.39
+   },
+   "('HOH', 'A', '2074')": {
+    "n_atoms": 1,
+    "centroid": [
+     -13.13,
+     11.01,
+     -4.81
+    ],
+    "distance_to_centre_A": 33.81
+   },
+   "('HOH', 'A', '2075')": {
+    "n_atoms": 1,
+    "centroid": [
+     -14.01,
+     14.5,
+     -7.44
+    ],
+    "distance_to_centre_A": 34.39
+   },
+   "('HOH', 'A', '2076')": {
+    "n_atoms": 1,
+    "centroid": [
+     -31.81,
+     15.63,
+     -14.63
+    ],
+    "distance_to_centre_A": 27.29
+   },
+   "('HOH', 'A', '2077')": {
+    "n_atoms": 1,
+    "centroid": [
+     -28.2,
+     17.74,
+     -10.58
+    ],
+    "distance_to_centre_A": 26.21
+   },
+   "('HOH', 'A', '2078')": {
+    "n_atoms": 1,
+    "centroid": [
+     -30.25,
+     16.97,
+     -7.64
+    ],
+    "distance_to_centre_A": 22.55
+   },
+   "('HOH', 'A', '2079')": {
+    "n_atoms": 1,
+    "centroid": [
+     -45.65,
+     6.04,
+     -7.43
+    ],
+    "distance_to_centre_A": 17.86
+   },
+   "('HOH', 'A', '2080')": {
+    "n_atoms": 1,
+    "centroid": [
+     -43.37,
+     12.92,
+     -11.27
+    ],
+    "distance_to_centre_A": 20.86
+   },
+   "('HOH', 'A', '2081')": {
+    "n_atoms": 1,
+    "centroid": [
+     -38.94,
+     5.22,
+     -12.22
+    ],
+    "distance_to_centre_A": 23.09
+   },
+   "('TLA', 'A', '503')": {
+    "n_atoms": 10,
+    "centroid": [
+     -33.66,
+     7.1,
+     32.41
+    ],
+    "distance_to_centre_A": 25.37
+   },
+   "('ZN', 'A', '502')": {
+    "n_atoms": 1,
+    "centroid": [
+     -30.36,
+     9.61,
+     30.14
+    ],
+    "distance_to_centre_A": 24.65
+   }
+  }
+ },
+ "protocol": "AutoDock Vina, box 22.5 A, exhaustiveness 8, 3 poses",
+ "results": [
+  {
+   "name": "volasertib",
+   "pubchem": {
+    "CID": 10461508,
+    "MolecularFormula": "C34H50N8O3",
+    "MolecularWeight": "618.8",
+    "SMILES": "CC[C@@H]1C(=O)N(C2=CN=C(N=C2N1C(C)C)NC3=C(C=C(C=C3)C(=O)NC4CCC(CC4)N5CCN(CC5)CC6CC6)OC)C",
+    "ConnectivitySMILES": "CCC1C(=O)N(C2=CN=C(N=C2N1C(C)C)NC3=C(C=C(C=C3)C(=O)NC4CCC(CC4)N5CCN(CC5)CC6CC6)OC)C",
+    "InChIKey": "SXNJFOWDRLKDSF-XKHVUIRMSA-N"
+   },
+   "smiles_used": "CCC1C(=O)N(C2=CN=C(N=C2N1C(C)C)NC3=C(C=C(C=C3)C(=O)NC4CCC(CC4)N5CCN(CC5)CC6CC6)OC)C",
+   "literature": "reference; PLK1 IC50 0.87 nM, PLK2 5, PLK3 56 (Rudolph 2009); investigational, not approved",
+   "descriptors": {
+    "mw": 618.83,
+    "logp": 4.27,
+    "hbd": 2,
+    "hba": 9,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_2YAC_ATP_site": {
+    "ok": true,
+    "affinity_kcal_mol": -7.64,
+    "poses": [
+     -7.64,
+     -7.53,
+     -7.52
+    ],
+    "pdb_id": "2YAC"
+   }
+  },
+  {
+   "name": "onvansertib",
+   "pubchem": {
+    "CID": 49792852,
+    "MolecularFormula": "C24H27F3N8O3",
+    "MolecularWeight": "532.5",
+    "SMILES": "CN1CCN(CC1)C2=CC(=C(C=C2)OC(F)(F)F)NC3=NC=C4CCC5=C(C4=N3)N(N=C5C(=O)N)CCO",
+    "ConnectivitySMILES": "CN1CCN(CC1)C2=CC(=C(C=C2)OC(F)(F)F)NC3=NC=C4CCC5=C(C4=N3)N(N=C5C(=O)N)CCO",
+    "InChIKey": "QHLVBNKYJGBCQJ-UHFFFAOYSA-N"
+   },
+   "smiles_used": "CN1CCN(CC1)C2=CC(=C(C=C2)OC(F)(F)F)NC3=NC=C4CCC5=C(C4=N3)N(N=C5C(=O)N)CCO",
+   "literature": "NMS-P937; PLK1 IC50 2 nM, >5000-fold vs PLK2/3; co-crystallised ligand in 2YAC (re-dock control)",
+   "descriptors": {
+    "mw": 532.53,
+    "logp": 1.92,
+    "hbd": 3,
+    "hba": 9,
+    "lipinski_violations": 1
+   },
+   "pains": [
+    "anil_di_alk_C(246)"
+   ],
+   "docking_2YAC_ATP_site": {
+    "ok": true,
+    "affinity_kcal_mol": -11.08,
+    "poses": [
+     -11.08,
+     -9.98,
+     -9.38
+    ],
+    "pdb_id": "2YAC"
+   }
+  },
+  {
+   "name": "BI 2536",
+   "pubchem": {
+    "CID": 11364421,
+    "MolecularFormula": "C28H39N7O3",
+    "MolecularWeight": "521.7",
+    "SMILES": "CC[C@@H]1C(=O)N(C2=CN=C(N=C2N1C3CCCC3)NC4=C(C=C(C=C4)C(=O)NC5CCN(CC5)C)OC)C",
+    "ConnectivitySMILES": "CCC1C(=O)N(C2=CN=C(N=C2N1C3CCCC3)NC4=C(C=C(C=C4)C(=O)NC5CCN(CC5)C)OC)C",
+    "InChIKey": "XQVVPGYIWAGRNI-JOCHJYFZSA-N"
+   },
+   "smiles_used": "CCC1C(=O)N(C2=CN=C(N=C2N1C3CCCC3)NC4=C(C=C(C=C4)C(=O)NC5CCN(CC5)C)OC)C",
+   "literature": "PLK1 IC50 0.83 nM, PLK2 3.5, PLK3 9.0 (Steegmaier 2007); co-crystallised in 2RKU",
+   "descriptors": {
+    "mw": 521.67,
+    "logp": 3.56,
+    "hbd": 2,
+    "hba": 8,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_2YAC_ATP_site": {
+    "ok": true,
+    "affinity_kcal_mol": -8.56,
+    "poses": [
+     -8.56,
+     -8.38,
+     -8.3
+    ],
+    "pdb_id": "2YAC"
+   }
+  },
+  {
+   "name": "GSK461364",
+   "pubchem": {
+    "CID": 15983966,
+    "MolecularFormula": "C27H28F3N5O2S",
+    "MolecularWeight": "543.6",
+    "SMILES": "C[C@H](C1=CC=CC=C1C(F)(F)F)OC2=C(SC(=C2)N3C=NC4=C3C=C(C=C4)CN5CCN(CC5)C)C(=O)N",
+    "ConnectivitySMILES": "CC(C1=CC=CC=C1C(F)(F)F)OC2=C(SC(=C2)N3C=NC4=C3C=C(C=C4)CN5CCN(CC5)C)C(=O)N",
+    "InChIKey": "ZHJGWYRLJUCMRT-QGZVFWFLSA-N"
+   },
+   "smiles_used": "CC(C1=CC=CC=C1C(F)(F)F)OC2=C(SC(=C2)N3C=NC4=C3C=C(C=C4)CN5CCN(CC5)C)C(=O)N",
+   "literature": "PLK1 Ki(app) <0.5 nM, PLK2 860, PLK3 1000 (Gilmartin 2009)",
+   "descriptors": {
+    "mw": 543.62,
+    "logp": 5.09,
+    "hbd": 1,
+    "hba": 6,
+    "lipinski_violations": 2
+   },
+   "pains": [],
+   "docking_2YAC_ATP_site": {
+    "ok": true,
+    "affinity_kcal_mol": -9.94,
+    "poses": [
+     -9.94,
+     -9.58,
+     -9.35
+    ],
+    "pdb_id": "2YAC"
+   }
+  },
+  {
+   "name": "rigosertib",
+   "pubchem": {
+    "CID": 6918736,
+    "MolecularFormula": "C21H25NO8S",
+    "MolecularWeight": "451.5",
+    "SMILES": "COC1=C(C=C(C=C1)CS(=O)(=O)/C=C/C2=C(C=C(C=C2OC)OC)OC)NCC(=O)O",
+    "ConnectivitySMILES": "COC1=C(C=C(C=C1)CS(=O)(=O)C=CC2=C(C=C(C=C2OC)OC)OC)NCC(=O)O",
+    "InChIKey": "OWBFCJROIKNMGD-BQYQJAHWSA-N"
+   },
+   "smiles_used": "COC1=C(C=C(C=C1)CS(=O)(=O)C=CC2=C(C=C(C=C2OC)OC)OC)NCC(=O)O",
+   "literature": "LABELLED non-specific: contested mechanism, not a PLK1 ATP-site benchmark",
+   "descriptors": {
+    "mw": 451.5,
+    "logp": 2.8,
+    "hbd": 2,
+    "hba": 8,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_2YAC_ATP_site": {
+    "ok": true,
+    "affinity_kcal_mol": -7.37,
+    "poses": [
+     -7.37,
+     -7.29,
+     -7.22
+    ],
+    "pdb_id": "2YAC"
+   }
+  },
+  {
+   "name": "caffeine",
+   "pubchem": {
+    "CID": 2519,
+    "MolecularFormula": "C8H10N4O2",
+    "MolecularWeight": "194.19",
+    "SMILES": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "ConnectivitySMILES": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "InChIKey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N"
+   },
+   "smiles_used": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+   "literature": "weak/non-PLK1 control",
+   "descriptors": {
+    "mw": 194.19,
+    "logp": -1.03,
+    "hbd": 0,
+    "hba": 3,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_2YAC_ATP_site": {
+    "ok": true,
+    "affinity_kcal_mol": -5.65,
+    "poses": [
+     -5.65,
+     -5.61,
+     -5.6
+    ],
+    "pdb_id": "2YAC"
+   }
+  }
+ ]
+}

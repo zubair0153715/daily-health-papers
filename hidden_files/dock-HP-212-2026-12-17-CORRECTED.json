@@ -1,0 +1,169 @@
+{
+ "topic": "HP-212 IDO1 correction",
+ "fault": "Pipeline: 0 ChEMBL ligands retrieved for CHEMBL4685 (human IDO1 P14902, activities exist live); auto-picked 8ABX (1.65 A apo-IDO1 + apoxidole-1 N39, no heme) and docked heme-binding epacadostat there: -8.21 kcal/mol. Receptor prep strips HETATM, so heme is absent from the receptor in both runs.",
+ "structure": {
+  "pdb_id": "6E40",
+  "resolution_A": 2.31,
+  "protein": "human indoleamine 2,3-dioxygenase 1 (IDO1, P14902), residues 15-403, K116A/K117A surface mutant, chains A-D",
+  "site": "active site (Sa), epacadostat/heme pocket, chain A",
+  "centre": [
+   -18.8,
+   22.61,
+   -106.05
+  ],
+  "centre_ligand": "BBJ (epacadostat) chain A residue 502, 25 atoms; HEM A501 excluded by centre picker"
+ },
+ "protocol": "AutoDock Vina 1.2.7, box 22.5 A, exhaustiveness 8, 3 poses; receptor trimmed to chain A (IDO1 monomer; B-D crystal packing), ATOM-only prep (heme stripped). First 4 ligands from dock_hp212_ido1_correction.py before a runtime restart; last 2 from dock_hp212_resume.py, identical conditions.",
+ "results": [
+  {
+   "name": "epacadostat",
+   "pubchem_cid": 135564890,
+   "smiles": "C1=CC(=C(C=C1N=C(C2=NON=C2NCCNS(=O)(=O)N)NO)Br)F",
+   "literature": "query; co-crystallised ligand BBJ in 6E40 (re-dock control); heme-binding, cellular IC50 ~7-12 nM; phase 3 ECHO-301 failed (Long 2019)",
+   "descriptors": {
+    "mw": 438.24,
+    "logp": 0.23,
+    "hbd": 5,
+    "hba": 8,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_6E40_epacadostat_site": {
+    "ok": true,
+    "affinity_kcal_mol": -7.15,
+    "poses": [
+     -7.15,
+     -7.13,
+     -7.12
+    ],
+    "pdb_id": "6E40"
+   },
+   "source": "corrected log (pre-restart)"
+  },
+  {
+   "name": "linrodostat",
+   "pubchem_cid": 121328278,
+   "smiles": "C[C@H](C1CCC(CC1)C2=C3C=C(C=CC3=NC=C2)F)C(=O)NC4=CC=C(C=C4)Cl",
+   "literature": "BMS-986205; apo-IDO1 heme-displacing inhibitor, HeLa IC50 1.7 nM, HEK293-IDO1 IC50 1.1 nM; investigational, not approved",
+   "descriptors": {
+    "mw": 410.92,
+    "logp": 6.58,
+    "hbd": 1,
+    "hba": 2,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_6E40_epacadostat_site": {
+    "ok": true,
+    "affinity_kcal_mol": -10.33,
+    "poses": [
+     -10.33,
+     -10.08,
+     -9.81
+    ],
+    "pdb_id": "6E40"
+   },
+   "source": "corrected log (pre-restart)"
+  },
+  {
+   "name": "navoximod",
+   "pubchem_cid": 70914230,
+   "smiles": "C1CC(CCC1[C@@H](C[C@H]2C3=C(C=CC=C3F)C4=CN=CN24)O)O",
+   "literature": "GDC-0919/NLG-919; ferric holo-IDO1 binder, Ki 7 nM, cell EC50 75 nM; investigational, not approved",
+   "descriptors": {
+    "mw": 316.38,
+    "logp": 2.89,
+    "hbd": 2,
+    "hba": 3,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_6E40_epacadostat_site": {
+    "ok": true,
+    "affinity_kcal_mol": -8.04,
+    "poses": [
+     -8.04,
+     -7.99,
+     -7.71
+    ],
+    "pdb_id": "6E40"
+   },
+   "source": "corrected log (pre-restart)"
+  },
+  {
+   "name": "L-1-methyltryptophan",
+   "pubchem_cid": 676159,
+   "smiles": "CN1C=C(C2=CC=CC=C21)C[C@@H](C(=O)O)N",
+   "literature": "weak tryptophan-analogue IDO inhibitor (micromolar class)",
+   "descriptors": {
+    "mw": 218.26,
+    "logp": 1.13,
+    "hbd": 2,
+    "hba": 2,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_6E40_epacadostat_site": {
+    "ok": true,
+    "affinity_kcal_mol": -7.52,
+    "poses": [
+     -7.52,
+     -7.03,
+     -6.61
+    ],
+    "pdb_id": "6E40"
+   },
+   "source": "corrected log (pre-restart)"
+  },
+  {
+   "name": "indoximod",
+   "pubchem_cid": 405012,
+   "smiles": "CN1C=C(C2=CC=CC=C21)C[C@H](C(=O)O)N",
+   "literature": "D-1-methyltryptophan; not a direct IDO1 enzyme inhibitor (downstream tryptophan mimetic); weak/negative control",
+   "descriptors": {
+    "mw": 218.26,
+    "logp": 1.13,
+    "hbd": 2,
+    "hba": 2,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_6E40_epacadostat_site": {
+    "ok": true,
+    "affinity_kcal_mol": -7.66,
+    "poses": [
+     -7.66,
+     -6.78,
+     -6.69
+    ],
+    "pdb_id": "6E40"
+   },
+   "source": "resume run"
+  },
+  {
+   "name": "L-tryptophan",
+   "pubchem_cid": 6305,
+   "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+   "literature": "endogenous substrate, weak control",
+   "descriptors": {
+    "mw": 204.23,
+    "logp": 1.12,
+    "hbd": 3,
+    "hba": 2,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_6E40_epacadostat_site": {
+    "ok": true,
+    "affinity_kcal_mol": -7.25,
+    "poses": [
+     -7.25,
+     -7.07,
+     -6.74
+    ],
+    "pdb_id": "6E40"
+   },
+   "source": "resume run"
+  }
+ ]
+}

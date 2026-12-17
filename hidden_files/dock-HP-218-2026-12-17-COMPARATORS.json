@@ -1,0 +1,178 @@
+{
+ "topic": "HP-218 COMT comparators",
+ "pipeline_fault": "ChEMBL CHEMBL2074 known-ligand retrieval returned 0 (no_data); only lead was query opicapone itself. Centre/structure audit PASSED (see script docstring).",
+ "structure": {
+  "pdb_id": "3BWY",
+  "resolution_A": 1.3,
+  "protein": "human soluble COMT (S-COMT) 108M variant, chain A residues 2-215, DBREF Q6ICE6 52-265; NOT membrane-bound COMT",
+  "site": "catechol site",
+  "centre": [
+   -3.77,
+   -12.17,
+   -17.95
+  ],
+  "centre_ligand": "DNC (3,5-dinitrocatechol) chain A residue 302, 14 atoms",
+  "sam_centroid_distance_A": 8.8,
+  "mg_distance_A": 4.3,
+  "receptor_caveat": "SAM and Mg2+ stripped by receptor prep; absent in docking"
+ },
+ "protocol": "AutoDock Vina, box 22.5 A, exhaustiveness 8, 3 poses",
+ "results": [
+  {
+   "name": "opicapone",
+   "pubchem_cid": 135565903,
+   "smiles": "CC1=C(C(=[N+](C(=C1Cl)C)[O-])Cl)C2=NOC(=N2)C3=CC(=C(C(=C3)O)O)[N+](=O)[O-]",
+   "literature": "reference; FDA-approved 2020 adjunct to levodopa/carbidopa, peripheral",
+   "descriptors": {
+    "mw": 413.17,
+    "logp": 3.28,
+    "hbd": 2,
+    "hba": 8,
+    "lipinski_violations": 0
+   },
+   "pains": [
+    "catechol_A(92)"
+   ],
+   "docking_3BWY_catechol_site": {
+    "ok": true,
+    "affinity_kcal_mol": -8.1,
+    "poses": [
+     -8.1,
+     -7.92,
+     -7.84
+    ],
+    "pdb_id": "3BWY"
+   }
+  },
+  {
+   "name": "entacapone",
+   "pubchem_cid": 5281081,
+   "smiles": "CCN(CC)C(=O)C(=CC1=CC(=C(C(=C1)O)O)[N+](=O)[O-])C#N",
+   "literature": "approved peripheral COMT inhibitor; human liver IC50 151 nM (1998)",
+   "descriptors": {
+    "mw": 305.29,
+    "logp": 1.78,
+    "hbd": 2,
+    "hba": 6,
+    "lipinski_violations": 0
+   },
+   "pains": [
+    "catechol_A(92)"
+   ],
+   "docking_3BWY_catechol_site": {
+    "ok": true,
+    "affinity_kcal_mol": -6.67,
+    "poses": [
+     -6.67,
+     -6.31,
+     -6.28
+    ],
+    "pdb_id": "3BWY"
+   }
+  },
+  {
+   "name": "tolcapone",
+   "pubchem_cid": 4659569,
+   "smiles": "CC1=CC=C(C=C1)C(=O)C2=CC(=C(C(=C2)O)O)[N+](=O)[O-]",
+   "literature": "approved central+peripheral; hepatotoxicity, restricted; liver IC50 773 nM (1998)",
+   "descriptors": {
+    "mw": 273.24,
+    "logp": 2.55,
+    "hbd": 2,
+    "hba": 5,
+    "lipinski_violations": 0
+   },
+   "pains": [
+    "catechol_A(92)"
+   ],
+   "docking_3BWY_catechol_site": {
+    "ok": true,
+    "affinity_kcal_mol": -8.05,
+    "poses": [
+     -8.05,
+     -7.36,
+     -7.05
+    ],
+    "pdb_id": "3BWY"
+   }
+  },
+  {
+   "name": "nebicapone",
+   "pubchem_cid": 9838389,
+   "smiles": "C1=CC=C(C=C1)CC(=O)C2=CC(=C(C(=C2)O)O)[N+](=O)[O-]",
+   "literature": "investigational, never marketed; transaminase elevations in trial",
+   "descriptors": {
+    "mw": 273.24,
+    "logp": 2.43,
+    "hbd": 2,
+    "hba": 5,
+    "lipinski_violations": 0
+   },
+   "pains": [
+    "catechol_A(92)"
+   ],
+   "docking_3BWY_catechol_site": {
+    "ok": true,
+    "affinity_kcal_mol": -7.5,
+    "poses": [
+     -7.5,
+     -6.92,
+     -6.45
+    ],
+    "pdb_id": "3BWY"
+   }
+  },
+  {
+   "name": "3,5-dinitrocatechol",
+   "pubchem_cid": 3870203,
+   "smiles": "C1=C(C=C(C(=C1[N+](=O)[O-])O)O)[N+](=O)[O-]",
+   "literature": "co-crystallised ligand DNC in 3BWY (re-dock control), substrate analogue",
+   "descriptors": {
+    "mw": 200.11,
+    "logp": 0.91,
+    "hbd": 2,
+    "hba": 6,
+    "lipinski_violations": 0
+   },
+   "pains": [
+    "catechol_A(92)"
+   ],
+   "docking_3BWY_catechol_site": {
+    "ok": true,
+    "affinity_kcal_mol": -5.95,
+    "poses": [
+     -5.95,
+     -5.83,
+     -5.67
+    ],
+    "pdb_id": "3BWY"
+   }
+  },
+  {
+   "name": "levodopa",
+   "pubchem_cid": 6047,
+   "smiles": "C1=CC(=C(C=C1C[C@@H](C(=O)O)N)O)O",
+   "literature": "substrate control (isomeric SMILES from PubChem)",
+   "descriptors": {
+    "mw": 197.19,
+    "logp": 0.05,
+    "hbd": 4,
+    "hba": 4,
+    "lipinski_violations": 0
+   },
+   "pains": [
+    "catechol_A(92)"
+   ],
+   "docking_3BWY_catechol_site": {
+    "ok": true,
+    "affinity_kcal_mol": -6.3,
+    "poses": [
+     -6.3,
+     -5.77,
+     -5.45
+    ],
+    "pdb_id": "3BWY"
+   }
+  }
+ ]
+}

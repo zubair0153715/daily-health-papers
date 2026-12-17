@@ -1,0 +1,142 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "step": 1,
+   "name": "Target identification",
+   "source": "UniProtKB + ChEMBL (live)",
+   "status": "ok"
+  },
+  {
+   "step": 2,
+   "name": "Known ligand retrieval",
+   "source": "ChEMBL bioactivities for n/a (live)",
+   "status": "no_data",
+   "count": 0
+  },
+  {
+   "step": 3,
+   "name": "Query compound verification",
+   "source": "PubChem PUG REST (live)",
+   "status": "ok"
+  },
+  {
+   "step": 4,
+   "name": "Similarity screen vs known actives",
+   "source": "RDKit Morgan fingerprints, Tanimoto",
+   "status": "skipped",
+   "count": 0
+  },
+  {
+   "step": 5,
+   "name": "ADMET + safety panel",
+   "source": "RDKit (Lipinski/Veber/PAINS) + ToxGuard Tox21 kNN (12 assays)",
+   "status": "ok"
+  },
+  {
+   "step": 6,
+   "name": "Lead ranking",
+   "source": "composite score: similarity\u00d740 + Lipinski\u00d720 + Veber\u00d710 + PAINS\u00d710 + tox\u00d720",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "step": 7,
+   "name": "Molecular docking",
+   "source": "AutoDock Vina vs PDB structure (RCSB, live)",
+   "status": "skipped",
+   "pdb_id": null
+  }
+ ],
+ "target": {
+  "query": "DNA topoisomerase 4 subunit B (Escherichia coli)",
+  "uniprot": {
+   "accession": "P20083",
+   "entry": null,
+   "gene": "parE",
+   "protein": "DNA topoisomerase 4 subunit B",
+   "organism": "Escherichia coli (strain K12)",
+   "length": 630,
+   "function": "Topoisomerase IV is essential for chromosome segregation; it is the principal protein responsible for decatenating newly replicated chromosomes (PubMed:9334322). It relaxes supercoiled DNA (PubMed:15105144, PubMed:21300644, PubMed:23294697, PubMed:23352267). MukB stimulates the relaxation activity of topoisomerase IV and also has a modest effect on decatenation (PubMed:20921377)",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P20083/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": []
+ },
+ "ligands_found": 0,
+ "leads": [
+  {
+   "rank": 1,
+   "label": "QUERY",
+   "smiles": "CC1=C(C=CC2=C1OC(=O)C(=C2O)NC(=O)C3=CC(=C(C=C3)O)CC=C(C)C)OC4C(C(C(C(O4)(C)C)OC)OC(=O)N)O",
+   "similarity": 1.0,
+   "score": 67.0,
+   "score_detail": {
+    "similarity_40": 40.0,
+    "lipinski_20": 0,
+    "veber_10": 0,
+    "pains_clean_10": 10,
+    "tox_low_20": 17.0
+   },
+   "descriptors": {
+    "mw": 612.63,
+    "logp": 3.63,
+    "hbd": 5,
+    "hba": 11,
+    "tpsa": 200.01,
+    "rotatable": 8,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C31H36N2O11"
+   },
+   "pains": [],
+   "tox": {
+    "mode": "knn_readacross",
+    "max_similarity": 0.881,
+    "assays": {
+     "NR-AR": 0.0,
+     "NR-AR-LBD": 0.077,
+     "NR-AhR": 0.201,
+     "NR-Aromatase": 0.0,
+     "NR-ER": 0.136,
+     "NR-ER-LBD": 0.077,
+     "NR-PPAR-gamma": 0.299,
+     "SR-ARE": 0.288,
+     "SR-ATAD5": 0.067,
+     "SR-HSE": 0.127,
+     "SR-MMP": 0.203,
+     "SR-p53": 0.315
+    }
+   },
+   "pubchem": {
+    "cid": 54675769,
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/54675769"
+   },
+   "known_activity": null
+  }
+ ],
+ "docking": {
+  "ok": true,
+  "pdb_id": "3FV5",
+  "resolution": 1.8,
+  "center": [
+   9.75,
+   -1.36,
+   4.82
+  ],
+  "results": [
+   {
+    "ok": false,
+    "error": "Command '['/home/hatch/workspace/clinic-demo/app/discovery/data/pdb_cache/vina', '--receptor', '/home/hatch/workspace/clinic-demo/app/discovery/data/pdb_cache/3FV5_rec.pdbqt', '--ligand', '/home/hatch",
+    "label": "QUERY",
+    "rank": 1
+   }
+  ]
+ },
+ "disclaimer": "Computational research only. Scores are triage heuristics, not efficacy or safety proof. Wet-lab validation required. Not medical advice.",
+ "topic": {
+  "target": "DNA topoisomerase 4 subunit B (Escherichia coli)",
+  "reference": "novobiocin"
+ }
+}

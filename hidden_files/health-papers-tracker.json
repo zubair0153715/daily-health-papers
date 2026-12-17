@@ -2556,6 +2556,66 @@
    "status": "drafted",
    "draft_url": null,
    "draft_note": "ChemRxiv draft failed 2026-12-16: Cloudflare verify-then-reset loop on chemrxiv.org (HP-207 attempted 16:15-16:18 PKT, Ray ID a6ad48744e367ae5; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-17",
+   "topic_id": "HP-212",
+   "topic": "Indoleamine 2,3-dioxygenase 1 (IDO1)",
+   "title": "Docking Without the Heme Ranks the Drug Last: Epacadostat Scores −7.15 kcal/mol at Its Own IDO1 Site and −8.21 kcal/mol in the Wrong, Apo Structure",
+   "file": "files/2026-12-17-health-ido1-epacadostat-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-17: Cloudflare verify-then-reset loop on chemrxiv.org (HP-212 attempted 17:17-17:20 PKT, Ray IDs a6b5dec7884e349f / a6b5dfe88afb4f13; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-17",
+   "topic_id": "HP-208",
+   "topic": "Polo-like kinase 1 (PLK1)",
+   "title": "Wrong domain, wrong target record: an automated PLK1 docking pipeline selects the polo-box phosphopeptide site (PDB 3P34) and times out, after retrieving maltase-glucoamylase from ChEMBL; corrected ATP-site docking (PDB 2YAC) ranks the co-crystallised ligand first and the reference drug last among potent inhibitors",
+   "file": "files/2026-12-17-health-plk1-volasertib-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-17: Cloudflare verify-then-reset loop on chemrxiv.org (HP-212 attempted 17:17-17:20 PKT, Ray IDs a6b5dec7884e349f / a6b5dfe88afb4f13; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-17",
+   "topic_id": "HP-223",
+   "topic": "Phosphodiesterase 9A (PDE9A)",
+   "title": "Sildenafil Scores Like a Nanomolar PDE9A Inhibitor: PF-04447943 Docks at −9.96 kcal/mol and the PDE5-Selective Control at −9.69 kcal/mol in Human PDE9A (PDB 4Y86)",
+   "file": "files/2026-12-17-health-pde9a-pf04447943-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-17: Cloudflare verify-then-reset loop on chemrxiv.org (HP-212 attempted 17:17-17:20 PKT, Ray IDs a6b5dec7884e349f / a6b5dfe88afb4f13; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-17",
+   "topic_id": "HP-227",
+   "topic": "Escherichia coli DNA topoisomerase IV ParE",
+   "title": "Clorobiocin Docks Worse Than Novobiocin by 0.26 kcal/mol at Escherichia coli ParE (1S14), Although It Is About 70-Fold More Potent Against Topoisomerase IV",
+   "file": "files/2026-12-17-health-ecoli-pare-novobiocin-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-17: Cloudflare verify-then-reset loop on chemrxiv.org (HP-212 attempted 17:17-17:20 PKT, Ray IDs a6b5dec7884e349f / a6b5dfe88afb4f13; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-17",
+   "topic_id": "HP-218",
+   "topic": "Catechol O-methyltransferase (COMT)",
+   "title": "Docking Without the Metal: Opicapone Scores −8.10 kcal/mol at the Catechol Site of Human Soluble COMT (3BWY), Tied With Tolcapone, in a Receptor Stripped of SAM and Mg2+",
+   "file": "files/2026-12-17-health-comt-opicapone-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-17: Cloudflare verify-then-reset loop on chemrxiv.org (HP-212 attempted 17:17-17:20 PKT, Ray IDs a6b5dec7884e349f / a6b5dfe88afb4f13; site-wide block, remaining 4 not attempted). Retry next run."
   }
  ],
  "used_topic_ids": [
@@ -2774,6 +2834,11 @@
   "HP-235",
   "HP-226",
   "HP-225",
-  "HP-222"
+  "HP-222",
+  "HP-212",
+  "HP-208",
+  "HP-223",
+  "HP-227",
+  "HP-218"
  ]
 }
