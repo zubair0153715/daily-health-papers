@@ -1,0 +1,99 @@
+{
+ "pdb_id": "4QB3",
+ "center": [
+  24.96,
+  50.06,
+  -3.17
+ ],
+ "protocol": "AutoDock Vina 1.2.7 via dock.dock, box 22.5 A, exhaustiveness 8, 3 poses; receptor ATOM-only prep (HETATM stripped)",
+ "results": [
+  {
+   "name": "olinone",
+   "pubchem_cid": 91668531,
+   "smiles": "CC(=O)NCCCCN1C2=C(C3=CC=CC=C31)C(=O)NCC2",
+   "descriptors": {
+    "mw": 299.37,
+    "logp": 1.84,
+    "hbd": 2,
+    "hba": 2
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -7.31,
+    "poses": [
+     -7.31,
+     -7.3,
+     -6.91
+    ],
+    "pdb_id": "4QB3"
+   }
+  },
+  {
+   "name": "molibresib",
+   "pubchem_cid": 46943432,
+   "smiles": "CCNC(=O)CC1C2=NN=C(N2C3=C(C=C(C=C3)OC)C(=N1)C4=CC=C(C=C4)Cl)C",
+   "descriptors": {
+    "mw": 423.9,
+    "logp": 3.66,
+    "hbd": 1,
+    "hba": 5
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.37,
+    "poses": [
+     -9.37,
+     -8.64,
+     -7.16
+    ],
+    "pdb_id": "4QB3"
+   }
+  },
+  {
+   "name": "birabresib",
+   "pubchem_cid": 9936746,
+   "smiles": "CC1=C(SC2=C1C(=NC(C3=NN=C(N32)C)CC(=O)NC4=CC=C(C=C4)O)C5=CC=C(C=C5)Cl)C",
+   "descriptors": {
+    "mw": 492.0,
+    "logp": 5.53,
+    "hbd": 2,
+    "hba": 6
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.14,
+    "poses": [
+     -9.14,
+     -9.08,
+     -8.27
+    ],
+    "pdb_id": "4QB3"
+   }
+  },
+  {
+   "name": "apabetalone",
+   "pubchem_cid": 135564749,
+   "smiles": "CC1=CC(=CC(=C1OCCO)C)C2=NC3=C(C(=CC(=C3)OC)OC)C(=O)N2",
+   "descriptors": {
+    "mw": 370.41,
+    "logp": 2.6,
+    "hbd": 2,
+    "hba": 6
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -6.84,
+    "poses": [
+     -6.84,
+     -6.65,
+     -6.59
+    ],
+    "pdb_id": "4QB3"
+   }
+  }
+ ]
+}

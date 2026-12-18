@@ -1,0 +1,131 @@
+{
+ "pdb_id": "5LE5",
+ "center": [
+  7.11,
+  187.86,
+  40.99
+ ],
+ "protocol": "AutoDock Vina 1.2.7 via dock.dock, box 22.5 A, exhaustiveness 8, 3 poses; receptor ATOM-only prep (HETATM stripped)",
+ "results": [
+  {
+   "name": "bortezomib",
+   "pubchem_cid": 387447,
+   "smiles": "B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+   "descriptors": {
+    "mw": 384.25,
+    "logp": 0.36,
+    "hbd": 4,
+    "hba": 6
+   },
+   "pains": [],
+   "docking": {
+    "ok": false,
+    "error": "vina failed: \n\nPDBQT parsing error: Atom type B is not a valid AutoDock type (atom types are case-sensitive).\n > ATOM      6  B   UNL     1       2.316   2.786   1"
+   }
+  },
+  {
+   "name": "ixazomib",
+   "pubchem_cid": 25183872,
+   "smiles": "B(C(CC(C)C)NC(=O)CNC(=O)C1=C(C=CC(=C1)Cl)Cl)(O)O",
+   "descriptors": {
+    "mw": 361.03,
+    "logp": 1.27,
+    "hbd": 4,
+    "hba": 4
+   },
+   "pains": [],
+   "docking": {
+    "ok": false,
+    "error": "vina failed: \n\nPDBQT parsing error: Atom type B is not a valid AutoDock type (atom types are case-sensitive).\n > ATOM      6  B   UNL     1      -3.249   1.958  -0"
+   }
+  },
+  {
+   "name": "carfilzomib",
+   "pubchem_cid": 11556711,
+   "smiles": "CC(C)CC(C(=O)C1(CO1)C)NC(=O)C(CC2=CC=CC=C2)NC(=O)C(CC(C)C)NC(=O)C(CCC3=CC=CC=C3)NC(=O)CN4CCOCC4",
+   "descriptors": {
+    "mw": 719.92,
+    "logp": 2.58,
+    "hbd": 4,
+    "hba": 8
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -8.69,
+    "poses": [
+     -8.69,
+     -7.94,
+     -7.72
+    ],
+    "pdb_id": "5LE5"
+   }
+  },
+  {
+   "name": "marizomib",
+   "pubchem_cid": 11347535,
+   "smiles": "CC12C(C(=O)NC1(C(=O)O2)C(C3CCCC=C3)O)CCCl",
+   "descriptors": {
+    "mw": 313.78,
+    "logp": 1.13,
+    "hbd": 2,
+    "hba": 4
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -6.77,
+    "poses": [
+     -6.77,
+     -6.53,
+     -6.28
+    ],
+    "pdb_id": "5LE5"
+   }
+  },
+  {
+   "name": "MG132",
+   "pubchem_cid": 462382,
+   "smiles": "CC(C)CC(C=O)NC(=O)C(CC(C)C)NC(=O)C(CC(C)C)NC(=O)OCC1=CC=CC=C1",
+   "descriptors": {
+    "mw": 475.63,
+    "logp": 3.59,
+    "hbd": 3,
+    "hba": 5
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -7.39,
+    "poses": [
+     -7.39,
+     -7.05,
+     -6.86
+    ],
+    "pdb_id": "5LE5"
+   }
+  },
+  {
+   "name": "epoxomicin",
+   "pubchem_cid": 11226684,
+   "smiles": "CCC(C)C(C(=O)NC(C(C)O)C(=O)NC(CC(C)C)C(=O)C1(CO1)C)NC(=O)C(C(C)CC)N(C)C(=O)C",
+   "descriptors": {
+    "mw": 554.73,
+    "logp": 1.16,
+    "hbd": 4,
+    "hba": 7
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -6.58,
+    "poses": [
+     -6.58,
+     -6.45,
+     -6.41
+    ],
+    "pdb_id": "5LE5"
+   }
+  }
+ ]
+}

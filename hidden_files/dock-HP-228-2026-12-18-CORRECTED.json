@@ -1,0 +1,180 @@
+{
+ "topic": "HP-228 RSV L correction",
+ "fault": "Pipeline: UniProt Q9IWW8, ChEMBL CHEMBL6195764 (22 activities), dock_leads no_pdb_found. Audit: 6PZK/6UEN/9ECV/9N36 chain A all end at residue 1460-1461; PC786 resistance residue Tyr1631 is absent from every structure checked. 9N36 is mmCIF-only.",
+ "structure": {
+  "pdb_id": "9N36",
+  "resolution_A": 2.72,
+  "method": "cryo-EM",
+  "protein": "RSV polymerase L (residues 11-1460) + P tetramer",
+  "site": "palm-domain non-nucleoside pocket, ligand A1BVR (compound 22) centroid, 26 atoms",
+  "centre": [
+   121.75,
+   128.34,
+   125.26
+  ]
+ },
+ "protocol": "AutoDock Vina 1.2.7, box 22.5 A, exhaustiveness 8, 3 poses; mmCIF ATOM records converted to PDB, trimmed to chain A (L only; P tetramer removed after RDKit valence failure at chain junction); receptor ATOM-only",
+ "results": [
+  {
+   "name": "PC786",
+   "pubchem_cid": 121276461,
+   "smiles": "CC1=C(C(=CC=C1)F)NC(=O)C2=CC3=C(S2)C4=CC=CC=C4N(CC3)C(=O)C5=CC=C(C=C5)NC(=O)C6=C(N=CC(=C6)C)N7CC8(C7)CCOCC8",
+   "note": "named comparator",
+   "descriptors": {
+    "mw": 715.85,
+    "logp": 7.89,
+    "hbd": 2,
+    "hba": 7
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.57,
+    "poses": [
+     -9.57,
+     -9.31,
+     -9.0
+    ],
+    "pdb_id": "9N36"
+   }
+  },
+  {
+   "name": "ribavirin",
+   "pubchem_cid": 37542,
+   "smiles": "C1=NC(=NN1C2C(C(C(O2)CO)O)O)C(=O)N",
+   "note": "named comparator",
+   "descriptors": {
+    "mw": 244.21,
+    "logp": -3.01,
+    "hbd": 4,
+    "hba": 7
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -6.06,
+    "poses": [
+     -6.06,
+     -5.93,
+     -5.84
+    ],
+    "pdb_id": "9N36"
+   }
+  },
+  {
+   "name": "lumicitabine",
+   "pubchem_cid": 89658382,
+   "smiles": "CC(C)C(=O)OCC1(C(C(C(O1)N2C=CC(=NC2=O)N)F)OC(=O)C(C)C)CCl",
+   "note": "named comparator",
+   "descriptors": {
+    "mw": 433.86,
+    "logp": 1.44,
+    "hbd": 1,
+    "hba": 8
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -7.82,
+    "poses": [
+     -7.82,
+     -7.81,
+     -7.75
+    ],
+    "pdb_id": "9N36"
+   }
+  },
+  {
+   "name": "CHEMBL6170701",
+   "pubchem_cid": null,
+   "smiles": "CC(C)[C@@H]1CCCN[C@H]1C(=O)N[C@H](CCc1ccccc1)c1cc(-c2ccc(Cl)cc2)ccc1F",
+   "note": "ChEMBL lead, recorded {'pchembl': '6.35', 'activity': 'IC50 450.0 nM'}",
+   "descriptors": {
+    "mw": 493.07,
+    "logp": 6.96,
+    "hbd": 2,
+    "hba": 2
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -11.31,
+    "poses": [
+     -11.31,
+     -10.91,
+     -10.78
+    ],
+    "pdb_id": "9N36"
+   }
+  },
+  {
+   "name": "CHEMBL6164839",
+   "pubchem_cid": null,
+   "smiles": "CC(C)[C@@H]1CCCN[C@H]1C(=O)N[C@H](CCc1ccccc1)c1cc(-c2ccc(Cl)cc2)ccn1",
+   "note": "ChEMBL lead, recorded {'pchembl': '7.41', 'activity': 'IC50 39.0 nM'}",
+   "descriptors": {
+    "mw": 476.06,
+    "logp": 6.22,
+    "hbd": 2,
+    "hba": 3
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -10.75,
+    "poses": [
+     -10.75,
+     -10.42,
+     -10.42
+    ],
+    "pdb_id": "9N36"
+   }
+  },
+  {
+   "name": "CHEMBL6173036",
+   "pubchem_cid": null,
+   "smiles": "CC(C)[C@@H]1CCCN[C@H]1C(=O)N[C@@H](CCc1ccccc1)C(=O)Nc1ccc2c(c1)NC(=O)CO2",
+   "note": "ChEMBL lead, recorded {'pchembl': '6.89', 'activity': 'IC50 130.0 nM'}",
+   "descriptors": {
+    "mw": 478.59,
+    "logp": 3.1,
+    "hbd": 4,
+    "hba": 5
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -10.85,
+    "poses": [
+     -10.85,
+     -10.15,
+     -10.03
+    ],
+    "pdb_id": "9N36"
+   }
+  },
+  {
+   "name": "CHEMBL6166119",
+   "pubchem_cid": null,
+   "smiles": "Cc1ccc(-c2ccc(Cl)cc2)cc1[C@@H](CCc1ccccc1)NC(=O)[C@@H]1NCCC[C@H]1C(C)C",
+   "note": "ChEMBL lead, recorded {'pchembl': '5.42', 'activity': 'IC50 3830.0 nM'}",
+   "descriptors": {
+    "mw": 489.1,
+    "logp": 7.13,
+    "hbd": 2,
+    "hba": 2
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -11.36,
+    "poses": [
+     -11.36,
+     -10.87,
+     -10.83
+    ],
+    "pdb_id": "9N36"
+   }
+  }
+ ]
+}

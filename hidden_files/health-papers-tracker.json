@@ -2616,6 +2616,66 @@
    "status": "drafted",
    "draft_url": null,
    "draft_note": "ChemRxiv draft failed 2026-12-17: Cloudflare verify-then-reset loop on chemrxiv.org (HP-212 attempted 17:17-17:20 PKT, Ray IDs a6b5dec7884e349f / a6b5dfe88afb4f13; site-wide block, remaining 4 not attempted). Retry next run."
+  },
+  {
+   "date": "2026-12-18",
+   "topic_id": "HP-219",
+   "topic": "Adenosine A2A receptor (ADORA2A)",
+   "title": "The Agonist Outscores the Antagonists: Adenosine Scores −7.51 kcal/mol at the Inactive A2A Receptor (5NM4), Ahead of Caffeine (−6.08) and Theophylline (−5.72), While Istradefylline Scores −8.48",
+   "file": "files/2026-12-18-health-adora2a-istradefylline-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-18: chemrxiv.org bot-wall cooldown until 17:20 PKT (12:20 UTC), site could not be opened (HP-219 attempted 16:32-16:33 PKT; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-18",
+   "topic_id": "HP-228",
+   "topic": "Respiratory syncytial virus polymerase L protein",
+   "title": "The Resistance Residue Is Not in the Structure: PC786 Scores −9.57 kcal/mol in the RSV Polymerase Palm Pocket (9N36), Behind Four ChEMBL Leads, and Tyr1631 Is Absent From Every L–P Structure Checked",
+   "file": "files/2026-12-18-health-rsv-polymerase-pc786-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-18: chemrxiv.org bot-wall cooldown until 17:20 PKT (12:20 UTC), site could not be opened (HP-219 attempted 16:32-16:33 PKT; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-18",
+   "topic_id": "HP-230",
+   "topic": "Leishmania major cyclin-dependent kinase CRK3",
+   "title": "No Structure, Wrong Species, Wrong Target: The Pipeline Matched Leishmania CRK3 to Human Maltase-Glucoamylase, So Docking Was Skipped and the Human CDK2 Counter-Screen Docked Instead",
+   "file": "files/2026-12-18-health-leishmania-crk3-counterscreen-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-18: chemrxiv.org bot-wall cooldown until 17:20 PKT (12:20 UTC), site could not be opened (HP-219 attempted 16:32-16:33 PKT; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-18",
+   "topic_id": "HP-210",
+   "topic": "Proteasome 20S beta5 subunit (PSMB5)",
+   "title": "Vina Cannot Dock Boron: Bortezomib and Ixazomib Fail With \"Atom Type B Is Not a Valid AutoDock Type\" at the Proteasome β5 Site, and the Pipeline Centre Was a Cryoprotectant Molecule",
+   "file": "files/2026-12-18-health-psmb5-bortezomib-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-18: chemrxiv.org bot-wall cooldown until 17:20 PKT (12:20 UTC), site could not be opened (HP-219 attempted 16:32-16:33 PKT; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-18",
+   "topic_id": "HP-206",
+   "topic": "Bromodomain-containing protein 4 (BRD4)",
+   "title": "Everything Scores the Same: JQ1 (−8.92), Four ChEMBL Leads (−8.54 to −8.83), Molibresib (−9.37) and Birabresib (−9.14) Are Indistinguishable at BRD4 BD1 (4QB3), and the Co-Crystal Ligand Re-Docks Near-Last",
+   "file": "files/2026-12-18-health-brd4-jq1-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-18: chemrxiv.org bot-wall cooldown until 17:20 PKT (12:20 UTC), site could not be opened (HP-219 attempted 16:32-16:33 PKT; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
   }
  ],
  "used_topic_ids": [
@@ -2839,6 +2899,11 @@
   "HP-208",
   "HP-223",
   "HP-227",
-  "HP-218"
+  "HP-218",
+  "HP-219",
+  "HP-228",
+  "HP-230",
+  "HP-210",
+  "HP-206"
  ]
 }

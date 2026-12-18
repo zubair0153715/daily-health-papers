@@ -1,0 +1,121 @@
+{
+ "pdb_id": "1E9H",
+ "center": [
+  6.64,
+  44.78,
+  51.91
+ ],
+ "protocol": "AutoDock Vina 1.2.7 via dock.dock, box 22.5 A, exhaustiveness 8, 3 poses; receptor ATOM-only prep (HETATM stripped)",
+ "results": [
+  {
+   "name": "flavopiridol",
+   "pubchem_cid": 5287969,
+   "smiles": "CN1CCC(C(C1)O)C2=C(C=C(C3=C2OC(=CC3=O)C4=CC=CC=C4Cl)O)O",
+   "descriptors": {
+    "mw": 401.85,
+    "logp": 3.3,
+    "hbd": 3,
+    "hba": 6
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.3,
+    "poses": [
+     -9.3,
+     -9.29,
+     -8.64
+    ],
+    "pdb_id": "1E9H"
+   }
+  },
+  {
+   "name": "indirubin",
+   "pubchem_cid": 10177,
+   "smiles": "C1=CC=C2C(=C1)C(=C(N2)O)C3=NC4=CC=CC=C4C3=O",
+   "descriptors": {
+    "mw": 262.27,
+    "logp": 3.19,
+    "hbd": 2,
+    "hba": 3
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.15,
+    "poses": [
+     -9.15,
+     -9.01,
+     -8.94
+    ],
+    "pdb_id": "1E9H"
+   }
+  },
+  {
+   "name": "seliciclib",
+   "pubchem_cid": 160355,
+   "smiles": "CCC(CO)NC1=NC(=C2C(=N1)N(C=N2)C(C)C)NCC3=CC=CC=C3",
+   "descriptors": {
+    "mw": 354.46,
+    "logp": 3.2,
+    "hbd": 3,
+    "hba": 6
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -8.19,
+    "poses": [
+     -8.19,
+     -8.16,
+     -8.13
+    ],
+    "pdb_id": "1E9H"
+   }
+  },
+  {
+   "name": "staurosporine",
+   "pubchem_cid": 44259,
+   "smiles": "CC12C(C(CC(O1)N3C4=CC=CC=C4C5=C6C(=C7C8=CC=CC=C8N2C7=C53)CNC6=O)NC)OC",
+   "descriptors": {
+    "mw": 466.54,
+    "logp": 4.35,
+    "hbd": 2,
+    "hba": 4
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.94,
+    "poses": [
+     -9.94,
+     -9.62,
+     -9.05
+    ],
+    "pdb_id": "1E9H"
+   }
+  },
+  {
+   "name": "kenpaullone",
+   "pubchem_cid": 3820,
+   "smiles": "C1C2=C(C3=CC=CC=C3NC1=O)NC4=C2C=C(C=C4)Br",
+   "descriptors": {
+    "mw": 327.18,
+    "logp": 4.09,
+    "hbd": 2,
+    "hba": 1
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -7.87,
+    "poses": [
+     -7.87,
+     -7.61,
+     -7.44
+    ],
+    "pdb_id": "1E9H"
+   }
+  }
+ ]
+}

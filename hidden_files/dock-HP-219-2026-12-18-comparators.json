@@ -1,0 +1,123 @@
+{
+ "pdb_id": "5NM4",
+ "center": [
+  0.29,
+  98.65,
+  53.41
+ ],
+ "protocol": "AutoDock Vina 1.2.7 via dock.dock, box 22.5 A, exhaustiveness 8, 3 poses; receptor ATOM-only prep (HETATM stripped)",
+ "results": [
+  {
+   "name": "ZM 241385",
+   "pubchem_cid": 176407,
+   "smiles": "C1=COC(=C1)C2=NN3C(=NC(=NC3=N2)NCCC4=CC=C(C=C4)O)N",
+   "descriptors": {
+    "mw": 337.34,
+    "logp": 1.72,
+    "hbd": 3,
+    "hba": 8
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.12,
+    "poses": [
+     -9.12,
+     -8.96,
+     -8.65
+    ],
+    "pdb_id": "5NM4"
+   }
+  },
+  {
+   "name": "caffeine",
+   "pubchem_cid": 2519,
+   "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+   "descriptors": {
+    "mw": 194.19,
+    "logp": -1.03,
+    "hbd": 0,
+    "hba": 3
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -6.08,
+    "poses": [
+     -6.08,
+     -6.07,
+     -5.9
+    ],
+    "pdb_id": "5NM4"
+   }
+  },
+  {
+   "name": "theophylline",
+   "pubchem_cid": 2153,
+   "smiles": "CN1C2=C(C(=O)N(C1=O)C)NC=N2",
+   "descriptors": {
+    "mw": 180.17,
+    "logp": -1.04,
+    "hbd": 1,
+    "hba": 3
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -5.72,
+    "poses": [
+     -5.72,
+     -5.68,
+     -5.67
+    ],
+    "pdb_id": "5NM4"
+   }
+  },
+  {
+   "name": "adenosine",
+   "pubchem_cid": 60961,
+   "smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)CO)O)O)N",
+   "descriptors": {
+    "mw": 267.25,
+    "logp": -1.98,
+    "hbd": 4,
+    "hba": 8
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -7.51,
+    "poses": [
+     -7.51,
+     -6.92,
+     -6.88
+    ],
+    "pdb_id": "5NM4"
+   }
+  },
+  {
+   "name": "preladenant",
+   "pubchem_cid": 10117987,
+   "smiles": "COCCOC1=CC=C(C=C1)N2CCN(CC2)CCN3C4=C(C=N3)C5=NC(=NN5C(=N4)N)C6=CC=CO6",
+   "descriptors": {
+    "mw": 503.57,
+    "logp": 2.16,
+    "hbd": 1,
+    "hba": 10
+   },
+   "pains": [
+    "anil_di_alk_C(246)"
+   ],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -8.55,
+    "poses": [
+     -8.55,
+     -8.43,
+     -8.26
+    ],
+    "pdb_id": "5NM4"
+   }
+  }
+ ]
+}
