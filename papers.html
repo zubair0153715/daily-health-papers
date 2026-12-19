@@ -4,9 +4,9 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Research Papers — Zubair Ali</title>
-<meta name="description" content="277 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
+<meta name="description" content="284 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
 <meta property="og:title" content="Research Papers — Zubair Ali"/>
-<meta property="og:description" content="277 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
+<meta property="og:description" content="284 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://zubair0153715.github.io/daily-health-papers/"/>
 <meta property="og:image" content="https://zubair0153715.github.io/daily-health-papers/og-image.png"/>
@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="900"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Research Papers — Zubair Ali"/>
-<meta name="twitter:description" content="277 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
+<meta name="twitter:description" content="284 AI drug-discovery and research manuscripts by Zubair Ali, Pharm-D student, SMBBMU Larkana — open, with full text and PDFs."/>
 <meta name="twitter:image" content="https://zubair0153715.github.io/daily-health-papers/og-image.png"/>
 <style>
 *{box-sizing:border-box}
@@ -54,7 +54,7 @@ footer{color:#777;font-size:13px;margin-top:32px;border-top:1px solid #e5e0d5;pa
 <body>
 <h1>Research Papers</h1>
 <p class="sub">Zubair Ali — Pharm-D student, SMBBMU Larkana, Pakistan · ORCID 0009-0001-5921-7509 · <a href="https://github.com/zubair0153715/daily-health-papers">daily-health-papers on GitHub</a></p>
-<div class="counts"><b>277 manuscripts</b><b>Health: 231</b><b>Brain: 12</b><b>Space: 11</b><b>Natural Science: 7</b><b>Social Science: 7</b><b>Drug Discovery: 9</b></div>
+<div class="counts"><b>284 manuscripts</b><b>Health: 237</b><b>Brain: 12</b><b>Space: 11</b><b>Natural Science: 8</b><b>Social Science: 7</b><b>Drug Discovery: 9</b></div>
 <p class="note"><b>AI-assisted drafts — NOT peer-reviewed, NOT published.</b> All claims require independent verification. Two early manuscripts were submitted to ChemRxiv and rejected (framework/hypothesis without new data); their reworked v2 versions are marked "ready to submit". Nothing here is submitted anywhere — submission is the author's own click after he approves a paper. New manuscripts are added daily.</p>
 <div class="controls">
 <input type="search" id="q" placeholder="Search titles…" aria-label="Search papers"/>
@@ -66,7 +66,926 @@ footer{color:#777;font-size:13px;margin-top:32px;border-top:1px solid #e5e0d5;pa
 <button data-f="social">Social Science</button>
 <button data-f="drugdiscovery">Drug Discovery</button>
 </div>
-<section id="sec-health" data-field="health"><h2>Health <span class="count">(231)</span></h2>
+<section id="sec-health" data-field="health"><h2>Health <span class="count">(237)</span></h2>
+<article class="card" id="2026-12-19-claude-conjecture-validation-ebg-galactosyl-hydroxylysine" data-field="health" data-title="docking cannot settle it: a computational check of claude conjecture 32, the ebg galactosyl-hydroxylysine substrate claim">
+<div class="meta"><span class="date">2026-12-19</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>Docking Cannot Settle It: A Computational Check of Claude Conjecture 32, the Ebg Galactosyl-Hydroxylysine Substrate Claim</h3>
+<p class="abs">Escherichia coli has a second beta-galactosidase, Ebg, whose natural substrate was unknown for about fifty years. Claude Conjecture 32 proposes that the substrate is galactosyl-hydroxylysine (Gal-Hyl), a collagen-derived sugar-amino acid, and Anthropic reports preliminary laboratory support: purified EbgA–EbgC cleaved…</p>
+<p class="links"><a href="papers/2026-12-19-claude-conjecture-validation-ebg-galactosyl-hydroxylysine.pdf">PDF</a> · <a href="papers/2026-12-19-claude-conjecture-validation-ebg-galactosyl-hydroxylysine.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification.</strong></p>
+<p>Author: Zubair Ali, Pharm-D student, Faculty of Pharmacy, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+Drafting assistant: Lapis
+Date: 19 December 2026</p>
+<p><strong>Credit and provenance.</strong> The conjecture tested here is not ours. It is Entry 32 of <em>Claude Conjectures</em>, the open catalog published by Anthropic on 17 December 2026, in which Anthropic's molecular biology team and teams of Claude agents proposed 270 candidate biological findings from public genome and protein data, with up to USD 100 million in grants for outside scientists to test them. This paper is an independent computational check of one entry, done without grant funding. All credit for the conjecture belongs to Anthropic and the prior literature it cites, including Miyazaki's 2014 doctoral thesis on the neighbouring enzyme YgjK.</p>
+<h2>Abstract</h2>
+<p><em>Escherichia coli</em> has a second beta-galactosidase, Ebg, whose natural substrate was unknown for about fifty years. Claude Conjecture 32 proposes that the substrate is galactosyl-hydroxylysine (Gal-Hyl), a collagen-derived sugar-amino acid, and Anthropic reports preliminary laboratory support: purified EbgA–EbgC cleaved 20–33% of 10 mM Gal-Hyl within 5 minutes in one unreplicated run. We asked a narrower question: can standard molecular docking, of the kind used for drug-discovery triage, independently distinguish Gal-Hyl from lactose in the EbgA active site? Using the AlphaFold model of EbgA (UniProt P06864, global pLDDT 95.56), centred on the catalytic residues Glu449 and Glu512, we docked Gal-Hyl, lactose, galactose and hydroxylysine with AutoDock Vina, two runs each. Gal-Hyl scored −5.98 and −5.88 kcal/mol; lactose scored −5.80 and −5.82 kcal/mol. The gap, about 0.1 kcal/mol, is inside docking noise. Both products scored weaker (galactose −4.98/−5.00; hydroxylysine −5.21/−5.21), which is the correct direction for a substrate-versus-product pattern, but the substrate comparison itself is unresolved by docking. <strong>Docking is triage, not proof. Only a lab assay decides</strong> — and for this conjecture the deciding assay is a replicated enzyme-kinetics measurement, not a better docking score.</p>
+<p>Keywords: Claude Conjectures; Ebg; beta-galactosidase; galactosyl-hydroxylysine; molecular docking; AlphaFold; computational validation</p>
+<h2>1. Introduction</h2>
+<p>On 17 December 2026 Anthropic published <em>Claude Conjectures</em>: 270 candidate discoveries, selected by human scientists from about 2.3 million leads logged by Claude agents mining public genomics and protein-structure data over about two months. Anthropic states plainly that a conjecture is a claim with strong supporting evidence that experiments have not yet confirmed, that some will prove false, and that none has been peer-reviewed. Four entries received preliminary laboratory testing in Anthropic's own lab. Entry 32 is one of the four.</p>
+<p>Entry 32 concerns Ebg, the second beta-galactosidase of <em>E. coli</em>. Wild-type Ebg has virtually no activity toward lactose, the substrate of the well-known LacZ enzyme, and its natural substrate was never identified. The conjecture proposes a three-protein pathway: the periplasmic glucosidase YgjK removes glucose from the collagen glycan glucosyl-galactosyl-hydroxylysine, the predicted permease YgjI imports the resulting Gal-Hyl, and cytoplasmic Ebg cleaves Gal-Hyl into galactose and hydroxylysine. Anthropic's assay found that purified EbgA–EbgC converted about 20–33% of 10 mM Gal-Hyl within 5 minutes and 25–40% by 18 hours, that EbgA alone gave no clear product, that the presumed nucleophile mutant E512Q gave only a trace, and that LacZ gave a faint spot after 18 hours, about a third of the 5-minute Ebg spot. The catalog itself lists the limitations: one unreplicated run, no time-zero sample, products identified only by co-migration and staining, and cleavage at high concentration does not establish the natural substrate.</p>
+<p>This paper does not repeat that assay. It tests whether a cheap computational method — the same docking triage used daily in our LeadForge drug-discovery pipeline — can independently support or weaken the substrate claim. That question matters beyond Ebg: if docking scores are to be used to rank 270 conjectures for follow-up, we need to know what a docking gap of a given size actually means.</p>
+<h3>Shortlist considered</h3>
+<p>From the catalog we shortlisted five entries that a student computational pipeline could in principle check: (1) Entry 32, Ebg/Gal-Hyl — a defined enzyme, a defined small-molecule substrate, a public AlphaFold structure; (2) Entry 31, FRIDGE RNA-guided DNA-cutting enzymes — checkable by sequence and structure comparison, but no small-molecule ligand; (3) Entry 33, coral nucleases — similar limitation; (4) animal Polinton inteins — sequence-checkable splicing motifs, no docking target; (5) shark GPR139-like smell receptors — a GPCR family claim, dockable in principle but the ligand is unknown. Entry 32 was chosen because it is the only shortlisted entry where the claim names both the protein and the exact small molecule, so a docking test has a clean falsifier.</p>
+<h2>2. Claim and falsifier</h2>
+<p><strong>Falsifiable claim.</strong> In the EbgA active site, Gal-Hyl docks measurably better than lactose — by a margin larger than run-to-run docking noise — consistent with Gal-Hyl, not lactose, being the substrate the pocket is shaped for.</p>
+<p><strong>Falsifier.</strong> If Gal-Hyl and lactose dock within noise of each other (here, a mean gap below about 0.3 kcal/mol, roughly twice the observed repeat spread), the claim fails: docking cannot distinguish the proposed substrate from the sugar wild-type Ebg barely cleaves, and no docking-based support for the conjecture can be claimed.</p>
+<p><strong>Causal identification: association only.</strong> Docking estimates pose compatibility in a predicted structure. It cannot identify catalytic turnover, and a better score does not cause, or prove, substrate status. Any causal claim about Ebg's natural substrate requires enzyme kinetics in vitro and, beyond that, evidence in living cells.</p>
+<h2>3. Methods</h2>
+<p><strong>Protein.</strong> EbgA sequence and annotation from UniProt P06864 (BGA2_ECOLI, reviewed; 1,030 amino acids; EC 3.2.1.23; catalytic residues Glu449, proton donor, and Glu512, nucleophile). Structure: AlphaFold model AF-P06864-F1 version 6 (global pLDDT 95.56; 93.9% of residues above pLDDT 90, per the AlphaFold API record retrieved 19 December 2026). No experimental EbgA structure was used; this is a predicted structure and is treated as such. EbgC (UniProt P0AC73, 149 amino acids), the beta subunit required for activity in Anthropic's assay, was not modelled; docking was into EbgA alone, which is a stated limitation.</p>
+<p><strong>Docking centre.</strong> Midpoint of the alpha-carbon coordinates of Glu449 (3.217, −15.014, −11.429) and Glu512 (0.983, −10.751, −0.921) in the AlphaFold model: centre (2.100, −12.883, −6.175). Box 22.5 Å on each side. To keep receptor preparation tractable, residues whose alpha carbon lies within 28 Å of the centre were retained (389 residues); the pocket residues are unchanged by this crop.</p>
+<p><strong>Ligands.</strong> Gal-Hyl, PubChem CID 123986, formula C12H24N2O8, isomeric SMILES from PubChem. Lactose, PubChem CID 6134, C12H22O11. Galactose and hydroxylysine (the two products) from standard SMILES. Ligand preparation and docking used the LeadForge pipeline: RDKit conformer generation, Meeko PDBQT preparation, AutoDock Vina, exhaustiveness 16, five poses per run, two independent runs per ligand. Receptor preparation used RDKit Gasteiger charges with simplified AutoDock atom types — triage-grade, as in all LeadForge runs.</p>
+<p><strong>Sequence comparison.</strong> EbgA (1,030 aa) was compared with LacZ (UniProt P00722, 1,024 aa; catalytic Glu462 and Glu538) by matching-block analysis. This is a rough similarity check, not a substitute for a proper alignment, and is reported as such.</p>
+<h2>4. Results</h2>
+<table>
+<thead>
+<tr>
+<th>Ligand</th>
+<th>Role in claim</th>
+<th>Run 1 (kcal/mol)</th>
+<th>Run 2 (kcal/mol)</th>
+<th>Mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Galactosyl-hydroxylysine</td>
+<td>Proposed substrate</td>
+<td>−5.98</td>
+<td>−5.88</td>
+<td>−5.93</td>
+</tr>
+<tr>
+<td>Lactose</td>
+<td>Sugar wild-type Ebg barely cleaves</td>
+<td>−5.80</td>
+<td>−5.82</td>
+<td>−5.81</td>
+</tr>
+<tr>
+<td>Hydroxylysine</td>
+<td>Product</td>
+<td>−5.21</td>
+<td>−5.21</td>
+<td>−5.21</td>
+</tr>
+<tr>
+<td>Galactose</td>
+<td>Product</td>
+<td>−4.98</td>
+<td>−5.00</td>
+<td>−4.99</td>
+</tr>
+</tbody>
+</table>
+<p>Run-to-run repeat spread was 0.10 kcal/mol for Gal-Hyl and 0.02 kcal/mol for lactose. The mean Gal-Hyl advantage over lactose is <strong>0.12 kcal/mol</strong> — the same size as the repeat spread, and far below the roughly 1–2 kcal/mol uncertainty typical of Vina scoring against measured binding. By the falsifier set in Section 2, <strong>the claim fails</strong>: docking does not measurably distinguish the proposed substrate from lactose in this pocket.</p>
+<p>Two weaker patterns point in the expected direction and are reported without overstating them. First, both cleavage products dock worse than both intact substrates (means −5.21 and −4.99 versus −5.93 and −5.81), which is the direction expected if the pocket binds the intact glycoside more than its fragments. Second, Gal-Hyl's best pose in each run was its top-ranked pose, with the five poses spanning −5.98 to −5.37 kcal/mol; no pose-level analysis is claimed beyond that.</p>
+<p>Sequence comparison underlines why the pocket question is genuinely open: EbgA and LacZ share only about 276 matching residues in matching blocks, roughly 27% of the shorter sequence by this rough measure, consistent with the catalog's statement that the Ebg clade diverged from LacZ over two billion years ago. Two enzymes this diverged can easily differ in substrate, but divergence alone does not name the substrate.</p>
+<p><strong>Memorable number: 0.12 kcal/mol.</strong> That is the entire docking advantage of the proposed natural substrate over lactose — smaller than the noise of the method. Anyone ranking conjectures by docking gaps of this size is ranking noise.</p>
+<h2>5. Discussion</h2>
+<p>The honest reading is narrow. Our docking neither confirms nor refutes Conjecture 32. It shows that a standard triage method, applied exactly as we apply it to drug-discovery leads, cannot settle this substrate claim. That is itself useful information for the 266 conjectures with no lab data at all: a docking score in the −5 to −6 kcal/mol range for a sugar-sized ligand in a predicted pocket is what almost any plausible glycoside would score, substrate or not.</p>
+<p>The strongest incumbent explanation remains the one Anthropic's own limitations section states: Gal-Hyl cleavage at 10 mM in a single unreplicated run may reflect promiscuous activity at high concentration rather than the natural substrate, and the pathway has an unresolved gap — a known hydroxylysine-degradation route was rarer in genomes encoding Ebg-clade enzymes (0.9%) than in control genomes (5.9%). Against that incumbent, our result adds nothing in either direction, and we say so plainly rather than dressing a 0.12 kcal/mol gap as support.</p>
+<p>What would actually decide the claim is known and cheap relative to a USD 120,000 grant: replicated steady-state kinetics (kcat/Km) of purified EbgA–EbgC on Gal-Hyl versus lactose and versus other candidate glycosides, with product identification by mass spectrometry rather than co-migration; then a growth or competition assay asking whether Ebg gives <em>E. coli</em> a fitness benefit when Gal-Hyl or collagen glycans are the available sugar. The catalog's own follow-up questions — whether lactose-adapting mutations trade off against Gal-Hyl cleavage, and whether Ebg helps <em>E. coli</em> scavenge sugars in the injured gut — are the right next questions, and both are wet-lab questions.</p>
+<p>For a Pharm-D student pipeline, the value of this exercise is calibration. Our LeadForge reports already treat docking as triage with explicit noise floors; this check shows the same discipline applied to someone else's claim, including when the answer is "the method cannot tell." A null computational result, reported with its numbers, is worth more than a decorated one.</p>
+<h2>6. Limitations</h2>
+<ol>
+<li>Predicted structure only. AlphaFold model AF-P06864-F1 is high-confidence overall (global pLDDT 95.56), but side-chain placement in the pocket is modelled, not measured, and no ligand-bound EbgA structure was used.</li>
+<li>EbgA alone. Anthropic's assay required the EbgA–EbgC complex; EbgA alone gave no clear product. Docking into EbgA alone may miss pocket shaping by EbgC.</li>
+<li>Triage-grade preparation. RDKit Gasteiger charges and simplified atom types, rigid receptor, no explicit water, no molecular dynamics, no free-energy calculation. Protonation of Gal-Hyl's amino and carboxyl groups at physiological pH was not enumerated; the PubChem isomeric SMILES form was docked as supplied.</li>
+<li>Two runs per ligand. Enough to expose repeat spread at the 0.1 kcal/mol scale, not enough for a statistical claim.</li>
+<li>Rough sequence similarity. Matching-block counting is not a rigorous alignment; the 27% figure is indicative only.</li>
+<li>Catalog coverage. We shortlisted from catalog entries described in the announcement, technical-paper summaries and press coverage, and read Entry 32 in full; we did not read all 270 entries. A better computational target may exist in the unread remainder. Gaps of this kind are named here rather than hidden.</li>
+<li>No laboratory work was done by us. Every experimental number cited is Anthropic's, from the catalog entry, and is preliminary and unreplicated by their own statement.</li>
+</ol>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker:</strong> the Claude Conjectures grant review team at Anthropic, which begins reviewing applications in the first week of January 2027, and, secondarily, university research offices (including ORIC at SMBBMU) deciding which conjectures to put a principal investigator behind.</p>
+<p><strong>Exact change proposed:</strong> require each grant application that cites computational evidence to state the method's noise floor and the size of the claimed effect against it — for docking, the repeat-run spread and the gap being claimed — and to label effects inside noise as "unresolved by this method" rather than as support. Concretely, a one-line field in the application form: "Computational effect size vs method noise: ___ kcal/mol vs ___ kcal/mol repeat spread." This costs nothing, takes one minute, and would have correctly classified the present result before any money moved.</p>
+<p><strong>Islamic principle.</strong> The Qur'an instructs believers, when news arrives, to verify it before acting on it, lest they harm people in ignorance (Qur'an 49:6). The principle applied here is verification before action: a claim — even from a respected source, even one we hope is true — is checked with the tools available, the check's limits are stated, and resources are committed only on what survives checking. Our docking check is exactly that discipline at student scale: verify first, spend later, and say plainly when the check cannot decide.</p>
+<h2>8. Conclusion</h2>
+<p>Claude Conjecture 32 may well be right; Anthropic's preliminary assay points that way, and the gene-neighbourhood logic is elegant. But standard docking cannot tell Gal-Hyl from lactose in the EbgA pocket — the gap is 0.12 kcal/mol, inside noise. The conjecture deserves a replicated kinetics assay, not a docking headline. Docking is triage, not proof. Only a lab assay decides.</p>
+<h2>References</h2>
+<ol>
+<li>Anthropic. Claude Conjectures catalog, Entry 32: "The natural substrate of Escherichia coli's second beta-galactosidase, Ebg, may be galactosyl-hydroxylysine from collagen." conjectures.claude.com/genome-gazing/32. Accessed 19 December 2026.</li>
+<li>Yoon et al. 2026. "Scaling agentic discovery reveals anomalous biological phenomena." Anthropic technical paper, 17 December 2026 (as cited in the catalog).</li>
+<li>Campbell et al. 1973. "Evolution of a Second Gene for beta-Galactosidase in Escherichia coli." Proceedings of the National Academy of Sciences (as cited in the catalog).</li>
+<li>Hartl &amp; Hall 1974. "Second naturally occurring beta-galactosidase in E. coli." Nature (as cited in the catalog).</li>
+<li>Kurakata et al. 2008. "Structural Insights into the Substrate Specificity and Function of Escherichia coli K12 YgjK." Journal of Molecular Biology (as cited in the catalog).</li>
+<li>Miyazaki et al. 2013. "Structure of a bacterial glycoside hydrolase family 63 enzyme in complex with its glycosynthase product." FEBS Journal (as cited in the catalog).</li>
+<li>Miyazaki 2014. Doctoral thesis, Tokyo University of Agriculture and Technology (as cited in the catalog).</li>
+<li>Hall &amp; Malik 1998. "Determining the evolutionary potential of a gene." Molecular Biology and Evolution (as cited in the catalog).</li>
+<li>UniProt P06864 (BGA2_ECOLI), P0AC73 (EBGC_ECOLI), P00722 (BGAL_ECOLI). Accessed via UniProt REST, 19 December 2026.</li>
+<li>AlphaFold Protein Structure Database, model AF-P06864-F1 version 6. Accessed via AlphaFold API, 19 December 2026.</li>
+<li>PubChem CID 123986 (galactosylhydroxylysine) and CID 6134 (lactose). Accessed via PubChem PUG REST, 19 December 2026.</li>
+<li>Qur'an 49:6 (Surah Al-Hujurat).</li>
+</ol>
+<h2>Data availability</h2>
+<p>Docking inputs and outputs (AlphaFold model, cropped pocket PDB, docking-results.json with all poses and repeat runs) are saved with this draft in the project workspace under hidden_files/conjecture-ebg/. Ligand SMILES are given in the Methods via their PubChem CIDs. No new experimental data were generated.</p>
+<h2>Disclosure</h2>
+<p>This draft was prepared with AI assistance (Lapis) at the author's direction. The conjecture belongs to Anthropic's Claude Conjectures catalog; a patent application related to Entry 32 has been filed by Anthropic, per the catalog disclosure. The author has no grant, no laboratory result, and no claim on the conjecture. Nothing here should be cited as peer-reviewed evidence.</p></div></details>
+</article>
+<article class="card" id="2026-12-18-health-rsv-polymerase-pc786-benchmark" data-field="health" data-title="the resistance residue is not in the structure: pc786 scores −9.57 kcal/mol in the rsv polymerase palm pocket (9n36), behind four chembl leads, and tyr1631 is absent from every l–p structure checked">
+<div class="meta"><span class="date">2026-12-18</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>The Resistance Residue Is Not in the Structure: PC786 Scores −9.57 kcal/mol in the RSV Polymerase Palm Pocket (9N36), Behind Four ChEMBL Leads, and Tyr1631 Is Absent From Every L–P Structure Checked</h3>
+<p class="abs">No respiratory syncytial virus (RSV) polymerase inhibitor is approved for any indication, so this benchmark compares investigational compounds, not a reference drug.</p>
+<p class="links"><a href="papers/2026-12-18-health-rsv-polymerase-pc786-benchmark.pdf">PDF</a> · <a href="papers/2026-12-18-health-rsv-polymerase-pc786-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-18 · <strong>Health Papers Agent — Paper #228</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> respiratory syncytial virus; RSV polymerase; L protein; PC786; lumicitabine; cryo-EM; molecular docking; Pakistan</p>
+<hr />
+<h2>Abstract</h2>
+<p>No respiratory syncytial virus (RSV) polymerase inhibitor is approved for any indication, so this benchmark compares investigational compounds, not a reference drug. PC786, an inhaled non-nucleoside L-protein inhibitor with a reported minigenome IC50 of 0.5 nM, is the comparator; its resistance mutation is Tyr1631His in the L protein. We asked whether a standard automated docking pipeline can rank RSV polymerase inhibitors. The pipeline identified the L protein (UniProt Q9IWW8) and ChEMBL target CHEMBL6195764 with 22 activities, then found no PDB structure and stopped. Audit showed why that answer is incomplete and why the obvious correction also fails: L–P cryo-EM structures exist (6PZK, 6UEN, 9ECV, 9N36), but in every one checked, chain A ends at residue 1460–1461, so Tyr1631 — the residue that defines PC786 resistance — is not present in any available structure. We therefore docked seven compounds into the only ligand-defined pocket available to the protocol, the palm-domain non-nucleoside site of 9N36 (2.72 Å cryo-EM), centred on the co-modelled ligand. PC786 scored −9.57 kcal/mol, behind all four ChEMBL leads (−10.75 to −11.36), including the lead with the weakest recorded activity (IC50 3,830 nM, score −11.36, best in table). Lumicitabine scored −7.82 and ribavirin −6.06 kcal/mol. Docking rank here does not track recorded potency, and the pocket docked into is not the pocket PC786 resistance maps to. The next step is a minigenome or RdRp assay panel, not a larger screen. The claim would be refuted if a single-format RSV polymerase assay reproduced this docking order in measured IC50 values, or if a structure containing Tyr1631 showed PC786 bound at that site with the four leads scoring worse by more than 2 kcal/mol under the same protocol.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>RSV is a leading cause of infant hospitalisation in Pakistan. In a three-year prospective study at Aga Khan University Hospital, Karachi, RSV was detected in 223 of 1,150 children under five admitted with acute respiratory illness (19%), with the highest detection rate in infants under three months (48 of 168, 29%) [1]. Treatment remains supportive for most children. Vaccines and monoclonal antibodies now prevent some disease, but there is no approved small-molecule polymerase inhibitor to treat established infection. That gap is the reason the L protein matters.</p>
+<p>The L protein is the viral RNA-dependent RNA polymerase and also carries the capping (polyribonucleotidyl transferase) and methyltransferase activities, working with the tetrameric phosphoprotein P [3, 6]. PC786 is a nebulised, non-nucleoside L inhibitor. In preclinical work it inhibited RSV RdRp activity in a cell-free enzyme assay at IC50 2.1 nM and in a minigenome assay at IC50 0.5 nM; passaging under escalating PC786 selected a single dominant resistance mutation, Tyr1631His in L, the same position selected by the related inhibitor AZ-27, and the mutant virus was more than 660-fold less sensitive [2]. <strong>PC786 is investigational and not approved; neither is lumicitabine, the nucleoside analogue also docked here. No RSV polymerase inhibitor is an approved medicine.</strong> Ribavirin, included as a weak comparator, is a broad-spectrum nucleoside analogue with a long and controversial history in severe RSV; it is not a selective L inhibitor.</p>
+<p>The question this paper asks is whether the standard automated pipeline — target identification, ChEMBL retrieval, structure auto-pick, Vina docking — produces a ranking that means anything for this target. The answer has two parts: the pipeline stopped at "no PDB found," which is wrong as a statement about the literature; and the corrected docking, into a real ligand-defined pocket, ranks compounds in an order that contradicts their recorded potencies, in a pocket that is not where PC786 resistance maps.</p>
+<p><strong>Falsifiable hypothesis:</strong> at a ligand-defined pocket of an RSV L–P structure, Vina will score PC786 (minigenome IC50 0.5 nM) at least 2 kcal/mol better than ribavirin and will rank seven compounds in the same order as their recorded activities. <strong>Causal identification: association only</strong> — docking scores are a computational association with one static cryo-EM model, not a causal claim about viral load in an infant, and the comparison is confounded by pocket choice (palm domain versus the Tyr1631 region), by truncation of the structure at residue ~1460, and by removal of the P tetramer and all non-protein molecules in receptor preparation.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Sources were checked on 2026-12-18 against PubMed and RCSB PDB records: RSV hospitalisations in Karachi children [1], the PC786 preclinical characterisation including the Tyr1631His escape mutant [2], the RSV polymerase complex structure [3], the 9N36 palm-domain inhibitor structure record [4], the 9ECV capping-domain inhibitor structure record [5], and a review of L-protein domain organisation [6]. The workspace daily digest series ends at 2026-11-14, so no current digest was available; that gap is stated rather than filled. The Islamic canon sweep found no classical work on viral polymerases — the subject is a twentieth-century discovery — so no classical precedent is claimed; §7 uses the <em>maqasid</em> framework only, with its source and limit named in §5. Every reference was verified by PMID, DOI or PDB entry on the day of writing.</p>
+<h3>2.2 Molecular docking — the pipeline run and its audit</h3>
+<p>The pipeline was run as <code>run_docking.py --target "RNA-directed RNA polymerase L (human respiratory syncytial virus)" --ref "PC786"</code>. It identified L (UniProt Q9IWW8, 2,165 residues), matched ChEMBL target CHEMBL6195764 (RSV polymerase, protein complex), retrieved 22 bioactivities, verified PC786 in PubChem (CID 121276461), and ranked 23 compounds. Docking then failed: <code>dock_leads</code> returned <code>no_pdb_found</code>.</p>
+<p>Audit: that failure is a property of the auto-picker, not of the literature. RSV L–P structures exist, starting with the 3.2 Å cryo-EM structure 6PZK [3]. But the obvious corrected run — dock at the PC786 resistance residue Tyr1631 — is impossible with current structures. Chain A residue ranges were read directly from the structure files for this paper: 6PZK residues 11–1460, 6UEN 10–1461, 9ECV 10–1461, 9N36 11–1460. The C-terminal ~700 residues of L, including Tyr1631 in the methyltransferase region, are unresolved in all four. A docking paper that claimed to dock PC786 "at its binding site" using any of these structures would be claiming something the coordinates do not contain.</p>
+<h3>2.3 Molecular docking — the corrected run</h3>
+<p>The corrected run used PDB 9N36 (2.72 Å cryo-EM), in which a spiroindolinone non-nucleoside inhibitor (compound 22, ligand code A1BVR) is co-modelled in a palm-domain pocket adjacent to the nucleotide site [4]. 9N36 is deposited as mmCIF only, so ATOM records were converted to PDB format by script; the receptor was trimmed to chain A (the L protein) after the full L+P conversion failed the RDKit valence check at a chain junction, and the grid was centred on the A1BVR centroid (121.75, 128.34, 125.26; 26 ligand atoms). Seven compounds were docked under the standard protocol (AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses, best reported): PC786, lumicitabine (CID 89658382) and ribavirin (CID 37542) with PubChem-verified SMILES, plus the top four ChEMBL leads from the pipeline ranking. The compound set and pocket were fixed before scores were seen. This pocket is a real, experimentally defined non-nucleoside site; it is not the Tyr1631 site, and the paper does not pretend otherwise.</p>
+<h3>2.4 PAINS screen</h3>
+<p>RDKit PAINS filters (A, B and C) returned no alerts for any of the seven docked compounds. That is reported as a negative screen result, not as proof of clean behaviour: PAINS filters catch known artefact chemotypes only, and polymerase assays have their own artefact modes (aggregation, RNA binding, fluorescence interference) that a structure filter cannot see.</p>
+<h3>2.5 Honesty limits</h3>
+<p>Docking is not antiviral activity. Vina error is roughly ±1–2 kcal/mol. The receptor is one cryo-EM model of a truncated polymerase (residues 11–1460 of 2,165) with the P tetramer removed, no RNA template, no nucleotides and no waters. The ChEMBL activities attached to the four leads are reported as recorded in the pipeline output; their assay formats were not independently re-verified, so the rank comparison in §3.2 is a comparison against recorded values, labelled as such. No minigenome, RdRp, cell-culture or animal experiment was run.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Role / recorded activity</th>
+<th>Best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CHEMBL6166119</td>
+<td>ChEMBL lead, recorded IC50 3,830 nM</td>
+<td>−11.36</td>
+<td>−11.36, −10.87, −10.83</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL6170701</td>
+<td>ChEMBL lead, recorded IC50 450 nM</td>
+<td>−11.31</td>
+<td>−11.31, −10.91, −10.78</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL6173036</td>
+<td>ChEMBL lead, recorded IC50 130 nM</td>
+<td>−10.85</td>
+<td>−10.85, −10.15, −10.03</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL6164839</td>
+<td>ChEMBL lead, recorded IC50 39 nM</td>
+<td>−10.75</td>
+<td>−10.75, −10.42, −10.42</td>
+<td>none</td>
+</tr>
+<tr>
+<td>PC786</td>
+<td>investigational NNI, minigenome IC50 0.5 nM [2]</td>
+<td>−9.57</td>
+<td>−9.57, −9.31, −9.00</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Lumicitabine</td>
+<td>investigational nucleoside</td>
+<td>−7.82</td>
+<td>−7.82, −7.81, −7.75</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Ribavirin</td>
+<td>weak broad-spectrum comparator</td>
+<td>−6.06</td>
+<td>−6.06, −5.93, −5.84</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>All values: PDB 9N36 chain A, centre (121.75, 128.34, 125.26), Vina 1.2.7, box 22.5 Å, exhaustiveness 8. Raw data: <code>hidden_files/dock-HP-228-2026-12-18.json</code> (pipeline) and <code>hidden_files/dock-HP-228-2026-12-18-CORRECTED.json</code> (corrected run).</p>
+<h3>3.2 Rank does not track recorded potency</h3>
+<p>The first half of the hypothesis holds: PC786 (−9.57) scores 3.51 kcal/mol better than ribavirin (−6.06). The second half fails completely. Among the four ChEMBL leads, docking rank is the reverse of recorded potency rank: the lead with the weakest recorded activity (CHEMBL6166119, IC50 3,830 nM) has the best score (−11.36), and the lead with the strongest recorded activity (CHEMBL6164839, IC50 39 nM) has the worst lead score (−10.75). PC786, with a reported minigenome IC50 of 0.5 nM [2] — roughly 80-fold more potent than the best recorded lead value — scores behind all four leads by 1.2–1.8 kcal/mol. Two readings are possible, and the data cannot separate them: the palm pocket is simply not where PC786 and these leads act (PC786 resistance maps to Tyr1631, which is not in the structure), or Vina scoring in this pocket rewards size and lipophilicity over the interactions that drive potency. Both readings lead to the same operational conclusion: this score table must not be used to prioritise compounds for synthesis or purchase.</p>
+<h3>3.3 Comparison with published work</h3>
+<p>The structural literature explains the trap. Gilman and colleagues' L–P structure rationalised inhibitor escape mutants available at the time [3], and newer work has defined at least two distinct non-nucleoside pockets: a capping-domain pocket (9ECV, compound 16 from a DNA-encoded library screen) [5] and the palm-domain pocket used here (9N36, compound 22) [4]. "The RSV polymerase binding site" is therefore not one place. A docking result that does not name its pocket — and does not check whether the resistance residue for its comparator is even present in the coordinates — has not yet said anything testable. No published Vina table for this exact compound set at 9N36 was found in the sweep, so no numerical cross-check is claimed.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe: two failures, one lesson</h3>
+<p>The pipeline failure ("no PDB found") and the corrected-run failure (rank inversion) are the same lesson at two levels. Automated structure picking fails silently for large viral polymerases, and manual correction fails differently: it produces a precise-looking table in a pocket the comparator drug may never visit. The audit steps that caught both — reading chain residue ranges from the files, checking whether Tyr1631 exists in the coordinates, comparing rank against recorded activity — cost minutes. They are the difference between a benchmark and a decoration.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>CHEMBL6166119 at −11.36 kcal/mol is not a lead compound; it is the compound with the weakest recorded activity in the table, scoring best in a pocket chosen because it was available. The gaps among the four leads (0.61 kcal/mol from best to worst) are well inside Vina noise. Docking is triage, not proof. Only a polymerase assay decides.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>No PAINS alerts were returned, but the validation assay still needs artefact controls: detergent sensitivity, an unrelated-enzyme counter-screen, and a fluorescence-interference check for any optical readout. A clean PAINS screen narrows the artefact list; it does not empty it.</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li>In a single-format RSV minigenome assay, PC786 will inhibit at sub-nanomolar to low-nanomolar concentration while the four ChEMBL leads require at least 10-fold higher concentrations, reversing the docking order. Measurement: minigenome IC50, one cell line, one readout, three replicates.</li>
+<li>The Tyr1631His L mutant will shift PC786 potency by at least 100-fold in the same assay (published shift: &gt;660-fold in virus, 190-fold in minigenome [2]) but will not shift lumicitabine potency by more than 3-fold, because the nucleoside acts at the nucleotide site. Measurement: wild-type versus Y1631H minigenome IC50 ratio per compound.</li>
+<li>If a future L structure resolves residues beyond 1460 including Tyr1631, re-docking PC786 at that site under this protocol will score it at least 2 kcal/mol better than its palm-pocket score of −9.57. Measurement: identical Vina protocol, centre defined from the new coordinates.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Weeks 1–3: establish or access an RSV minigenome system (plasmid-based, BSL-2, no live virus) through a documented collaboration if the home institution lacks it; validate with PC786 and ribavirin as strong and weak controls. Weeks 4–7: dose–response for the seven compounds in §3.1 against wild-type L, three independent replicates, with cytotoxicity counter-screen in the same cells. Weeks 8–10: repeat PC786 and lumicitabine against Y1631H L to test hypothesis 2. Weeks 11–12: analysis against the pre-stated hypotheses, including nulls, and a short report stating the Spearman correlation between docking rank and measured rank with its confidence interval. If minigenome access is impossible, the honest fallback is to publish the audit (§2.2) alone and not the score table as a prioritisation claim.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>Docking only. No polymerase, minigenome, cell or animal data were generated.</li>
+<li>Wrong-pocket risk is the central limit: the palm pocket of 9N36 is experimentally real, but PC786 resistance maps to Tyr1631, which is absent from 6PZK, 6UEN, 9ECV and 9N36 (chain A ends at residue 1460–1461 in each, verified from the files).</li>
+<li>Truncated receptor: residues 11–1460 of a 2,165-residue protein, P tetramer removed, no RNA, nucleotides or waters. Cryo-EM model at 2.72 Å, not a crystal structure.</li>
+<li>Noise: Vina ±1–2 kcal/mol covers all lead-to-lead gaps and the PC786-to-lead gaps.</li>
+<li>Recorded ChEMBL activities for the leads were not re-verified for assay format; if those values are wrong, §3.2's rank inversion weakens, though the Tyr1631 absence finding stands independently.</li>
+<li>Literature limits: workspace digest ends 2026-11-14; recent RSV literature was covered by targeted PubMed/RCSB checks only. The Islamic canon sweep found no classical work relevant to viral polymerases; the <em>maqasid</em> passage in §7 was read in translated excerpt in an earlier paper in this series, not a full critical edition, and that limit is named here.</li>
+<li>No Pakistan-specific data on PC786, lumicitabine or RSV monoclonal/vaccine programme costs were collected; §7 recommends a decision procedure, not a purchase.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>The pipeline found no structure for RSV L, and the structures that do exist do not contain Tyr1631, the residue that defines PC786 resistance. Docked into the palm-domain pocket of 9N36, PC786 scored −9.57 kcal/mol behind four ChEMBL leads whose recorded potencies rank in the opposite order to their scores. For this target, docking without a pocket-and-residue audit produces numbers that must not be used to prioritise compounds. The next experiment is a minigenome panel, wild-type versus Y1631H, not a larger screen.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker: the Ministry of National Health Services, Pakistan, and provincial health departments.</strong> Decision: where RSV money goes first. <strong>Exact change: spend nothing on investigational polymerase inhibitors — none is approved, and this benchmark shows the computational case for prioritising them is currently unsound — and direct RSV funds to oxygen, paediatric intensive-care capacity and evaluated prevention (maternal vaccine or monoclonal programmes) for the under-three-month group in whom Karachi data show the highest detection rate (29% of admissions) [1], with any future antiviral procurement requiring patient-level trial outcomes, not docking scores.</strong> Reversal condition: if an L inhibitor completes a randomised trial showing reduced hospitalisation or oxygen duration in infants, at a deliverable price, add it to guidelines with resistance monitoring at Tyr1631. <strong>Decision-maker: university pharmacy departments (including SMBBMU).</strong> Decision: what to require of viral-polymerase docking work. <strong>Exact change: require every such manuscript to state the structure's residue range, whether the comparator's resistance residue is present in the coordinates, and which named pocket was docked into — a score table without those three lines does not leave the department.</strong> The Islamic principles behind both recommendations are <em>hifz al-nafs</em> (preservation of life) and <em>hifz al-mal</em> (preservation of property) within the <em>maqasid</em>: Al-Ghazali states in <em>Al-Mustasfa</em> that "the objective of the Law with respect to creation consists of five matters: to preserve for them their religion, their life, their intellect, their lineage, and their property. Whatever secures the preservation of these five foundational principles is a public benefit (<em>maslaha</em>), and whatever causes these principles to be lost is a harm whose prevention constitutes a benefit" (<em>Al-Mustasfa min 'Ilm al-Usul</em>, maslaha passage; read in translated excerpt, see §5). RSV biology has no classical precedent and none is claimed; the principle governs the spending decision, not the molecule.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No human contributors, no funding, and no laboratory work are claimed.</p>
+<h2>References</h2>
+<ol>
+<li>Ali A, Yousafzai MT, Waris R, Jafri F, Aziz F, Abbasi IN, Zaidi A. RSV associated hospitalizations in children in Karachi, Pakistan: implications for vaccine prevention strategies. J Med Virol. 2017;89(7):1151–1157. doi:10.1002/jmv.24768. PMID: 28092107. (RSV in 223/1,150 under-five admissions, 19%; 29% detection under 3 months.)</li>
+<li>Coates M, Brookes D, Kim YI, Allen H, Fordyce EAF, Meals EA, Colley T, Ciana CL, Parra GF, Sherbukhin V, Stockwell JA, Thomas JC, Hunt SF, Anderson-Dring L, Onions ST, Cass L, Murray PJ, Ito K, Strong P, DeVincenzo JP, Rapeport G. Preclinical characterization of PC786, an inhaled small-molecule respiratory syncytial virus L protein polymerase inhibitor. Antimicrob Agents Chemother. 2017;61(9):e00737-17. doi:10.1128/AAC.00737-17. PMID: 28652242. (RdRp IC50 2.1 nM; minigenome IC50 0.5 nM; Tyr1631His escape, &gt;660-fold resistance.)</li>
+<li>Gilman MSA, Liu C, Fung A, Behera I, Jordan P, Rigaux P, Ysebaert N, Tcherniuk S, Sourimant J, Eleouet JF, Sutto-Ortiz P, Decroly E, Roymans D, Jin Z, McLellan JS. Structure of the respiratory syncytial virus polymerase complex. Cell. 2019;179(1):193–204.e14. doi:10.1016/j.cell.2019.08.014. PMID: 31495574. (3.2 Å cryo-EM L–P complex, PDB 6PZK.)</li>
+<li>RCSB Protein Data Bank. 9N36: cryoEM structure of respiratory syncytial virus polymerase with novel non-nucleoside inhibitor compound 22. Resolution 2.72 Å. Associated publication: discovery of a non-nucleoside inhibitor that binds to a novel site in the palm domain of the RSV RNA-dependent RNA polymerase. J Virol. 2025. Accessed 2026-12-18. (Palm pocket and ligand A1BVR used here; chain A residues 11–1460 read from the file.)</li>
+<li>RCSB Protein Data Bank. 9ECV: cryoEM structure of respiratory syncytial virus polymerase in complex with novel non-nucleoside inhibitor compound 16. Resolution 2.79 Å. Associated publication: DNA-encoded library screen identifies novel series of RSV polymerase inhibitors. J Med Chem. 2025;68:6407–6430. Accessed 2026-12-18. (Capping-domain pocket; chain A residues 10–1461 read from the file.)</li>
+<li>Sutto-Ortiz P, Eléouët JF, Ferron F, Decroly E. Biochemistry of the respiratory syncytial virus L protein embedding RNA polymerase and capping activities. Viruses. 2023;15(2):341. doi:10.3390/v15020341. (L domain organisation: RdRp, PRNTase/capping, methyltransferase, C-terminal domain.)</li>
+<li>UniProt Consortium. Q9IWW8 · L protein, RNA-directed RNA polymerase L, human respiratory syncytial virus, 2,165 residues. Accessed 2026-12-18 via the pipeline run. (Target identity and length.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-228-2026-12-18-CORRECTED.json</code> (corrected run, script <code>health-papers-agent/dock_hp228_rsv2.py</code>, log <code>hidden_files/dock-HP-228-2026-12-18-corrected.log</code>) and <code>hidden_files/dock-HP-228-2026-12-18.json</code> (original pipeline run, <code>no_pdb_found</code>); no additional data were generated. Target: RSV L protein, UniProt Q9IWW8, ChEMBL CHEMBL6195764. Structure: PDB 9N36 (2.72 Å cryo-EM, chain A residues 11–1460, palm pocket, ligand A1BVR centroid 121.75, 128.34, 125.26; mmCIF converted to PDB and trimmed to chain A by script). Compounds: PC786 PubChem CID 121276461; lumicitabine CID 89658382; ribavirin CID 37542; ChEMBL leads CHEMBL6166119, CHEMBL6170701, CHEMBL6173036, CHEMBL6164839. Docking protocol: AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses per ligand.</p></div></details>
+</article>
+<article class="card" id="2026-12-18-health-psmb5-bortezomib-benchmark" data-field="health" data-title="vina cannot dock boron: bortezomib and ixazomib fail with &quot;atom type b is not a valid autodock type&quot; at the proteasome β5 site, and the pipeline centre was a cryoprotectant molecule">
+<div class="meta"><span class="date">2026-12-18</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>Vina Cannot Dock Boron: Bortezomib and Ixazomib Fail With &quot;Atom Type B Is Not a Valid AutoDock Type&quot; at the Proteasome β5 Site, and the Pipeline Centre Was a Cryoprotectant Molecule</h3>
+<p class="abs">Bortezomib, a boronic-acid proteasome inhibitor approved for multiple myeloma, is the reference drug for this benchmark of the proteasome β5 subunit (PSMB5). We asked whether a standard automated docking pipeline can rank proteasome inhibitors. It failed twice, independently.</p>
+<p class="links"><a href="papers/2026-12-18-health-psmb5-bortezomib-benchmark.pdf">PDF</a> · <a href="papers/2026-12-18-health-psmb5-bortezomib-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-18 · <strong>Health Papers Agent — Paper #210</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> proteasome; PSMB5; bortezomib; carfilzomib; ixazomib; multiple myeloma; molecular docking; Pakistan</p>
+<hr />
+<h2>Abstract</h2>
+<p>Bortezomib, a boronic-acid proteasome inhibitor approved for multiple myeloma, is the reference drug for this benchmark of the proteasome β5 subunit (PSMB5). We asked whether a standard automated docking pipeline can rank proteasome inhibitors. It failed twice, independently. First, the pipeline auto-picked the native human 20S proteasome structure 5LE5 (1.8 Å) and centred the grid on the largest non-protein molecule it found — pentaethylene glycol, a cryoprotectant, on an alpha subunit — not on the β5 catalytic site. Second, every compound it tried to dock, bortezomib and four boronate leads, failed with the same error: "Atom type B is not a valid AutoDock type." AutoDock Vina has no boron atom type, so the entire boronate class — bortezomib and ixazomib included — is undockable by this protocol, a fact no score table would ever show. In a corrected run centred on the β5 catalytic Thr1 (chain K) of 5LE5, bortezomib and ixazomib again failed on boron, while four non-boron inhibitors docked: carfilzomib −8.69, MG132 −7.39, marizomib −6.77 and epoxomicin −6.58 kcal/mol. Those scores omit the covalent chemistry that makes carfilzomib, marizomib and epoxomicin potent, so they rank shape fit only. The next step is a chymotrypsin-like activity assay with time-dependent inhibition analysis, not a boron-blind screen. The claim would be refuted if a boron-parameterised docking protocol, validated by re-docking bortezomib into a bortezomib-bound proteasome structure within 2 Å RMSD, ranked boronate and non-boronate inhibitors in the same order as measured β5 inhibition constants.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Pakistan's cancer burden is large and mostly treated late: GLOBOCAN 2022 estimates 185,748 new cancer cases and 118,631 cancer deaths in Pakistan in 2022, modelled estimates rather than a complete national registry count [1]. Multiple myeloma is a smaller part of that burden, but it is one of the cancers where a single drug class changed survival, which makes claims about that class worth stating exactly.</p>
+<p>The proteasome β5 subunit (PSMB5) carries the chymotrypsin-like activity of the 20S core particle and is the principal target of all three FDA-approved proteasome inhibitors: bortezomib and ixazomib, which share a boronic-acid pharmacophore that binds the catalytic Thr1 oxygen, and carfilzomib, an epoxyketone that forms a covalent adduct with the same threonine [3, 4]. Proteasome inhibitors have been clinically available since 2003 and are mainstays of myeloma therapy, but almost all patients who respond eventually develop resistance, and PSMB5 mutations in the inhibitor-binding pocket are one documented mechanism in cell-line models, even though their role in patient resistance is debated [3, 5]. Bortezomib's binding mode was established crystallographically in the yeast 20S proteasome, where it occupies the β5 site preferentially over β1 and β2 [2]. <strong>Bortezomib, ixazomib and carfilzomib are approved medicines for multiple myeloma; marizomib, MG132 and epoxomicin, docked here as comparators, are investigational or tool compounds and are not approved.</strong></p>
+<p>The question this paper asks is whether the standard automated pipeline — the one used across this series — can rank this drug class at all. The answer is no, for a reason that has nothing to do with biology: the scoring engine cannot represent boron, and the structure auto-picker cannot tell a cryoprotectant from a ligand. Both failures are silent in any output that only prints successful scores.</p>
+<p><strong>Falsifiable hypothesis:</strong> at the β5 site of a human 20S structure, Vina will score bortezomib at least 2 kcal/mol better than the tool compound MG132 and will rank six proteasome inhibitors in an order consistent with their known β5 potency. <strong>Causal identification: association only</strong> — docking scores are a computational association with one static structure, not a causal claim about myeloma response, and here the comparison is additionally confounded by covalent bond formation that Vina does not model and by an atom type Vina does not contain.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Sources were checked on 2026-12-18 against PubMed and RCSB records: GLOBOCAN 2022 global statistics for the Pakistan burden [1], the yeast 20S–bortezomib crystal structure [2], a review of proteasomal adaptations and resistance to FDA-approved proteasome inhibitors [3], a review of soluble and cell-mediated drivers of proteasome inhibitor resistance [4], and the PSMB5-mutation resistance literature as summarised in those reviews [3, 5]. The workspace daily digest ends at 2026-11-14, so no current digest was available; stated, not filled. The Islamic canon sweep found no classical work on the proteasome; §7 uses the <em>maqasid</em> framework only, source and limit named in §5. Every reference was verified by PMID, DOI or PDB entry on the day of writing.</p>
+<h3>2.2 The pipeline run and its audit</h3>
+<p>The pipeline was run as <code>run_docking.py --target "Proteasome subunit beta type-5 (PSMB5)" --ref "bortezomib"</code>. Target identification was correct: human PSMB5, UniProt P28074, ChEMBL CHEMBL4662, 50 bioactivities, 26 ranked compounds. It auto-picked PDB 5LE5, the native human 20S proteasome at 1.8 Å, and reported docking <code>ok: True</code> at the run level — while every individual docking result inside it had failed.</p>
+<p>Audit found two independent failures. <strong>Centre failure:</strong> the grid centre (47.13, 222.32, 26.60) is exactly the centroid of residue 1PE G303, pentaethylene glycol — a cryoprotectant molecule sitting on an alpha subunit (chain G), recomputed from the PDB file for this paper. The centre-picker chose the largest eligible non-protein molecule (16 atoms) over modified cysteines and ions; in a native, ligand-free 20S structure there is no drug-like ligand to find, so it centred on solvent. The β5 subunits are chains K and Y; the grid was nowhere near either catalytic Thr1. <strong>Boron failure:</strong> all five attempted dockings — bortezomib and four boronate leads (CHEMBL325041, CHEMBL3347626, CHEMBL5183504, CHEMBL5196305) — failed with <code>PDBQT parsing error: Atom type B is not a valid AutoDock type</code>. Vina's atom-type set contains no boron. The ranked lead list, drawn from ChEMBL proteasome activities, is dominated by boronates precisely because boronates are what works against this target; the pipeline therefore selected for exactly the chemistry its docking engine cannot represent, and the run-level <code>ok: True</code> concealed five out of five failures.</p>
+<h3>2.3 The corrected run</h3>
+<p>The corrected run kept 5LE5 (a genuine high-resolution human structure) and centred the grid on the β5 catalytic residue itself: Thr1 of chain K, centroid (7.11, 187.86, 40.99), computed from the file. Six named compounds with PubChem-verified SMILES were docked under the standard protocol (AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses, best reported): bortezomib (CID 387447) and ixazomib (CID 25183872) as boronate controls expected to fail, and carfilzomib (CID 11556711), marizomib (CID 11347535), MG132 (CID 462382) and epoxomicin (CID 11226684) as non-boron comparators. The set was fixed before scores were seen. Receptor preparation keeps ATOM records only, so ions, cryoprotectant and modified residues were stripped; the full 28-subunit 20S particle was retained, which is why each docking took minutes rather than seconds.</p>
+<h3>2.4 PAINS screen</h3>
+<p>RDKit PAINS filters (A, B and C) returned no alerts for any of the six compounds. For covalent inhibitors this is a weak assurance: epoxyketones, beta-lactones and peptide aldehydes react with catalytic nucleophiles by design, and assay artefacts for this class are about reactivity and time dependence, not PAINS chemotypes.</p>
+<h3>2.5 Honesty limits</h3>
+<p>Vina does not model covalent bond formation, so carfilzomib, marizomib and epoxomicin scores omit the interaction that makes them irreversible inhibitors; MG132's aldehyde hemiacetal is likewise unmodelled. Vina has no boron type, so no boronate score exists in this paper and none is estimated. One native, ligand-free structure was used; the β5 pocket conformation in inhibitor-bound structures differs in detail. Noise is ±1–2 kcal/mol. No enzyme, cell or animal experiment was run.</p>
+<h2>3. Results</h2>
+<h3>3.1 The pipeline result: five dockings, five boron failures, wrong centre</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Pipeline result at cryoprotectant centre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bortezomib (query)</td>
+<td>FAILED — atom type B invalid</td>
+</tr>
+<tr>
+<td>CHEMBL325041 (recorded IC50 0.5 nM)</td>
+<td>FAILED — atom type B invalid</td>
+</tr>
+<tr>
+<td>CHEMBL3347626 (recorded IC50 0.55 nM)</td>
+<td>FAILED — atom type B invalid</td>
+</tr>
+<tr>
+<td>CHEMBL5183504 (recorded IC50 1.122 nM)</td>
+<td>FAILED — atom type B invalid</td>
+</tr>
+<tr>
+<td>CHEMBL5196305 (recorded IC50 1.202 nM)</td>
+<td>FAILED — atom type B invalid</td>
+</tr>
+</tbody>
+</table>
+<p>Centre: pentaethylene glycol 1PE G303 centroid (47.13, 222.32, 26.60), alpha-subunit surface, not the β5 site. Run-level status nevertheless reported <code>ok: True</code>. Raw data: <code>hidden_files/dock-HP-210-2026-12-18.json</code>.</p>
+<h3>3.2 Corrected run at β5 Thr1: boron still fails, non-boron compounds rank by shape</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Class / status</th>
+<th>Best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bortezomib</td>
+<td>boronate, <strong>approved</strong></td>
+<td>FAILED — boron</td>
+<td>—</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Ixazomib</td>
+<td>boronate, <strong>approved</strong></td>
+<td>FAILED — boron</td>
+<td>—</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Carfilzomib</td>
+<td>epoxyketone, <strong>approved</strong>, covalent</td>
+<td>−8.69</td>
+<td>−8.69, −7.94, −7.72</td>
+<td>none</td>
+</tr>
+<tr>
+<td>MG132</td>
+<td>peptide aldehyde, tool compound</td>
+<td>−7.39</td>
+<td>−7.39, −7.05, −6.86</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Marizomib</td>
+<td>beta-lactone, investigational, covalent</td>
+<td>−6.77</td>
+<td>−6.77, −6.53, −6.28</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Epoxomicin</td>
+<td>epoxyketone, tool compound, covalent</td>
+<td>−6.58</td>
+<td>−6.58, −6.45, −6.41</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>All values: PDB 5LE5, centre β5 (chain K) Thr1 centroid (7.11, 187.86, 40.99), Vina 1.2.7, box 22.5 Å, exhaustiveness 8. Raw data: <code>hidden_files/dock-HP-210-2026-12-18-CORRECTED.json</code>.</p>
+<p>The hypothesis is rejected before ranking begins: bortezomib has no score. Among the compounds that docked, carfilzomib's lead over MG132 is 1.30 kcal/mol — inside noise — and marizomib and epoxomicin, both potent covalent inhibitors in reality, score worst because the covalent step that drives their potency is invisible to the scoring function and because they are smaller (MW 314 and 555) than carfilzomib (MW 720). This table ranks shape complementarity of non-boron compounds in a ligand-free pocket. It must not be used to prioritise proteasome inhibitors, and a boronate-only screen run through this pipeline would return an empty table that looks like a negative result instead of a tool limitation.</p>
+<h3>3.3 Comparison with published work</h3>
+<p>The crystallographic record shows what the pipeline missed: bortezomib bound covalently through its boron to the catalytic threonine, occupying β5 preferentially, in the yeast 20S structure [2], and the same Thr1 chemistry — boronate coordination for bortezomib/ixazomib, a seven-membered oxazepane adduct for carfilzomib — is the established mechanism for the approved drugs [3]. Any docking protocol for this target that cannot represent boron or covalent adducts is not a weaker version of the right method; it is a method for a different question. No published Vina table for this compound set at 5LE5 was found in the sweep, so no numerical cross-check is claimed.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe: silent failure is the dangerous kind</h3>
+<p>Neither failure announced itself. The centre failure produced a plausible-looking coordinate triple; the boron failure produced per-compound errors inside a run that still reported success. A screening campaign built on this pipeline would have concluded that boronate leads "do not dock" and promoted whatever non-boron compounds happened to score — a selection pressure against the only chemistry with two approved drugs in the class. The audit steps that caught this — recomputing the centre ligand's identity from the file, reading per-compound errors instead of the run-level flag — are cheap and general. They belong in the pipeline as hard checks: centre ligand must be a named drug-like molecule or a named catalytic residue, and any run in which the reference drug fails to dock must fail loudly as a whole.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>Carfilzomib at −8.69 kcal/mol is not evidence it is the best β5 inhibitor; it is the largest molecule in the table, its covalent chemistry is unmodelled, and its gap over MG132 is inside noise. Marizomib's −6.77 does not demote it. Docking is triage, not proof — and for covalent, boron-containing drug classes, this docking setup is not even triage.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>No PAINS alerts were returned, but the validation assay must be designed for covalent chemistry: time-dependent IC50 measurement, jump-dilution to distinguish reversible boronates from irreversible epoxyketones, and a β1/β2 counter-screen for subunit selectivity, following the subunit-preference question the crystal structure first answered [2].</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li>In a chymotrypsin-like activity assay with purified human 20S, bortezomib and ixazomib will inhibit β5 at low-nanomolar concentrations despite having no docking score, and carfilzomib/marizomib potency will increase with pre-incubation time while bortezomib's will not. Measurement: IC50 at 0, 30 and 60 minutes pre-incubation, fluorogenic substrate.</li>
+<li>A pipeline hard-check (centre-ligand identity plus reference-drug docking success) applied retrospectively to this series' runs will flag every run whose centre was a solvent, lipid or cryoprotectant molecule. Measurement: audit log over past and next 20 runs.</li>
+<li>Boron-parameterised re-docking into a bortezomib-bound proteasome structure will reproduce the crystallographic pose within 2 Å RMSD only if the boron–Thr1 bond is constrained; unconstrained, it will not. Measurement: RMSD against the deposited ligand pose [2].</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Weeks 1–2: obtain purified human 20S proteasome and fluorogenic substrates for β5, β1 and β2 activities through a documented supplier or collaboration; validate with bortezomib and MG132 controls. Weeks 3–6: dose–response for the six compounds in §3.2 against β5, three replicates, with and without pre-incubation. Weeks 7–9: jump-dilution reversibility and β1/β2 selectivity ratios. Weeks 10–12: analysis against hypotheses 1–2, including the nulls, and a short report that states plainly which compounds docking could not score and why. If purified 20S is unobtainable, the honest fallback is a cell-lysate chymotrypsin-like activity assay with the same controls, labelled as such.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>No boronate docking score exists in this paper, because Vina cannot represent boron. The reference drug is unscored; that is the finding, and it limits every comparison.</li>
+<li>Covalent chemistry unmodelled for carfilzomib, marizomib, epoxomicin and MG132; scores are shape fit only.</li>
+<li>One native, ligand-free structure (5LE5); no inhibitor-bound human conformation, no molecular dynamics, no free-energy refinement. Full 20S particle retained, so scores may include contacts from neighbouring subunits that a trimmed receptor would exclude — disclosed, not hidden.</li>
+<li>Noise ±1–2 kcal/mol covers the carfilzomib–MG132 gap and all gaps among the three weakest scorers.</li>
+<li>ChEMBL recorded activities for the failed leads are reported as recorded, without assay-format re-verification; no conclusion rests on them.</li>
+<li>Literature limits: workspace digest ends 2026-11-14; later coverage is targeted checks only. The Islamic canon sweep found no classical work relevant to the proteasome; the <em>maqasid</em> passage in §7 was read in translated excerpt in an earlier paper in this series, not a full critical edition, named here.</li>
+<li>No Pakistan-specific data on bortezomib price, generic availability or myeloma treatment access were collected; §7 recommends decision procedures, not purchases.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>The pipeline centred its grid on a cryoprotectant molecule and then failed to dock bortezomib and every boronate lead, because AutoDock Vina has no boron atom type — while reporting the run as successful. Corrected to the β5 Thr1 site, bortezomib and ixazomib still cannot be scored, and the four non-boron compounds rank by shape alone (carfilzomib −8.69 to epoxomicin −6.58 kcal/mol) with their covalent chemistry invisible. For this drug class, the standard pipeline is not a ranking tool. The audit checks that caught both failures should be hard gates in any future run.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker: the Drug Regulatory Authority of Pakistan (DRAP) and provincial health departments.</strong> Decision: myeloma drug procurement priorities. <strong>Exact change: judge proteasome inhibitors by trial outcomes and landed generic price — bortezomib first, as the longest-established agent in the class [3] — and give no weight to computational rankings for this class, which this benchmark shows cannot even score the boronate drugs; direct savings to diagnosis (serum protein electrophoresis, free light chains) so myeloma is found before end-organ damage, against a national cancer burden of 185,748 estimated new cases in 2022 [1].</strong> Reversal condition: if a boron-aware, covalency-aware computational method is validated against measured β5 inhibition constants and patient outcomes, its rankings may inform — never replace — procurement review. <strong>Decision-maker: university pharmacy departments (including SMBBMU) and pipeline maintainers.</strong> Decision: release criteria for docking runs. <strong>Exact change: hard-fail any run whose centre ligand is a solvent, lipid, ion or cryoprotectant, and any run in which the reference drug fails to dock for any reason, including missing atom types.</strong> The Islamic principles behind both recommendations are <em>hifz al-nafs</em> (preservation of life) and <em>hifz al-mal</em> (preservation of property) within the <em>maqasid</em>: Al-Ghazali states in <em>Al-Mustasfa</em> that "the objective of the Law with respect to creation consists of five matters: to preserve for them their religion, their life, their intellect, their lineage, and their property. Whatever secures the preservation of these five foundational principles is a public benefit (<em>maslaha</em>), and whatever causes these principles to be lost is a harm whose prevention constitutes a benefit" (<em>Al-Mustasfa min 'Ilm al-Usul</em>, maslaha passage; read in translated excerpt, see §5). Proteasome biology has no classical precedent and none is claimed; the principle governs the spending and release decisions, not the molecule.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No human contributors, no funding, and no laboratory work are claimed.</p>
+<h2>References</h2>
+<ol>
+<li>Bray F, Laversanne M, Sung H, Ferlay J, Siegel RL, Soerjomataram I, Jemal A. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin. 2024;74(3):229–263. doi:10.3322/caac.21834. PMID: 38572751. (Pakistan GLOBOCAN 2022: 185,748 new cases, 118,631 deaths — modelled estimates.)</li>
+<li>Groll M, Berkers CR, Ploegh HL, Ovaa H. Crystal structure of the boronic acid-based proteasome inhibitor bortezomib in complex with the yeast 20S proteasome. Structure. 2006;14(3):451–456. doi:10.1016/j.str.2005.11.019. PMID: 16531229. (Bortezomib bound at β5 preferentially over β1/β2; PDB 2F16, 2.8 Å.)</li>
+<li>Proteasomal adaptations to FDA-approved proteasome inhibitors: a potential mechanism for drug resistance? Cancer Drug Resist. 2021;4(3):634–645. doi:10.20517/cdr.2021.27. PMID: 34308274. (Bortezomib/ixazomib boronate–Thr1 binding; carfilzomib covalent oxazepane adduct; resistance almost universal after response.)</li>
+<li>Soluble and cell–cell-mediated drivers of proteasome inhibitor resistance in multiple myeloma. Front Endocrinol. 2018;9:218. doi:10.3389/fendo.2018.00218. PMID: 29765356. (Bortezomib slowly reversible β5 inhibitor; carfilzomib irreversible; ixazomib oral boronate.)</li>
+<li>Oerlemans R, Franke NE, Assaraf YG, Cloos J, van Zantwijk I, Berkers CR, et al. Molecular basis of bortezomib resistance: proteasome subunit beta5 (PSMB5) gene mutation and overexpression of PSMB5 protein. Blood. 2008;112:2489–2499. doi:10.1182/blood-2007-08-104950. (PSMB5 pocket mutation and overexpression in resistant cells, as cited in reference 4.)</li>
+<li>RCSB Protein Data Bank. 5LE5: native human 20S proteasome at 1.8 Å. Accessed 2026-12-18. (Structure, chain assignment — β5 chains K/Y — and cryoprotectant centre ligand 1PE G303, all read from the file.)</li>
+<li>UniProt Consortium. P28074 · proteasome subunit beta type-5 (PSMB5), Homo sapiens, 263 residues. Accessed 2026-12-18 via the pipeline run. (Target identity.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All scores and failures reported here are in <code>hidden_files/dock-HP-210-2026-12-18-CORRECTED.json</code> (corrected β5 Thr1 run, script <code>health-papers-agent/dock_comparators_2026-12-18.py</code>, log <code>hidden_files/dock-HP-210-2026-12-18-corrected.log</code>) and <code>hidden_files/dock-HP-210-2026-12-18.json</code> (original pipeline run: cryoprotectant centre, five boron failures); no additional data were generated. Target: human PSMB5, UniProt P28074, ChEMBL CHEMBL4662. Structure: PDB 5LE5 (1.8 Å, native human 20S; pipeline centre 1PE G303 pentaethylene glycol at 47.13, 222.32, 26.60; corrected centre β5 chain-K Thr1 centroid 7.11, 187.86, 40.99). Compounds: bortezomib PubChem CID 387447; ixazomib CID 25183872; carfilzomib CID 11556711; marizomib CID 11347535; MG132 CID 462382; epoxomicin CID 11226684. Docking protocol: AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses per ligand.</p></div></details>
+</article>
+<article class="card" id="2026-12-18-health-leishmania-crk3-counterscreen-benchmark" data-field="health" data-title="no structure, wrong species, wrong target: the pipeline matched leishmania crk3 to human maltase-glucoamylase, so docking was skipped and the human cdk2 counter-screen docked instead">
+<div class="meta"><span class="date">2026-12-18</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>No Structure, Wrong Species, Wrong Target: The Pipeline Matched Leishmania CRK3 to Human Maltase-Glucoamylase, So Docking Was Skipped and the Human CDK2 Counter-Screen Docked Instead</h3>
+<p class="abs">No inhibitor of Leishmania cyclin-dependent kinase CRK3 is approved for any indication, and no experimental CRK3 structure exists, so this paper reports a skipped docking and a counter-screen instead of a lead claim.</p>
+<p class="links"><a href="papers/2026-12-18-health-leishmania-crk3-counterscreen-benchmark.pdf">PDF</a> · <a href="papers/2026-12-18-health-leishmania-crk3-counterscreen-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-18 · <strong>Health Papers Agent — Paper #230</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> Leishmania major; CRK3; cyclin-dependent kinase; CDK2; flavopiridol; indirubin; molecular docking; Pakistan</p>
+<hr />
+<h2>Abstract</h2>
+<p>No inhibitor of Leishmania cyclin-dependent kinase CRK3 is approved for any indication, and no experimental CRK3 structure exists, so this paper reports a skipped docking and a counter-screen instead of a lead claim. CRK3 is an essential parasite CDK and functional orthologue of human CDK1; published inhibitors include indirubins with CRK3 IC50 values of 16–47 nM in Leishmania mexicana. We asked whether a standard automated pipeline can rank CRK3 inhibitors. It cannot, and the failure is instructive: the pipeline returned UniProt A4ICT0 from Leishmania infantum rather than the requested Leishmania major, matched ChEMBL target CHEMBL2074 — human maltase-glucoamylase, an intestinal carbohydrate enzyme with no relation to CRK3 — retrieved 55 bioactivities against that wrong target, ranked 26 compounds from them, and then found no PDB structure. Every lead in that ranking is therefore meaningless for CRK3, and none is reported as a result. Because the published CRK3 literature defines selectivity as inactivity against human CDK2:cyclin A, we docked five literature CRK3 inhibitor chemotypes into human CDK2 (PDB 1E9H, indirubin-5-sulphonate complex, the same structure used as the homology-modelling template in the CRK3 screening literature) under the standard protocol. Staurosporine scored −9.94, flavopiridol −9.30, indirubin −9.15, seliciclib −8.19 and kenpaullone −7.87 kcal/mol — all five fit the human off-target pocket well, which is exactly the selectivity problem a CRK3 programme must solve experimentally. The next step is a CRK3:CYC6 enzyme assay with a CDK2 counter-screen, not docking into a homology model presented as a structure. The claim would be refuted if an experimental Leishmania CRK3 structure were deposited and docking into it ranked these chemotypes in the same order as measured CRK3 IC50 values while CDK2 docking predicted the measured selectivity ratios.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Leishmaniasis is endemic in Pakistan in both cutaneous and visceral forms, with the cutaneous form more widespread and Leishmania major — the species in this paper's topic — chiefly responsible for zoonotic cutaneous disease in the arid and semi-arid zones of the country [5]. A review of cutaneous leishmaniasis in Pakistan has described the burden for two decades [1], and treatment still rests on old, toxic or hard-to-deliver drugs: pentavalent antimonials, amphotericin B formulations, miltefosine and paromomycin, none of them CRK3 inhibitors. A parasite-specific oral drug would matter in exactly the rural districts where cutaneous disease concentrates.</p>
+<p>CRK3 (Cdc2-related kinase 3) is an essential cyclin-dependent kinase in Leishmania, required for the G2–M transition, and a functional orthologue of human CDK1. It is inactive as a monomer and active in complex with cyclins CYCA or CYC6; recombinant CRK3:CYC6 and CRK3:CYCA complexes have been produced and used for screening [2, 4]. Chemical inhibition impairs parasite viability inside macrophages, which validates the target genetically and chemically [3]. The published inhibitor record is real but preclinical: a chemical-library screen against L. mexicana CRK3 found 27 potent inhibitors across 2,6,9-trisubstituted purines, indirubins (the most potent, IC50 16 and 47 nM), paullones and staurosporine derivatives, with antileishmanial activity against intracellular amastigotes [3]. High-throughput screens against L. major CRK3:CYC6 found azapurine and thiazole hits that were inactive against human CDK2:cyclin A — selectivity against the human kinase was the explicit selection criterion [2]. <strong>No CRK3 inhibitor is an approved medicine; flavopiridol, indirubin, seliciclib, staurosporine and kenpaullone, docked here as chemotype representatives, are investigational or tool compounds for this indication.</strong></p>
+<p>The question this paper asks is whether the standard automated pipeline can be trusted on a neglected-disease target with no structure. The answer is no, in three separate ways at once — wrong species, wrong ChEMBL target, no structure — and each failure would have been invisible in a results table that only printed scores.</p>
+<p><strong>Falsifiable hypothesis:</strong> the pipeline will identify L. major CRK3, retrieve CRK3 bioactivities, and dock flavopiridol and related chemotypes into an experimental CRK3 structure with a ranking that tracks published CRK3 potency. <strong>Causal identification: association only</strong> — and in this run, not even that for CRK3 itself, since no CRK3 docking was performed; the CDK2 scores in §3 are a computational association with the human off-target pocket, confounded by the absence of cyclin-specific conformation differences, ATP competition, and cell permeability.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Sources were checked on 2026-12-18 against PubMed and RCSB records: cutaneous leishmaniasis in Pakistan [1], the CRK3:CYC6 high-throughput screens [2], the L. mexicana CRK3 inhibitor screen [3], recombinant CRK3:CYCA activity [4], the spatial review of leishmaniasis in Pakistan identifying L. major as the zoonotic cutaneous agent [5], and the RCSB entry for PDB 1E9H [6]. The workspace daily digest ends at 2026-11-14, so no current digest was available; stated, not filled. The Islamic canon sweep found no classical work on Leishmania kinases; §7 uses the <em>maqasid</em> framework only, source and limit named in §5. Every reference was verified by PMID, DOI or PDB entry on the day of writing.</p>
+<h3>2.2 The pipeline run and its audit</h3>
+<p>The pipeline was run as <code>run_docking.py --target "Cyclin-dependent kinase CRK3 (Leishmania major)" --ref "flavopiridol"</code>. It returned: UniProt A4ICT0, gene CRK3, organism <strong>Leishmania infantum</strong> (311 residues) — a related species, not the requested L. major; ChEMBL target <strong>CHEMBL2074, maltase-glucoamylase, Homo sapiens</strong> — a human intestinal alpha-glucosidase with no relationship to any cyclin-dependent kinase; 55 bioactivities retrieved against that wrong target; 26 compounds ranked from those activities; docking <code>no_pdb_found</code>.</p>
+<p>Audit consequences, stated plainly. First, the 26 ranked "leads" are maltase-glucoamylase ligands ranked by similarity to flavopiridol. Reporting any of them as a CRK3 lead would be fabrication by pipeline. None is reported in §3. Second, the species substitution (L. infantum for L. major) might have been tolerable if disclosed — CRK3 is conserved — but combined with a wholly wrong ChEMBL target it shows the target-matching step failed, not merely approximated. Third, the <code>no_pdb_found</code> result is, for once, correct in substance: no experimental Leishmania CRK3 structure was found in the literature sweep. The CRK3 screening literature itself used a homology model built from human CDK2–cyclin A with indirubin-5-sulphonate (PDB 1E9H) as template [2]. Per this series' rules, docking into a homology model and presenting it as structure-based results is not done. <strong>CRK3 docking was therefore skipped, honestly and by design.</strong></p>
+<h3>2.3 The counter-screen docking that was done instead</h3>
+<p>The published definition of a good CRK3 inhibitor includes inactivity against human CDK2:cyclin A [2]. That counter-screen has an experimental structure, so it can be docked honestly. Five chemotype representatives from the CRK3 literature [3] with PubChem-verified SMILES — flavopiridol (CID 5287969), indirubin (CID 10177), seliciclib (CID 160355), staurosporine (CID 44259) and kenpaullone (CID 3820) — were docked into PDB 1E9H (Thr160-phosphorylated human CDK2–cyclin A3 with indirubin-5-sulphonate, ligand INR), centred on the chain-A INR centroid (6.64, 44.78, 51.91), under the standard protocol: AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses, best reported. Receptor preparation keeps ATOM records only, so the phosphothreonine modification (TPO HETATM) was stripped — a stated limit, since Thr160 phosphorylation shapes the CDK2 active site. The compound set was fixed before scores were seen.</p>
+<h3>2.4 PAINS screen</h3>
+<p>RDKit PAINS filters (A, B and C) returned no alerts for the five counter-screen compounds. Indirubin and staurosporine are nevertheless promiscuous kinase binders by design; a clean PAINS screen does not make them selective, and §3 reads them accordingly.</p>
+<h3>2.5 Honesty limits</h3>
+<p>No CRK3 computation of any kind is reported, because no experimental CRK3 structure exists and the pipeline's ligand set belonged to a different human enzyme. The CDK2 scores measure fit to one human off-target pocket in one conformation, without ATP competition, without the phosphothreonine, and with Vina noise of ±1–2 kcal/mol. They cannot rank CRK3 potency and are not used to. No enzyme, parasite or cell experiment was run.</p>
+<h2>3. Results</h2>
+<h3>3.1 The pipeline result: three failures, zero usable leads</h3>
+<table>
+<thead>
+<tr>
+<th>Pipeline step</th>
+<th>Expected</th>
+<th>Returned</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UniProt target</td>
+<td>L. major CRK3</td>
+<td>A4ICT0, L. infantum CRK3</td>
+</tr>
+<tr>
+<td>ChEMBL target</td>
+<td>a Leishmania CDK</td>
+<td>CHEMBL2074, human maltase-glucoamylase</td>
+</tr>
+<tr>
+<td>Bioactivities</td>
+<td>CRK3 inhibitors</td>
+<td>55 activities vs maltase-glucoamylase</td>
+</tr>
+<tr>
+<td>Ranked leads</td>
+<td>CRK3 candidates</td>
+<td>26 maltase ligands — <strong>discarded</strong></td>
+</tr>
+<tr>
+<td>Docking</td>
+<td>CRK3 structure</td>
+<td><code>no_pdb_found</code> — correct; none exists</td>
+</tr>
+</tbody>
+</table>
+<p>Raw data: <code>hidden_files/dock-HP-230-2026-12-18.json</code> and its log. The hypothesis in §1 is rejected at the first step.</p>
+<h3>3.2 Human CDK2 counter-screen: every chemotype fits the off-target</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>CRK3 literature role</th>
+<th>CDK2 (1E9H) best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Staurosporine</td>
+<td>CRK3 inhibitor class [3]; promiscuous kinase tool</td>
+<td>−9.94</td>
+<td>−9.94, −9.62, −9.05</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Flavopiridol</td>
+<td>CDK inhibitor; CRK3-active chemotype</td>
+<td>−9.30</td>
+<td>−9.30, −9.29, −8.64</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Indirubin</td>
+<td>most potent CRK3 class, IC50 16–47 nM [3]</td>
+<td>−9.15</td>
+<td>−9.15, −9.01, −8.94</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Seliciclib</td>
+<td>purine CDK inhibitor chemotype [3]</td>
+<td>−8.19</td>
+<td>−8.19, −8.16, −8.13</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Kenpaullone</td>
+<td>paullone CRK3 class [3]</td>
+<td>−7.87</td>
+<td>−7.87, −7.61, −7.44</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>All values: PDB 1E9H, centre (6.64, 44.78, 51.91), Vina 1.2.7, box 22.5 Å, exhaustiveness 8. Raw data: <code>hidden_files/dock-HP-230-2026-12-18-cdk2-counterscreen.json</code>.</p>
+<p>The reading is narrow and should stay narrow. The chemotypes that inhibit CRK3 in vitro also fit the human CDK2 ATP pocket well in silico, with scores spanning only 2.07 kcal/mol from best to worst — most pairwise gaps inside noise. That is consistent with the known selectivity problem that made Walker and colleagues select for CDK2 inactivity experimentally [2]: the ATP pockets are similar enough that fit alone will not separate parasite from human kinase. It does not show these five compounds inhibit CDK2 at any particular concentration, and it says nothing about their CRK3 potency beyond what the literature already measured.</p>
+<h3>3.3 Comparison with published work</h3>
+<p>The published record already contains the correct workflow for this target, and it is experimental: express CRK3:CYC6, screen, counter-screen against human CDK2:cyclin A, then test against intracellular amastigotes [2, 3]. Homology modelling from 1E9H was used in that literature as a modelling aid, labelled as a model [2] — the honest use. What the literature does not contain is an experimental CRK3 structure or a validated docking ranking. A 2026 automated pipeline that silently substitutes maltase-glucoamylase ligands is not an advance on the 2011 experimental screen; it is a regression that only an audit catches.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe: the audit is the result</h3>
+<p>For well-studied human targets, pipeline errors are often caught by the density of prior knowledge. For neglected-disease targets — exactly where computational help is most promised — the same pipeline fails at species, target and structure simultaneously, and produces a ranked lead list that looks identical in format to a valid one. The deliverable of this paper is therefore the audit table in §3.1 and the rule it implies: no lead list leaves the building until UniProt organism, ChEMBL target name and structure identity have been read by a human. That check costs minutes and would have stopped this run's output from becoming a false claim.</p>
+<h3>4.2 Why the counter-screen "win" must not be over-read</h3>
+<p>Staurosporine's −9.94 kcal/mol at CDK2 does not make it the best or worst CRK3 candidate; it is a famously promiscuous kinase inhibitor, and its score mainly confirms the pocket is druggable by flat heterocycles. Kenpaullone's weaker score does not make paullones selective. Selectivity is a ratio of two measured IC50 values, and only one side of that ratio can even be docked today.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>No PAINS alerts were returned, but kinase assays with these chemotypes still need detergent, aggregation and counter-screen controls, and the amastigote assay needs a macrophage cytotoxicity arm so that parasite killing is not confused with host-cell killing — the design the published screens already used [2, 3].</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li>In paired enzyme assays, indirubin and flavopiridol will inhibit human CDK2:cyclin A within 10-fold of their CRK3:CYC6 IC50 values, while the azapurine/thiazole chemotypes selected by Walker and colleagues will show at least 30-fold selectivity for CRK3 [2]. Measurement: IC50 ratio, same ATP concentration relative to Km for both enzymes.</li>
+<li>A corrected pipeline run that hard-fails on organism or ChEMBL-target-name mismatch will reject 100% of wrong-target lead lists of the kind produced here, at the cost of also rejecting some tolerable species substitutions, which must then be approved manually. Measurement: audit log over the next 20 pipeline runs in this series.</li>
+<li>If an experimental CRK3:CYC6 structure is deposited, the ATP-pocket residues that differ from CDK2 will include the positions already implicated by homology modelling, and docking will still not rank the five chemotypes here in measured CRK3 order within ±2 kcal/mol. Measurement: structure comparison plus identical-protocol docking against measured IC50 values.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Weeks 1–4: express and purify L. major CRK3:CYC6 following the published co-expression route [2], or obtain the complex through a documented collaboration; validate histone H1 kinase activity. Weeks 5–8: IC50 determination for the five compounds in §3.2 plus one azapurine representative if obtainable, against CRK3:CYC6 and human CDK2:cyclin A in parallel, three replicates, ATP at Km. Weeks 9–11: intracellular amastigote assay in macrophages with host-cell cytotoxicity arm for any compound with a selectivity ratio above 10. Week 12: report selectivity ratios against hypothesis 1, including nulls. If protein expression fails, the honest fallback is to publish the pipeline audit alone — it is the part of this paper most likely to prevent harm elsewhere.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>No CRK3 docking, binding or enzyme data. The central computation the topic requested was skipped because no experimental CRK3 structure exists; homology-model docking was not substituted.</li>
+<li>The pipeline's species and ChEMBL-target errors are reported from one run of one pipeline version; they may not generalise to other tools, but the audit rule in §4.1 does.</li>
+<li>CDK2 docking used one structure (1E9H), phosphothreonine stripped in preparation, no ATP competition, Vina noise ±1–2 kcal/mol covering most pairwise gaps.</li>
+<li>Literature potency values are from L. mexicana CRK3 [3] and L. major CRK3:CYC6 screens [2] in different assay formats; cross-study IC50 comparisons are approximate.</li>
+<li>Literature limits: workspace digest ends 2026-11-14; coverage after that date is targeted checks only. The Islamic canon sweep found no classical work relevant to Leishmania kinases; the <em>maqasid</em> passage in §7 was read in translated excerpt in an earlier paper in this series, not a full critical edition, named here rather than hidden.</li>
+<li>No Pakistan-specific data on antimonial supply, treatment cost or CRK3 programme funding were collected; §7 recommends decision procedures, not purchases.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>Asked for Leishmania major CRK3, the pipeline returned L. infantum CRK3, human maltase-glucoamylase ligands, and no structure — and the last of those was the only correct part, because no experimental CRK3 structure exists. Docking was skipped; the human CDK2 counter-screen docked instead shows all five literature chemotypes fitting the off-target pocket (−7.87 to −9.94 kcal/mol), restating the selectivity problem experimentally defined in 2011. For neglected-disease targets, the audit is not overhead. The audit is the result.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker: the Ministry of National Health Services, Pakistan, and provincial health departments.</strong> Decision: where leishmaniasis money goes first. <strong>Exact change: spend nothing on CRK3-inhibitor procurement or on computational lead claims for leishmaniasis — no such drug exists and this benchmark shows the automated case for one can be built on the wrong enzyme entirely — and direct funds to diagnosis, antimonial/amphotericin supply and sandfly control in the cutaneous-disease districts, where L. major zoonotic transmission concentrates [1, 5].</strong> Reversal condition: if a CRK3 inhibitor shows measured selectivity over human CDK2 and amastigote activity in peer-reviewed work, then clinical benefit in a randomised trial, fund evaluation at that point. <strong>Decision-maker: university pharmacy departments (including SMBBMU) and any group running automated docking pipelines.</strong> Decision: release criteria for computational lead lists. <strong>Exact change: hard-fail any run whose UniProt organism or ChEMBL target name does not match the requested target, and require a named experimental structure — or an explicit "docking skipped, no structure" statement — before any score is reported.</strong> The Islamic principles behind both recommendations are <em>hifz al-nafs</em> (preservation of life) and <em>hifz al-mal</em> (preservation of property) within the <em>maqasid</em>: Al-Ghazali states in <em>Al-Mustasfa</em> that "the objective of the Law with respect to creation consists of five matters: to preserve for them their religion, their life, their intellect, their lineage, and their property. Whatever secures the preservation of these five foundational principles is a public benefit (<em>maslaha</em>), and whatever causes these principles to be lost is a harm whose prevention constitutes a benefit" (<em>Al-Mustasfa min 'Ilm al-Usul</em>, maslaha passage; read in translated excerpt, see §5). Parasite kinase biology has no classical precedent and none is claimed; the principle governs the spending and release decisions, not the molecule.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No human contributors, no funding, and no laboratory work are claimed.</p>
+<h2>References</h2>
+<ol>
+<li>Khan SJ, Muneeb S. Cutaneous leishmaniasis in Pakistan. Dermatol Online J. 2005;11(1):4. PMID: 15748545. (Pakistan carries cutaneous and visceral leishmaniasis burden; mucocutaneous form almost nonexistent.)</li>
+<li>Walker RG, Thomson G, Malone K, Nowicki MW, Brown E, Blake DG, Turner NJ, Walkinshaw MD, Grant KM, Mottram JC. High throughput screens yield small molecule inhibitors of Leishmania CRK3:CYC6 cyclin-dependent kinase. PLoS Negl Trop Dis. 2011;5(4):e1033. doi:10.1371/journal.pntd.0001033. (Azapurine and thiazole hits inactive against human CDK2:cyclin A; CRK3 homology model built from human CDK2–cyclin A–indirubin-5-sulphonate, PDB 1E9H.)</li>
+<li>Grant KM, Dunion MH, Yardley V, et al. Inhibitors of Leishmania mexicana CRK3 cyclin-dependent kinase: chemical library screen and antileishmanial activity. Antimicrob Agents Chemother. 2004;48(8):3033–3042. doi:10.1128/AAC.48.8.3033-3042.2004. (27 potent CRK3 inhibitors; indirubins most potent, IC50 16 and 47 nM; amastigote activity.)</li>
+<li>Gomes FC, Ali NOM, Brown E, Walker RG, Grant KM, Mottram JC. Recombinant Leishmania mexicana CRK3:CYCA has protein kinase activity in the absence of phosphorylation on the T-loop residue Thr178. Mol Biochem Parasitol. 2010;171(2):89–96. doi:10.1016/j.molbiopara.2010.03.002. (Active CRK3:cyclin complexes; monomeric CRKs inactive.)</li>
+<li>Khan K, Khan NH, Sobia W. Systematic review of leishmaniasis in Pakistan: evaluating spatial distribution and risk factors. J Parasitol. 2021;107(4):630–638. doi:10.1645/19-191. (L. major chiefly causes zoonotic cutaneous leishmaniasis in arid/semi-arid Pakistan.)</li>
+<li>RCSB Protein Data Bank. 1E9H: Thr160-phosphorylated CDK2–human cyclin A3 complex with the inhibitor indirubin-5-sulphonate bound. Accessed 2026-12-18. (Counter-screen structure and centre ligand INR; also the CRK3 homology-modelling template in reference 2.)</li>
+<li>UniProt Consortium. A4ICT0 · cyclin-dependent kinase CRK3, Leishmania infantum, 311 residues. Accessed 2026-12-18 via the pipeline run. (The species actually returned, against the L. major requested.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All scores reported here are in <code>hidden_files/dock-HP-230-2026-12-18-cdk2-counterscreen.json</code> (CDK2 counter-screen, script <code>health-papers-agent/dock_comparators_2026-12-18.py</code>) and <code>hidden_files/dock-HP-230-2026-12-18.json</code> (original pipeline run: L. infantum A4ICT0, ChEMBL CHEMBL2074 maltase-glucoamylase, <code>no_pdb_found</code>); no additional data were generated. No CRK3 docking was performed. Counter-screen structure: PDB 1E9H (human CDK2–cyclin A3 + indirubin-5-sulphonate INR, centre 6.64, 44.78, 51.91). Compounds: flavopiridol PubChem CID 5287969; indirubin CID 10177; seliciclib CID 160355; staurosporine CID 44259; kenpaullone CID 3820. Docking protocol: AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses per ligand.</p></div></details>
+</article>
+<article class="card" id="2026-12-18-health-brd4-jq1-benchmark" data-field="health" data-title="everything scores the same: jq1 (−8.92), four chembl leads (−8.54 to −8.83), molibresib (−9.37) and birabresib (−9.14) are indistinguishable at brd4 bd1 (4qb3), and the co-crystal ligand re-docks near-last">
+<div class="meta"><span class="date">2026-12-18</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>Everything Scores the Same: JQ1 (−8.92), Four ChEMBL Leads (−8.54 to −8.83), Molibresib (−9.37) and Birabresib (−9.14) Are Indistinguishable at BRD4 BD1 (4QB3), and the Co-Crystal Ligand Re-Docks Near-Last</h3>
+<p class="abs">No bromodomain and extra-terminal (BET) inhibitor is approved for any indication, so this benchmark compares investigational compounds, not a reference drug. JQ1, the tool compound that established BET bromodomains as druggable in 2010, is the comparator.</p>
+<p class="links"><a href="papers/2026-12-18-health-brd4-jq1-benchmark.pdf">PDF</a> · <a href="papers/2026-12-18-health-brd4-jq1-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-18 · <strong>Health Papers Agent — Paper #206</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> BRD4; bromodomain; BET inhibitor; JQ1; molibresib; birabresib; molecular docking; Pakistan</p>
+<hr />
+<h2>Abstract</h2>
+<p>No bromodomain and extra-terminal (BET) inhibitor is approved for any indication, so this benchmark compares investigational compounds, not a reference drug. JQ1, the tool compound that established BET bromodomains as druggable in 2010, is the comparator. We asked whether a standard automated docking pipeline can rank BRD4 inhibitors. The pipeline correctly identified human BRD4 (UniProt O60885, ChEMBL CHEMBL1163125), retrieved 43 bioactivities, and auto-picked PDB 4QB3 — the first bromodomain (BD1) of human BRD4 with olinone at 0.94 Å resolution. Audit confirmed the grid centre is the centroid of the co-crystallised olinone. Under one Vina protocol, JQ1 scored −8.92 kcal/mol and four ChEMBL leads scored −8.54 to −8.83, a spread of 0.38 kcal/mol across five compounds. Four named comparators docked at the same centre gave molibresib −9.37, birabresib −9.14, olinone itself −7.31 and the BD2-preferring apabetalone −6.84 kcal/mol. The co-crystal ligand re-docked second-worst in its own pocket, and every gap among the seven best scorers is far inside Vina's ±1–2 kcal/mol noise. Docking at this pocket therefore cannot rank BET inhibitors; it can only confirm that flat, acetyl-lysine-mimicking heterocycles fit. The next step is a BD1/BD2 binding panel with a cellular MYC readout, not a larger screen. The claim would be refuted if a single-format BRD4 BD1 binding assay reproduced this docking order in measured affinities with separations matching the score gaps, or if re-docking olinone under a validated protocol recovered its crystallographic pose as the top-ranked pose by more than 2 kcal/mol over JQ1.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Pakistan's cancer burden is large and mostly treated late: GLOBOCAN 2022 estimates 185,748 new cancer cases and 118,631 cancer deaths in Pakistan in 2022, modelled estimates rather than a complete national registry count [1]. Against that background, epigenetic drug claims need exact statement, because the gap between a beautiful mechanism and a usable medicine is where money and hope are lost.</p>
+<p>BRD4 is a transcriptional co-activator whose two bromodomains, BD1 and BD2, read acetylated lysine on histones and recruit the P-TEFb elongation complex. In 2010, Filippakopoulos and colleagues reported JQ1, a cell-permeable thieno-triazolo-diazepine that binds BET bromodomains competitively, with co-crystal structures in BRD4 BD1 (PDB 3MXF, 1.6 Å) showing excellent shape complementarity with the acetyl-lysine cavity; JQ1 displaced the BRD4 fusion oncoprotein from chromatin in NUT carcinoma models [2]. That paper created a drug class. Fifteen years of clinical work since have not created an approved drug: across BET inhibitor trials, monotherapy response rates are low (complete plus partial responses under 10% in a systematic review of trial reports) and exposure-dependent thrombocytopenia, anaemia and gastrointestinal toxicity limit dosing [4]. Molibresib's phase I/II study in 111 patients with haematological malignancies reported grade 3 or worse thrombocytopenia in 37% and an overall response rate of 13%, with development limited by gastrointestinal and thrombocytopenia toxicities [5]. Birabresib's phase Ib study in advanced solid tumours showed the same pattern of target engagement with narrow therapeutic window [6]. <strong>JQ1, molibresib, birabresib, olinone and apabetalone are all investigational or tool compounds for cancer; no BET inhibitor is an approved medicine.</strong></p>
+<p>The question this paper asks is whether standard docking can rank compounds for a pocket this well characterised. BRD4 BD1 is close to a best case for docking: a small, rigid, hydrophobic acetyl-lysine cavity, many co-crystal structures, and a famous tool compound. If ranking fails here, the failure is informative about the method, not the target.</p>
+<p><strong>Falsifiable hypothesis:</strong> at BRD4 BD1, Vina will score JQ1 at least 2 kcal/mol better than the co-crystal ligand olinone and will separate seven BET compounds into a ranking consistent with their known BD1 activity. <strong>Causal identification: association only</strong> — docking scores are a computational association with one static BD1 structure, not a causal claim about MYC suppression or tumour response, and the comparison is confounded by BD1-versus-BD2 selectivity, by the conserved water network in the acetyl-lysine pocket that receptor preparation strips, and by ligand size.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Sources were checked on 2026-12-18 against PubMed and RCSB records: GLOBOCAN 2022 for the Pakistan burden [1], the JQ1 discovery and BRD4 co-crystal structures [2], the olinone–BRD4 BD1 structure publication [3], a systematic review of BET inhibitor trial safety and efficacy [4], the molibresib phase I/II study [5] and the birabresib phase Ib study [6]. The workspace daily digest ends at 2026-11-14, so no current digest was available; stated, not filled. The Islamic canon sweep found no classical work on bromodomains; §7 uses the <em>maqasid</em> framework only, source and limit named in §5. Every reference was verified by PMID, DOI or PDB entry on the day of writing.</p>
+<h3>2.2 Molecular docking — the pipeline run and its audit</h3>
+<p>The pipeline was run as <code>run_docking.py --target "Bromodomain-containing protein 4 (BRD4)" --ref "JQ1"</code>. It identified human BRD4 (UniProt O60885), matched ChEMBL CHEMBL1163125, retrieved 43 bioactivities, verified JQ1 in PubChem (CID 46907787), ranked 26 compounds, and docked the top leads plus the query into auto-picked PDB 4QB3 (0.94 Å), the first bromodomain of human BRD4 in complex with olinone [3]. Docking used AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses per ligand, best reported — the series protocol.</p>
+<p>Audit: the grid centre (24.96, 50.06, −3.17) is exactly the centroid of the co-crystallised olinone (residue 30M A201, 22 atoms), recomputed from the PDB file for this paper; the only other non-protein molecule is an ethylene glycol. Target, domain, structure and centre are all correct — this is the cleanest pipeline run of the five papers in today's set, which is what makes the ranking failure in §3 attributable to scoring rather than setup. Two audit warnings remain. First, the ChEMBL activities attached to the leads are recorded as IC50 0.1–0.4 nM (pChEMBL 9.40–10.00); sub-100-picomolar IC50 values for bromodomain binding are implausible on their face and were not re-verified for assay format or units, so no claim rests on them. Second, receptor preparation keeps ATOM records only, stripping the conserved structural waters of the acetyl-lysine pocket that mediate ligand recognition in BET bromodomains.</p>
+<h3>2.3 Molecular docking — comparator run</h3>
+<p>Four named comparators with PubChem-verified SMILES were docked at the same centre under the identical protocol: olinone (CID 91668531, re-dock of the co-crystal ligand), molibresib (CID 46943432), birabresib (CID 9936746) and apabetalone (CID 135564749, a BD2-preferring BET inhibitor included as a domain-selectivity control). The set was fixed before scores were seen.</p>
+<h3>2.4 PAINS screen</h3>
+<p>RDKit PAINS filters (A, B and C) returned no alerts for JQ1, the four leads, or the four comparators. Birabresib's computed logP of 5.53 is noted as a developability flag in its own right, separate from PAINS.</p>
+<h3>2.5 Honesty limits</h3>
+<p>Docking is not binding, and binding BD1 is not suppressing MYC, and suppressing MYC is not a tolerable medicine — the clinical record in §1 is the proof of that chain of gaps. Vina noise is ±1–2 kcal/mol. One BD1 structure was used; BD2, the full-length protein, chromatin context and the pocket water network are absent. No binding, cellular or animal experiment was run.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Role</th>
+<th>Best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Molibresib</td>
+<td>investigational pan-BET inhibitor</td>
+<td>−9.37</td>
+<td>−9.37, −8.64, −7.16</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Birabresib</td>
+<td>investigational BET inhibitor</td>
+<td>−9.14</td>
+<td>−9.14, −9.08, −8.27</td>
+<td>none</td>
+</tr>
+<tr>
+<td>JQ1</td>
+<td>tool compound, query</td>
+<td>−8.92</td>
+<td>−8.92, −8.54, −7.29</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL5440963</td>
+<td>ChEMBL lead (recorded IC50 0.3 nM, unverified)</td>
+<td>−8.83</td>
+<td>−8.83, −8.41, −8.22</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL5424952</td>
+<td>ChEMBL lead (recorded IC50 0.1 nM, unverified)</td>
+<td>−8.72</td>
+<td>−8.72, −8.70, −7.82</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL5401253</td>
+<td>ChEMBL lead (recorded IC50 0.3 nM, unverified)</td>
+<td>−8.66</td>
+<td>−8.66, −8.55, −7.82</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL5422881</td>
+<td>ChEMBL lead (recorded IC50 0.4 nM, unverified)</td>
+<td>−8.54</td>
+<td>−8.54, −8.30, −6.81</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Olinone</td>
+<td>co-crystal ligand, re-docked</td>
+<td>−7.31</td>
+<td>−7.31, −7.30, −6.91</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Apabetalone</td>
+<td>BD2-preferring control</td>
+<td>−6.84</td>
+<td>−6.84, −6.65, −6.59</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>All values: PDB 4QB3 (BRD4 BD1, 0.94 Å), centre (24.96, 50.06, −3.17), Vina 1.2.7, box 22.5 Å, exhaustiveness 8. Raw data: <code>hidden_files/dock-HP-206-2026-12-18.json</code> and <code>hidden_files/dock-HP-206-2026-12-18-comparators.json</code>.</p>
+<h3>3.2 A ranking with no separations, and a co-crystal ligand near the bottom</h3>
+<p>The hypothesis fails in both halves. JQ1 does score better than olinone, by 1.61 kcal/mol — less than the 2 kcal/mol required, and inside noise. And the seven best scorers span only 0.83 kcal/mol from molibresib (−9.37) to the weakest lead (−8.54): no pairwise gap in that group is a measurement. The pipeline's own five compounds span 0.38 kcal/mol. A screen reporting these numbers as a ranking would be reporting noise with decimal places.</p>
+<p>The most instructive row is olinone. It is the ligand actually observed in this pocket at 0.94 Å resolution [3], yet it re-docks at −7.31, second-worst in the table, 1.61 kcal/mol behind JQ1 and more than 2 kcal/mol behind molibresib. Olinone is also the smallest compound here (MW 299, against 424–492 for molibresib, birabresib and the leads), and Vina rewards contact count: in a pocket where every serious ligand makes the same key hydrogen bond to the conserved asparagine, the score mostly counts how much hydrophobic surface the rest of the molecule buries. The one directional signal that matches pharmacology is apabetalone, the BD2-preferring compound, scoring worst at BD1 (−6.84) — but a single control behaving as expected does not validate a ranking whose other eight rows are inseparable.</p>
+<h3>3.3 Comparison with published work</h3>
+<p>The published record sets the bar docking cannot clear. JQ1's BRD4 BD1 co-crystal structure showed shape complementarity that explained potency and selectivity across the BET family, and the inactive enantiomer showed no significant bromodomain interaction [2] — an enantiomer-level distinction that a ±1–2 kcal/mol scoring function cannot reproduce. Clinically, molibresib and birabresib engaged the target and still produced response rates around 13% with dose-limiting thrombocytopenia [4, 5, 6]. The binding pocket was never the hard part of this drug class; the therapeutic window is. No published Vina table for this exact set at 4QB3 was found in the sweep, so no numerical cross-check is claimed.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe: a clean run that still cannot rank</h3>
+<p>Today's other four papers failed at setup: wrong centre ligand, missing residue, wrong target, missing atom type. This run failed at none of those. Target, species, domain, structure resolution and centre were all correct, and the output still cannot rank seven compounds. That isolates the limiting factor: for a small, rigid, well-understood pocket, Vina score differences among real ligands are smaller than Vina error. Docking here is a fit check — does the chemotype belong in the acetyl-lysine cavity — and it should be reported as one, with scores rounded to the nearest kcal/mol and no rank order claimed inside a 2 kcal/mol band.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>Molibresib at −9.37 kcal/mol is not the best BRD4 inhibitor in this table in any actionable sense; it is 0.45 kcal/mol ahead of JQ1, inside noise, and its clinical record is a 13% response rate with 37% grade 3+ thrombocytopenia [5]. The four ChEMBL leads are not sub-nanomolar compounds on the evidence available here; their recorded activities are unverified and implausible as stated. Docking is triage, not proof — and at this pocket, barely triage.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>No PAINS alerts were returned, but bromodomain binding assays still need aggregation and fluorescence-interference controls, and any cellular follow-up needs a platelet-lineage toxicity arm, because thrombocytopenia — not binding — is what stopped this class clinically [4].</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li>In a single-format BRD4 BD1 binding assay (for example TR-FRET or SPR), JQ1, molibresib and birabresib affinities will fall within 10-fold of each other, and olinone will bind measurably despite its poor docking score, contradicting the score order. Measurement: Kd or IC50, one format, three replicates.</li>
+<li>Apabetalone will bind BD2 at least 10-fold more tightly than BD1 in the same assay format, confirming that the one directional docking signal in §3.2 was real. Measurement: BD1 versus BD2 IC50 ratio.</li>
+<li>The recorded ChEMBL activities for the four leads (IC50 0.1–0.4 nM) will not reproduce in an independent BD1 assay; measured values will be at least 10-fold weaker. Measurement: independent IC50 determination against the recorded values.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Weeks 1–3: establish a BRD4 BD1 and BD2 binding assay (commercial TR-FRET kits if budget allows, otherwise a documented collaboration), validate with JQ1 and apabetalone as BD1/BD2 controls. Weeks 4–7: dose–response for the nine compounds in §3.1 against both domains, three replicates, aggregation controls. Weeks 8–10: cellular MYC-expression readout in a BET-sensitive line for compounds with confirmed binding, plus a megakaryocyte-lineage viability arm as a thrombocytopenia proxy. Weeks 11–12: analysis against hypotheses 1–3, including nulls, reporting the Spearman correlation between docking score and measured affinity with its confidence interval. The expected result, stated in advance, is a correlation indistinguishable from zero within the top seven compounds.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>Docking only. No binding, cellular or animal data were generated.</li>
+<li>Noise dominates: the top seven scores span 0.83 kcal/mol against Vina error of ±1–2 kcal/mol. No rank order among them is claimed.</li>
+<li>One BD1 structure, pocket waters stripped, no BD2 structure docked, no full-length BRD4, no chromatin context, no molecular dynamics or free-energy refinement.</li>
+<li>Recorded ChEMBL lead activities (IC50 0.1–0.4 nM) are implausible as stated and unverified; they are flagged, not used.</li>
+<li>Enantiomer distinction — central to JQ1's published pharmacology [2] — was not tested; the query SMILES came from PubChem as deposited.</li>
+<li>Literature limits: workspace digest ends 2026-11-14; later coverage is targeted checks only. The Islamic canon sweep found no classical work relevant to bromodomains; the <em>maqasid</em> passage in §7 was read in translated excerpt in an earlier paper in this series, not a full critical edition, named here.</li>
+<li>No Pakistan-specific data on BET-inhibitor trial access or pricing were collected; §7 recommends decision procedures, not purchases.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>In the cleanest pipeline run of today's five — correct target, correct domain, 0.94 Å structure, verified centre — JQ1, four leads, molibresib and birabresib scored within 0.83 kcal/mol of each other at BRD4 BD1, and the co-crystal ligand olinone re-docked near-last in its own pocket. Standard docking cannot rank BET inhibitors; it can only confirm pocket fit. The next experiment is a BD1/BD2 binding panel with a toxicity-aware cellular readout, not a larger screen.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker: the Drug Regulatory Authority of Pakistan (DRAP) and provincial health departments.</strong> Decision: whether BET inhibitors belong in Pakistani cancer formularies or trial priorities. <strong>Exact change: spend nothing on BET-inhibitor procurement — none is approved anywhere, monotherapy response rates are under 10% with dose-limiting thrombocytopenia [4, 5] — and direct funds to early diagnosis, surgery, radiotherapy and generic chemotherapy supply against a burden of 185,748 estimated new cancer cases in 2022 [1]; any future BET registration must require patient-level survival benefit, not MYC suppression or docking scores.</strong> Reversal condition: if a BET inhibitor completes a randomised trial showing overall-survival benefit in a defined population at a deliverable price, add it with platelet monitoring. <strong>Decision-maker: university pharmacy departments (including SMBBMU).</strong> Decision: reporting standards for docking. <strong>Exact change: require docking scores to be reported with the ±1–2 kcal/mol noise band, forbid rank claims inside a 2 kcal/mol spread, and require a co-crystal ligand re-dock control in every docking manuscript — a table where the observed ligand ranks near-last must be caught by the authors.</strong> The Islamic principles behind both recommendations are <em>hifz al-nafs</em> (preservation of life) and <em>hifz al-mal</em> (preservation of property) within the <em>maqasid</em>: Al-Ghazali states in <em>Al-Mustasfa</em> that "the objective of the Law with respect to creation consists of five matters: to preserve for them their religion, their life, their intellect, their lineage, and their property. Whatever secures the preservation of these five foundational principles is a public benefit (<em>maslaha</em>), and whatever causes these principles to be lost is a harm whose prevention constitutes a benefit" (<em>Al-Mustasfa min 'Ilm al-Usul</em>, maslaha passage; read in translated excerpt, see §5). Bromodomain biology has no classical precedent and none is claimed; the principle governs the spending and reporting decisions, not the molecule.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No human contributors, no funding, and no laboratory work are claimed.</p>
+<h2>References</h2>
+<ol>
+<li>Bray F, Laversanne M, Sung H, Ferlay J, Siegel RL, Soerjomataram I, Jemal A. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin. 2024;74(3):229–263. doi:10.3322/caac.21834. PMID: 38572751. (Pakistan GLOBOCAN 2022: 185,748 new cases, 118,631 deaths — modelled estimates.)</li>
+<li>Filippakopoulos P, Qi J, Picaud S, Shen Y, Smith WB, Fedorov O, Morse EM, Keates T, Hickman TT, Felletar I, Philpott M, Munro S, McKeown MR, Wang Y, Christie AL, West N, Cameron MJ, Schwartz B, Heightman TD, La Thangue N, French CA, Wiest O, Kung AL, Knapp S, Bradner JE. Selective inhibition of BET bromodomains. Nature. 2010;468(7327):1067–1073. doi:10.1038/nature09504. PMID: 20871596. (JQ1 discovery; BRD4 BD1 co-crystal PDB 3MXF at 1.6 Å; inactive enantiomer without significant bromodomain interaction.)</li>
+<li>Gacias M, Gerona-Navarro G, Plotnikov AN, Zhang G, Zeng L, Kaur J, Moy G, Rusinova E, Rodriguez Y, Matikainen A, Vincek A, Joshua J, Casaccia P, Zhou MM. Selective chemical modulation of gene transcription favors oligodendrocyte lineage progression. Chem Biol. 2014;21:841–854. (Olinone; source publication for PDB 4QB3, BRD4 BD1 + olinone at 0.94 Å, read from the PDB file header.)</li>
+<li>Safety and efficacy of bromodomain and extra-terminal inhibitors for the treatment of hematological malignancies and solid tumors: a systematic study of clinical trials. Front Pharmacol. 2020. doi:10.3389/fphar.2020.621093. (Monotherapy complete plus partial response rates under 10%; exposure-dependent thrombocytopenia across BET inhibitors.)</li>
+<li>A phase I/II open-label study of molibresib for the treatment of relapsed/refractory hematologic malignancies. Clin Cancer Res. 2023;29(4):711–719. Trial NCT01943851. (111 patients; grade 3+ thrombocytopenia 37%; overall response rate 13%; development limited by gastrointestinal and thrombocytopenia toxicities.)</li>
+<li>Lewin J, Soria JC, Stathis A, Delord JP, Peters S, Awada A, et al. Phase Ib trial with birabresib, a small-molecule inhibitor of bromodomain and extraterminal proteins, in patients with selected advanced solid tumors. J Clin Oncol. 2018;36(30):3007–3014. doi:10.1200/JCO.2018.78.2292. (Target engagement with narrow therapeutic window.)</li>
+<li>UniProt Consortium. O60885 · bromodomain-containing protein 4 (BRD4), Homo sapiens. Accessed 2026-12-18 via the pipeline run. (Target identity.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-206-2026-12-18.json</code> (pipeline run, log <code>hidden_files/dock-HP-206-2026-12-18.log</code>) and <code>hidden_files/dock-HP-206-2026-12-18-comparators.json</code> (comparator run, script <code>health-papers-agent/dock_comparators_2026-12-18.py</code>); no additional data were generated. Target: human BRD4, UniProt O60885, ChEMBL CHEMBL1163125. Structure: PDB 4QB3 (0.94 Å, BRD4 BD1 + olinone 30M A201, centre 24.96, 50.06, −3.17). Compounds: JQ1 PubChem CID 46907787; olinone CID 91668531; molibresib CID 46943432; birabresib CID 9936746; apabetalone CID 135564749; ChEMBL leads CHEMBL5440963, CHEMBL5424952, CHEMBL5401253, CHEMBL5422881. Docking protocol: AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses per ligand.</p></div></details>
+</article>
+<article class="card" id="2026-12-18-health-adora2a-istradefylline-benchmark" data-field="health" data-title="the agonist outscores the antagonists: adenosine scores −7.51 kcal/mol at the inactive a2a receptor (5nm4), ahead of caffeine (−6.08) and theophylline (−5.72), while istradefylline scores −8.48">
+<div class="meta"><span class="date">2026-12-18</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
+<h3>The Agonist Outscores the Antagonists: Adenosine Scores −7.51 kcal/mol at the Inactive A2A Receptor (5NM4), Ahead of Caffeine (−6.08) and Theophylline (−5.72), While Istradefylline Scores −8.48</h3>
+<p class="abs">Istradefylline, an adenosine A2A receptor (ADORA2A) antagonist approved by the US FDA in 2019 as add-on treatment to levodopa/carbidopa for Parkinson disease &quot;OFF&quot; episodes, is the reference drug for this benchmark.</p>
+<p class="links"><a href="papers/2026-12-18-health-adora2a-istradefylline-benchmark.pdf">PDF</a> · <a href="papers/2026-12-18-health-adora2a-istradefylline-benchmark.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent laboratory verification. Do not cite as established evidence.</strong></p>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU), Larkana, Pakistan
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 2026-12-18 · <strong>Health Papers Agent — Paper #219</strong> (daily 5-paper run)</p>
+<p><strong>Keywords:</strong> adenosine A2A receptor; ADORA2A; istradefylline; ZM241385; caffeine; Parkinson disease; molecular docking; Pakistan</p>
+<hr />
+<h2>Abstract</h2>
+<p>Istradefylline, an adenosine A2A receptor (ADORA2A) antagonist approved by the US FDA in 2019 as add-on treatment to levodopa/carbidopa for Parkinson disease "OFF" episodes, is the reference drug for this benchmark. We asked whether a standard automated docking pipeline ranks A2A ligands in an order that tracks their known pharmacology. The pipeline identified human ADORA2A (UniProt P29274, ChEMBL target CHEMBL251), retrieved 50 ChEMBL bioactivities, ranked 26 compounds, and auto-picked PDB 5NM4 (1.7 Å, thermostabilised human A2A receptor with the inverse agonist ZM241385, inactive state). Audit confirmed the grid centre is the centroid of the co-crystallised ZM241385 (residue ZMA A507), not a lipid or cholesterol molecule. Under one Vina protocol, istradefylline scored −8.48 kcal/mol, the re-docked co-crystal ligand ZM241385 −9.12, preladenant −8.55, and four ChEMBL leads −8.69 to −10.37 kcal/mol. The failure is at the bottom of the table: adenosine, the endogenous agonist, scored −7.51 kcal/mol in this inactive-state structure, ahead of the antagonists caffeine (−6.08) and theophylline (−5.72) by 1.4–1.8 kcal/mol. Docking into one inactive conformation therefore cannot separate agonist from antagonist, and most antagonist-to-antagonist gaps here are inside Vina's ±1–2 kcal/mol noise. The next step is a radioligand binding panel plus a cAMP functional assay, not a larger screen. The claim would be refuted if, in a single-format A2A binding and functional assay, caffeine and theophylline bound more tightly than adenosine displaced them while adenosine showed no agonist activity, or if active-state re-docking reversed the adenosine–caffeine order by more than 2 kcal/mol.</p>
+<hr />
+<h2>1. Introduction</h2>
+<p>Parkinson disease (PD) is present in Pakistan at rates similar to other populations, but it is badly counted. The first door-to-door survey, in two districts of Khyber Pakhtunkhwa with 4,000 people aged 50 years and above, found PD prevalence of 1.28 per 100 (95% CI 0.6–1.94) in people aged 65 years and above, with 5 of 14 parkinsonism cases newly diagnosed by the survey itself [1]. A health system that finds a third of its cases by knocking on doors cannot plan drug supply from clinic records alone, and any new PD medicine has to be judged against cheap, available levodopa first.</p>
+<p>Istradefylline is a selective adenosine A2A receptor antagonist. It does not act on dopamine receptors. The US FDA approved it on 27 August 2019 as an add-on to levodopa in PD patients with "OFF" episodes, after clinical studies in more than 4,000 PD patients; it was the first non-dopaminergic drug approved by the FDA for PD in two decades [2]. It is taken once daily, 20 or 40 mg, and reduced "OFF" time in four randomised, double-blind, placebo-controlled studies [3]. A pooled analysis of eight phase 2b/3 trials reported the same direction of effect [7]. Its limits are also plain: it is an adjunct, not a replacement for levodopa; dyskinesia, hallucinations and insomnia occur; and CYP3A4 inhibitors, inducers and smoking change its exposure [3]. A2A receptors are concentrated in the striatum, where they modulate dopaminergic signalling, which is the mechanistic basis for the drug class [8].</p>
+<p>The question this paper asks is narrower than drug discovery. Before anyone runs a new docking screen for a "better A2A antagonist," does the standard automated pipeline choose the right receptor state, centre the grid on the right ligand, and rank known compounds in an order that tracks pharmacology — including the basic agonist-versus-antagonist distinction? In this run the structure choice and centre were correct, and the ranking still failed that basic test.</p>
+<p><strong>Falsifiable hypothesis:</strong> at a solved inactive-state human A2A structure, Vina will score the approved antagonist istradefylline and the co-crystal inverse agonist ZM241385 at least 2 kcal/mol better than the weak antagonists caffeine and theophylline, and will score the agonist adenosine worse than both weak antagonists. <strong>Causal identification: association only</strong> — docking scores are a computational association between a ligand and one static, thermostabilised crystal structure, not a causal claim about "OFF" time in a person with PD, and the comparison is confounded by receptor conformational state (inactive versus active), by removal of lipids, sodium and waters in receptor preparation, and by ligand size.</p>
+<h2>2. Methods</h2>
+<h3>2.1 Literature basis</h3>
+<p>Sources were checked on 2026-12-18 against PubMed and RCSB PDB records: the Pakistan PD prevalence survey [1], the FDA-approval review of istradefylline [2], a clinical review of istradefylline [3], the pooled phase 2b/3 analysis [7], the A2A structural work with ZM241385, XAC and caffeine [4], the RCSB entry for PDB 5NM4 [5], and a review of A2A receptors in PD treatment [8]. The daily research digest series in this workspace ends at 2026-11-14, so no current digest was available for this run; that gap is stated rather than filled. The Islamic canon sweep for this topic found no classical work on adenosine receptors or PD pharmacology — the receptor is a twentieth-century discovery — so no classical precedent is claimed; the policy section uses the <em>maqasid</em> framework only, with its source named and its limit stated in §5. Every reference below was verified by PMID or DOI on the day of writing; no citation was invented.</p>
+<h3>2.2 Molecular docking — the pipeline run and its audit</h3>
+<p>The LeadForge pipeline was run as <code>run_docking.py --target "Adenosine receptor A2a (ADORA2A)" --ref "istradefylline"</code>. It identified human ADORA2A (UniProt P29274, 412 residues), matched ChEMBL target CHEMBL251, retrieved 50 ChEMBL bioactivities, verified istradefylline in PubChem (CID 5311037), ranked 26 compounds by similarity, Lipinski/Veber properties, PAINS and a Tox21 kNN panel, and docked the top leads plus the query. Docking used AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses per ligand, best pose reported — the same protocol as Papers #1 and #3. The pipeline auto-picked PDB 5NM4 (1.7 Å), a thermostabilised human A2A receptor–BRIL fusion in complex with ZM241385 in the inactive state [5].</p>
+<p>Audit before drafting: the PDB file contains several non-protein molecules that a naive centre-picker could choose — oleic acid (OLA, five copies), cholesterol (CLR, three copies), a sodium ion, and 59 waters — alongside the actual ligand ZMA (ZM241385). The pipeline centre (0.29, 98.65, 53.41) is exactly the centroid of ZMA residue A507, computed independently from the PDB file for this paper. The centre is therefore the orthosteric antagonist site, and the structure state matches the drug class: an inactive, antagonist-bound receptor for an antagonist benchmark. Receptor preparation keeps ATOM records only, so oleic acid, cholesterol, the sodium ion and all waters were stripped from the receptor; that removal is a stated limit, because A2A pharmacology is modulated by the sodium pocket and by ordered waters in the binding site.</p>
+<h3>2.3 Molecular docking — comparator run</h3>
+<p>Five named comparators with PubChem-verified SMILES were docked at the same centre under the identical protocol: ZM241385 (CID 176407, re-dock of the co-crystal ligand), preladenant (CID 10117987, an investigational A2A antagonist), adenosine (CID 60961, the endogenous agonist), caffeine (CID 2519) and theophylline (CID 2153), the two weak, non-selective methylxanthine antagonists. The analysis plan — pipeline run, centre audit, then this fixed comparator set — was set before the comparator scores were seen. No post-hoc compounds were added.</p>
+<h3>2.4 PAINS screen</h3>
+<p>RDKit PAINS filters (A, B and C catalogues) were applied to every docked compound. Istradefylline, the four ChEMBL leads, ZM241385, caffeine, theophylline and adenosine had no PAINS alerts. Preladenant returned one alert, <code>anil_di_alk_C(246)</code>. That alert is reported, not hidden: it does not invalidate preladenant's known pharmacology, but any future assay work with this chemotype needs the artefact controls in §4.3.</p>
+<h3>2.5 Honesty limits</h3>
+<p>Docking is not activity, and a Vina score is not a binding constant. Vina's error is roughly ±1–2 kcal/mol, so gaps smaller than that do not rank compounds. One thermostabilised, fusion-protein crystal structure is not the receptor in a striatal membrane. No molecular dynamics, free-energy calculation, binding assay or functional assay was run. The ChEMBL activities attached to the four leads are reported as recorded in the pipeline output (pChEMBL 10.14–10.38); their assay formats and units were not independently re-verified in this run, so no claim in this paper rests on them.</p>
+<h2>3. Results</h2>
+<h3>3.1 Docking: the comparison table</h3>
+<table>
+<thead>
+<tr>
+<th>Compound</th>
+<th>Role</th>
+<th>Best affinity (kcal/mol)</th>
+<th>Poses (kcal/mol)</th>
+<th>PAINS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CHEMBL4217248</td>
+<td>ChEMBL lead (MW 495.5)</td>
+<td>−10.37</td>
+<td>−10.37, −10.19, −9.97</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL3121726</td>
+<td>ChEMBL lead (MW 340.4)</td>
+<td>−9.63</td>
+<td>−9.63, −9.42, −9.26</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL3121727</td>
+<td>ChEMBL lead (MW 380.4)</td>
+<td>−9.17</td>
+<td>−9.17, −8.94, −8.75</td>
+<td>none</td>
+</tr>
+<tr>
+<td>ZM241385</td>
+<td>co-crystal inverse agonist, re-docked</td>
+<td>−9.12</td>
+<td>−9.12, −8.96, −8.65</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CHEMBL3121725</td>
+<td>ChEMBL lead (MW 348.8)</td>
+<td>−8.69</td>
+<td>−8.69, −8.55, −8.43</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Preladenant</td>
+<td>investigational antagonist</td>
+<td>−8.55</td>
+<td>−8.55, −8.43, −8.26</td>
+<td>anil_di_alk_C(246)</td>
+</tr>
+<tr>
+<td>Istradefylline</td>
+<td>approved reference drug</td>
+<td>−8.48</td>
+<td>−8.48, −8.33, −7.26</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Adenosine</td>
+<td>endogenous <strong>agonist</strong></td>
+<td>−7.51</td>
+<td>−7.51, −6.92, −6.88</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Caffeine</td>
+<td>weak antagonist</td>
+<td>−6.08</td>
+<td>−6.08, −6.07, −5.90</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Theophylline</td>
+<td>weak antagonist</td>
+<td>−5.72</td>
+<td>−5.72, −5.68, −5.67</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>All values: PDB 5NM4, centre (0.29, 98.65, 53.41), Vina 1.2.7, box 22.5 Å, exhaustiveness 8. Raw data: <code>hidden_files/dock-HP-219-2026-12-18.json</code> and <code>hidden_files/dock-HP-219-2026-12-18-comparators.json</code>.</p>
+<h3>3.2 The agonist beats the weak antagonists in an antagonist structure</h3>
+<p>The top of the table behaves as expected. The re-docked co-crystal ligand ZM241385 (−9.12) and the four ChEMBL leads (−8.69 to −10.37) score ahead of istradefylline (−8.48), and istradefylline scores 2.4 kcal/mol ahead of caffeine and 2.8 kcal/mol ahead of theophylline. The first half of the hypothesis holds.</p>
+<p>The second half fails. Adenosine — the agonist this receptor evolved to detect, and the molecule whose binding the inactive conformation is supposed to disfavour — scored −7.51 kcal/mol, 1.43 kcal/mol ahead of caffeine and 1.79 kcal/mol ahead of theophylline. A screen that used this score table alone would rank the endogenous agonist as a better "A2A ligand" than two real, if weak, antagonists, and would have no way to know it had the pharmacology backwards. The likely mechanical reasons are visible in the table itself: adenosine (MW 267, 4 H-bond donors, 8 acceptors) makes more polar contacts in the pocket than the small, flat methylxanthines (caffeine MW 194, theophylline MW 180), and Vina rewards contact count. Ligand size and polarity, not agonist/antagonist function, drive this part of the ranking. The gap is also inside the ±1–2 kcal/mol noise band, so even the direction of the adenosine–caffeine difference is not a secure measurement — which is itself the finding: at this resolution, the method cannot make the distinction the drug class depends on.</p>
+<h3>3.3 Comparison with published work</h3>
+<p>The structural literature already contains the warning this benchmark reproduces numerically. Doré and colleagues solved thermostabilised A2A structures with ZM241385, XAC and caffeine and showed the receptor in the inactive conformation, with the ionic lock present, and reported that istradefylline behaved as a weak partial inverse agonist in their functional characterisation while ZM241385, XAC and caffeine were inverse agonists [4]. Agonist-bound A2A structures exist separately and show a different pocket geometry. A docking study that does not name which state it docked into — and does not include an agonist control — has not tested the thing that matters for this target. No published Vina score table for this exact compound set at 5NM4 was found in the sweep, so no numerical cross-check against published docking is claimed.</p>
+<h2>4. Discussion</h2>
+<h3>4.1 The reframe: the benchmark measures the workflow, not the molecule</h3>
+<p>Nothing here says istradefylline is a weak drug; its approval rests on randomised trials in more than 4,000 patients [2, 3, 7], not on a docking score. What the benchmark measures is the workflow that produced the score table. That workflow did three things right — correct human target, correct inactive-state structure, correct centre ligand despite five oleic acids and three cholesterols in the file — and still produced a table in which the agonist outranks two antagonists. A correct centre is necessary and not sufficient. For GPCRs, the state of the structure and the choice of controls decide whether a docking table means anything at all.</p>
+<h3>4.2 Why the "win" must not be over-read</h3>
+<p>CHEMBL4217248 at −10.37 kcal/mol is not a lead compound. It is the largest molecule in the table (MW 495.5), its gap over istradefylline is 1.89 kcal/mol — inside the noise band — and its recorded ChEMBL activity was not re-verified for assay format or units in this run. The same applies to every pairwise gap in §3.1 smaller than about 2 kcal/mol, which is most of them. Docking is triage, not proof. Only a binding assay and a functional assay decide.</p>
+<h3>4.3 The PAINS problem is the experiment's design constraint, not a reason to stop</h3>
+<p>Preladenant's single PAINS alert (<code>anil_di_alk_C(246)</code>) is a design constraint for any assay that follows: include detergent and counter-screen controls, test for aggregation and redox activity, and confirm any hit in an orthogonal format before reporting potency. The alert does not erase preladenant's published pharmacology, and its absence in the other nine compounds does not certify them clean — PAINS filters catch known artefact chemotypes, not all artefacts.</p>
+<h3>4.4 Testable hypotheses</h3>
+<ol>
+<li>In a single-format A2A radioligand binding assay, istradefylline and ZM241385 will displace the tracer at nanomolar concentrations while caffeine and theophylline require micromolar concentrations — a separation of at least 100-fold, far larger than the 2.4–2.8 kcal/mol docking gap implies. Measurement: competition binding Ki values, one membrane preparation, one tracer.</li>
+<li>Adenosine will show agonist activity in a cAMP accumulation assay (increased cAMP) at concentrations where caffeine and theophylline show antagonist activity (blockade of agonist-stimulated cAMP), despite adenosine's better docking score. Measurement: cAMP dose–response, agonist and antagonist modes.</li>
+<li>Re-docking the same ten compounds into an agonist-bound A2A structure will improve adenosine's relative rank and worsen the antagonists', by more than the ±1–2 kcal/mol noise for at least the adenosine–caffeine pair. Measurement: identical Vina protocol, agonist-state PDB, same centre definition.</li>
+</ol>
+<h3>4.5 Proposed validation (university-lab feasible, 8–12 weeks)</h3>
+<p>Weeks 1–2: obtain or express human A2A membranes (commercial membrane preparation if budget allows; otherwise a documented collaboration), and validate a fluorescent or radioligand tracer displacement format with ZM241385 and caffeine as high- and low-affinity controls. Weeks 3–6: competition binding for the ten compounds in §3.1, three independent replicates, Ki by Cheng–Prusoff, with detergent and aggregation controls for the preladenant chemotype. Weeks 7–10: cAMP functional assay in A2A-expressing cells, agonist mode for adenosine and antagonist mode against a fixed agonist concentration for the other nine. Weeks 11–12: analysis against the pre-stated hypotheses in §4.4, including the null results, and a short report that states plainly whether docking rank predicted binding rank (Spearman correlation with confidence interval) and whether it predicted function at all. Sample-size logic: three independent replicates per curve is the minimum to estimate Ki variability; if the adenosine–caffeine Ki order contradicts the docking order in all three, hypothesis 2's premise is settled without further compounds.</p>
+<h2>5. Limitations</h2>
+<ol>
+<li>Docking only. No binding, functional, cellular or animal data were generated. Every number in §3.1 is a Vina score against one static structure.</li>
+<li>Noise. Vina error of ±1–2 kcal/mol covers most pairwise gaps in the table, including the headline adenosine–caffeine gap of 1.43 kcal/mol. The direction of small gaps is not established.</li>
+<li>One structure, one state. PDB 5NM4 is a thermostabilised BRIL fusion in the inactive state. No active-state structure, membrane, molecular dynamics or free-energy refinement was used.</li>
+<li>Receptor preparation stripped oleic acid, cholesterol, the sodium ion and all waters. Sodium-pocket and water-mediated effects on A2A ligand binding are therefore absent from every score.</li>
+<li>ChEMBL activities for the four leads are reported as recorded by the pipeline (pChEMBL 10.14–10.38) without independent re-verification of assay format or units; no conclusion rests on them, and they should be audited before any use.</li>
+<li>Literature limits: the workspace daily digest ends at 2026-11-14, so recent A2A literature after that date was covered only by targeted PubMed/RCSB checks, not a full sweep. The Islamic canon sweep found no classical work relevant to adenosine pharmacology; the <em>maqasid</em> passage used in §7 was read in translated excerpt in an earlier paper in this series, not in a full critical edition of <em>Al-Mustasfa</em>, and that limit is named here rather than hidden.</li>
+<li>No Pakistan-specific data on istradefylline availability, price or prescribing were collected; §7 therefore recommends a decision procedure, not a purchase.</li>
+</ol>
+<h2>6. Conclusion</h2>
+<p>At the inactive human A2A structure 5NM4, correctly centred on ZM241385, istradefylline scored −8.48 kcal/mol and the weak antagonists caffeine and theophylline scored −6.08 and −5.72 — but the agonist adenosine scored −7.51, ahead of both antagonists. Standard docking at one GPCR state cannot separate agonist from antagonist, and most antagonist gaps here are inside scoring noise. The next experiment is a binding-plus-cAMP panel on these ten compounds, not a bigger screen.</p>
+<h2>7. Policy implications</h2>
+<p><strong>Decision-maker: the Drug Regulatory Authority of Pakistan (DRAP) and provincial health departments.</strong> Decision: whether A2A antagonists such as istradefylline belong in Pakistani PD formularies. <strong>Exact change: do not add istradefylline to public formularies on the basis of foreign approval or docking claims; first secure uninterrupted levodopa/carbidopa supply — the drug every PD patient needs and the one istradefylline only supplements [2, 3] — and commission a Pakistan price-and-availability check plus a local "OFF"-time burden estimate, given that a third of parkinsonism cases in the only door-to-door survey were undiagnosed before the survey found them [1].</strong> Reversal condition: if a landed price is documented at which istradefylline is affordable without displacing levodopa supply, and local neurologists document a treated population with disabling "OFF" episodes despite optimised levodopa, add it as a restricted adjunct with dyskinesia and hallucination monitoring. <strong>Decision-maker: university pharmacy departments (including SMBBMU).</strong> Decision: what to require of GPCR docking work. <strong>Exact change: require every docking manuscript and student project on a GPCR to name the receptor state (active/inactive), the centre ligand with its centroid calculation, what receptor preparation removed, and to include one agonist and one weak-antagonist control — a table that ranks adenosine ahead of caffeine must be caught by the authors, not the reviewers.</strong> The Islamic principles behind both recommendations are <em>hifz al-nafs</em> (preservation of life) and <em>hifz al-mal</em> (preservation of property) within the <em>maqasid</em>: Al-Ghazali states in <em>Al-Mustasfa</em> that "the objective of the Law with respect to creation consists of five matters: to preserve for them their religion, their life, their intellect, their lineage, and their property. Whatever secures the preservation of these five foundational principles is a public benefit (<em>maslaha</em>), and whatever causes these principles to be lost is a harm whose prevention constitutes a benefit" (<em>Al-Mustasfa min 'Ilm al-Usul</em>, maslaha passage; read in translated excerpt, see §5). A2A biology has no classical precedent and none is claimed; the principle governs the spending decision, not the molecule.</p>
+<h2>Acknowledgments</h2>
+<p>This manuscript was prepared with AI assistance (Lapis) for drafting, literature search and docking computations. The author reviewed the manuscript and takes responsibility for its content. No human contributors, no funding, and no laboratory work are claimed.</p>
+<h2>References</h2>
+<ol>
+<li>Khan S, Nabi G, Naeem M, Ali L, Silburn PA, Mellick GD. A door-to-door survey to estimate the prevalence of Parkinsonism in Pakistan. Neuropsychiatr Dis Treat. 2016;12:1499–1506. doi:10.2147/NDT.S86329. PMID: 27382292. (4,000 people aged ≥50 in two Khyber Pakhtunkhwa districts; PD prevalence 1.28/100 at age ≥65; 5 of 14 parkinsonism cases newly diagnosed.)</li>
+<li>Chen JF, Cunha RA. The belated US FDA approval of the adenosine A2A receptor antagonist istradefylline for treatment of Parkinson's disease. Purinergic Signal. 2020;16(2):167–174. doi:10.1007/s11302-020-09694-2. PMID: 32236790. (FDA approval 27 Aug 2019, add-on to levodopa for "OFF" episodes; studies in &gt;4,000 PD patients.)</li>
+<li>Cummins L, Cates ME. Istradefylline: a novel agent in the treatment of "off" episodes associated with levodopa/carbidopa use in Parkinson disease. Ment Health Clin. 2022;12(1):32–36. doi:10.9740/mhc.2022.01.032. PMID: 35116210. (Once-daily 20/40 mg; "OFF" time reduced in four randomised placebo-controlled studies; CYP3A4 and smoking interactions.)</li>
+<li>Doré AS, Robertson N, Errey JC, Ng I, Hollenstein K, Tehan B, Hurrell E, Bennett K, Congreve M, Magnani F, Tate CG, Weir M, Marshall FH. Structure of the adenosine A(2A) receptor in complex with ZM241385 and the xanthines XAC and caffeine. Structure. 2011;19(9):1283–1293. doi:10.1016/j.str.2011.06.014. PMID: 21885291. (Thermostabilised A2A, inactive state, ionic lock; istradefylline a weak partial inverse agonist in their characterisation.)</li>
+<li>RCSB Protein Data Bank. 5NM4: A2A adenosine receptor room-temperature structure determined by serial femtosecond crystallography. Resolution 1.70 Å; human ADORA2A–BRIL fusion with ZM241385 (ZMA). Accessed 2026-12-18. (Structure, ligand and centre-ligand identity for §2.2; centre centroid recomputed from the PDB file.)</li>
+<li>UniProt Consortium. P29274 · AA2AR_HUMAN, adenosine receptor A2a, Homo sapiens, 412 residues. Accessed 2026-12-18 via the pipeline run. (Target identity.)</li>
+<li>Hauser RA, Hattori N, Fernandez H, Isaacson SH, Mochizuki H, Rascol O, et al. Efficacy of istradefylline, an adenosine A2A receptor antagonist, as adjunctive therapy to levodopa in Parkinson's disease: a pooled analysis of 8 phase 2b/3 trials. J Parkinsons Dis. 2021;11(4):1663–1675. doi:10.3233/JPD-21267. (Pooled adjunctive efficacy.)</li>
+<li>Cieślak M, Komoszyński M, Wojtczak A. Adenosine A(2A) receptors in Parkinson's disease treatment. Purinergic Signal. 2008;4(4):305–312. doi:10.1007/s11302-008-9100-8. PMID: 18438720. (Striatal A2A distribution and dopaminergic modulation rationale.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All docking scores reported here are in <code>hidden_files/dock-HP-219-2026-12-18.json</code> (pipeline run, log <code>hidden_files/dock-HP-219-2026-12-18.log</code>) and <code>hidden_files/dock-HP-219-2026-12-18-comparators.json</code> (comparator run, script <code>health-papers-agent/dock_comparators_2026-12-18.py</code>); no additional data were generated. Target: human adenosine A2A receptor, UniProt P29274, ChEMBL CHEMBL251. Structure: PDB 5NM4 (1.7 Å, inactive-state ADORA2A–BRIL + ZM241385 ZMA A507, centre 0.29, 98.65, 53.41). Compounds: istradefylline PubChem CID 5311037; ZM241385 CID 176407; preladenant CID 10117987; adenosine CID 60961; caffeine CID 2519; theophylline CID 2153; ChEMBL leads CHEMBL4217248, CHEMBL3121726, CHEMBL3121727, CHEMBL3121725. Docking protocol: AutoDock Vina 1.2.7, box 22.5 Å, exhaustiveness 8, three poses per ligand.</p></div></details>
+</article>
 <article class="card" id="2026-12-17-health-plk1-volasertib-benchmark" data-field="health" data-title="wrong domain, wrong target record: an automated plk1 docking pipeline selects the polo-box phosphopeptide site (pdb 3p34) and times out, after retrieving maltase-glucoamylase from chembl; corrected atp-site docking (pdb 2yac) ranks the co-crystallised ligand first and the reference drug last among potent inhibitors">
 <div class="meta"><span class="date">2026-12-17</span> <span class="badge health">Health</span> <span class="status">Draft — not submitted</span></div>
 <h3>Wrong domain, wrong target record: an automated PLK1 docking pipeline selects the polo-box phosphopeptide site (PDB 3P34) and times out, after retrieving maltase-glucoamylase from ChEMBL; corrected ATP-site docking (PDB 2YAC) ranks the co-crystallised ligand first and the reference drug last among potent inhibitors</h3>
@@ -39722,7 +40641,197 @@ funding was received. The author declares no competing interests.</p>
 <p><em>Manuscript prepared 4 November 2026. AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent verification.</em></p></div></details>
 </article>
 </section>
-<section id="sec-natural" data-field="natural"><h2>Natural Science <span class="count">(7)</span></h2>
+<section id="sec-natural" data-field="natural"><h2>Natural Science <span class="count">(8)</span></h2>
+<article class="card" id="2026-12-19-natural-no-recovery-nights-upper-sindh" data-field="natural" data-title="the heat is moving into the night: compound 45 °c days with 30 °c nights fell in upper sindh, 1980–2025, while warm nights rose">
+<div class="meta"><span class="date">2026-12-19</span> <span class="badge natural">Natural Science</span> <span class="status">Draft — not submitted</span></div>
+<h3>The Heat Is Moving Into the Night: Compound 45 °C Days with 30 °C Nights Fell in Upper Sindh, 1980–2025, While Warm Nights Rose</h3>
+<p class="abs">Question. In upper Sindh, are &quot;no-recovery&quot; heat days — a day reaching at least 45 °C whose night never falls below 30 °C — becoming more frequent, as a simple warming story predicts? Falsifier, stated before the results.</p>
+<p class="links"><a href="papers/2026-12-19-natural-no-recovery-nights-upper-sindh.pdf">PDF</a> · <a href="papers/2026-12-19-natural-no-recovery-nights-upper-sindh.md">Markdown</a></p>
+<details><summary>Read full paper</summary><div class="fulltext"><blockquote>
+<p><strong>AI-assisted draft — NOT peer-reviewed, NOT published. All claims require independent verification.</strong></p>
+</blockquote>
+<p><strong>Author:</strong> Zubair Ali, Pharm-D student, SMBBMU Larkana (ORCID 0009-0001-5921-7509)
+<strong>Drafting assistant:</strong> Lapis (AI)
+<strong>Date:</strong> 19 December 2026
+<strong>Field:</strong> Natural Science</p>
+<h2>Abstract</h2>
+<p><strong>Question.</strong> In upper Sindh, are "no-recovery" heat days — a day reaching at least 45 °C whose night never falls below 30 °C — becoming more frequent, as a simple warming story predicts?</p>
+<p><strong>Falsifier, stated before the results.</strong> If the annual count of such compound days in Larkana, Jacobabad and Sukkur shows a zero or negative 1980–2025 trend in ERA5 reanalysis, the claim "compound extreme heat is increasing in upper Sindh" is rejected for this metric and this dataset, however warm the nights alone become.</p>
+<p><strong>Method.</strong> Daily maximum and minimum 2 m temperature, 1 January 1980 to 31 December 2025 (16,802 days per site), were retrieved from the Open-Meteo Historical Weather API pinned to the ERA5 model (<code>models=era5</code>), for Larkana, Jacobabad, Sukkur, Karachi (coastal comparator) and Multan (Punjab comparator). Annual counts of days ≥45 °C, nights ≥30 °C, and compound days meeting both were computed, with ordinary least-squares trends and 95% confidence intervals, plus threshold sensitivity checks. <strong>Association only</strong> — this is a descriptive trend analysis of reanalysis data, not a causal attribution design.</p>
+<p><strong>Results.</strong> The claim is rejected. In Larkana, compound days fell from 13.7 per year (1980–1999) to 8.2 per year (2016–2025), a trend of −2.3 days per decade (95% CI −3.5 to −1.1). Jacobabad fell from 9.4 to 4.6 per year (−2.0 per decade, 95% CI −2.8 to −1.2) and Sukkur from 7.4 to 2.7 (−1.7 per decade, 95% CI −2.5 to −0.9). Over the same record, nights ≥30 °C rose in all three cities (Larkana 53.3 → 61.8 per year; +2.3 per decade, 95% CI −0.4 to +4.9), mean minimum temperature rose by about 0.5 °C between the first and last periods, and mean maximum temperature slightly fell. Karachi never recorded a compound day in 46 years, yet its nights ≥30 °C rose from 0.5 to 6.5 per year (+1.6 per decade, 95% CI +0.7 to +2.5).</p>
+<p><strong>Conclusion.</strong> Upper Sindh's heat risk is not simply intensifying on the hottest afternoons; in ERA5 it is shifting into the night. A heat-action trigger set only at 45 °C daytime temperature will fire <em>less</em> often over time even as night-time recovery worsens. The one clean number: <strong>Larkana lost about 2.3 no-recovery days per decade while gaining warm nights</strong> — the trigger, not just the temperature, needs redesign.</p>
+<h2>Keywords</h2>
+<p>extreme heat; warm nights; diurnal temperature range; ERA5; Larkana; Jacobabad; Sindh; Pakistan; heat action plan; climate adaptation</p>
+<h2>Introduction</h2>
+<p>Jacobabad in upper Sindh is routinely described as one of the hottest inhabited places on Earth. Laboratory work on moist-heat tolerance notes that during the spring 2022 heatwave, wet-bulb temperatures there reached about 33 °C on multiple days alongside dry-bulb temperatures near 50 °C (Vecellio et al., 2023). Station-based analysis has shown that wet-bulb temperatures above 35 °C — the theoretical upper limit for human thermoregulation — have already been reported briefly at a small number of subtropical stations, and that extreme humid heat has more than doubled in frequency since 1979 (Raymond, Matthews &amp; Horton, 2020). The natural expectation for a place like Larkana or Jacobabad is therefore "more of everything": hotter days, hotter nights, and more days on which the two coincide, leaving the body no night-time recovery.</p>
+<p>That expectation is testable, and it is the claim this paper tests. It matters because heat policy in Pakistan is commonly keyed to daytime maximum temperature. If the compound day–night extreme is moving in the opposite direction to warm nights, a daytime-only trigger will systematically under-fire precisely as night-time risk grows.</p>
+<p>Recent work makes this a live question rather than a foregone conclusion. A 1980–2025 ERA5 analysis of Pakistan reported asymmetric day–night warming: in Sindh, minimum temperature rose about +0.28 °C per decade while maximum temperature was essentially flat (+0.02 °C per decade), compressing the diurnal temperature range (Research Square preprint, posted 15 October 2026; not peer-reviewed). Pakistan Meteorological Department reporting of its 1981–2025 assessment likewise describes night-time temperatures rising faster than daytime temperatures nationally (+0.26 vs +0.20 °C per decade), with upper Sindh among the regions recording 20–30 nights per year above 30 °C. Neither source, however, counts the compound event itself — the specific day that is both extremely hot and followed by a night with no recovery — city by city. That count is this paper's contribution.</p>
+<p>The Islamic canon relevant to this question is not decorative. Seyyed Hossein Nasr's <em>Man and Nature: The Spiritual Crisis of Modern Man</em> (1968) argued that the ecological crisis is rooted in a loss of the sense of nature as sacred — a trust rather than a possession. The Qur'anic term at the centre of that ethic is <em>khalifah</em> (Qur'an 2:30), read by modern Muslim environmental writers as trusteeship/stewardship of the earth. Section 7 applies that principle, with <em>hifz al-nafs</em> (preservation of life, one of the five objectives of the law systematised by Al-Ghazali in <em>Al-Mustasfa</em> and Al-Shatibi in <em>Al-Muwafaqat</em>), to the specific policy decision this result creates.</p>
+<h2>Methods</h2>
+<h3>Analysis plan (stated before results)</h3>
+<ol>
+<li><strong>Primary claim:</strong> annual compound days (Tmax ≥45 °C and same-calendar-day Tmin ≥30 °C) increased over 1980–2025 in Larkana, Jacobabad and Sukkur.</li>
+<li><strong>Falsifier:</strong> a zero or negative trend, or a lower mean in 2016–2025 than in 1980–1999, in these cities rejects the claim for this metric/dataset.</li>
+<li><strong>Comparators:</strong> Karachi (coastal, humid, lower Tmax) and Multan (Punjab plains) test whether any pattern is specific to upper Sindh.</li>
+<li><strong>Sensitivity:</strong> repeat the compound count at 44/29 °C, 46/30 °C and 45/29 °C thresholds; repeat with the <em>following</em> night's minimum (Tmax on day <em>i</em> ≥45 °C and Tmin on day <em>i+1</em> ≥30 °C); compute the share of ≥45 °C days that are compound.</li>
+<li><strong>Uncertainty:</strong> report effect sizes with 95% confidence intervals from the trend regression; no p-values alone.</li>
+</ol>
+<h3>Data</h3>
+<p>Daily <code>temperature_2m_max</code> and <code>temperature_2m_min</code> were retrieved on 19 December 2026 from the Open-Meteo Historical Weather API, which serves ERA5 reanalysis (0.25°, ~25 km, from 1940) and advises using ERA5 or ERA5-Land exclusively for multi-decadal climate study. The query pinned <code>models=era5</code> so a single model covers the whole record (the default blend switches models in 2017 and can introduce steps). Coordinates requested and grid cells returned: Larkana (27.56, 68.21 → 27.50, 68.25), Jacobabad (28.28, 68.44 → 28.25, 68.50), Sukkur (27.71, 68.86 → 27.75, 68.75), Karachi (24.86, 67.00 → 25.00, 67.00), Multan (30.16, 71.52 → 30.25, 71.50). Each series contains 16,802 days, 1980-01-01 to 2025-12-31, timezone Asia/Karachi. Annual counts were computed directly from the daily series; trends are OLS slopes of annual count on year, expressed per decade.</p>
+<p><strong>Causal identification: association only.</strong> No counterfactual, instrument or natural experiment is claimed. ERA5 is a reanalysis — a model constrained by observations — not a station record, and it is known to underestimate highly localised humid-heat extremes (Raymond et al., 2020). Trends here describe what ERA5 shows at ~25 km resolution; attribution to greenhouse gases, irrigation, aerosols or urbanisation is discussed as mechanism hypotheses, not identified effects.</p>
+<p>Research agents (Mimosa, Co-Scientist, Denario, EvoScientist) were not used: per the install log they remain blocked on API-key authentication in this environment, and no key was requested or invented for this run. The daily research digest series ends 14 November 2026, so the literature sweep used targeted web checks instead.</p>
+<h2>Results</h2>
+<h3>Compound days fell in all three upper-Sindh cities</h3>
+<table>
+<thead>
+<tr>
+<th>City</th>
+<th>Compound days/yr 1980–1999</th>
+<th>2000–2015</th>
+<th>2016–2025</th>
+<th>Trend/decade (95% CI)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Larkana</td>
+<td>13.7</td>
+<td>9.1</td>
+<td>8.2</td>
+<td>−2.3 (−3.5, −1.1)</td>
+</tr>
+<tr>
+<td>Jacobabad</td>
+<td>9.4</td>
+<td>5.4</td>
+<td>4.6</td>
+<td>−2.0 (−2.8, −1.2)</td>
+</tr>
+<tr>
+<td>Sukkur</td>
+<td>7.4</td>
+<td>4.3</td>
+<td>2.7</td>
+<td>−1.7 (−2.5, −0.9)</td>
+</tr>
+<tr>
+<td>Multan</td>
+<td>3.4</td>
+<td>2.9</td>
+<td>3.3</td>
+<td>−0.2 (−0.8, +0.5)</td>
+</tr>
+<tr>
+<td>Karachi</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.0</td>
+</tr>
+</tbody>
+</table>
+<p>The decline is driven by the daytime side. Days ≥45 °C fell from 22.1 to 13.0 per year in Larkana (trend −3.6/decade, 95% CI −5.2 to −1.9), 19.5 to 13.0 in Jacobabad (−3.1/decade, 95% CI −4.7 to −1.6), and 14.9 to 7.3 in Sukkur (−3.0/decade, 95% CI −4.5 to −1.6). Mean annual Tmax eased slightly (Larkana 34.56 °C in 1980–1999 → 34.31 °C in 2016–2025), consistent with the flat Sindh Tmax trend in the 2026 preprint cited above.</p>
+<h3>Warm nights rose everywhere</h3>
+<table>
+<thead>
+<tr>
+<th>City</th>
+<th>Nights ≥30 °C/yr 1980–1999</th>
+<th>2016–2025</th>
+<th>Trend/decade (95% CI)</th>
+<th>Mean Tmin 1980–1999 → 2016–2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Larkana</td>
+<td>53.3</td>
+<td>61.8</td>
+<td>+2.3 (−0.4, +4.9)</td>
+<td>21.12 → 21.60 °C</td>
+</tr>
+<tr>
+<td>Jacobabad</td>
+<td>60.4</td>
+<td>67.7</td>
+<td>+1.2 (−1.5, +3.9)</td>
+<td>20.96 → 21.38 °C</td>
+</tr>
+<tr>
+<td>Sukkur</td>
+<td>42.5</td>
+<td>49.8</td>
+<td>+1.8 (−0.9, +4.4)</td>
+<td>21.00 → 21.49 °C</td>
+</tr>
+<tr>
+<td>Multan</td>
+<td>49.4</td>
+<td>54.2</td>
+<td>+0.4 (−2.3, +3.1)</td>
+<td>19.92 → 20.81 °C</td>
+</tr>
+<tr>
+<td>Karachi</td>
+<td>0.5</td>
+<td>6.5</td>
+<td>+1.6 (+0.7, +2.5)</td>
+<td>21.96 → 23.00 °C</td>
+</tr>
+</tbody>
+</table>
+<p>The night-side trends in upper Sindh are positive but individually imprecise (confidence intervals include zero); the direction is consistent across all five cities and matches the published Sindh Tmin trend of about +0.28 °C/decade. Karachi is the cleanest signal: a thirteen-fold rise in ≥30 °C nights from a near-zero base, with a trend interval excluding zero — in a city that never once reaches the compound threshold.</p>
+<h3>Robustness</h3>
+<ul>
+<li><strong>Thresholds:</strong> the compound decline holds at every threshold pair tested. Larkana 1980–1999 → 2016–2025: 44/29 °C, 26.8 → 19.9/yr; 46/30 °C, 8.2 → 5.0/yr; 45/29 °C, 17.6 → 10.8/yr. Jacobabad and Sukkur show the same pattern (e.g. Sukkur 46/30 °C: 4.5 → 1.1/yr).</li>
+<li><strong>Following-night definition:</strong> using the next calendar day's Tmin barely changes the counts (Larkana 13.1 → 8.7/yr; trend −2.0/decade, 95% CI −3.1 to −0.8).</li>
+<li><strong>Share:</strong> the fraction of ≥45 °C days that are also ≥30 °C nights was roughly stable in Larkana (61.8% in 1980–1999, 63.1% in 2016–2025) and fell in Jacobabad (48.1% → 35.4%) and Sukkur (49.7% → 37.0%). The compound decline is therefore not an artefact of nights cooling — nights warmed; there were simply fewer extreme afternoons for them to coincide with.</li>
+<li><strong>Season and runs:</strong> compound days are concentrated in May–June (Larkana: 138 in May, 331 in June, 30 in July, 2 in August, over 46 years). The longest Larkana compound run was 15 consecutive days; its worst single year was 2016 (24 compound days), a reminder that a falling mean does not remove episodic extremes.</li>
+</ul>
+<h2>Discussion</h2>
+<h3>Mechanism</h3>
+<p>Three links explain how nights can warm while compound extremes fall, each testable:</p>
+<ol>
+<li><strong>Diurnal-range compression in irrigated plains.</strong> The 2026 Pakistan preprint links plains DTR compression to declining surface solar radiation and rising water vapour (detrended correlations), strongest in monsoon/post-monsoon. More atmospheric moisture and cloud raise night minima while capping afternoon maxima. <em>Test:</em> regress Larkana June Tmax/Tmin on ERA5 humidity and cloud cover by decade.</li>
+<li><strong>Irrigation and land-surface change.</strong> Upper Sindh is canal-irrigated; expanded irrigation and cropping raise evapotranspiration, cooling days and humidifying nights. <em>Test:</em> compare compound-day trends in irrigated grid cells against nearby non-irrigated Thar cells at the same latitude.</li>
+<li><strong>Reanalysis behaviour.</strong> ERA5 assimilates a changing observing network; some of the Tmax decline could be assimilation artefact rather than climate. <em>Test:</em> repeat the count on Pakistan Meteorological Department station records for Jacobabad/Larkana and on ERA5-Land (0.1°). If stations show flat or rising ≥45 °C days, the ERA5 result must be revised — this is the single most important check, because Raymond et al. (2020) showed reanalysis underestimates localised extremes.</li>
+</ol>
+<h3>Comparison against the strongest incumbent</h3>
+<p>The incumbent account is "Pakistan is getting hotter in every way that matters, so existing daytime thresholds will trigger more often." The PMD 1981–2025 assessment supports rising national means and more hot days in parts of the south, and station records support Jacobabad's extreme reputation. This paper does not contradict those findings; it shows they do not imply a rising compound day–night count in ERA5 for upper Sindh. The incumbent metric (daytime Tmax alone) and the compound metric now move in opposite directions, which is exactly the situation in which trigger design, not just temperature, determines whether warnings fire.</p>
+<p>A second incumbent — wet-bulb temperature as the sole health metric — is also incomplete here: Vecellio et al. (2023) show empirically determined moist-heat tolerance limits are lower than the classic 35 °C, and night-time minima govern recovery, sleep and next-day labour capacity in ways a peak wet-bulb hour does not capture. Compound day–night counts and warm-night counts are complements to wet-bulb monitoring, not replacements.</p>
+<h2>Limitations</h2>
+<ol>
+<li><strong>Reanalysis, not stations.</strong> ERA5 at 0.25° smooths urban heat islands and local extremes; absolute counts (e.g. Larkana 13.0 days ≥45 °C/yr in 2016–2025) will differ from station counts. Trend signs are the claim, and they need station confirmation.</li>
+<li><strong>Dry-bulb only.</strong> Humidity is not in the primary metric; a 44 °C humid day can be more dangerous than a 46 °C dry one. Wet-bulb compound counts are the obvious extension.</li>
+<li><strong>Imprecise night trends.</strong> Upper-Sindh warm-night trend intervals include zero; the paper claims consistency of direction across cities and with published Tmin trends, not city-level significance.</li>
+<li><strong>No causal attribution.</strong> Irrigation, aerosols, circulation and assimilation changes are hypotheses with named tests, not identified effects. <strong>Association only.</strong></li>
+<li><strong>Islamic canon gaps.</strong> Nasr (1968) was consulted via the digitised copy and secondary verification; Al-Ghazali's <em>Al-Mustasfa</em> and Al-Shatibi's <em>Al-Muwafaqat</em> are cited for the maqasid framework as catalogued in the programme's literature map, not from a full reading of the Arabic texts in this run. Classical works on water, land and public welfare that exist only in undigitised manuscripts (e.g. in the Süleymaniye and Dar al-Kutub collections) were not available and are not claimed.</li>
+<li><strong>Single-model, single-query reproducibility.</strong> Results depend on Open-Meteo's ERA5 serving; the exact query is given in Data Availability so anyone can re-run it.</li>
+</ol>
+<h2>Policy implications</h2>
+<p><strong>Decision-maker:</strong> the Provincial Disaster Management Authority (PDMA) Sindh, with the Pakistan Meteorological Department (PMD) as technical authority, and district administrations of Larkana, Jacobabad and Sukkur as implementers.</p>
+<p><strong>Exact change recommended:</strong> replace any heat-action trigger keyed solely to forecast Tmax ≥45 °C with a two-key trigger for upper Sindh, effective from the 2027 heat season: (a) forecast Tmax ≥44 °C, <strong>or</strong> (b) forecast Tmin ≥30 °C for two consecutive nights following a ≥42 °C day — with the night key activating cooling centres staying open overnight, hospital heat-ward staffing, and load-shedding exemption for water pumping in the affected district. Publish, each June, the count of trigger days under both the old and new rules so the change is auditable.</p>
+<p><strong>Why:</strong> under the old rule, Larkana's trigger would have fired on 22.1 days/yr in 1980–1999 but only 13.0 days/yr in 2016–2025 in ERA5 — a 41% fall in warnings — while ≥30 °C nights rose from 53.3 to 61.8/yr. The old trigger increasingly certifies "no emergency" on nights when recovery is worst.</p>
+<p><strong>Reversal condition:</strong> if PMD station records for Larkana/Jacobabad show ≥45 °C days flat or rising over 1980–2025 (contradicting ERA5), retain the 45 °C day key at full weight and treat the night key as additional, not substitutive. If station and ERA5 agree, the two-key design stands.</p>
+<p><strong>Islamic principle.</strong> This is <em>hifz al-nafs</em> — preservation of life, the second of the five objectives of the law in Al-Ghazali's <em>Al-Mustasfa</em>, systematised by Al-Shatibi in <em>Al-Muwafaqat fi Usul al-Shari'a</em> — applied through <em>khilafah</em>, stewardship of the earth as a trust (Qur'an 2:30), the ethic Nasr (1968) recovered for the environmental crisis. A warning system that fires less as night risk grows fails that trust in a measurable way; <em>maslaha</em> (public interest) requires the trigger to track the harm, not the habit. The modern evidence and the Islamic principle point the same way here: protect life where the risk actually is — increasingly, at night, and disproportionately for those without cooling, which is also the <em>'adl</em> (justice, Qur'an 4:135; 16:90) test of who bears the burden.</p>
+<h2>Conclusion</h2>
+<p>The falsifiable claim failed, and the failure is the finding. In ERA5, upper Sindh's no-recovery days — 45 °C afternoons with 30 °C nights — fell by roughly 40–60% between 1980–1999 and 2016–2025 (Larkana 13.7 → 8.2/yr; Jacobabad 9.4 → 4.6; Sukkur 7.4 → 2.7), because extreme afternoons became rarer even as warm nights became more common. Heat risk in Larkana, Jacobabad and Sukkur is shifting into the night. Policy keyed only to the afternoon will miss it. The next step is not another reanalysis paper; it is the station-record check named above, and a two-key trigger piloted in one district for one season with published counts.</p>
+<h2>References</h2>
+<ol>
+<li>Raymond, C., Matthews, T. &amp; Horton, R. M. (2020). The emergence of heat and humidity too severe for human tolerance. <em>Science Advances</em>, 6(19), eaaw1838. doi:10.1126/sciadv.aaw1838 (PMID 32494693).</li>
+<li>Vecellio, D. J. et al. (2023). Greatly enhanced risk to humans as a consequence of empirically determined lower moist heat stress tolerance. <em>Proceedings of the National Academy of Sciences</em>, 120(42), e2305427120. doi:10.1073/pnas.2305427120.</li>
+<li>Asymmetric day–night warming across Pakistan, 1980–2025: diurnal temperature range compression in the irrigated Indus plains and expansion in the Karakoram. <em>Research Square</em> preprint, posted 15 October 2026. https://www.researchsquare.com/article/rs-11084129/latest.pdf (not peer-reviewed; cited for its Sindh Tmin/Tmax trends).</li>
+<li>Pakistan Meteorological Department assessment, "How the Climate of Pakistan has Changed: Evidence from 45-year Data Record" (1981–2025), as reported in <em>The News</em>, "Pakistan faces frequent climate extremes". https://www.thenews.pk/print/1435219-pakistan-faces-frequent-climate-extremes</li>
+<li>Open-Meteo. Historical Weather API documentation (ERA5 0.25° from 1940; ERA5-Land 0.1° from 1950; advice to use ERA5/ERA5-Land for multi-decadal study). https://open-meteo.com/en/docs/historical-weather-api</li>
+<li>Nasr, S. H. (1968). <em>Man and Nature: The Spiritual Crisis of Modern Man</em>. George Allen &amp; Unwin.</li>
+<li>Qur'an 2:30 (khalifah); 4:135 and 16:90 ('adl). Cited by surah:ayah; no translation quoted.</li>
+<li>Al-Ghazali (1058–1111). <em>Al-Mustasfa</em> (five necessities of the law). Al-Shatibi (d. 1388). <em>Al-Muwafaqat fi Usul al-Shari'a</em> (maqasid systematisation; English trans. Nyazee, Garnet, 2012). As catalogued in the programme's Islamic-thought literature map.</li>
+<li>Allen, M. R. (2009). Warming caused by cumulative carbon emissions. <em>Nature</em>, 458, 1163–1166. (Method standard: one clean quantitative relationship.)</li>
+<li>Pacala, S. &amp; Socolow, R. (2004). Stabilization wedges: solving the climate problem for the next 50 years with current technologies. <em>Science</em>, 305(5686), 968–972. (Method standard.)</li>
+</ol>
+<h2>Data availability</h2>
+<p>All numbers derive from the Open-Meteo Historical Weather API query: <code>https://archive-api.open-meteo.com/v1/archive?latitude=&lt;lat&gt;&amp;longitude=&lt;lon&gt;&amp;start_date=1980-01-01&amp;end_date=2025-12-31&amp;daily=temperature_2m_max,temperature_2m_min&amp;timezone=Asia%2FKarachi&amp;models=era5</code> with coordinates as listed in Methods, retrieved 19 December 2026. Annual counts computed in this run are saved at <code>hidden_files/2026-12-19-natural-heat-annual-counts.json</code> in the goal workspace. ERA5 is produced by ECMWF for the Copernicus Climate Change Service; Open-Meteo data are CC BY 4.0. No other datasets were used. No data were invented; every number above traces to that query or to a cited reference.</p></div></details>
+</article>
 <article class="card" id="2026-12-14-natural-shigar-one-contour-eleven-layers" data-field="natural" data-title="one contour beats eleven layers: in shigar valley, 5.12% of the land holds 88.89% of the flood record — and flood policy should be built on that strip, not on a third of the catchment">
 <div class="meta"><span class="date">2026-12-14</span> <span class="badge natural">Natural Science</span> <span class="status">Draft — not submitted</span></div>
 <h3>One Contour Beats Eleven Layers: In Shigar Valley, 5.12% of the Land Holds 88.89% of the Flood Record — and Flood Policy Should Be Built on That Strip, Not on a Third of the Catchment</h3>
@@ -43333,7 +44442,7 @@ Weekly raw data archived in hidden_files/.</em></p>
 <p><em>Source: LeadForge AI weekly paper draft (<code>leadforge-weekly-paper-2026-10-18.md</code>), LeadForge drug-discovery pipeline. Weekly papers are compiled from the daily LeadForge runs.</em></p></div></details>
 </article>
 </section>
-<footer>Updated 18 Dec 2026 · Generated from the manuscripts in files/ by files/papers-website/build-site.py — re-run it after each daily papers run, then update the website. Author: Zubair Ali; drafting assistant: Lapis (AI).</footer>
+<footer>Updated 19 Dec 2026 · Generated from the manuscripts in files/ by files/papers-website/build-site.py — re-run it after each daily papers run, then update the website. Author: Zubair Ali; drafting assistant: Lapis (AI).</footer>
 <script>
 const q=document.getElementById('q');
 const btns=[...document.querySelectorAll('.controls button')];
