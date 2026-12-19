@@ -1,0 +1,181 @@
+{
+ "pdb_id": "1S3E",
+ "center": [
+  52.67,
+  154.56,
+  26.27
+ ],
+ "centre_audit": "dock._ligand_center = RHP A601 centroid (14 atoms); FAD A600 centroid is elsewhere and excluded; LINK N5(FAD)-C13(RHP) 1.29 A covalent adduct in crystal",
+ "protocol": "Vina 1.2.7, box 22.5 A, exhaustiveness 8, 3 poses, same centre; receptor = chain A ATOM + FAD A600 HETATM (pipeline strips FAD)",
+ "results": [
+  {
+   "name": "selegiline",
+   "pubchem_cid": 26757,
+   "smiles": "CC(CC1=CC=CC=C1)N(C)CC#C",
+   "descriptors": {
+    "mw": 187.29,
+    "logp": 2.18,
+    "hbd": 0,
+    "hba": 1
+   },
+   "pains": [],
+   "docking_fad_retained": {
+    "ok": true,
+    "affinity_kcal_mol": -7.36,
+    "poses": [
+     -7.36,
+     -7.27,
+     -7.21
+    ],
+    "pdb_id": "1S3E"
+   }
+  },
+  {
+   "name": "rasagiline",
+   "pubchem_cid": 3052776,
+   "smiles": "C#CCNC1CCC2=CC=CC=C12",
+   "descriptors": {
+    "mw": 171.24,
+    "logp": 1.9,
+    "hbd": 1,
+    "hba": 1
+   },
+   "pains": [],
+   "docking_fad_retained": {
+    "ok": true,
+    "affinity_kcal_mol": -7.96,
+    "poses": [
+     -7.96,
+     -7.71,
+     -7.66
+    ],
+    "pdb_id": "1S3E"
+   }
+  },
+  {
+   "name": "safinamide",
+   "pubchem_cid": 131682,
+   "smiles": "CC(C(=O)N)NCC1=CC=C(C=C1)OCC2=CC(=CC=C2)F",
+   "descriptors": {
+    "mw": 302.35,
+    "logp": 2.37,
+    "hbd": 2,
+    "hba": 3
+   },
+   "pains": [],
+   "docking_fad_retained": {
+    "ok": true,
+    "affinity_kcal_mol": -9.89,
+    "poses": [
+     -9.89,
+     -9.71,
+     -9.54
+    ],
+    "pdb_id": "1S3E"
+   }
+  },
+  {
+   "name": "CHEMBL3121793",
+   "pubchem_cid": null,
+   "smiles": "COC(=O)c1cc2ccc(OCc3cccc(F)c3)cc2oc1=O",
+   "known_activity": {
+    "pchembl": "9.23",
+    "activity": "IC50 0.588 nM"
+   },
+   "descriptors": {
+    "mw": 328.3,
+    "logp": 3.3,
+    "hbd": 0,
+    "hba": 5
+   },
+   "pains": [],
+   "docking_fad_retained": {
+    "ok": true,
+    "affinity_kcal_mol": -10.87,
+    "poses": [
+     -10.87,
+     -10.78,
+     -10.62
+    ],
+    "pdb_id": "1S3E"
+   }
+  },
+  {
+   "name": "CHEMBL4861804",
+   "pubchem_cid": null,
+   "smiles": "C#CCNC1CCc2c(SCCc3cccc(C)c3)cccc21",
+   "known_activity": {
+    "pchembl": "9.46",
+    "activity": "IC50 0.35 nM"
+   },
+   "descriptors": {
+    "mw": 321.49,
+    "logp": 4.54,
+    "hbd": 1,
+    "hba": 2
+   },
+   "pains": [],
+   "docking_fad_retained": {
+    "ok": true,
+    "affinity_kcal_mol": -10.65,
+    "poses": [
+     -10.65,
+     -9.65,
+     -8.57
+    ],
+    "pdb_id": "1S3E"
+   }
+  },
+  {
+   "name": "CHEMBL1642678",
+   "pubchem_cid": null,
+   "smiles": "O=C1Nc2ccc(CCCCc3ccccc3)cc2C1=O",
+   "known_activity": {
+    "pchembl": "9.55",
+    "activity": "Ki 0.28 nM"
+   },
+   "descriptors": {
+    "mw": 279.34,
+    "logp": 3.39,
+    "hbd": 1,
+    "hba": 2
+   },
+   "pains": [],
+   "docking_fad_retained": {
+    "ok": true,
+    "affinity_kcal_mol": -10.96,
+    "poses": [
+     -10.96,
+     -10.51
+    ],
+    "pdb_id": "1S3E"
+   }
+  },
+  {
+   "name": "CHEMBL972",
+   "pubchem_cid": null,
+   "smiles": "C#CCN(C)[C@H](C)Cc1ccccc1",
+   "known_activity": {
+    "pchembl": "10.77",
+    "activity": "IC50 0.017 nM"
+   },
+   "descriptors": {
+    "mw": 187.29,
+    "logp": 2.18,
+    "hbd": 0,
+    "hba": 1
+   },
+   "pains": [],
+   "docking_fad_retained": {
+    "ok": true,
+    "affinity_kcal_mol": -7.2,
+    "poses": [
+     -7.2,
+     -7.0,
+     -6.94
+    ],
+    "pdb_id": "1S3E"
+   }
+  }
+ ]
+}

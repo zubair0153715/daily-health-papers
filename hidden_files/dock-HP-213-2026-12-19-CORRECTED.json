@@ -1,0 +1,235 @@
+{
+ "topic": "HP-213 MAT2A correction",
+ "fault": "Pipeline: human MAT2A P31153 / CHEMBL3313835 correct; auto-picked 7RWG (0.97 A, MAT2A + SAM + AGI-43192/7UN), centre = 7UN centroid (-2.50, 5.60, -45.94), SAM excluded - centre correct. But ASU is one protomer and the allosteric pocket is at the dimer interface, so docking used a half-pocket. Pipeline monomer scores: AG-270 -7.91, leads -7.21 to -7.65 kcal/mol.",
+ "structure": {
+  "pdb_id": "7KCC",
+  "resolution_A": 1.32,
+  "protein": "human MAT2A (P31153) + SAM + AG-270 (WBG), author-determined biological dimer via REMARK 350 BIOMT (identity + (-x,-y,z))",
+  "site": "allosteric dimer-interface pocket, chain-A copy",
+  "centre": [
+   -3.45,
+   5.61,
+   -45.73
+  ],
+  "centre_ligand": "WBG (AG-270) chain A residue 408; SAM A407 excluded"
+ },
+ "protocol": "AutoDock Vina 1.2.7, box 22.5 A, exhaustiveness 8, 3 poses; receptor = BIOMT-generated dimer, ATOM-only prep (SAM stripped)",
+ "results": [
+  {
+   "name": "AG-270",
+   "pubchem_cid": 134307820,
+   "smiles": "COC1=CC=C(C=C1)C2=C(N=C3C(=C(NN3C2=O)C4=CC=CC=C4)C5=CCCCC5)NC6=CC=CC=N6",
+   "literature": "query; co-crystallised ligand WBG in 7KCC (re-dock control); investigational, phase 1, development paused (Gounder 2025)",
+   "descriptors": {
+    "mw": 489.58,
+    "logp": 6.46,
+    "hbd": 2,
+    "hba": 5,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -13.83,
+    "poses": [
+     -13.83,
+     -13.81,
+     -13.12
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "CHEMBL4573938",
+   "pubchem_cid": null,
+   "smiles": "COc1ccc(-c2c(Nc3ccccn3)[nH]c3c(C4=CCCCC4)c(-c4ccccc4)nn3c2=O)cc1",
+   "literature": "pipeline ChEMBL lead rank 2",
+   "descriptors": {
+    "mw": 489.58,
+    "logp": 6.46,
+    "hbd": 2,
+    "hba": 5,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -13.43,
+    "poses": [
+     -13.43,
+     -12.91,
+     -11.35
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "CHEMBL4585665",
+   "pubchem_cid": null,
+   "smiles": "COc1ccc(-c2c(Nc3ccon3)[nH]c3c(C4=CCCCC4)c(-c4ccccc4)nn3c2=O)cc1",
+   "literature": "pipeline ChEMBL lead rank 3",
+   "descriptors": {
+    "mw": 479.54,
+    "logp": 6.05,
+    "hbd": 2,
+    "hba": 6,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -13.42,
+    "poses": [
+     -13.42,
+     -12.22,
+     -10.63
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "CHEMBL4558617",
+   "pubchem_cid": null,
+   "smiles": "COc1ccc(-c2c(Nc3cc[nH]n3)[nH]c3c(C4=CCCCC4)c(-c4ccccc4)nn3c2=O)cc1",
+   "literature": "pipeline ChEMBL lead rank 4",
+   "descriptors": {
+    "mw": 478.56,
+    "logp": 5.79,
+    "hbd": 3,
+    "hba": 5,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -13.56,
+    "poses": [
+     -13.56,
+     -12.4,
+     -11.35
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "CHEMBL4568226",
+   "pubchem_cid": null,
+   "smiles": "COc1ccc(-c2c(Nc3ccccn3)[nH]c3c(-c4ccccc4)c(-c4ccccc4)nn3c2=O)cc1",
+   "literature": "pipeline ChEMBL lead rank 5",
+   "descriptors": {
+    "mw": 485.55,
+    "logp": 6.17,
+    "hbd": 2,
+    "hba": 5,
+    "lipinski_violations": 1
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -13.63,
+    "poses": [
+     -13.63,
+     -12.8,
+     -11.13
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "PF-9366",
+   "pubchem_cid": 12612431,
+   "smiles": "CN(C)CCC1=NN=C2N1C3=C(C=C(C=C3)Cl)C(=C2)C4=CC=CC=C4",
+   "literature": "first allosteric MAT2A inhibitor (Quinlan 2017, PDB 5UGH); tool compound",
+   "descriptors": {
+    "mw": 350.85,
+    "logp": 4.31,
+    "hbd": 0,
+    "hba": 3,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -11.15,
+    "poses": [
+     -11.15,
+     -11.04,
+     -10.03
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "AGI-43192",
+   "pubchem_cid": 139551841,
+   "smiles": "CN1C=C2C=C(C=CC2=N1)N3C=C4C=NC(=NC4=C(C3=O)C5=CC=C(C=C5)Cl)NCC(F)(F)F",
+   "literature": "next-generation MAT2A lead, co-crystal ligand 7UN in 7RWG (Li 2022); preclinical",
+   "descriptors": {
+    "mw": 484.87,
+    "logp": 4.96,
+    "hbd": 1,
+    "hba": 5,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -12.66,
+    "poses": [
+     -12.66,
+     -11.32,
+     -10.66
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "IDE397",
+   "pubchem_cid": 153608878,
+   "smiles": "C1=CC=C(C(=C1)N2C3=C(C=CC(=N3)C(F)(F)F)C(=NC2=O)N)Cl",
+   "literature": "clinical-stage MAT2A inhibitor, phase 1/2 MTAP-deleted UC/NSCLC; investigational",
+   "descriptors": {
+    "mw": 340.69,
+    "logp": 3.04,
+    "hbd": 1,
+    "hba": 4,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -10.34,
+    "poses": [
+     -10.34,
+     -10.13,
+     -9.59
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  },
+  {
+   "name": "cycloleucine",
+   "pubchem_cid": 2901,
+   "smiles": "C1CCC(C1)(C(=O)O)N",
+   "literature": "weak methionine-analogue MAT inhibitor, active-site class; weak/site control",
+   "descriptors": {
+    "mw": 129.16,
+    "logp": 0.34,
+    "hbd": 2,
+    "hba": 2,
+    "lipinski_violations": 0
+   },
+   "pains": [],
+   "docking_7KCC_dimer_allosteric_site": {
+    "ok": true,
+    "affinity_kcal_mol": -5.61,
+    "poses": [
+     -5.61,
+     -5.21,
+     -5.18
+    ],
+    "pdb_id": "7KCC-dimer"
+   }
+  }
+ ]
+}

@@ -2676,6 +2676,66 @@
    "status": "drafted",
    "draft_url": null,
    "draft_note": "ChemRxiv draft failed 2026-12-18: chemrxiv.org bot-wall cooldown until 17:20 PKT (12:20 UTC), site could not be opened (HP-219 attempted 16:32-16:33 PKT; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-19",
+   "topic_id": "HP-214",
+   "topic": "Phosphodiesterase 10A (PDE10A)",
+   "title": "The Wrong Enzyme Scored Fine: Papaverine (−7.58) Trails MP-10, Balipodect and MK-8189 (−8.89 to −9.97) at Human PDE10A (2OUR), While Maltase Ligands Docked by Mistake Scored −6.80 to −8.17",
+   "file": "files/2026-12-19-health-pde10a-papaverine-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-19: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-214 attempted 16:08-16:10 PKT, checkbox reset twice, no cooldown message; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-19",
+   "topic_id": "HP-213",
+   "topic": "Methionine adenosyltransferase 2A (MAT2A)",
+   "title": "Half a Pocket, Half the Score: AG-270 Re-Docks at −7.91 kcal/mol in a MAT2A Monomer and −13.83 in the Biological Dimer, and Four ChEMBL Leads Stay Within Noise of It at the Allosteric Site (7KCC)",
+   "file": "files/2026-12-19-health-mat2a-ag270-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-19: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-214 attempted 16:08-16:10 PKT, checkbox reset twice, no cooldown message; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-19",
+   "topic_id": "HP-231",
+   "topic": "Lysine-specific demethylase 1 (KDM1A / LSD1)",
+   "title": "Docking Scores the Wrong Protein First, Then Cannot Separate the Right Ones: Seclidemstat (−9.84), Pulrodemstat (−9.79) and the Co-Crystal Ligand (−9.74) Tie at KDM1A/LSD1 (5LHH), While the Most Potent Irreversible Inhibitor Scores Last",
+   "file": "files/2026-12-19-health-kdm1a-seclidemstat-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-19: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-214 attempted 16:08-16:10 PKT, checkbox reset twice, no cooldown message; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-19",
+   "topic_id": "HP-216",
+   "topic": "Beta-secretase 1 (BACE1)",
+   "title": "Docking Cannot Rescue a Failed Target: Verubecestat (−9.89), Lanabecestat (−10.31), Elenbecestat (−9.45) and Atabecestat (−8.81 kcal/mol) All Fit BACE1 (7MYI), and Every One of Them Failed in Patients",
+   "file": "files/2026-12-19-health-bace1-verubecestat-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-19: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-214 attempted 16:08-16:10 PKT, checkbox reset twice, no cooldown message; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-19",
+   "topic_id": "HP-217",
+   "topic": "Monoamine oxidase B (MAO-B)",
+   "title": "The Approved Drug Scores Last: Selegiline (−7.29 kcal/mol) Trails Safinamide (−9.59) and Three ChEMBL Leads (−10.29 to −10.38) at Human MAO-B (1S3E) Because Standard Docking Cannot Model Its Covalent FAD Adduct",
+   "file": "files/2026-12-19-health-maob-selegiline-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-19: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-214 attempted 16:08-16:10 PKT, checkbox reset twice, no cooldown message; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
   }
  ],
  "used_topic_ids": [
@@ -2904,6 +2964,11 @@
   "HP-228",
   "HP-230",
   "HP-210",
-  "HP-206"
+  "HP-206",
+  "HP-214",
+  "HP-213",
+  "HP-231",
+  "HP-216",
+  "HP-217"
  ]
 }

@@ -1,0 +1,269 @@
+{
+ "pdb_id": "5LHH",
+ "center": [
+  -66.9144864864865,
+  -37.51918918918919,
+  -35.81543243243243
+ ],
+ "entries": [
+  {
+   "label": "seclidemstat (query, reversible)",
+   "smiles": "CC(=NNC(=O)C1=CC(=CC=C1)S(=O)(=O)N2CCN(CC2)C)C3=C(C=CC(=C3)Cl)O",
+   "similarity": 1.0,
+   "known_activity": null,
+   "pubchem_cid": 135565033,
+   "descriptors": {
+    "mw": 450.95,
+    "logp": 2.14,
+    "hbd": 2,
+    "hba": 6,
+    "tpsa": 102.31,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C20H23ClN4O4S"
+   },
+   "pains": [
+    "PAINS alert"
+   ],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.84,
+    "poses": [
+     -9.84,
+     -9.37,
+     -9.34
+    ],
+    "pdb_id": "5LHH"
+   }
+  },
+  {
+   "label": "CHEMBL4297641",
+   "smiles": "C/C(=N\\NC(=O)c1cccc(S(=O)(=O)N2CCN(C)CC2)c1)c1cc(Cl)ccc1O",
+   "similarity": 1.0,
+   "known_activity": {
+    "type": "IC50",
+    "value_nM": "13.0",
+    "pchembl": "7.89",
+    "assay": "CHEMBL5316833"
+   },
+   "descriptors": {
+    "mw": 450.95,
+    "logp": 2.14,
+    "hbd": 2,
+    "hba": 6,
+    "tpsa": 102.31,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C20H23ClN4O4S"
+   },
+   "pains": [
+    "PAINS alert"
+   ],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.49,
+    "poses": [
+     -9.49,
+     -9.38,
+     -8.97
+    ],
+    "pdb_id": "5LHH"
+   }
+  },
+  {
+   "label": "CHEMBL3104250",
+   "smiles": "C/C(=N\\NC(=O)c1cccc(S(=O)(=O)N2CCOCC2)c1)c1cc(Cl)ccc1O",
+   "similarity": 0.817,
+   "known_activity": {
+    "type": "IC50",
+    "value_nM": "13.0",
+    "pchembl": "7.89",
+    "assay": "CHEMBL5730120"
+   },
+   "descriptors": {
+    "mw": 437.91,
+    "logp": 2.22,
+    "hbd": 2,
+    "hba": 6,
+    "tpsa": 108.3,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C19H20ClN3O5S"
+   },
+   "pains": [
+    "PAINS alert"
+   ],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.46,
+    "poses": [
+     -9.46,
+     -9.4,
+     -9.18
+    ],
+    "pdb_id": "5LHH"
+   }
+  },
+  {
+   "label": "CHEMBL3682530",
+   "smiles": "C/C(=N\\NC(=O)c1cccc(S(=O)(=O)N(C)C)c1)c1cc(Cl)ccc1O",
+   "similarity": 0.672,
+   "known_activity": {
+    "type": "IC50",
+    "value_nM": "13.0",
+    "pchembl": "7.89",
+    "assay": "CHEMBL3705682"
+   },
+   "descriptors": {
+    "mw": 395.87,
+    "logp": 2.45,
+    "hbd": 2,
+    "hba": 5,
+    "tpsa": 99.07,
+    "rotatable": 5,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C17H18ClN3O4S"
+   },
+   "pains": [
+    "PAINS alert"
+   ],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -8.96,
+    "poses": [
+     -8.96,
+     -8.76,
+     -8.43
+    ],
+    "pdb_id": "5LHH"
+   }
+  },
+  {
+   "label": "pulrodemstat (reversible)",
+   "smiles": "CN1C(=O)C(=C(N=C1N2CCC(CC2)N)C3=CC(=C(C=C3)C#N)F)C4=CC(=C(C=C4)OC)F",
+   "similarity": null,
+   "known_activity": null,
+   "pubchem_cid": 118483201,
+   "descriptors": {
+    "mw": 451.48,
+    "logp": 3.2,
+    "hbd": 1,
+    "hba": 6,
+    "tpsa": 97.17,
+    "rotatable": 4,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C24H23F2N5O2"
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.79,
+    "poses": [
+     -9.79,
+     -9.0,
+     -8.89
+    ],
+    "pdb_id": "5LHH"
+   }
+  },
+  {
+   "label": "iadademstat (irreversible covalent FAD)",
+   "smiles": "C1CC(CCC1N)NC2CC2C3=CC=CC=C3",
+   "similarity": null,
+   "known_activity": null,
+   "pubchem_cid": 71543365,
+   "descriptors": {
+    "mw": 230.36,
+    "logp": 2.4,
+    "hbd": 2,
+    "hba": 2,
+    "tpsa": 38.05,
+    "rotatable": 3,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C15H22N2"
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -7.92,
+    "poses": [
+     -7.92,
+     -7.7,
+     -7.63
+    ],
+    "pdb_id": "5LHH"
+   }
+  },
+  {
+   "label": "bomedemstat (irreversible covalent FAD)",
+   "smiles": "CN1CCN(CC1)C(=O)C(CCCNC2CC2C3=CC=C(C=C3)F)NC(=O)C4=CC=C(C=C4)N5C=CN=N5",
+   "similarity": null,
+   "known_activity": null,
+   "pubchem_cid": 122460381,
+   "descriptors": {
+    "mw": 519.63,
+    "logp": 2.2,
+    "hbd": 2,
+    "hba": 6,
+    "tpsa": 95.39,
+    "rotatable": 10,
+    "lipinski_violations": 1,
+    "lipinski_pass": true,
+    "veber_pass": true,
+    "formula": "C28H34FN7O2"
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.36,
+    "poses": [
+     -9.36,
+     -9.23,
+     -8.94
+    ],
+    "pdb_id": "5LHH"
+   }
+  },
+  {
+   "label": "6X0 (co-crystal ligand, reversible)",
+   "smiles": "CCn1c(cc2sccc12)C(=O)Nc3cccc(COC)c3COc4ccc(OC[C@@H]5CCNC5)cc4",
+   "similarity": null,
+   "known_activity": null,
+   "descriptors": {
+    "mw": 519.67,
+    "logp": 5.69,
+    "hbd": 2,
+    "hba": 6,
+    "tpsa": 73.75,
+    "rotatable": 11,
+    "lipinski_violations": 2,
+    "lipinski_pass": false,
+    "veber_pass": false,
+    "formula": "C29H33N3O4S"
+   },
+   "pains": [],
+   "docking": {
+    "ok": true,
+    "affinity_kcal_mol": -9.74,
+    "poses": [
+     -9.74,
+     -9.59,
+     -9.39
+    ],
+    "pdb_id": "5LHH"
+   }
+  }
+ ]
+}

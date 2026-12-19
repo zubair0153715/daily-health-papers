@@ -1,0 +1,17 @@
+{
+ "ok": false,
+ "steps": [
+  {
+   "step": 1,
+   "name": "Target identification",
+   "source": "UniProtKB + ChEMBL (live)",
+   "status": "no_hit"
+  }
+ ],
+ "error": "target_not_found",
+ "docking": null,
+ "topic": {
+  "target": "Amine oxidase [flavin-containing] B (MAOB)",
+  "reference": "selegiline"
+ }
+}
