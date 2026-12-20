@@ -2117,8 +2117,278 @@
    "reference_drug": "suvorexant",
    "angle": "Dock leads vs Orexin receptor type 2 (OX2R / HCRTR2); compare vs suvorexant; state investigational/no-approved status honestly where applicable",
    "status": "unused"
+  },
+  {
+   "id": "HP-236",
+   "area": "oncology",
+   "problem": "Cyclin-dependent kinase 2 (CDK2)",
+   "target": "Cyclin-dependent kinase 2 (CDK2)",
+   "reference_drug": "dinaciclib",
+   "angle": "Dock leads vs Cyclin-dependent kinase 2 (CDK2); compare vs dinaciclib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-237",
+   "area": "oncology",
+   "problem": "Aurora kinase B (AURKB)",
+   "target": "Aurora kinase B (AURKB)",
+   "reference_drug": "barasertib",
+   "angle": "Dock leads vs Aurora kinase B (AURKB); compare vs barasertib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-238",
+   "area": "oncology",
+   "problem": "Isocitrate dehydrogenase 2 (IDH2) mutant",
+   "target": "Isocitrate dehydrogenase 2 (IDH2)",
+   "reference_drug": "enasidenib",
+   "angle": "Dock leads vs Isocitrate dehydrogenase 2 (IDH2) mutant; compare vs enasidenib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-239",
+   "area": "oncology",
+   "problem": "Smoothened receptor (SMO)",
+   "target": "Smoothened homolog (SMO)",
+   "reference_drug": "vismodegib",
+   "angle": "Dock leads vs Smoothened receptor (SMO); compare vs vismodegib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-240",
+   "area": "oncology",
+   "problem": "DNA-dependent protein kinase (DNA-PKcs)",
+   "target": "DNA-dependent protein kinase catalytic subunit (PRKDC)",
+   "reference_drug": "peposertib",
+   "angle": "Dock leads vs DNA-dependent protein kinase (DNA-PKcs); compare vs peposertib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-241",
+   "area": "oncology",
+   "problem": "Polo-like kinase 4 (PLK4)",
+   "target": "Polo-like kinase 4 (PLK4)",
+   "reference_drug": "centrinone",
+   "angle": "Dock leads vs Polo-like kinase 4 (PLK4); compare vs centrinone; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-242",
+   "area": "oncology",
+   "problem": "Lysine acetyltransferase 6A (KAT6A)",
+   "target": "Lysine acetyltransferase 6A (KAT6A)",
+   "reference_drug": "PF-9363",
+   "angle": "Dock leads vs Lysine acetyltransferase 6A (KAT6A); compare vs PF-9363; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-243",
+   "area": "inflammation-pain",
+   "problem": "Janus kinase 1 (JAK1)",
+   "target": "Janus kinase 1 (JAK1)",
+   "reference_drug": "upadacitinib",
+   "angle": "Dock leads vs Janus kinase 1 (JAK1); compare vs upadacitinib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-244",
+   "area": "neurodegeneration",
+   "problem": "Dopamine D2 receptor (DRD2)",
+   "target": "Dopamine D2 receptor (DRD2)",
+   "reference_drug": "risperidone",
+   "angle": "Dock leads vs Dopamine D2 receptor (DRD2); compare vs risperidone; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-245",
+   "area": "neurodegeneration",
+   "problem": "Serotonin 5-HT2A receptor (HTR2A)",
+   "target": "5-hydroxytryptamine receptor 2A (HTR2A)",
+   "reference_drug": "pimavanserin",
+   "angle": "Dock leads vs Serotonin 5-HT2A receptor (HTR2A); compare vs pimavanserin; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-246",
+   "area": "metabolic",
+   "problem": "Cholesteryl ester transfer protein (CETP)",
+   "target": "Cholesteryl ester transfer protein (CETP)",
+   "reference_drug": "obicetrapib",
+   "angle": "Dock leads vs Cholesteryl ester transfer protein (CETP); compare vs obicetrapib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-247",
+   "area": "metabolic",
+   "problem": "Carbonic anhydrase II (CA2)",
+   "target": "Carbonic anhydrase 2 (CA2)",
+   "reference_drug": "acetazolamide",
+   "angle": "Dock leads vs Carbonic anhydrase II (CA2); compare vs acetazolamide; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-248",
+   "area": "antiviral",
+   "problem": "Influenza polymerase PB2 cap-binding domain",
+   "target": "Influenza A virus polymerase subunit PB2",
+   "reference_drug": "pimodivir",
+   "angle": "Dock leads vs Influenza polymerase PB2 cap-binding domain; compare vs pimodivir; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-249",
+   "area": "antiviral",
+   "problem": "SARS-CoV-2 nsp15 endoribonuclease",
+   "target": "SARS-CoV-2 non-structural protein 15 (nsp15)",
+   "reference_drug": "none approved (honest — compare vs literature nsp15 inhibitors)",
+   "angle": "Dock leads vs SARS-CoV-2 nsp15 endoribonuclease; compare vs none approved (honest — compare vs literature nsp15 inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-250",
+   "area": "antimicrobial-resistance",
+   "problem": "Mycobacterium tuberculosis DNA polymerase DnaE1",
+   "target": "DNA polymerase III subunit alpha DnaE1 (Mycobacterium tuberculosis)",
+   "reference_drug": "none approved (honest — compare vs literature DnaE1 inhibitors)",
+   "angle": "Dock leads vs Mycobacterium tuberculosis DNA polymerase DnaE1; compare vs none approved (honest — compare vs literature DnaE1 inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-251",
+   "area": "antimicrobial-resistance",
+   "problem": "Pseudomonas aeruginosa MexB efflux transporter",
+   "target": "Multidrug efflux pump subunit MexB (Pseudomonas aeruginosa)",
+   "reference_drug": "none approved (honest — compare vs literature efflux inhibitors)",
+   "angle": "Dock leads vs Pseudomonas aeruginosa MexB efflux transporter; compare vs none approved (honest — compare vs literature efflux inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-252",
+   "area": "malaria-parasitic",
+   "problem": "Plasmodium falciparum lactate dehydrogenase (PfLDH)",
+   "target": "L-lactate dehydrogenase (Plasmodium falciparum)",
+   "reference_drug": "none approved (honest — compare vs literature PfLDH inhibitors)",
+   "angle": "Dock leads vs Plasmodium falciparum lactate dehydrogenase (PfLDH); compare vs none approved (honest — compare vs literature PfLDH inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-253",
+   "area": "malaria-parasitic",
+   "problem": "Plasmodium falciparum enoyl-ACP reductase (PfFabI)",
+   "target": "Enoyl-[acyl-carrier-protein] reductase FabI (Plasmodium falciparum)",
+   "reference_drug": "triclosan",
+   "angle": "Dock leads vs Plasmodium falciparum enoyl-ACP reductase (PfFabI); compare vs triclosan; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-254",
+   "area": "oncology",
+   "problem": "ERK1/2 mitogen-activated protein kinase",
+   "target": "Mitogen-activated protein kinase 1 (MAPK1/ERK2)",
+   "reference_drug": "ulixertinib",
+   "angle": "Dock leads vs ERK1/2 mitogen-activated protein kinase; compare vs ulixertinib; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-255",
+   "area": "oncology",
+   "problem": "TBK1 kinase",
+   "target": "Serine/threonine-protein kinase TBK1 (TBK1)",
+   "reference_drug": "amlexanox",
+   "angle": "Dock leads vs TBK1 kinase; compare vs amlexanox; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-256",
+   "area": "oncology",
+   "problem": "DYRK1A kinase",
+   "target": "Dual specificity tyrosine-phosphorylation-regulated kinase 1A (DYRK1A)",
+   "reference_drug": "harmine",
+   "angle": "Dock leads vs DYRK1A kinase; compare vs harmine; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-257",
+   "area": "inflammation-pain",
+   "problem": "Phosphodiesterase 7A (PDE7A)",
+   "target": "cAMP-specific phosphodiesterase 7A (PDE7A)",
+   "reference_drug": "none approved (honest — compare vs literature PDE7 inhibitors)",
+   "angle": "Dock leads vs Phosphodiesterase 7A (PDE7A); compare vs none approved (honest — compare vs literature PDE7 inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-258",
+   "area": "cardiovascular",
+   "problem": "Thrombin receptor PAR1 (F2R)",
+   "target": "Proteinase-activated receptor 1 (F2R)",
+   "reference_drug": "vorapaxar",
+   "angle": "Dock leads vs Thrombin receptor PAR1 (F2R); compare vs vorapaxar; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-259",
+   "area": "metabolic",
+   "problem": "GIP receptor (GIPR)",
+   "target": "Gastric inhibitory polypeptide receptor (GIPR)",
+   "reference_drug": "tirzepatide",
+   "angle": "Dock leads vs GIP receptor (GIPR); compare vs tirzepatide; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-260",
+   "area": "antiviral",
+   "problem": "Dengue virus NS3 helicase",
+   "target": "Dengue virus NS3 helicase",
+   "reference_drug": "none approved (honest — compare vs literature NS3 helicase inhibitors)",
+   "angle": "Dock leads vs Dengue virus NS3 helicase; compare vs none approved (honest — compare vs literature NS3 helicase inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-261",
+   "area": "antimicrobial-resistance",
+   "problem": "Staphylococcus aureus MurA",
+   "target": "UDP-N-acetylglucosamine 1-carboxyvinyltransferase MurA (Staphylococcus aureus)",
+   "reference_drug": "fosfomycin",
+   "angle": "Dock leads vs Staphylococcus aureus MurA; compare vs fosfomycin; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-262",
+   "area": "oncology",
+   "problem": "USP1 deubiquitinase",
+   "target": "Ubiquitin carboxyl-terminal hydrolase 1 (USP1)",
+   "reference_drug": "none approved (honest — compare vs literature USP1 inhibitors)",
+   "angle": "Dock leads vs USP1 deubiquitinase; compare vs none approved (honest — compare vs literature USP1 inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-263",
+   "area": "oncology",
+   "problem": "WRN helicase",
+   "target": "Werner syndrome ATP-dependent helicase (WRN)",
+   "reference_drug": "none approved (honest — compare vs literature WRN inhibitors)",
+   "angle": "Dock leads vs WRN helicase; compare vs none approved (honest — compare vs literature WRN inhibitors); state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-264",
+   "area": "neurodegeneration",
+   "problem": "Phosphodiesterase 2A (PDE2A)",
+   "target": "cGMP-dependent 3,5-cyclic phosphodiesterase 2A (PDE2A)",
+   "reference_drug": "bay 60-7550",
+   "angle": "Dock leads vs Phosphodiesterase 2A (PDE2A); compare vs bay 60-7550; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
+  },
+  {
+   "id": "HP-265",
+   "area": "metabolic",
+   "problem": "Fatty acid synthase (FASN)",
+   "target": "Fatty acid synthase (FASN)",
+   "reference_drug": "denifanstat",
+   "angle": "Dock leads vs Fatty acid synthase (FASN); compare vs denifanstat; state investigational/no-approved status honestly where applicable",
+   "status": "unused"
   }
  ],
- "updated": "2026-12-14",
+ "updated": "2026-12-20",
  "version": 4
 }

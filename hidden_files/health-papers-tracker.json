@@ -2736,6 +2736,66 @@
    "status": "drafted",
    "draft_url": null,
    "draft_note": "ChemRxiv draft failed 2026-12-19: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-214 attempted 16:08-16:10 PKT, checkbox reset twice, no cooldown message; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-20",
+   "topic_id": "HP-236",
+   "topic": "Cyclin-dependent kinase 2 (CDK2)",
+   "title": "Docking Cannot See Selectivity: Dinaciclib (−8.09) Is Outscored at Human CDK2 (6Q4G) by Palbociclib (−9.04), a CDK4/6 Drug, and Matched by a 269-Da Fragment (−8.10)",
+   "file": "files/2026-12-20-health-cdk2-dinaciclib-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-20: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-236 attempted 17:14-17:16 PKT, checkbox reset twice, Ray ID a6ce94160ac522c6; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-20",
+   "topic_id": "HP-262",
+   "topic": "USP1 deubiquitinase",
+   "title": "A Micromolar Antipsychotic Outscores a Nanomolar Clinical Inhibitor: Pimozide (−11.75) Matches KSQ-4279 (−11.69) at the Human USP1–UAF1 Cryptic Site (9DI1), While ML323 Scores −10.53",
+   "file": "files/2026-12-20-health-usp1-ksq4279-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-20: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-236 attempted 17:14-17:16 PKT, checkbox reset twice, Ray ID a6ce94160ac522c6; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-20",
+   "topic_id": "HP-265",
+   "topic": "Fatty acid synthase (FASN) — denifanstat",
+   "title": "Wrong-Domain Tools Score Worst, but Four ChEMBL Actives Out-Dock Denifanstat (−9.20) Inside Vina Noise at the Human FASN Ketoacyl Reductase Site (8EYK): A Centre-Audited Benchmark After a Wrong-Target Pipeline Run",
+   "file": "files/2026-12-20-health-fasn-denifanstat-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-20: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-236 attempted 17:14-17:16 PKT, checkbox reset twice, Ray ID a6ce94160ac522c6; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-20",
+   "topic_id": "HP-260",
+   "topic": "Dengue virus NS3 helicase",
+   "title": "The Pipeline Docked the Envelope, and the ATP Site Cannot See Unwinding Inhibitors: Ivermectin B1a (−5.87) and ML283 (−7.73) Trail ATP (−9.75 kcal/mol) at Dengue Virus 4 NS3 Helicase (2JLR)",
+   "file": "files/2026-12-20-health-dengue-ns3-helicase-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-20: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-236 attempted 17:14-17:16 PKT, checkbox reset twice, Ray ID a6ce94160ac522c6; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
+  },
+  {
+   "date": "2026-12-20",
+   "topic_id": "HP-258",
+   "topic": "Thrombin receptor PAR1 (F2R)",
+   "title": "The Pipeline Docked Thrombin's Glycan: Vorapaxar (−11.52) Trails Four ChEMBL PAR1 Actives (−12.20 to −14.17) and Beats Atopaxar (−9.57) at Human PAR1 (3VW7), After Invalid Scores at 3LU9",
+   "file": "files/2026-12-20-health-par1-vorapaxar-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "draft_note": "ChemRxiv draft failed 2026-12-20: Cloudflare verify-then-reset loop on chemrxiv.org homepage (HP-236 attempted 17:14-17:16 PKT, checkbox reset twice, Ray ID a6ce94160ac522c6; no sign-in, no upload, submit NOT pressed). Remaining 4 not attempted. Retry next run."
   }
  ],
  "used_topic_ids": [
@@ -2969,6 +3029,11 @@
   "HP-213",
   "HP-231",
   "HP-216",
-  "HP-217"
+  "HP-217",
+  "HP-236",
+  "HP-262",
+  "HP-265",
+  "HP-260",
+  "HP-258"
  ]
 }
