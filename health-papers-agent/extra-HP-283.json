@@ -1,0 +1,314 @@
+{
+ "pdb": "5NAD",
+ "center_used": [
+  -1.18,
+  35.94,
+  44.39
+ ],
+ "hetatm": [
+  {
+   "res": "8RH",
+   "chain": "A",
+   "seq": "901",
+   "atoms": 40,
+   "centroid": [
+    -1.18,
+    35.94,
+    44.39
+   ]
+  },
+  {
+   "res": "TPO",
+   "chain": "A",
+   "seq": "686",
+   "atoms": 11,
+   "centroid": [
+    3.98,
+    50.45,
+    37.29
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL4645348",
+   "cid": null,
+   "role": "pipeline lead sim 0.547 {'pchembl': '9.52', 'activity': 'IC50 0.3 nM'}",
+   "smiles": "Cc1cc(-c2cnc3c(NC[C@H]4C[C@@](C)(O)C4)cc(Oc4cccnc4)nn23)ccc1C(=O)NC1CC1",
+   "mw": 498.6,
+   "logp": 4.36,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.22,
+    "poses": [
+     -10.22,
+     -9.95,
+     -9.78
+    ],
+    "pdb_id": "5NAD"
+   }
+  },
+  {
+   "name": "CHEMBL4634949",
+   "cid": null,
+   "role": "pipeline lead sim 0.549 {'pchembl': '9.30', 'activity': 'IC50 0.5 nM'}",
+   "smiles": "Cc1cc(-c2cnc3c(NCCC(F)(F)F)nc(Oc4ccccc4)cn23)ccc1C(=O)NC1CC1",
+   "mw": 495.5,
+   "logp": 5.75,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.46,
+    "poses": [
+     -10.46,
+     -9.88,
+     -9.87
+    ],
+    "pdb_id": "5NAD"
+   }
+  },
+  {
+   "name": "CHEMBL4642174",
+   "cid": null,
+   "role": "pipeline lead sim 0.522 {'pchembl': '9.70', 'activity': 'IC50 0.2 nM'}",
+   "smiles": "Cc1cc(-c2cnc3c(NCCC(F)(F)F)nc(Cc4ccccc4)cn23)ccc1C(=O)NC1CC1",
+   "mw": 493.5,
+   "logp": 5.55,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.79,
+    "poses": [
+     -10.79,
+     -10.61,
+     -9.86
+    ],
+    "pdb_id": "5NAD"
+   }
+  },
+  {
+   "name": "CHEMBL4456085",
+   "cid": null,
+   "role": "pipeline lead sim 1.0 {'pchembl': '9.60', 'activity': 'IC50 0.25 nM'}",
+   "smiles": "COc1ccc(Oc2cc(NCCC(F)(F)F)c3ncc(-c4ccc(C(=O)NC5CC5)c(C)c4)n3n2)c(F)c1F",
+   "mw": 561.5,
+   "logp": 6.04,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.94,
+    "poses": [
+     -10.94,
+     -10.35,
+     -9.96
+    ],
+    "pdb_id": "5NAD"
+   }
+  },
+  {
+   "name": "BAY 1217389",
+   "cid": 78320750,
+   "role": "control/query",
+   "smiles": "CC1=C(C=CC(=C1)C2=CN=C3N2N=C(C=C3NCCC(F)(F)F)OC4=C(C(=C(C=C4)OC)F)F)C(=O)NC5CC5",
+   "mw": 561.5,
+   "logp": 6.04,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.87,
+    "poses": [
+     -10.87,
+     -9.89,
+     -9.71
+    ],
+    "pdb_id": "5NAD"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.46,
+    "poses": [
+     -4.46,
+     -4.25,
+     -4.22
+    ],
+    "pdb_id": "5NAD"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "TTK protein kinase (TTK)",
+  "uniprot": {
+   "accession": "P33981",
+   "entry": null,
+   "gene": "TTK",
+   "protein": "Dual specificity protein kinase TTK",
+   "organism": "Homo sapiens",
+   "length": 857,
+   "function": "Involved in mitotic spindle assembly checkpoint signaling, a process that delays anaphase until chromosomes are bioriented on the spindle, and in the repair of incorrect mitotic kinetochore-spindle microtubule attachments (PubMed:18243099, PubMed:28441529, PubMed:29162720). Phosphorylates MAD1L1 to promote the mitotic spindle assembly checkpoint (PubMed:18243099, PubMed:29162720). Phosphorylates CDCA8/Borealin leading to enhanced AURKB activity at the kinetochore (PubMed:18243099). Phosphorylates SKA3 at 'Ser-34' leading to dissociation of the SKA complex from microtubules and destabilization of microtubule-kinetochore attachments (PubMed:28441529). Phosphorylates KNL1, KNTC1 and autophosphorylates (PubMed:28441529). Phosphorylates MCRS1 which enhances recruitment of KIF2A to the minus end",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P33981/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL3983",
+   "name": "Dual specificity protein kinase TTK",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 54,
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "4JS8",
+  "resolution": 1.94,
+  "center": [
+   0.11,
+   17.69,
+   9.9
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.64,
+    "poses": [
+     -10.64,
+     -10.03,
+     -9.58
+    ],
+    "pdb_id": "4JS8",
+    "label": "CHEMBL4456085",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.47,
+    "poses": [
+     -10.47,
+     -9.86,
+     -9.67
+    ],
+    "pdb_id": "4JS8",
+    "label": "QUERY",
+    "rank": 4
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.4,
+    "poses": [
+     -10.4,
+     -9.93,
+     -9.09
+    ],
+    "pdb_id": "4JS8",
+    "label": "CHEMBL4642174",
+    "rank": 3
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.25,
+    "poses": [
+     -10.25,
+     -9.89,
+     -9.61
+    ],
+    "pdb_id": "4JS8",
+    "label": "CHEMBL4634949",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.22,
+    "poses": [
+     -10.22,
+     -9.3,
+     -9.1
+    ],
+    "pdb_id": "4JS8",
+    "label": "CHEMBL4645348",
+    "rank": 1
+   }
+  ]
+ }
+}

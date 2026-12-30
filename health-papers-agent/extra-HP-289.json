@@ -1,0 +1,324 @@
+{
+ "pdb": "7S3F",
+ "center_used": [
+  2.01,
+  21.39,
+  50.2
+ ],
+ "hetatm": [
+  {
+   "res": "PLP",
+   "chain": "A",
+   "seq": "501",
+   "atoms": 15,
+   "centroid": [
+    1.23,
+    26.92,
+    49.31
+   ]
+  },
+  {
+   "res": "PLP",
+   "chain": "B",
+   "seq": "501",
+   "atoms": 15,
+   "centroid": [
+    7.23,
+    -4.62,
+    66.22
+   ]
+  },
+  {
+   "res": "XAP",
+   "chain": "A",
+   "seq": "502",
+   "atoms": 6,
+   "centroid": [
+    2.01,
+    21.39,
+    50.2
+   ]
+  },
+  {
+   "res": "XAP",
+   "chain": "B",
+   "seq": "502",
+   "atoms": 6,
+   "centroid": [
+    6.5,
+    -0.9,
+    62.14
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL2261742",
+   "cid": null,
+   "role": "pipeline lead sim 0.314 {'pchembl': '6.30', 'activity': 'Kd 500.0 nM'}",
+   "smiles": "NCCC[C@H](NN)C(=O)O",
+   "mw": 147.2,
+   "logp": -1.36,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.97,
+    "poses": [
+     -4.97,
+     -4.88,
+     -4.62
+    ],
+    "pdb_id": "7S3F"
+   }
+  },
+  {
+   "name": "CHEMBL281021",
+   "cid": null,
+   "role": "pipeline lead sim 0.194 {'pchembl': '7.40', 'activity': 'IC50 40.0 nM'}",
+   "smiles": "NCCCON",
+   "mw": 90.1,
+   "logp": -0.77,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.45,
+    "poses": [
+     -4.45,
+     -4.02,
+     -3.79
+    ],
+    "pdb_id": "7S3F"
+   }
+  },
+  {
+   "name": "CHEMBL6164810",
+   "cid": null,
+   "role": "pipeline lead sim 0.091 {'pchembl': '7.30', 'activity': 'IC50 50.0 nM'}",
+   "smiles": "Cl.Cl.NOCC1(F)CCNC1",
+   "mw": 207.1,
+   "logp": 0.42,
+   "pains": [],
+   "dock": {
+    "ok": false,
+    "error": "RDKit molecule has 3 fragments. Must have 1."
+   }
+  },
+  {
+   "name": "CHEMBL6133966",
+   "cid": null,
+   "role": "pipeline lead sim 0.068 {'pchembl': '6.75', 'activity': 'IC50 180.0 nM'}",
+   "smiles": "NOCC1CCCNC1",
+   "mw": 130.2,
+   "logp": -0.12,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.01,
+    "poses": [
+     -5.01,
+     -4.62,
+     -4.46
+    ],
+    "pdb_id": "7S3F"
+   }
+  },
+  {
+   "name": "eflornithine",
+   "cid": 3009,
+   "role": "control/query",
+   "smiles": "C(CC(C(F)F)(C(=O)O)N)CN",
+   "mw": 182.2,
+   "logp": -0.23,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.89,
+    "poses": [
+     -5.89,
+     -5.22,
+     -5.07
+    ],
+    "pdb_id": "7S3F"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.29,
+    "poses": [
+     -5.29,
+     -4.69,
+     -4.68
+    ],
+    "pdb_id": "7S3F"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "Ornithine decarboxylase 1 (ODC1)",
+  "uniprot": {
+   "accession": "P11926",
+   "entry": null,
+   "gene": "ODC1",
+   "protein": "Ornithine decarboxylase",
+   "organism": "Homo sapiens",
+   "length": 461,
+   "function": "Catalyzes the first and rate-limiting step of polyamine biosynthesis that converts ornithine into putrescine, which is the precursor for the polyamines, spermidine and spermine. Polyamines are essential for cell proliferation and are implicated in cellular processes, ranging from DNA replication to apoptosis",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P11926/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL1869",
+   "name": "Ornithine decarboxylase",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 25,
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "7S3G",
+  "resolution": 1.66,
+  "center": [
+   7.38,
+   -4.45,
+   66.69
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.2,
+    "poses": [
+     -5.2,
+     -5.03,
+     -4.93
+    ],
+    "pdb_id": "7S3G",
+    "label": "QUERY",
+    "rank": 1
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.19,
+    "poses": [
+     -5.19,
+     -5.15,
+     -4.95
+    ],
+    "pdb_id": "7S3G",
+    "label": "CHEMBL2261742",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -4.91,
+    "poses": [
+     -4.91,
+     -4.72,
+     -4.51
+    ],
+    "pdb_id": "7S3G",
+    "label": "CHEMBL6133966",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -4.17,
+    "poses": [
+     -4.17,
+     -4.02,
+     -3.75
+    ],
+    "pdb_id": "7S3G",
+    "label": "CHEMBL281021",
+    "rank": 3
+   },
+   {
+    "ok": false,
+    "error": "RDKit molecule has 3 fragments. Must have 1.",
+    "label": "CHEMBL6164810",
+    "rank": 4
+   }
+  ]
+ }
+}

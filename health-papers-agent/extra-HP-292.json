@@ -1,0 +1,302 @@
+{
+ "pdb": "9DAJ",
+ "center_used": [
+  -39.73,
+  -31.09,
+  -7.99
+ ],
+ "hetatm": [
+  {
+   "res": "AG7",
+   "chain": "A",
+   "seq": "209",
+   "atoms": 84,
+   "centroid": [
+    -39.73,
+    -31.09,
+    -7.99
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL5555209",
+   "cid": null,
+   "role": "pipeline lead sim 0.128 {'pchembl': '6.36', 'activity': 'IC50 440.0 nM'}",
+   "smiles": "NS(=O)(=O)c1ccc(/N=C2\\NC(=O)/C(=C\\c3ccc(F)cc3)S2)cc1",
+   "mw": 377.4,
+   "logp": 2.36,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -6.27,
+    "poses": [
+     -6.27,
+     -5.96
+    ],
+    "pdb_id": "9DAJ"
+   }
+  },
+  {
+   "name": "CHEMBL332802",
+   "cid": null,
+   "role": "pipeline lead sim 0.126 {'pchembl': '7.55', 'activity': 'Ki 28.0 nM'}",
+   "smiles": "C[Si](C)(C)c1ccc(CN2C[C@H](O)[C@@H](O)[C@H](O)[C@H]2CO)cc1",
+   "mw": 325.5,
+   "logp": -0.51,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.41,
+    "poses": [
+     -5.41,
+     -5.4,
+     -5.4
+    ],
+    "pdb_id": "9DAJ"
+   }
+  },
+  {
+   "name": "CHEMBL120226",
+   "cid": null,
+   "role": "pipeline lead sim 0.11 {'pchembl': '8.40', 'activity': 'Ki 4.0 nM'}",
+   "smiles": "C[Si](C)(/C=C/CN1C[C@H](O)[C@@H](O)[C@H](O)[C@H]1CO)c1ccccc1",
+   "mw": 337.5,
+   "logp": -0.54,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -6.47,
+    "poses": [
+     -6.47,
+     -6.31,
+     -5.87
+    ],
+    "pdb_id": "9DAJ"
+   }
+  },
+  {
+   "name": "CHEMBL120488",
+   "cid": null,
+   "role": "pipeline lead sim 0.101 {'pchembl': '8.00', 'activity': 'Ki 10.0 nM'}",
+   "smiles": "C[Si](C)(CCCN1C[C@H](O)[C@@H](O)[C@H](O)[C@H]1CO)c1ccccc1",
+   "mw": 339.5,
+   "logp": -0.25,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -6.26,
+    "poses": [
+     -6.26,
+     -5.79,
+     -5.56
+    ],
+    "pdb_id": "9DAJ"
+   }
+  },
+  {
+   "name": "rupintrivir",
+   "cid": 6440352,
+   "role": "control/query",
+   "smiles": "CCOC(=O)C=CC(CC1CCNC1=O)NC(=O)C(CC2=CC=C(C=C2)F)CC(=O)C(C(C)C)NC(=O)C3=NOC(=C3)C",
+   "mw": 598.7,
+   "logp": 2.82,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.82,
+    "poses": [
+     -7.82,
+     -7.64,
+     -7.35
+    ],
+    "pdb_id": "9DAJ"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.43,
+    "poses": [
+     -4.43,
+     -4.13,
+     -4.13
+    ],
+    "pdb_id": "9DAJ"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "Norovirus 3CL-like protease",
+  "uniprot": {
+   "accession": "Q83883",
+   "entry": null,
+   "gene": "",
+   "protein": "Genome polyprotein",
+   "organism": "Norovirus (strain Human/NoV/United States/Norwalk/1968/GI)",
+   "length": 1789,
+   "function": "Induces the proliferation of the host smooth ER membranes forming long tubular structures (By similarity). These remodeled membranes probably form the viral factories that contain the replication complex (By similarity). Induces the disassembly of host Golgi (PubMed:15078964). May play a role in viral replication by interacting with host VAPA, a vesicle-associated membrane protein that plays a role in SNARE-mediated vesicle fusion. This interaction may target replication complex to intracellular membranes (Probable)",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/Q83883/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL2074",
+   "name": "Maltase-glucoamylase",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 55,
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "5DGJ",
+  "resolution": 1.0,
+  "center": [
+   18.34,
+   -56.7,
+   136.27
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.43,
+    "poses": [
+     -6.43,
+     -6.4,
+     -6.26
+    ],
+    "pdb_id": "5DGJ",
+    "label": "QUERY",
+    "rank": 1
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.96,
+    "poses": [
+     -5.96,
+     -5.95,
+     -5.74
+    ],
+    "pdb_id": "5DGJ",
+    "label": "CHEMBL5555209",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.29,
+    "poses": [
+     -5.29,
+     -5.08,
+     -5.04
+    ],
+    "pdb_id": "5DGJ",
+    "label": "CHEMBL120226",
+    "rank": 4
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.01,
+    "poses": [
+     -5.01,
+     -4.76,
+     -4.73
+    ],
+    "pdb_id": "5DGJ",
+    "label": "CHEMBL120488",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -4.75,
+    "poses": [
+     -4.75,
+     -4.66,
+     -4.61
+    ],
+    "pdb_id": "5DGJ",
+    "label": "CHEMBL332802",
+    "rank": 3
+   }
+  ]
+ }
+}

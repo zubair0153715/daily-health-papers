@@ -1,0 +1,314 @@
+{
+ "pdb": "7F61",
+ "center_used": [
+  -19.58,
+  51.35,
+  -0.05
+ ],
+ "hetatm": [
+  {
+   "res": "1IB",
+   "chain": "A",
+   "seq": "501",
+   "atoms": 23,
+   "centroid": [
+    -19.58,
+    51.35,
+    -0.05
+   ]
+  },
+  {
+   "res": "CLR",
+   "chain": "A",
+   "seq": "502",
+   "atoms": 28,
+   "centroid": [
+    -6.83,
+    47.56,
+    -3.46
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL129542",
+   "cid": null,
+   "role": "pipeline lead sim 0.537 {'pchembl': '10.22', 'activity': 'Ki 0.06026 nM'}",
+   "smiles": "c1cc(OCCCN2CCCCC2)ccc1CN1CCCCC1",
+   "mw": 316.5,
+   "logp": 3.93,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.63,
+    "poses": [
+     -9.63,
+     -9.0,
+     -8.95
+    ],
+    "pdb_id": "7F61"
+   }
+  },
+  {
+   "name": "CHEMBL513193",
+   "cid": null,
+   "role": "pipeline lead sim 0.489 {'pchembl': '10.03', 'activity': 'Ki 0.09333 nM'}",
+   "smiles": "FC1CCN(Cc2ccc(OCCCN3CCCCC3)cc2)CC1",
+   "mw": 334.5,
+   "logp": 3.88,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.12,
+    "poses": [
+     -9.12,
+     -8.98,
+     -5.02
+    ],
+    "pdb_id": "7F61"
+   }
+  },
+  {
+   "name": "CHEMBL470609",
+   "cid": null,
+   "role": "pipeline lead sim 0.489 {'pchembl': '10.17', 'activity': 'Ki 0.068 nM'}",
+   "smiles": "ClC1CCN(Cc2ccc(OCCCN3CCCCC3)cc2)CC1",
+   "mw": 350.9,
+   "logp": 4.14,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.04,
+    "poses": [
+     -9.04,
+     -8.7,
+     -8.11
+    ],
+    "pdb_id": "7F61"
+   }
+  },
+  {
+   "name": "CHEMBL2413837",
+   "cid": null,
+   "role": "pipeline lead sim 0.365 {'pchembl': '10.35', 'activity': 'Ki 0.045 nM'}",
+   "smiles": "c1ccc(-c2ccc(OCCCN3CCCCC3)cc2)c(CN2CCCCC2)c1",
+   "mw": 392.6,
+   "logp": 5.59,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.47,
+    "poses": [
+     -8.47,
+     -8.35,
+     -8.08
+    ],
+    "pdb_id": "7F61"
+   }
+  },
+  {
+   "name": "pitolisant",
+   "cid": 9948102,
+   "role": "control/query",
+   "smiles": "C1CCN(CC1)CCCOCCCC2=CC=C(C=C2)Cl",
+   "mw": 295.9,
+   "logp": 4.17,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.54,
+    "poses": [
+     -8.54,
+     -8.53,
+     -7.21
+    ],
+    "pdb_id": "7F61"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.59,
+    "poses": [
+     -5.59,
+     -5.22,
+     -5.19
+    ],
+    "pdb_id": "7F61"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "Histamine H3 receptor (HRH3)",
+  "uniprot": {
+   "accession": "Q9Y5N1",
+   "entry": null,
+   "gene": "HRH3",
+   "protein": "Histamine H3 receptor",
+   "organism": "Homo sapiens",
+   "length": 445,
+   "function": "The H3 subclass of histamine receptors could mediate the histamine signals in CNS and peripheral nervous system. Signals through the inhibition of adenylate cyclase and displays high constitutive activity (spontaneous activity in the absence of agonist). Agonist stimulation of isoform 3 neither modified adenylate cyclase activity nor induced intracellular calcium mobilization",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/Q9Y5N1/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL264",
+   "name": "Histamine H3 receptor",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 51,
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "7F61",
+  "resolution": 2.6,
+  "center": [
+   -19.58,
+   51.35,
+   -0.05
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.67,
+    "poses": [
+     -9.67,
+     -8.79,
+     -6.31
+    ],
+    "pdb_id": "7F61",
+    "label": "CHEMBL129542",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.16,
+    "poses": [
+     -9.16,
+     -8.99,
+     -2.18
+    ],
+    "pdb_id": "7F61",
+    "label": "CHEMBL513193",
+    "rank": 3
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.99,
+    "poses": [
+     -8.99,
+     -8.5,
+     -7.89
+    ],
+    "pdb_id": "7F61",
+    "label": "CHEMBL470609",
+    "rank": 4
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.47,
+    "poses": [
+     -8.47,
+     -7.56,
+     -6.84
+    ],
+    "pdb_id": "7F61",
+    "label": "QUERY",
+    "rank": 1
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.38,
+    "poses": [
+     -8.38,
+     -8.26,
+     -8.09
+    ],
+    "pdb_id": "7F61",
+    "label": "CHEMBL2413837",
+    "rank": 5
+   }
+  ]
+ }
+}
