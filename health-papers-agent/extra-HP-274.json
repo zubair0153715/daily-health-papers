@@ -1,0 +1,231 @@
+{
+ "pdb": "3ERT",
+ "center_used": [
+  31.57,
+  -1.59,
+  25.6
+ ],
+ "hetatm": [
+  {
+   "res": "OHT",
+   "chain": "A",
+   "seq": "600",
+   "atoms": 29,
+   "centroid": [
+    31.57,
+    -1.59,
+    25.6
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL135",
+   "cid": null,
+   "role": "pipeline lead sim 0.443 {'pchembl': '11.34', 'activity': 'ED50 0.00456 nM'}",
+   "smiles": "C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CC[C@@H]2O",
+   "mw": 272.4,
+   "logp": 3.61,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.12,
+    "poses": [
+     -9.12,
+     -9.09,
+     -8.83
+    ],
+    "pdb_id": "3ERT"
+   }
+  },
+  {
+   "name": "CHEMBL6009034",
+   "cid": null,
+   "role": "pipeline lead sim 0.138 {'pchembl': '10.30', 'activity': 'IC50 0.05 nM'}",
+   "smiles": "C[C@@H]1Cc2c(ccc3[nH]ncc23)[C@@H](c2ccc(NC3CN(CCCF)C3)cc2)N1CC(F)(F)F",
+   "mw": 475.5,
+   "logp": 4.92,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.52,
+    "poses": [
+     -9.52,
+     -9.01,
+     -8.67
+    ],
+    "pdb_id": "3ERT"
+   }
+  },
+  {
+   "name": "CHEMBL4759597",
+   "cid": null,
+   "role": "pipeline lead sim 0.148 {'pchembl': '10.20', 'activity': 'IC50 0.0631 nM'}",
+   "smiles": "COc1cc(NC2CN(CCCF)C2)ccc1[C@@H]1c2ccc3[nH]ncc3c2C[C@@H](C)N1CC(F)(F)F",
+   "mw": 505.6,
+   "logp": 4.93,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.29,
+    "poses": [
+     -8.29,
+     -7.77,
+     -7.12
+    ],
+    "pdb_id": "3ERT"
+   }
+  },
+  {
+   "name": "CHEMBL5959890",
+   "cid": null,
+   "role": "pipeline lead sim 0.218 {'pchembl': '10.43', 'activity': 'EC50 0.037 nM'}",
+   "smiles": "C[C@@H](COc1ccc([C@H]2c3ccc(O)cc3CC[C@H]2c2ccccc2)cc1)N1CC[C@@H](CF)C1",
+   "mw": 459.6,
+   "logp": 6.31,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.95,
+    "poses": [
+     -10.95,
+     -10.45,
+     -8.2
+    ],
+    "pdb_id": "3ERT"
+   }
+  },
+  {
+   "name": "fulvestrant",
+   "cid": 104741,
+   "role": "control/query",
+   "smiles": "CC12CCC3C(C1CCC2O)C(CC4=C3C=CC(=C4)O)CCCCCCCCCS(=O)CCCC(C(F)(F)F)(F)F",
+   "mw": 606.8,
+   "logp": 8.68,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.27,
+    "poses": [
+     -10.27,
+     -9.95
+    ],
+    "pdb_id": "3ERT"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.58,
+    "poses": [
+     -4.58,
+     -4.37,
+     -4.2
+    ],
+    "pdb_id": "3ERT"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "Estrogen receptor alpha (ESR1)",
+  "uniprot": {
+   "accession": "P03372",
+   "entry": null,
+   "gene": "ESR1",
+   "protein": "Estrogen receptor",
+   "organism": "Homo sapiens",
+   "length": 595,
+   "function": "Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE-independent signaling. Ligand binding induces a conformational change allowing subsequent or combinatorial association with multiprotein coactivator complexes through LXXLL motifs of their respective components. Mutual transrepression occurs between the estrogen receptor (ER) and NF-kappa-B in a cell-type specific manner. Decreases NF",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P03372/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL206",
+   "name": "Estrogen receptor",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 42,
+ "pipeline_docking": null
+}

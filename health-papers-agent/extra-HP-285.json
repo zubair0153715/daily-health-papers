@@ -1,0 +1,280 @@
+{
+ "pdb": "1K4T",
+ "center_used": [
+  21.26,
+  -3.52,
+  28.11
+ ],
+ "hetatm": [
+  {
+   "res": "PG4",
+   "chain": "A",
+   "seq": "901",
+   "atoms": 13,
+   "centroid": [
+    2.75,
+    10.69,
+    20.23
+   ]
+  },
+  {
+   "res": "PTR",
+   "chain": "A",
+   "seq": "723",
+   "atoms": 16,
+   "centroid": [
+    25.89,
+    8.14,
+    25.72
+   ]
+  },
+  {
+   "res": "TGP",
+   "chain": "C",
+   "seq": "11",
+   "atoms": 19,
+   "centroid": [
+    21.98,
+    -1.66,
+    32.26
+   ]
+  },
+  {
+   "res": "TTC",
+   "chain": "D",
+   "seq": "990",
+   "atoms": 31,
+   "centroid": [
+    21.26,
+    -3.52,
+    28.11
+   ]
+  },
+  {
+   "res": "TTG",
+   "chain": "C",
+   "seq": "991",
+   "atoms": 32,
+   "centroid": [
+    21.29,
+    -3.19,
+    27.97
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL10741",
+   "cid": null,
+   "role": "pipeline lead sim 0.7 {'pchembl': '7.42', 'activity': 'IC50 38.0 nM'}",
+   "smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3c(C)cccc3nc2-1",
+   "mw": 362.4,
+   "logp": 2.39,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.36,
+    "poses": [
+     -10.36,
+     -9.86,
+     -9.77
+    ],
+    "pdb_id": "1K4T"
+   }
+  },
+  {
+   "name": "CHEMBL84",
+   "cid": null,
+   "role": "pipeline lead sim 1.0 {'pchembl': '7.68', 'activity': 'IC50 21.0 nM'}",
+   "smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3c(CN(C)C)c(O)ccc3nc2-1",
+   "mw": 421.5,
+   "logp": 1.85,
+   "pains": [
+    "mannich_A(296)"
+   ],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.95,
+    "poses": [
+     -9.95,
+     -9.16,
+     -9.11
+    ],
+    "pdb_id": "1K4T"
+   }
+  },
+  {
+   "name": "CHEMBL65",
+   "cid": null,
+   "role": "pipeline lead sim 0.657 {'pchembl': '7.60', 'activity': 'IC50 25.0 nM'}",
+   "smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+   "mw": 348.4,
+   "logp": 2.08,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.53,
+    "poses": [
+     -9.53,
+     -9.5,
+     -9.42
+    ],
+    "pdb_id": "1K4T"
+   }
+  },
+  {
+   "name": "CHEMBL307794",
+   "cid": null,
+   "role": "pipeline lead sim 0.616 {'pchembl': '7.57', 'activity': 'IC50 27.0 nM'}",
+   "smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3cc4c(cc3nc2-1)OCO4",
+   "mw": 392.4,
+   "logp": 1.81,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.25,
+    "poses": [
+     -10.25,
+     -10.05,
+     -9.64
+    ],
+    "pdb_id": "1K4T"
+   }
+  },
+  {
+   "name": "topotecan",
+   "cid": 60700,
+   "role": "control/query",
+   "smiles": "CCC1(C2=C(COC1=O)C(=O)N3CC4=CC5=C(C=CC(=C5CN(C)C)O)N=C4C3=C2)O",
+   "mw": 421.5,
+   "logp": 1.85,
+   "pains": [
+    "mannich_A(296)"
+   ],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.53,
+    "poses": [
+     -9.53,
+     -9.2,
+     -9.07
+    ],
+    "pdb_id": "1K4T"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.1,
+    "poses": [
+     -5.1,
+     -4.87,
+     -4.67
+    ],
+    "pdb_id": "1K4T"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "DNA topoisomerase 1 (TOP1)",
+  "uniprot": {
+   "accession": "P11387",
+   "entry": null,
+   "gene": "TOP1",
+   "protein": "DNA topoisomerase 1",
+   "organism": "Homo sapiens",
+   "length": 765,
+   "function": "Releases the supercoiling and torsional tension of DNA introduced during the DNA replication and transcription by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(3'-phosphotyrosyl)-enzyme intermediate and the expulsion of a 5'-OH DNA strand. The free DNA strand then rotates around the intact phosphodiester bond on the opposing strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 5'-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone (By similarity). Regulates the alternative splicin",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P11387/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL1781",
+   "name": "DNA topoisomerase 1",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 52,
+ "pipeline_docking": null
+}

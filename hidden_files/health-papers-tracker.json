@@ -3429,6 +3429,76 @@
    "file": "files/2026-12-30-health-rpob-rifampicin-benchmark.md",
    "status": "draft-ready",
    "draft_url": "https://chemrxiv.org/doc/1244d23a-7086-47ea-afbd-6dedbe47bec1"
+  },
+  {
+   "topic_id": "HP-274",
+   "date": "2026-12-31",
+   "topic": "Estrogen receptor alpha in breast cancer / fulvestrant",
+   "title": "One Lead Out-Scores Fulvestrant by 0.68 kcal/mol, and the Top Pipeline Lead Is the Hormone Itself: An ESR1 Benchmark on 3ERT",
+   "file": "files/2026-12-31-health-esr1-fulvestrant-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "notes": "Identity P03372/CHEMBL206, 42 bioactivities; 3ERT 1.9A centre OHT chain A. Leads -8.29 to -10.95, fulvestrant -10.27, metformin -4.58; top lead CHEMBL135 estradiol agonist. Pack validated.",
+   "draft_failed": true,
+   "draft_note": "2026-12-31 ChemRxiv draft FAILED: Cloudflare Just-a-moment loops at homepage/login (Ray a729021b98674ae2, a72902ed7daf4ae2, a72907d7aa334af4, a729098398524af4); ORCID OAuth blank, sign-in never reached, no draft created, nothing submitted. Retry next run."
+  },
+  {
+   "topic_id": "HP-278",
+   "date": "2026-12-31",
+   "topic": "Complement factor D in PNH / danicopan",
+   "title": "Danicopan Docked Twice, 0.70 kcal/mol Apart: A Complement Factor D Benchmark on 5NB7",
+   "file": "files/2026-12-31-health-cfd-danicopan-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "notes": "Identity P00746/CHEMBL2176771, 54 bioactivities; 5NB7 1.33A centre 8NQ. Leads -9.39 to -9.91 (top = danicopan duplicate sim1.0), danicopan PubChem -9.21, metformin -4.64. Pack validated.",
+   "draft_failed": true,
+   "draft_note": "2026-12-31 ChemRxiv draft FAILED: Cloudflare Just-a-moment/incompatible browser (Ray a7290def190fcc0e), then scienceconnect.io cooldown (site recently blocked Muse automated browsing). No sign-in/draft/upload, nothing submitted. Retry next run."
+  },
+  {
+   "topic_id": "HP-285",
+   "date": "2026-12-31",
+   "topic": "Topoisomerase I in solid tumours / topotecan",
+   "title": "Topotecan Docked Twice, 0.42 kcal/mol Apart: A TOP1 Benchmark on 1K4T and the PAINS Alert on an Approved Drug",
+   "file": "files/2026-12-31-health-top1-topotecan-selfgap.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "notes": "Identity P11387/CHEMBL1781, 52 bioactivities; 1K4T 2.1A centre TTC chain D, DNA retained. Leads -9.53 to -10.36, topotecan PubChem -9.53 vs ChEMBL CHEMBL84 -9.95, metformin -5.10; PAINS mannich on topotecan. Overlaps same-day rotation TOP1 paper, stated in text. Pack validated.",
+   "draft_failed": true,
+   "draft_note": "2026-12-31 ChemRxiv draft NOT ATTEMPTED: scienceconnect.io cooldown after HP-274/HP-278 Cloudflare failures same run. Retry next run. Nothing submitted."
+  },
+  {
+   "topic_id": "HP-267",
+   "date": "2026-12-31",
+   "topic": "Butyrylcholinesterase in Alzheimer disease and organophosphate exposure / rivastigmine",
+   "title": "Sub-Nanomolar Leads Out-Score Rivastigmine by Over 2 kcal/mol at Butyrylcholinesterase, and the First Structure Would Not Parse: A Benchmark on 1P0M",
+   "file": "files/2026-12-31-health-bche-rivastigmine-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "notes": "Identity P06276/CHEMBL1914, 56 bioactivities; 6EYF parse failed all compounds, discarded; 1P0M 2.38A centre CHT. Leads -9.15 to -10.16, rivastigmine -7.04, metformin -5.08. Pack validated.",
+   "draft_failed": true,
+   "draft_note": "2026-12-31 ChemRxiv draft NOT ATTEMPTED: scienceconnect.io cooldown after HP-274/HP-278 Cloudflare failures same run. Retry next run. Nothing submitted."
+  },
+  {
+   "topic_id": "HP-277",
+   "date": "2026-12-31",
+   "topic": "Plasma kallikrein in hereditary angioedema / berotralstat",
+   "title": "The Most Potent Recorded Lead Docks Near-Worst: A Plasma Kallikrein Benchmark Against Berotralstat on 5TJX",
+   "file": "files/2026-12-31-health-klkb1-berotralstat-benchmark.md",
+   "field": "health",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "draft_url": null,
+   "notes": "Identity P03952/CHEMBL2000, 58 bioactivities; 5TJX 1.41A centre GBT (7N7X not in PDB format, stated). Leads -8.52 to -10.39, berotralstat -9.16, metformin -5.43. Pack validated.",
+   "draft_failed": true,
+   "draft_note": "2026-12-31 ChemRxiv draft NOT ATTEMPTED: scienceconnect.io cooldown after HP-274/HP-278 Cloudflare failures same run. Retry next run. Nothing submitted."
   }
  ],
  "used_topic_ids": [
@@ -3717,6 +3787,11 @@
   "HP-283",
   "HP-289",
   "HP-271",
-  "HP-294"
+  "HP-294",
+  "HP-274",
+  "HP-278",
+  "HP-285",
+  "HP-267",
+  "HP-277"
  ]
 }

@@ -1,0 +1,254 @@
+{
+ "pdb": "5NB7",
+ "center_used": [
+  7.2,
+  8.54,
+  3.53
+ ],
+ "hetatm": [
+  {
+   "res": "8NQ",
+   "chain": "A",
+   "seq": "303",
+   "atoms": 31,
+   "centroid": [
+    7.2,
+    8.54,
+    3.53
+   ]
+  },
+  {
+   "res": "DMS",
+   "chain": "A",
+   "seq": "301",
+   "atoms": 4,
+   "centroid": [
+    20.4,
+    -6.57,
+    -14.61
+   ]
+  },
+  {
+   "res": "DMS",
+   "chain": "A",
+   "seq": "302",
+   "atoms": 4,
+   "centroid": [
+    10.83,
+    -11.79,
+    -13.65
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL4250860",
+   "cid": null,
+   "role": "pipeline lead sim 1.0 {'pchembl': '8.40', 'activity': 'IC50 4.0 nM'}",
+   "smiles": "CC(=O)c1nn(CC(=O)N2C[C@H](F)C[C@H]2C(=O)Nc2cccc(Br)n2)c2ccc(-c3cnc(C)nc3)cc12",
+   "mw": 580.4,
+   "logp": 3.74,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.91,
+    "poses": [
+     -9.91,
+     -9.56,
+     -9.5
+    ],
+    "pdb_id": "5NB7"
+   }
+  },
+  {
+   "name": "CHEMBL3678944",
+   "cid": null,
+   "role": "pipeline lead sim 0.5 {'pchembl': '8.40', 'activity': 'IC50 4.0 nM'}",
+   "smiles": "Cc1cc2c(C(N)=O)nn(CC(=O)N3[C@@H]4C[C@@H]4C[C@H]3C(=O)Nc3cccc(Br)n3)c2cn1",
+   "mw": 498.3,
+   "logp": 1.62,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.76,
+    "poses": [
+     -9.76,
+     -9.31,
+     -9.12
+    ],
+    "pdb_id": "5NB7"
+   }
+  },
+  {
+   "name": "CHEMBL3965664",
+   "cid": null,
+   "role": "pipeline lead sim 0.474 {'pchembl': '8.30', 'activity': 'IC50 5.0 nM'}",
+   "smiles": "Cc1cc2c(C(N)=O)nn(CC(=O)N3[C@H](C(=O)Nc4cccc(Br)n4)C[C@@]4(C)C[C@@H]34)c2cn1",
+   "mw": 512.4,
+   "logp": 2.01,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.39,
+    "poses": [
+     -9.39,
+     -8.62,
+     -8.38
+    ],
+    "pdb_id": "5NB7"
+   }
+  },
+  {
+   "name": "CHEMBL3678945",
+   "cid": null,
+   "role": "pipeline lead sim 0.469 {'pchembl': '8.52', 'activity': 'IC50 3.0 nM'}",
+   "smiles": "CCc1cc2c(C(N)=O)nn(CC(=O)N3[C@@H]4C[C@@H]4C[C@H]3C(=O)Nc3cccc(Br)n3)c2cn1",
+   "mw": 512.4,
+   "logp": 1.88,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.52,
+    "poses": [
+     -9.52,
+     -8.55,
+     -8.32
+    ],
+    "pdb_id": "5NB7"
+   }
+  },
+  {
+   "name": "danicopan",
+   "cid": 118323590,
+   "role": "control/query",
+   "smiles": "CC1=NC=C(C=N1)C2=CC3=C(C=C2)N(N=C3C(=O)C)CC(=O)N4CC(CC4C(=O)NC5=NC(=CC=C5)Br)F",
+   "mw": 580.4,
+   "logp": 3.74,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.21,
+    "poses": [
+     -9.21,
+     -8.64,
+     -8.49
+    ],
+    "pdb_id": "5NB7"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.64,
+    "poses": [
+     -4.64,
+     -4.43,
+     -4.28
+    ],
+    "pdb_id": "5NB7"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "Complement factor D (CFD)",
+  "uniprot": {
+   "accession": "P00746",
+   "entry": null,
+   "gene": "CFD",
+   "protein": "Complement factor D",
+   "organism": "Homo sapiens",
+   "length": 253,
+   "function": "Serine protease that initiates the alternative pathway of the complement system, a cascade of proteins that leads to phagocytosis and breakdown of pathogens and signaling that strengthens the adaptive immune system (PubMed:21205667, PubMed:22362762, PubMed:6769474, PubMed:874324, PubMed:9748277). In contrast to other complement pathways (classical, lectin and GZMK) that are directly activated by pathogens or antigen-antibody complexes, the alternative complement pathway is initiated by the spontaneous hydrolysis of complement C3 (PubMed:21205667, PubMed:22362762, PubMed:6769474, PubMed:874324). The alternative complement pathway acts as an amplification loop that enhances complement activation by mediating the formation of C3 and C5 convertases (PubMed:21205667, PubMed:22362762, PubMed:676",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P00746/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL2176771",
+   "name": "Complement factor D",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 54,
+ "pipeline_docking": null
+}

@@ -1,0 +1,254 @@
+{
+ "pdb": "5TJX",
+ "center_used": [
+  -11.27,
+  -2.37,
+  -15.77
+ ],
+ "hetatm": [
+  {
+   "res": "GBT",
+   "chain": "A",
+   "seq": "701",
+   "atoms": 72,
+   "centroid": [
+    -11.27,
+    -2.37,
+    -15.77
+   ]
+  },
+  {
+   "res": "PO4",
+   "chain": "A",
+   "seq": "702",
+   "atoms": 5,
+   "centroid": [
+    -17.44,
+    -1.97,
+    -10.77
+   ]
+  },
+  {
+   "res": "PO4",
+   "chain": "A",
+   "seq": "703",
+   "atoms": 5,
+   "centroid": [
+    -18.16,
+    8.56,
+    -32.33
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL5283976",
+   "cid": null,
+   "role": "pipeline lead sim 0.679 {'pchembl': '10.00', 'activity': 'Ki 0.1 nM'}",
+   "smiles": "NCc1cccc(-n2nc(C(N)=O)cc2C(=O)Nc2cc(C(NCC3CC3)c3ccccc3)ccc2F)c1",
+   "mw": 512.6,
+   "logp": 3.91,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.97,
+    "poses": [
+     -8.97,
+     -8.82,
+     -8.8
+    ],
+    "pdb_id": "5TJX"
+   }
+  },
+  {
+   "name": "CHEMBL5803879",
+   "cid": null,
+   "role": "pipeline lead sim 0.155 {'pchembl': '9.52', 'activity': 'IC50 0.3 nM'}",
+   "smiles": "COc1ccc(-n2cnnn2)c(CNC(=O)c2cn(Cc3ccc(N4CCCC4)nc3)nc2C(F)(F)F)c1F",
+   "mw": 545.5,
+   "logp": 3.0,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.95,
+    "poses": [
+     -9.95,
+     -9.77,
+     -9.51
+    ],
+    "pdb_id": "5TJX"
+   }
+  },
+  {
+   "name": "CHEMBL4875151",
+   "cid": null,
+   "role": "pipeline lead sim 0.164 {'pchembl': '9.52', 'activity': 'IC50 0.3 nM'}",
+   "smiles": "Cc1c(Cn2cnc(C(=O)N[C@@H]3CCc4c3ncn4C)c2)ccc(N2CC3CC3C2)c1C#N",
+   "mw": 441.5,
+   "logp": 2.72,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.39,
+    "poses": [
+     -10.39,
+     -10.09,
+     -10.08
+    ],
+    "pdb_id": "5TJX"
+   }
+  },
+  {
+   "name": "CHEMBL6083089",
+   "cid": null,
+   "role": "pipeline lead sim 0.167 {'pchembl': '9.70', 'activity': 'IC50 0.2 nM'}",
+   "smiles": "CC(C1CCCN1c1ncc(Cn2cc(C(=O)N[C@H]3C[C@@H](c4cc(Cl)ccc4C#N)C3)cn2)cn1)N1CC[C@@H](O)C1",
+   "mw": 575.1,
+   "logp": 3.35,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.52,
+    "poses": [
+     -8.52,
+     -8.45,
+     -8.42
+    ],
+    "pdb_id": "5TJX"
+   }
+  },
+  {
+   "name": "berotralstat",
+   "cid": 137528262,
+   "role": "control/query",
+   "smiles": "C1CC1CNC(C2=CC(=C(C=C2)F)NC(=O)C3=CC(=NN3C4=CC=CC(=C4)CN)C(F)(F)F)C5=CC=CC(=C5)C#N",
+   "mw": 562.6,
+   "logp": 5.7,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.16,
+    "poses": [
+     -9.16,
+     -8.9,
+     -8.3
+    ],
+    "pdb_id": "5TJX"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.43,
+    "poses": [
+     -5.43,
+     -5.37,
+     -5.34
+    ],
+    "pdb_id": "5TJX"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "Plasma kallikrein (KLKB1)",
+  "uniprot": {
+   "accession": "P03952",
+   "entry": null,
+   "gene": "KLKB1",
+   "protein": "Plasma kallikrein",
+   "organism": "Homo sapiens",
+   "length": 638,
+   "function": "Participates in the surface-dependent activation of blood coagulation. Activates, in a reciprocal reaction, coagulation factor XII/F12 after binding to negatively charged surfaces. Releases bradykinin from HMW kininogen and may also play a role in the renin-angiotensin system by converting prorenin into renin",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P03952/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL2000",
+   "name": "Plasma kallikrein",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 58,
+ "pipeline_docking": null
+}

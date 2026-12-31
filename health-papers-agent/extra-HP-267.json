@@ -1,0 +1,375 @@
+{
+ "pdb": "1P0M",
+ "center_used": [
+  133.31,
+  116.85,
+  40.47
+ ],
+ "hetatm": [
+  {
+   "res": "CHT",
+   "chain": "A",
+   "seq": "607",
+   "atoms": 7,
+   "centroid": [
+    133.31,
+    116.85,
+    40.47
+   ]
+  },
+  {
+   "res": "FUC",
+   "chain": "B",
+   "seq": "3",
+   "atoms": 10,
+   "centroid": [
+    151.94,
+    98.14,
+    35.53
+   ]
+  },
+  {
+   "res": "FUC",
+   "chain": "C",
+   "seq": "3",
+   "atoms": 10,
+   "centroid": [
+    125.69,
+    96.45,
+    51.2
+   ]
+  },
+  {
+   "res": "GOL",
+   "chain": "A",
+   "seq": "602",
+   "atoms": 6,
+   "centroid": [
+    120.56,
+    125.78,
+    27.18
+   ]
+  },
+  {
+   "res": "GOL",
+   "chain": "A",
+   "seq": "603",
+   "atoms": 6,
+   "centroid": [
+    149.63,
+    112.32,
+    41.25
+   ]
+  },
+  {
+   "res": "MES",
+   "chain": "A",
+   "seq": "606",
+   "atoms": 12,
+   "centroid": [
+    135.79,
+    123.88,
+    61.28
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "A",
+   "seq": "536",
+   "atoms": 14,
+   "centroid": [
+    136.59,
+    149.75,
+    26.66
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "A",
+   "seq": "537",
+   "atoms": 14,
+   "centroid": [
+    121.46,
+    125.56,
+    8.7
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "A",
+   "seq": "538",
+   "atoms": 14,
+   "centroid": [
+    117.76,
+    141.6,
+    46.79
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "B",
+   "seq": "1",
+   "atoms": 14,
+   "centroid": [
+    156.19,
+    101.44,
+    38.86
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "B",
+   "seq": "2",
+   "atoms": 14,
+   "centroid": [
+    155.22,
+    96.04,
+    39.96
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "C",
+   "seq": "1",
+   "atoms": 14,
+   "centroid": [
+    127.76,
+    98.94,
+    55.49
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "C",
+   "seq": "2",
+   "atoms": 14,
+   "centroid": [
+    131.72,
+    95.29,
+    54.21
+   ]
+  },
+  {
+   "res": "SO4",
+   "chain": "A",
+   "seq": "601",
+   "atoms": 5,
+   "centroid": [
+    145.21,
+    144.8,
+    44.67
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "CHEMBL4089082",
+   "cid": null,
+   "role": "pipeline lead sim 0.211 {'pchembl': '9.88', 'activity': 'Ki 0.131 nM'}",
+   "smiles": "CC(C)c1ccc(NC(=O)Oc2ccc3c(c2)[C@]2(C)CCN[C@@H]2N3)cc1",
+   "mw": 351.5,
+   "logp": 4.42,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.16,
+    "poses": [
+     -10.16,
+     -9.58,
+     -9.16
+    ],
+    "pdb_id": "1P0M"
+   }
+  },
+  {
+   "name": "CHEMBL5195228",
+   "cid": null,
+   "role": "pipeline lead sim 0.2 {'pchembl': '10.10', 'activity': 'IC50 0.08 nM'}",
+   "smiles": "CCN(CC)Cc1ccccc1CNC(=O)c1cccc(NC(=O)c2ccc(F)cc2)c1",
+   "mw": 433.5,
+   "logp": 4.85,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.52,
+    "poses": [
+     -9.52,
+     -9.44,
+     -9.31
+    ],
+    "pdb_id": "1P0M"
+   }
+  },
+  {
+   "name": "CHEMBL5201951",
+   "cid": null,
+   "role": "pipeline lead sim 0.194 {'pchembl': '9.59', 'activity': 'IC50 0.26 nM'}",
+   "smiles": "CCN(CC)Cc1ccccc1CNC(=O)c1cccc(NC(=O)c2ccco2)c1",
+   "mw": 405.5,
+   "logp": 4.3,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.15,
+    "poses": [
+     -9.15,
+     -8.97,
+     -8.91
+    ],
+    "pdb_id": "1P0M"
+   }
+  },
+  {
+   "name": "CHEMBL5181960",
+   "cid": null,
+   "role": "pipeline lead sim 0.2 {'pchembl': '9.89', 'activity': 'IC50 0.13 nM'}",
+   "smiles": "CCN(CC)Cc1ccccc1CNC(=O)c1cccc(NC(=O)c2ccc(Br)cc2)c1",
+   "mw": 494.4,
+   "logp": 5.47,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.22,
+    "poses": [
+     -9.22,
+     -9.12,
+     -9.11
+    ],
+    "pdb_id": "1P0M"
+   }
+  },
+  {
+   "name": "rivastigmine",
+   "cid": 77991,
+   "role": "control/query",
+   "smiles": "CCN(C)C(=O)OC1=CC=CC(=C1)C(C)N(C)C",
+   "mw": 250.3,
+   "logp": 2.76,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.04,
+    "poses": [
+     -7.04,
+     -6.75,
+     -6.7
+    ],
+    "pdb_id": "1P0M"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "control/query",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.08,
+    "poses": [
+     -5.08,
+     -5.06,
+     -4.99
+    ],
+    "pdb_id": "1P0M"
+   }
+  }
+ ],
+ "pipeline_target": {
+  "query": "Butyrylcholinesterase (BCHE)",
+  "uniprot": {
+   "accession": "P06276",
+   "entry": null,
+   "gene": "BCHE",
+   "protein": "Cholinesterase",
+   "organism": "Homo sapiens",
+   "length": 602,
+   "function": "Esterase with broad substrate specificity. Contributes to the inactivation of the neurotransmitter acetylcholine. Can degrade neurotoxic organophosphate esters",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P06276/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL1914",
+   "name": "Cholinesterase",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "ligands_found": 56,
+ "pipeline_docking": null
+}
