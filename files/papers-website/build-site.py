@@ -109,8 +109,8 @@ def collect():
                 tracker[Path(f).name] = p
     papers = []
     EXTRA = {"2026-12-19-claude-conjecture-validation-ebg-galactosyl-hydroxylysine.md": ("2026-12-19", "health")}
-    for path in sorted(FILES.glob("2026-*.md"), reverse=True):
-        m = re.match(r"(2026-\d\d-\d\d)-(health|brain|space|natural|social|drugdiscovery)-", path.name)
+    for path in sorted(FILES.glob("20*.md"), reverse=True):
+        m = re.match(r"(\d{4}-\d\d-\d\d)-(health|brain|space|natural|social|drugdiscovery)-", path.name)
         if not m and path.name not in EXTRA:
             continue
         date, track = (m.group(1), m.group(2)) if m else EXTRA[path.name]
