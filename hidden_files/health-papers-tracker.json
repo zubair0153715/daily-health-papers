@@ -3499,6 +3499,117 @@
    "notes": "Identity P03952/CHEMBL2000, 58 bioactivities; 5TJX 1.41A centre GBT (7N7X not in PDB format, stated). Leads -8.52 to -10.39, berotralstat -9.16, metformin -5.43. Pack validated.",
    "draft_failed": true,
    "draft_note": "2026-12-31 ChemRxiv draft NOT ATTEMPTED: scienceconnect.io cooldown after HP-274/HP-278 Cloudflare failures same run. Retry next run. Nothing submitted."
+  },
+  {
+   "date": "2027-01-01",
+   "draft_url": "https://chemrxiv.org/doc/fd528948-705d-42b2-bf9e-c57032b13fcc",
+   "field": "health",
+   "file": "files/2027-01-01-health-cyp3a4-ritonavir-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "The Pipeline Docked the Wrong Enzyme: A CYP3A4 Benchmark Against Ritonavir After an Identity Audit Caught a Maltase-Glucoamylase Target",
+   "topic": "CYP3A4 drug-drug interactions in polypharmacy",
+   "topic_id": "HP-312"
+  },
+  {
+   "date": "2027-01-01",
+   "draft_url": "https://chemrxiv.org/doc/efa20415-d30f-431e-aaef-096ec8e4080d",
+   "field": "health",
+   "file": "files/2027-01-01-health-abat-vigabatrin-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "The Reference Drug Barely Beats the Negative Control: A GABA Transaminase Benchmark Against Vigabatrin on a Pig-Enzyme Structure",
+   "topic": "GABA transaminase in epilepsy",
+   "topic_id": "HP-309"
+  },
+  {
+   "date": "2027-01-01",
+   "draft_url": "https://chemrxiv.org/doc/d748c2ec-2a58-4bbf-a26f-9fdd919520ca",
+   "field": "health",
+   "file": "files/2027-01-01-health-fak-defactinib-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "Defactinib Docked Twice, 0.13 kcal/mol Apart: A FAK Benchmark Where the Top Lead List Contains the Reference Drug Itself",
+   "topic": "Focal adhesion kinase in solid tumours",
+   "topic_id": "HP-317"
+  },
+  {
+   "date": "2027-01-01",
+   "draft_url": "https://chemrxiv.org/doc/ade840d8-e1fe-4ba0-9541-a0ef7a087e4b",
+   "field": "health",
+   "file": "files/2027-01-01-health-top2a-etoposide-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "Etoposide Docked Into the Wrong Protein: A Topoisomerase II Alpha Benchmark After Retrieval and Structure-Pick Failures",
+   "topic": "Topoisomerase II alpha in solid tumours",
+   "topic_id": "HP-297"
+  },
+  {
+   "date": "2027-01-01",
+   "draft_url": "https://chemrxiv.org/doc/5c93419d-0910-483a-be91-a6ed5d842045",
+   "field": "health",
+   "file": "files/2027-01-01-health-sqle-terbinafine-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "The Leads Beat Terbinafine on the Wrong Species' Enzyme: A Human Squalene Epoxidase Benchmark for a Fungal-Drug Topic",
+   "topic": "Squalene epoxidase in dermatophyte infection",
+   "topic_id": "HP-311"
+  },
+  {
+   "date": "2027-01-02",
+   "field": "health",
+   "file": "files/2027-01-02-health-ca9-slc0111-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "Docked at a Sugar, Not the Zinc: A Carbonic Anhydrase IX Benchmark Where the Automated Centre Was a Glycan 21 Angstroms From the Active Site",
+   "topic": "Carbonic anhydrase IX in hypoxic solid tumours",
+   "topic_id": "HP-298",
+   "draft_url": "https://chemrxiv.org/doc/02dae19d-c411-4e09-a4de-a69c3324e8a7"
+  },
+  {
+   "date": "2027-01-02",
+   "field": "health",
+   "file": "files/2027-01-02-health-gls-telaglenastat-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "Telaglenastat Docked Twice, 0.07 kcal/mol Apart: A Glutaminase Benchmark Where One Lead Could Not Be Docked at All",
+   "topic": "Glutaminase in glutamine-addicted cancers",
+   "topic_id": "HP-299",
+   "draft_url": "https://chemrxiv.org/doc/368dc490-8b53-4d9b-b0bb-3af85351c0a8"
+  },
+  {
+   "date": "2027-01-02",
+   "field": "health",
+   "file": "files/2027-01-02-health-mmp13-cl82198-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "draft-ready",
+   "title": "A Two-kcal Lead Over a Weak Reference Is Not a Win: An MMP13 Benchmark Where a Known Inhibitor Docked Worst",
+   "topic": "Matrix metalloproteinase 13 in osteoarthritis",
+   "topic_id": "HP-329",
+   "draft_url": "https://chemrxiv.org/doc/597cf7ce-80fe-4196-9fee-033277c7ba84"
+  },
+  {
+   "date": "2027-01-02",
+   "field": "health",
+   "file": "files/2027-01-02-health-lta4h-ubenimex-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "title": "The Positive Control Was a Salt and Would Not Dock: An LTA4H Benchmark Against Ubenimex",
+   "topic": "Leukotriene A4 hydrolase in inflammation",
+   "topic_id": "HP-304",
+   "draft_note": "ChemRxiv draft failed 2027-01-02: Cloudflare verify-then-reset loop, no draft created. Retry tomorrow."
+  },
+  {
+   "date": "2027-01-02",
+   "field": "health",
+   "file": "files/2027-01-02-health-lrrk2-mli2-benchmark.md",
+   "platform": "ChemRxiv",
+   "status": "drafted",
+   "title": "Docked Into 14-3-3, Not LRRK2: A Parkinson Kinase Benchmark After a Wrong-Protein Structure Pick",
+   "topic": "LRRK2 kinase in Parkinson disease",
+   "topic_id": "HP-327",
+   "draft_url": "https://chemrxiv.org/doc/bf6ae009-180f-4d79-9871-ee1682859fd3",
+   "draft_note": "Draft created, Summary not reached: ChemRxiv cooldown until 2027-01-03 11:44 UTC; licence/ethics/conflicts unverified. Resume after cooldown, never submit."
   }
  ],
  "used_topic_ids": [
@@ -3792,6 +3903,16 @@
   "HP-278",
   "HP-285",
   "HP-267",
-  "HP-277"
+  "HP-277",
+  "HP-312",
+  "HP-309",
+  "HP-317",
+  "HP-297",
+  "HP-311",
+  "HP-298",
+  "HP-299",
+  "HP-329",
+  "HP-304",
+  "HP-327"
  ]
 }

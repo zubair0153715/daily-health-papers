@@ -1,0 +1,332 @@
+{
+ "pdb": "8FO7",
+ "center_used": [
+  211.76,
+  166.42,
+  197.45
+ ],
+ "hetatm_nonwater": [
+  {
+   "res": "4K4",
+   "chain": "C",
+   "seq": "2602",
+   "atoms": 42,
+   "centroid": [
+    211.76,
+    166.42,
+    197.45
+   ]
+  },
+  {
+   "res": "GDP",
+   "chain": "C",
+   "seq": "2601",
+   "atoms": 28,
+   "centroid": [
+    182.06,
+    208.07,
+    243.84
+   ]
+  }
+ ],
+ "pipeline_target": {
+  "query": "Leucine-rich repeat kinase 2 (LRRK2)",
+  "uniprot": {
+   "accession": "Q5S007",
+   "entry": null,
+   "gene": "LRRK2",
+   "protein": "Leucine-rich repeat serine/threonine-protein kinase 2",
+   "organism": "Homo sapiens",
+   "length": 2527,
+   "function": "Serine/threonine-protein kinase which phosphorylates a broad range of proteins involved in multiple processes such as neuronal plasticity, innate immunity, autophagy, and vesicle trafficking (PubMed:17114044, PubMed:20949042, PubMed:21850687, PubMed:22012985, PubMed:23395371, PubMed:24687852, PubMed:25201882, PubMed:26014385, PubMed:26824392, PubMed:27830463, PubMed:28720718, PubMed:29125462, PubMed:29127255, PubMed:29212815, PubMed:30398148, PubMed:30635421). Is a key regulator of RAB GTPases by regulating the GTP/GDP exchange and interaction partners of RABs through phosphorylation (PubMed:26824392, PubMed:28720718, PubMed:29125462, PubMed:29127255, PubMed:29212815, PubMed:30398148, PubMed:30635421). Phosphorylates RAB3A, RAB3B, RAB3C, RAB3D, RAB5A, RAB5B, RAB5C, RAB8A, RAB8B, RAB10, RAB",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/Q5S007/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL1075104",
+   "name": "Leucine-rich repeat serine/threonine-protein kinase 2",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "5MY9",
+  "resolution": 1.33,
+  "center": [
+   -17.61,
+   -14.46,
+   9.69
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -7.05,
+    "poses": [
+     -7.05,
+     -6.88,
+     -6.53
+    ],
+    "pdb_id": "5MY9",
+    "label": "QUERY",
+    "rank": 1
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.9,
+    "poses": [
+     -6.9,
+     -6.76,
+     -6.75
+    ],
+    "pdb_id": "5MY9",
+    "label": "CHEMBL4098877",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.88,
+    "poses": [
+     -6.88,
+     -6.84,
+     -6.7
+    ],
+    "pdb_id": "5MY9",
+    "label": "CHEMBL5267350",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.46,
+    "poses": [
+     -6.46,
+     -6.38,
+     -6.11
+    ],
+    "pdb_id": "5MY9",
+    "label": "CHEMBL6054778",
+    "rank": 4
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.41,
+    "poses": [
+     -6.41,
+     -6.32,
+     -6.18
+    ],
+    "pdb_id": "5MY9",
+    "label": "CHEMBL5884560",
+    "rank": 3
+   }
+  ]
+ },
+ "compounds": [
+  {
+   "name": "CHEMBL4098877",
+   "cid": null,
+   "role": "pipeline lead sim 1.0 {'pchembl': '9.40', 'activity': 'IC50 0.4 nM'}",
+   "smiles": "C[C@@H]1CN(c2cc(-c3n[nH]c4ccc(OC5(C)CC5)cc34)ncn2)C[C@H](C)O1",
+   "mw": 379.5,
+   "logp": 3.56,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.01,
+    "poses": [
+     -9.01,
+     -8.91,
+     -8.83
+    ],
+    "pdb_id": "8FO7"
+   }
+  },
+  {
+   "name": "CHEMBL5884560",
+   "cid": null,
+   "role": "pipeline lead sim 0.797 {'pchembl': '9.31', 'activity': 'IC50 0.49 nM'}",
+   "smiles": "C[C@@H]1CN(c2cc(-c3n[nH]c4ccc(OC5(C)CC5)cc34)ncn2)C[C@H](C)N1C",
+   "mw": 392.5,
+   "logp": 3.48,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.98,
+    "poses": [
+     -8.98,
+     -8.81,
+     -8.64
+    ],
+    "pdb_id": "8FO7"
+   }
+  },
+  {
+   "name": "CHEMBL6054778",
+   "cid": null,
+   "role": "pipeline lead sim 0.672 {'pchembl': '9.35', 'activity': 'IC50 0.45 nM'}",
+   "smiles": "CC1(Oc2ccc3[nH]nc(-c4cc(N5CCN(CCF)CC5)ncn4)c3c2)CC1",
+   "mw": 396.5,
+   "logp": 3.04,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.43,
+    "poses": [
+     -8.43,
+     -8.39,
+     -8.14
+    ],
+    "pdb_id": "8FO7"
+   }
+  },
+  {
+   "name": "CHEMBL5267350",
+   "cid": null,
+   "role": "pipeline lead sim 0.465 {'pchembl': '9.52', 'activity': 'IC50 0.3 nM'}",
+   "smiles": "C[C@@H]1CN(c2cc(-c3n[nH]c4ccc(-c5cnn(C)c5)cc34)ccn2)C[C@H](C)O1",
+   "mw": 388.5,
+   "logp": 3.64,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.96,
+    "poses": [
+     -9.96,
+     -9.87,
+     -9.46
+    ],
+    "pdb_id": "8FO7"
+   }
+  },
+  {
+   "name": "MLi-2",
+   "cid": 78319901,
+   "role": "reference/control",
+   "smiles": "CC1CN(CC(O1)C)C2=NC=NC(=C2)C3=NNC4=C3C=C(C=C4)OC5(CC5)C",
+   "mw": 379.5,
+   "logp": 3.56,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.1,
+    "poses": [
+     -9.1,
+     -9.04,
+     -8.94
+    ],
+    "pdb_id": "8FO7"
+   }
+  },
+  {
+   "name": "LRRK2-IN-1",
+   "cid": 46843906,
+   "role": "reference/control",
+   "smiles": "CN1CCN(CC1)C2CCN(CC2)C(=O)C3=CC(=C(C=C3)NC4=NC=C5C(=N4)N(C6=CC=CC=C6C(=O)N5C)C)OC",
+   "mw": 570.7,
+   "logp": 3.44,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.62,
+    "poses": [
+     -9.62,
+     -9.32,
+     -9.2
+    ],
+    "pdb_id": "8FO7"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "reference/control",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.16,
+    "poses": [
+     -4.16,
+     -4.12,
+     -4.12
+    ],
+    "pdb_id": "8FO7"
+   }
+  }
+ ]
+}

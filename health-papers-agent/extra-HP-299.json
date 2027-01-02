@@ -1,0 +1,320 @@
+{
+ "pdb": "8JUB",
+ "center_used": [
+  -4.73,
+  -9.68,
+  44.97
+ ],
+ "hetatm_nonwater": [
+  {
+   "res": "V4I",
+   "chain": "A",
+   "seq": "601",
+   "atoms": 30,
+   "centroid": [
+    -4.73,
+    -9.68,
+    44.97
+   ]
+  },
+  {
+   "res": "V4I",
+   "chain": "D",
+   "seq": "601",
+   "atoms": 30,
+   "centroid": [
+    -10.1,
+    8.22,
+    45.46
+   ]
+  }
+ ],
+ "pipeline_target": {
+  "query": "Glutaminase (GLS)",
+  "uniprot": {
+   "accession": "O94925",
+   "entry": null,
+   "gene": "GLS",
+   "protein": "Glutaminase kidney isoform, mitochondrial",
+   "organism": "Homo sapiens",
+   "length": 669,
+   "function": "Catalyzes the first reaction in the primary pathway for the renal catabolism of glutamine. Plays a role in maintaining acid-base homeostasis. Regulates the levels of the neurotransmitter glutamate, the main excitatory neurotransmitter in the brain (PubMed:30239721, PubMed:30575854, PubMed:30970188)",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/O94925/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL2146302",
+   "name": "Glutaminase kidney isoform, mitochondrial",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "8JUB",
+  "resolution": 2.01,
+  "center": [
+   -4.73,
+   -9.68,
+   44.97
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -11.72,
+    "poses": [
+     -11.72,
+     -11.59,
+     -11.47
+    ],
+    "pdb_id": "8JUB",
+    "label": "CHEMBL4547874",
+    "rank": 3
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -11.69,
+    "poses": [
+     -11.69,
+     -11.3,
+     -10.59
+    ],
+    "pdb_id": "8JUB",
+    "label": "CHEMBL3675043",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -11.06,
+    "poses": [
+     -11.06,
+     -11.03,
+     -11.01
+    ],
+    "pdb_id": "8JUB",
+    "label": "QUERY",
+    "rank": 1
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.99,
+    "poses": [
+     -10.99,
+     -10.9,
+     -10.65
+    ],
+    "pdb_id": "8JUB",
+    "label": "CHEMBL3639788",
+    "rank": 2
+   },
+   {
+    "ok": false,
+    "error": "ligand prep failed: atom number 37 has None type, mol name: None\natom number 37 has None type, mol name: None\n",
+    "label": "CHEMBL4469040",
+    "rank": 4
+   }
+  ]
+ },
+ "compounds": [
+  {
+   "name": "CHEMBL3639788",
+   "cid": null,
+   "role": "pipeline lead sim 1.0 {'pchembl': '8.70', 'activity': 'IC50 2.0 nM'}",
+   "smiles": "O=C(Cc1cccc(OC(F)(F)F)c1)Nc1ccc(CCCCc2nnc(NC(=O)Cc3ccccn3)s2)nn1",
+   "mw": 571.6,
+   "logp": 4.55,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -11.62,
+    "poses": [
+     -11.62,
+     -11.12,
+     -9.48
+    ],
+    "pdb_id": "8JUB"
+   }
+  },
+  {
+   "name": "CHEMBL4547874",
+   "cid": null,
+   "role": "pipeline lead sim 0.691 {'pchembl': '9.70', 'activity': 'IC50 0.2 nM'}",
+   "smiles": "O=C(Cc1cccc(OC(F)(F)F)c1)Nc1ccc(C[C@H]2C[C@@H](c3nnc(NC(=O)Cc4ccccn4)s3)C2)nn1",
+   "mw": 583.6,
+   "logp": 4.72,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -11.93,
+    "poses": [
+     -11.93,
+     -11.33,
+     -11.2
+    ],
+    "pdb_id": "8JUB"
+   }
+  },
+  {
+   "name": "CHEMBL4469040",
+   "cid": null,
+   "role": "pipeline lead sim 0.724 {'pchembl': '9.00', 'activity': 'IC50 1.0 nM'}",
+   "smiles": "O=C(Cc1cccc(OC(F)(F)F)c1)Nc1ccc(CCCCc2nnc(NC(=O)Cc3ccccn3)[se]2)nn1",
+   "mw": 618.5,
+   "logp": 3.55,
+   "pains": [],
+   "dock": {
+    "ok": false,
+    "error": "ligand prep failed: atom number 37 has None type, mol name: None\natom number 37 has None type, mol name: None\n"
+   }
+  },
+  {
+   "name": "CHEMBL3675043",
+   "cid": null,
+   "role": "pipeline lead sim 0.628 {'pchembl': '8.52', 'activity': 'IC50 3.0 nM'}",
+   "smiles": "O=C(Cc1ccccc1)Nc1ccc(CCCCc2nnc(NC(=O)Cc3cccc(CNC(=O)C(F)(F)F)c3)s2)nn1",
+   "mw": 611.7,
+   "logp": 4.43,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.17,
+    "poses": [
+     -10.17,
+     -10.16,
+     -9.66
+    ],
+    "pdb_id": "8JUB"
+   }
+  },
+  {
+   "name": "telaglenastat",
+   "cid": 71577426,
+   "role": "reference/control",
+   "smiles": "C1=CC=NC(=C1)CC(=O)NC2=NN=C(S2)CCCCC3=NN=C(C=C3)NC(=O)CC4=CC(=CC=C4)OC(F)(F)F",
+   "mw": 571.6,
+   "logp": 4.55,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -11.69,
+    "poses": [
+     -11.69,
+     -11.51,
+     -11.44
+    ],
+    "pdb_id": "8JUB"
+   }
+  },
+  {
+   "name": "BPTES",
+   "cid": 3372016,
+   "role": "reference/control",
+   "smiles": "C1=CC=C(C=C1)CC(=O)NC2=NN=C(S2)CCSCCC3=NN=C(S3)NC(=O)CC4=CC=CC=C4",
+   "mw": 524.7,
+   "logp": 4.27,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.4,
+    "poses": [
+     -9.4,
+     -9.31,
+     -9.25
+    ],
+    "pdb_id": "8JUB"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "reference/control",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -4.53,
+    "poses": [
+     -4.53,
+     -4.49,
+     -4.4
+    ],
+    "pdb_id": "8JUB"
+   }
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "pdb": "3U9W",
+ "center_used": [
+  28.64,
+  1.61,
+  1.56
+ ],
+ "hetatm_nonwater": [
+  {
+   "res": "28P",
+   "chain": "A",
+   "seq": "7001",
+   "atoms": 24,
+   "centroid": [
+    28.64,
+    1.61,
+    1.56
+   ]
+  },
+  {
+   "res": "ACT",
+   "chain": "A",
+   "seq": "1",
+   "atoms": 4,
+   "centroid": [
+    21.19,
+    48.0,
+    5.27
+   ]
+  },
+  {
+   "res": "CL",
+   "chain": "A",
+   "seq": "2007",
+   "atoms": 1,
+   "centroid": [
+    21.84,
+    -11.25,
+    -14.23
+   ]
+  },
+  {
+   "res": "CL",
+   "chain": "A",
+   "seq": "2008",
+   "atoms": 1,
+   "centroid": [
+    22.39,
+    40.66,
+    -5.22
+   ]
+  },
+  {
+   "res": "GOL",
+   "chain": "A",
+   "seq": "2011",
+   "atoms": 6,
+   "centroid": [
+    39.1,
+    -0.65,
+    -23.75
+   ]
+  },
+  {
+   "res": "IMD",
+   "chain": "A",
+   "seq": "186",
+   "atoms": 5,
+   "centroid": [
+    45.53,
+    -17.43,
+    -17.24
+   ]
+  },
+  {
+   "res": "IMD",
+   "chain": "A",
+   "seq": "2009",
+   "atoms": 5,
+   "centroid": [
+    29.0,
+    21.28,
+    7.66
+   ]
+  },
+  {
+   "res": "IMD",
+   "chain": "A",
+   "seq": "2010",
+   "atoms": 5,
+   "centroid": [
+    40.19,
+    20.43,
+    3.45
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "1611",
+   "atoms": 1,
+   "centroid": [
+    25.16,
+    -12.7,
+    25.19
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "2",
+   "atoms": 1,
+   "centroid": [
+    24.92,
+    -9.99,
+    27.48
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "2002",
+   "atoms": 1,
+   "centroid": [
+    23.76,
+    48.76,
+    6.34
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "3",
+   "atoms": 1,
+   "centroid": [
+    55.92,
+    -16.9,
+    -3.57
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "4",
+   "atoms": 1,
+   "centroid": [
+    45.58,
+    -19.35,
+    -19.92
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "5",
+   "atoms": 1,
+   "centroid": [
+    31.1,
+    -29.8,
+    -22.36
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "6",
+   "atoms": 1,
+   "centroid": [
+    31.19,
+    18.6,
+    -23.92
+   ]
+  },
+  {
+   "res": "YB",
+   "chain": "A",
+   "seq": "7",
+   "atoms": 1,
+   "centroid": [
+    24.02,
+    -9.09,
+    27.03
+   ]
+  },
+  {
+   "res": "ZN",
+   "chain": "A",
+   "seq": "2001",
+   "atoms": 1,
+   "centroid": [
+    34.69,
+    3.41,
+    5.38
+   ]
+  }
+ ],
+ "pipeline_target": {
+  "query": "Leukotriene A-4 hydrolase (LTA4H)",
+  "uniprot": {
+   "accession": "P09960",
+   "entry": null,
+   "gene": "LTA4H",
+   "protein": "Leukotriene A-4 hydrolase",
+   "organism": "Homo sapiens",
+   "length": 611,
+   "function": "Bifunctional zinc metalloenzyme that comprises both epoxide hydrolase (EH) and aminopeptidase activities. Acts as an epoxide hydrolase to catalyze the conversion of LTA4 to the pro-inflammatory mediator leukotriene B4 (LTB4) (PubMed:11917124, PubMed:12207002, PubMed:15078870, PubMed:18804029, PubMed:1897988, PubMed:1975494, PubMed:2244921, PubMed:2996528). Can utilize LTA5 less effectively as a substrate than LTA4, and produce LTB5 (PubMed:2996528). Also has aminopeptidase activity, with high affinity for N-terminal arginines of various synthetic tripeptides (PubMed:18804029, PubMed:20813919). In addition to its pro-inflammatory EH activity, may also counteract inflammation by its aminopeptidase activity, which inactivates by cleavage another neutrophil attractant, the tripeptide Pro-Gly-P",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P09960/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL4618",
+   "name": "Leukotriene A-4 hydrolase",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "3U9W",
+  "resolution": 1.25,
+  "center": [
+   28.64,
+   1.61,
+   1.56
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -12.19,
+    "poses": [
+     -12.19,
+     -11.79,
+     -10.82
+    ],
+    "pdb_id": "3U9W",
+    "label": "CHEMBL6045833",
+    "rank": 3
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.54,
+    "poses": [
+     -10.54,
+     -10.25,
+     -10.13
+    ],
+    "pdb_id": "3U9W",
+    "label": "CHEMBL5791547",
+    "rank": 4
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.87,
+    "poses": [
+     -9.87,
+     -9.76,
+     -9.38
+    ],
+    "pdb_id": "3U9W",
+    "label": "CHEMBL5973813",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -9.83,
+    "poses": [
+     -9.83,
+     -9.48,
+     -9.44
+    ],
+    "pdb_id": "3U9W",
+    "label": "CHEMBL5806002",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.93,
+    "poses": [
+     -8.93,
+     -8.75,
+     -8.69
+    ],
+    "pdb_id": "3U9W",
+    "label": "QUERY",
+    "rank": 1
+   }
+  ]
+ },
+ "compounds": [
+  {
+   "name": "CHEMBL5806002",
+   "cid": null,
+   "role": "pipeline lead sim 0.167 {'pchembl': '9.77', 'activity': 'IC50 0.17 nM'}",
+   "smiles": "C[C@H](O)CNC(=O)[C@H]1[C@@H]2CN(Cc3ccc([C@H]4COc5cccnc5O4)cc3)C[C@@H]21",
+   "mw": 409.5,
+   "logp": 1.77,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -9.81,
+    "poses": [
+     -9.81,
+     -9.42,
+     -9.42
+    ],
+    "pdb_id": "3U9W"
+   }
+  },
+  {
+   "name": "CHEMBL6045833",
+   "cid": null,
+   "role": "pipeline lead sim 0.178 {'pchembl': '9.80', 'activity': 'IC50 0.16 nM'}",
+   "smiles": "CNC(=O)C1CCN(Cc2ccc([C@H]3COc4ccccc4O3)cc2)CC1",
+   "mw": 366.5,
+   "logp": 3.16,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -12.15,
+    "poses": [
+     -12.15,
+     -11.74,
+     -10.92
+    ],
+    "pdb_id": "3U9W"
+   }
+  },
+  {
+   "name": "CHEMBL5791547",
+   "cid": null,
+   "role": "pipeline lead sim 0.162 {'pchembl': '9.82', 'activity': 'IC50 0.15 nM'}",
+   "smiles": "O=C(O)c1cccc(CN2CCN(Cc3ccc([C@H]4COc5ccccc5O4)cc3)CC2)c1",
+   "mw": 444.5,
+   "logp": 4.22,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.55,
+    "poses": [
+     -10.55,
+     -10.08,
+     -10.03
+    ],
+    "pdb_id": "3U9W"
+   }
+  },
+  {
+   "name": "CHEMBL5973813",
+   "cid": null,
+   "role": "pipeline lead sim 0.167 {'pchembl': '9.77', 'activity': 'IC50 0.17 nM'}",
+   "smiles": "C[C@@H](CO)NC(=O)[C@H]1[C@@H]2CN(Cc3ccc([C@H]4COc5cccnc5O4)cc3)C[C@@H]21",
+   "mw": 409.5,
+   "logp": 1.77,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.3,
+    "poses": [
+     -10.3,
+     -9.81,
+     -9.8
+    ],
+    "pdb_id": "3U9W"
+   }
+  },
+  {
+   "name": "ubenimex",
+   "cid": 72172,
+   "role": "reference/control",
+   "smiles": "CC(C)CC(C(=O)O)NC(=O)C(C(CC1=CC=CC=C1)N)O",
+   "mw": 308.4,
+   "logp": 0.53,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.96,
+    "poses": [
+     -8.96,
+     -8.71,
+     -8.27
+    ],
+    "pdb_id": "3U9W"
+   }
+  },
+  {
+   "name": "DG-051",
+   "cid": 44818987,
+   "role": "reference/control",
+   "smiles": "C1CC(N(C1)CCCC(=O)O)COC2=CC=C(C=C2)OC3=CC=C(C=C3)Cl.Cl",
+   "mw": 426.3,
+   "logp": 5.26,
+   "pains": [],
+   "dock": {
+    "ok": false,
+    "error": "RDKit molecule has 2 fragments. Must have 1."
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "reference/control",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -6.49,
+    "poses": [
+     -6.49,
+     -5.55,
+     -5.15
+    ],
+    "pdb_id": "3U9W"
+   }
+  }
+ ]
+}

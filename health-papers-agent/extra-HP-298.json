@@ -1,0 +1,442 @@
+{
+ "pdb": "6Y74",
+ "center_used": [
+  1.44,
+  5.34,
+  31.62
+ ],
+ "hetatm_nonwater": [
+  {
+   "res": "ACT",
+   "chain": "A",
+   "seq": "507",
+   "atoms": 4,
+   "centroid": [
+    -0.4,
+    4.66,
+    33.21
+   ]
+  },
+  {
+   "res": "ACT",
+   "chain": "B",
+   "seq": "505",
+   "atoms": 4,
+   "centroid": [
+    -14.81,
+    29.76,
+    51.7
+   ]
+  },
+  {
+   "res": "BMA",
+   "chain": "C",
+   "seq": "3",
+   "atoms": 11,
+   "centroid": [
+    2.76,
+    -13.62,
+    10.65
+   ]
+  },
+  {
+   "res": "CL",
+   "chain": "A",
+   "seq": "505",
+   "atoms": 1,
+   "centroid": [
+    -15.96,
+    13.83,
+    42.5
+   ]
+  },
+  {
+   "res": "CL",
+   "chain": "A",
+   "seq": "506",
+   "atoms": 1,
+   "centroid": [
+    -9.37,
+    -7.85,
+    41.66
+   ]
+  },
+  {
+   "res": "CL",
+   "chain": "B",
+   "seq": "504",
+   "atoms": 1,
+   "centroid": [
+    -9.59,
+    20.8,
+    34.45
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "C",
+   "seq": "1",
+   "atoms": 14,
+   "centroid": [
+    -2.55,
+    -4.65,
+    13.93
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "C",
+   "seq": "2",
+   "atoms": 14,
+   "centroid": [
+    -1.26,
+    -9.33,
+    11.31
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "D",
+   "seq": "1",
+   "atoms": 14,
+   "centroid": [
+    -33.93,
+    39.48,
+    54.51
+   ]
+  },
+  {
+   "res": "NAG",
+   "chain": "D",
+   "seq": "2",
+   "atoms": 14,
+   "centroid": [
+    -36.24,
+    44.25,
+    56.26
+   ]
+  },
+  {
+   "res": "ZN",
+   "chain": "A",
+   "seq": "504",
+   "atoms": 1,
+   "centroid": [
+    1.44,
+    5.34,
+    31.62
+   ]
+  },
+  {
+   "res": "ZN",
+   "chain": "B",
+   "seq": "503",
+   "atoms": 1,
+   "centroid": [
+    -15.97,
+    29.17,
+    53.92
+   ]
+  }
+ ],
+ "pipeline_target": {
+  "query": "Carbonic anhydrase 9 (CA9)",
+  "uniprot": {
+   "accession": "Q16790",
+   "entry": null,
+   "gene": "CA9",
+   "protein": "Carbonic anhydrase 9",
+   "organism": "Homo sapiens",
+   "length": 459,
+   "function": "Catalyzes the interconversion between carbon dioxide and water and the dissociated ions of carbonic acid (i.e. bicarbonate and hydrogen ions)",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/Q16790/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL3594",
+   "name": "Carbonic anhydrase 9",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "6Y74",
+  "resolution": 1.53,
+  "center": [
+   -2.55,
+   -4.65,
+   13.93
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -6.05,
+    "poses": [
+     -6.05,
+     -6.04,
+     -5.75
+    ],
+    "pdb_id": "6Y74",
+    "label": "CHEMBL4462447",
+    "rank": 3
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.92,
+    "poses": [
+     -5.92,
+     -5.84,
+     -5.68
+    ],
+    "pdb_id": "6Y74",
+    "label": "CHEMBL4516072",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.71,
+    "poses": [
+     -5.71,
+     -5.06,
+     -5.06
+    ],
+    "pdb_id": "6Y74",
+    "label": "QUERY",
+    "rank": 1
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.33,
+    "poses": [
+     -5.33,
+     -4.93,
+     -4.81
+    ],
+    "pdb_id": "6Y74",
+    "label": "CHEMBL4446249",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -5.21,
+    "poses": [
+     -5.21,
+     -4.99,
+     -4.66
+    ],
+    "pdb_id": "6Y74",
+    "label": "CHEMBL4567746",
+    "rank": 4
+   }
+  ]
+ },
+ "compounds": [
+  {
+   "name": "CHEMBL4516072",
+   "cid": null,
+   "role": "pipeline lead sim 0.392 {'pchembl': '10.92', 'activity': 'Kd 0.012 nM'}",
+   "smiles": "NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)N(c3ccccc3)C2)cc1",
+   "mw": 359.4,
+   "logp": 1.33,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.68,
+    "poses": [
+     -7.68,
+     -7.28,
+     -7.15
+    ],
+    "pdb_id": "6Y74"
+   }
+  },
+  {
+   "name": "CHEMBL4462447",
+   "cid": null,
+   "role": "pipeline lead sim 0.351 {'pchembl': '10.92', 'activity': 'Kd 0.012 nM'}",
+   "smiles": "NS(=O)(=O)c1ccc(NC(=O)C2CC(=O)N(c3cccc(Br)c3)C2)cc1",
+   "mw": 438.3,
+   "logp": 2.09,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.91,
+    "poses": [
+     -7.91,
+     -7.54,
+     -7.14
+    ],
+    "pdb_id": "6Y74"
+   }
+  },
+  {
+   "name": "CHEMBL4567746",
+   "cid": null,
+   "role": "pipeline lead sim 0.314 {'pchembl': '10.52', 'activity': 'Kd 0.03 nM'}",
+   "smiles": "COC(=O)C1CC(=O)N(c2ccc(S(N)(=O)=O)cc2)C1",
+   "mw": 298.3,
+   "logp": -0.14,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -6.6,
+    "poses": [
+     -6.6,
+     -6.37,
+     -6.35
+    ],
+    "pdb_id": "6Y74"
+   }
+  },
+  {
+   "name": "CHEMBL4446249",
+   "cid": null,
+   "role": "pipeline lead sim 0.312 {'pchembl': '10.23', 'activity': 'Kd 0.059 nM'}",
+   "smiles": "NS(=O)(=O)c1ccc(N2CC(C(=O)O)CC2=O)cc1",
+   "mw": 284.3,
+   "logp": -0.23,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -6.81,
+    "poses": [
+     -6.81,
+     -6.62,
+     -6.61
+    ],
+    "pdb_id": "6Y74"
+   }
+  },
+  {
+   "name": "SLC-0111",
+   "cid": 310360,
+   "role": "reference/control",
+   "smiles": "C1=CC(=CC=C1NC(=O)NC2=CC=C(C=C2)S(=O)(=O)N)F",
+   "mw": 309.3,
+   "logp": 2.12,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.38,
+    "poses": [
+     -7.38,
+     -6.72,
+     -6.52
+    ],
+    "pdb_id": "6Y74"
+   }
+  },
+  {
+   "name": "acetazolamide",
+   "cid": 1986,
+   "role": "reference/control",
+   "smiles": "CC(=O)NC1=NN=C(S1)S(=O)(=O)N",
+   "mw": 222.3,
+   "logp": -0.86,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -6.25,
+    "poses": [
+     -6.25,
+     -6.24,
+     -5.51
+    ],
+    "pdb_id": "6Y74"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "reference/control",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.25,
+    "poses": [
+     -5.25,
+     -5.11,
+     -4.94
+    ],
+    "pdb_id": "6Y74"
+   }
+  }
+ ]
+}

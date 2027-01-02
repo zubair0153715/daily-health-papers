@@ -1,0 +1,452 @@
+{
+ "pdb": "5B5O",
+ "center_used": [
+  10.53,
+  13.68,
+  19.3
+ ],
+ "hetatm_nonwater": [
+  {
+   "res": "CA",
+   "chain": "A",
+   "seq": "303",
+   "atoms": 1,
+   "centroid": [
+    13.99,
+    14.71,
+    7.71
+   ]
+  },
+  {
+   "res": "CA",
+   "chain": "A",
+   "seq": "304",
+   "atoms": 1,
+   "centroid": [
+    3.0,
+    -3.6,
+    13.89
+   ]
+  },
+  {
+   "res": "CA",
+   "chain": "B",
+   "seq": "303",
+   "atoms": 1,
+   "centroid": [
+    -9.71,
+    -11.88,
+    1.87
+   ]
+  },
+  {
+   "res": "CA",
+   "chain": "B",
+   "seq": "304",
+   "atoms": 1,
+   "centroid": [
+    -16.7,
+    7.37,
+    10.19
+   ]
+  },
+  {
+   "res": "EDO",
+   "chain": "A",
+   "seq": "306",
+   "atoms": 4,
+   "centroid": [
+    2.06,
+    8.46,
+    13.32
+   ]
+  },
+  {
+   "res": "NA",
+   "chain": "A",
+   "seq": "305",
+   "atoms": 1,
+   "centroid": [
+    21.53,
+    8.56,
+    7.37
+   ]
+  },
+  {
+   "res": "NA",
+   "chain": "B",
+   "seq": "305",
+   "atoms": 1,
+   "centroid": [
+    -16.62,
+    -10.4,
+    -4.75
+   ]
+  },
+  {
+   "res": "WMM",
+   "chain": "A",
+   "seq": "307",
+   "atoms": 19,
+   "centroid": [
+    10.53,
+    13.68,
+    19.3
+   ]
+  },
+  {
+   "res": "WMM",
+   "chain": "B",
+   "seq": "306",
+   "atoms": 19,
+   "centroid": [
+    -16.51,
+    -12.36,
+    11.8
+   ]
+  },
+  {
+   "res": "ZN",
+   "chain": "A",
+   "seq": "301",
+   "atoms": 1,
+   "centroid": [
+    6.63,
+    12.04,
+    19.1
+   ]
+  },
+  {
+   "res": "ZN",
+   "chain": "A",
+   "seq": "302",
+   "atoms": 1,
+   "centroid": [
+    6.59,
+    5.92,
+    7.99
+   ]
+  },
+  {
+   "res": "ZN",
+   "chain": "B",
+   "seq": "301",
+   "atoms": 1,
+   "centroid": [
+    -14.88,
+    -9.24,
+    14.27
+   ]
+  },
+  {
+   "res": "ZN",
+   "chain": "B",
+   "seq": "302",
+   "atoms": 1,
+   "centroid": [
+    -9.97,
+    -0.84,
+    4.95
+   ]
+  }
+ ],
+ "pipeline_target": {
+  "query": "Matrix metalloproteinase 13 (MMP13)",
+  "uniprot": {
+   "accession": "P45452",
+   "entry": null,
+   "gene": "MMP13",
+   "protein": "Collagenase 3",
+   "organism": "Homo sapiens",
+   "length": 471,
+   "function": "Plays a role in the degradation of extracellular matrix proteins including fibrillar collagen, fibronectin, TNC and ACAN. Cleaves triple helical collagens, including type I, type II and type III collagen, but has the highest activity with soluble type II collagen. Can also degrade collagen type IV, type XIV and type X. May also function by activating or degrading key regulatory proteins, such as TGFB1 and CCN2. Plays a role in wound healing, tissue remodeling, cartilage degradation, bone development, bone mineralization and ossification. Required for normal embryonic bone development and ossification. Plays a role in the healing of bone fractures via endochondral ossification. Plays a role in wound healing, probably by a mechanism that involves proteolytic activation of TGFB1 and degradati",
+   "uniprot_url": "https://www.uniprot.org/uniprotkb/P45452/entry"
+  },
+  "uniprot_error": null,
+  "chembl_targets": [
+   {
+    "chembl_id": "CHEMBL2074",
+    "name": "Maltase-glucoamylase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1971",
+    "name": "ATP-binding cassette sub-family C member 9",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1827",
+    "name": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1859",
+    "name": "Voltage-dependent T-type calcium channel subunit alpha-1H",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1884",
+    "name": "Nicotinic acetylcholine receptor alpha subunit",
+    "type": "SINGLE PROTEIN",
+    "organism": "Ascaris suum",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL202",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1809",
+    "name": "Dihydrofolate reductase",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1862",
+    "name": "Tyrosine-protein kinase ABL1",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL203",
+    "name": "Epidermal growth factor receptor",
+    "type": "SINGLE PROTEIN",
+    "organism": "Homo sapiens",
+    "components": 1
+   },
+   {
+    "chembl_id": "CHEMBL1852",
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "type": "SINGLE PROTEIN",
+    "organism": "Escherichia coli K-12",
+    "components": 1
+   }
+  ],
+  "chembl_target": {
+   "chembl_id": "CHEMBL280",
+   "name": "Collagenase 3",
+   "type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "components": 1
+  }
+ },
+ "pipeline_docking": {
+  "ok": true,
+  "pdb_id": "5B5O",
+  "resolution": 1.2,
+  "center": [
+   10.53,
+   13.68,
+   19.3
+  ],
+  "results": [
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.95,
+    "poses": [
+     -10.95,
+     -10.93,
+     -10.12
+    ],
+    "pdb_id": "5B5O",
+    "label": "CHEMBL3965628",
+    "rank": 5
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.84,
+    "poses": [
+     -10.84,
+     -10.73,
+     -10.68
+    ],
+    "pdb_id": "5B5O",
+    "label": "CHEMBL3359088",
+    "rank": 4
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.39,
+    "poses": [
+     -10.39,
+     -9.94,
+     -9.29
+    ],
+    "pdb_id": "5B5O",
+    "label": "CHEMBL1801044",
+    "rank": 2
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -10.14,
+    "poses": [
+     -10.14,
+     -9.97,
+     -9.74
+    ],
+    "pdb_id": "5B5O",
+    "label": "CHEMBL440498",
+    "rank": 3
+   },
+   {
+    "ok": true,
+    "affinity_kcal_mol": -8.84,
+    "poses": [
+     -8.84,
+     -8.46,
+     -8.39
+    ],
+    "pdb_id": "5B5O",
+    "label": "QUERY",
+    "rank": 1
+   }
+  ]
+ },
+ "compounds": [
+  {
+   "name": "CHEMBL1801044",
+   "cid": null,
+   "role": "pipeline lead sim 0.2 {'pchembl': '10.00', 'activity': 'IC50 0.1 nM'}",
+   "smiles": "O=C(NO)C1(S(=O)(=O)c2ccc(Oc3ccccc3)cc2)CCOCC1",
+   "mw": 377.4,
+   "logp": 2.31,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.43,
+    "poses": [
+     -10.43,
+     -9.94,
+     -9.63
+    ],
+    "pdb_id": "5B5O"
+   }
+  },
+  {
+   "name": "CHEMBL440498",
+   "cid": null,
+   "role": "pipeline lead sim 0.173 {'pchembl': '11.00', 'activity': 'IC50 0.01 nM'}",
+   "smiles": "O=C(NO)C1(CS(=O)(=O)c2ccc(Oc3ccc(Cl)cc3)cc2)CCOCC1",
+   "mw": 425.9,
+   "logp": 3.21,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.08,
+    "poses": [
+     -10.08,
+     -9.7,
+     -9.68
+    ],
+    "pdb_id": "5B5O"
+   }
+  },
+  {
+   "name": "CHEMBL3359088",
+   "cid": null,
+   "role": "pipeline lead sim 0.167 {'pchembl': '10.40', 'activity': 'IC50 0.04 nM'}",
+   "smiles": "COc1cccc(CNC(=O)c2nc3ccc(F)c(OCCc4ccccc4)c3c(=O)[nH]2)c1",
+   "mw": 447.5,
+   "logp": 3.62,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.45,
+    "poses": [
+     -10.45,
+     -10.44,
+     -10.3
+    ],
+    "pdb_id": "5B5O"
+   }
+  },
+  {
+   "name": "CHEMBL3965628",
+   "cid": null,
+   "role": "pipeline lead sim 0.163 {'pchembl': '10.11', 'activity': 'IC50 0.078 nM'}",
+   "smiles": "O=C(NCc1cccc(OCCCOc2nc[nH]n2)c1)c1nc2scc(-c3cccc(Cl)c3)c2c(=O)[nH]1",
+   "mw": 537.0,
+   "logp": 4.2,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -10.96,
+    "poses": [
+     -10.96,
+     -10.86
+    ],
+    "pdb_id": "5B5O"
+   }
+  },
+  {
+   "name": "CL-82198",
+   "cid": 2777,
+   "role": "reference/control",
+   "smiles": "C1COCCN1CCCCNC(=O)C2=CC3=CC=CC=C3O2",
+   "mw": 302.4,
+   "logp": 2.27,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -8.93,
+    "poses": [
+     -8.93,
+     -8.57,
+     -8.23
+    ],
+    "pdb_id": "5B5O"
+   }
+  },
+  {
+   "name": "marimastat",
+   "cid": 119031,
+   "role": "reference/control",
+   "smiles": "CC(C)CC(C(C(=O)NO)O)C(=O)NC(C(=O)NC)C(C)(C)C",
+   "mw": 331.4,
+   "logp": -0.21,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -7.24,
+    "poses": [
+     -7.24,
+     -6.87,
+     -6.55
+    ],
+    "pdb_id": "5B5O"
+   }
+  },
+  {
+   "name": "metformin",
+   "cid": 4091,
+   "role": "reference/control",
+   "smiles": "CN(C)C(=N)N=C(N)N",
+   "mw": 129.2,
+   "logp": -1.24,
+   "pains": [],
+   "dock": {
+    "ok": true,
+    "affinity_kcal_mol": -5.66,
+    "poses": [
+     -5.66,
+     -5.6,
+     -5.5
+    ],
+    "pdb_id": "5B5O"
+   }
+  }
+ ]
+}
